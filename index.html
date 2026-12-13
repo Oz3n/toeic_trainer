@@ -943,6 +943,8 @@ async function signInWithGoogle() {
 async function signOutGoogle() {
   await sb.auth.signOut();
   currentUser = null;
+  localStorage.setItem("toeicStats", JSON.stringify({}));
+  localStorage.setItem("toeicHistory", JSON.stringify({}));
   home();
 }
 
@@ -962,7 +964,12 @@ async function syncPush() {
 }
 
 async function syncPull() {
-  if (!currentUser) return;
+  if (!currentUser) {
+    localStorage.setItem("toeicStats", JSON.stringify({}));
+    localStorage.setItem("toeicHistory", JSON.stringify({}));
+    home();
+    return;
+  }
   try {
     const { data, error } = await sb
       .from("user_progress")
@@ -979,7 +986,6 @@ async function syncPull() {
       localStorage.setItem("toeicStats", JSON.stringify(data.stats || {}));
       localStorage.setItem("toeicHistory", JSON.stringify(data.history || {}));
     } else {
-      // Nouveau compte : on repart de zéro en local pour ne pas garder la progression d'un autre compte
       localStorage.setItem("toeicStats", JSON.stringify({}));
       localStorage.setItem("toeicHistory", JSON.stringify({}));
     }
@@ -1174,20 +1180,35 @@ document.addEventListener("keydown", e => {
   else if ((e.code == "Space" || e.code == "Enter" || e.code == "NumpadEnter") && next) { next.click(); e.preventDefault(); }
 });
 
+let lastSyncedUserId = null;
+
+async function applySessionUser(session) {
+  const nextUser = session?.user || null;
+  const prevId = currentUser?.id || null;
+  const nextId = nextUser?.id || null;
+  currentUser = nextUser;
+
+  if (prevId !== nextId) {
+    if (!nextUser) {
+      lastSyncedUserId = null;
+      localStorage.setItem("toeicStats", JSON.stringify({}));
+      localStorage.setItem("toeicHistory", JSON.stringify({}));
+      home();
+    } else if (lastSyncedUserId !== nextId) {
+      lastSyncedUserId = nextId;
+      home();
+      await syncPull();
+    }
+  } else {
+    home();
+  }
+}
+
 sb.auth.getSession().then(({ data: { session } }) => {
-  currentUser = session?.user || null;
-  home();
-  if (currentUser) syncPull();
+  applySessionUser(session);
 });
 
 sb.auth.onAuthStateChange((_event, session) => {
-  const nextUser = session?.user || null;
-  const changed = nextUser?.id !== currentUser?.id;
-  currentUser = nextUser;
-  if (changed) {
-    home();
-    if (currentUser) syncPull();
-  }
+  applySessionUser(session);
 });
-syncPull();
 </script></body></html>
