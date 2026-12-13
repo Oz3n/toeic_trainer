@@ -974,11 +974,16 @@ async function syncPull() {
       console.error("Erreur syncPull:", error);
       return;
     }
+
     if (data) {
       localStorage.setItem("toeicStats", JSON.stringify(data.stats || {}));
       localStorage.setItem("toeicHistory", JSON.stringify(data.history || {}));
-      home();
+    } else {
+      // Nouveau compte : on repart de zéro en local pour ne pas garder la progression d'un autre compte
+      localStorage.setItem("toeicStats", JSON.stringify({}));
+      localStorage.setItem("toeicHistory", JSON.stringify({}));
     }
+    home();
   } catch (e) {
     console.error("Erreur réseau syncPull:", e);
   }
