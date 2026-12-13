@@ -924,6 +924,52 @@ q: [
 /* ================= END OF RULES (paste new rules above) ================= */
 
 // ---- Engine (no need to touch) ----
+
+const SB_URL = "https://fazlcfuqqykrwemogwbb.supabase.co/rest/v1/user_progress";
+const SB_KEY = "sb_publishable_M_re4NfAALbdETQXnufVew_Q8BAK8Lv";
+const USER_ID = "11111111-1111-4111-8111-111111111111";
+
+const sbHeaders = {
+  "apikey": SB_KEY,
+  "Authorization": "Bearer " + SB_KEY,
+  "Content-Type": "application/json",
+  "Prefer": "resolution=merge-duplicates"
+};
+
+async function syncPush() {
+  try {
+    await fetch(SB_URL, {
+      method: "POST",
+      headers: sbHeaders,
+      body: JSON.stringify({
+        user_id: USER_ID,
+        stats: getP(),
+        history: getHistory(),
+        updated_at: new Date().toISOString()
+      })
+    });
+  } catch (e) {
+    console.error("Erreur syncPush Supabase:", e);
+  }
+}
+
+async function syncPull() {
+  try {
+    const res = await fetch(`${SB_URL}?user_id=eq.${USER_ID}&select=stats,history`, {
+      headers: sbHeaders
+    });
+    const data = await res.json();
+    if (Array.isArray(data) && data.length > 0) {
+      localStorage.setItem("toeicStats", JSON.stringify(data[0].stats || {}));
+      localStorage.setItem("toeicHistory", JSON.stringify(data[0].history || {}));
+      home();
+    }
+  } catch (e) {
+    console.error("Erreur syncPull Supabase:", e);
+  }
+}
+
+
 let list, i, score, played;
 const BLOCK = 20; // questions per block
 const $ = document.getElementById("app");
@@ -933,11 +979,11 @@ function getP() { try { return JSON.parse(localStorage.getItem("toeicStats")) ||
 function record(r, k, ok) {
   const p = getP(), s = (p[r] = p[r] || {}), x = (s[k] = s[k] || [0, 0, 0]);
   x[0]++; x[1] += ok ? 1 : 0; x[2] = ok ? 1 : 0; // answers, correct answers, last answer correct?
-  try { localStorage.setItem("toeicStats", JSON.stringify(p)); } catch (e) {}
+  try { localStorage.setItem("toeicStats", JSON.stringify(p)); syncPush();} catch (e) {}
 }
 
 function getHistory() { try { return JSON.parse(localStorage.getItem("toeicHistory")) || {}; } catch (e) { return {}; } }
-function saveHistory(h) { try { localStorage.setItem("toeicHistory", JSON.stringify(h)); } catch (e) {} }
+function saveHistory(h) { try { localStorage.setItem("toeicHistory", JSON.stringify(h)); syncPush();} catch (e) {} }
 function logHistory(r, items) {
   if (!items.length) return;
   const h = getHistory(), date = new Date().toISOString().slice(0, 10);
@@ -961,7 +1007,7 @@ function histList(entries) {
 }
 
 function resetProgress() {
-  if (confirm("Delete all progress?")) { try { localStorage.removeItem("toeicStats"); } catch (e) {} home(); }
+  if (confirm("Delete all progress?")) { try { localStorage.removeItem("toeicStats"); syncPush();} catch (e) {} home(); }
 }
 
 function stat(r, part) { // part undefined = whole rule
@@ -1108,4 +1154,5 @@ document.addEventListener("keydown", e => {
 });
 
 home();
+syncPull();
 </script></body></html>
