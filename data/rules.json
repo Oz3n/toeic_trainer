@@ -1,1 +1,34 @@
-{}
+{
+  "Time markers": {
+    "id": "time-markers",
+    "title": "Time markers",
+    "tip": "Résumé court de la règle...",
+    "full": "<p>Explication complète HTML/texte de la règle...</p>",
+    "parts": [
+      "1. Sous-partie A",
+      "2. Sous-partie B"
+    ],
+    "blocks": [
+      "Bloc 1 – Titre du bloc"
+    ],
+    "map": {
+      "0": 0,
+      "1": 0
+    },
+    "questions": [
+      {
+        "id": "q0",
+        "partIndex": 0,
+        "sentence": "Phrase à compléter avec _____.",
+        "options": [
+          "bonne_reponse",
+          "mauvaise_1",
+          "mauvaise_2",
+          "mauvaise_3"
+        ],
+        "answerIndex": 0,
+        "why": "Explication de la réponse pour cette question."
+      }
+    ]
+  }
+}
