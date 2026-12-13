@@ -1012,7 +1012,13 @@ function getHistory() { try { return JSON.parse(localStorage.getItem("toeicHisto
 function saveHistory(h) { try { localStorage.setItem("toeicHistory", JSON.stringify(h)); syncPush();} catch (e) {} }
 function logHistory(r, items) {
   if (!items.length) return;
-  const h = getHistory(), date = new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const date = now.getFullYear() + "-" +
+    String(now.getMonth() + 1).padStart(2, "0") + "-" +
+    String(now.getDate()).padStart(2, "0") + " " +
+    String(now.getHours()).padStart(2, "0") + ":" +
+    String(now.getMinutes()).padStart(2, "0");
+  const h = getHistory();
   const rec = h[r] = h[r] || { whole: [], parts: {} };
   rec.whole.push([date, items.filter(x => x.ok).length, items.length]);
   const map = RULES[r].map, byPart = {};
