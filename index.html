@@ -553,13 +553,12 @@ function saveFavorites(favArr) {
 }
 
 function toggleFavorite(ruleName) {
-  saveScrollFor("home");
   const favs = getFavorites();
   const idx = favs.indexOf(ruleName);
   if (idx >= 0) favs.splice(idx, 1);
   else favs.push(ruleName);
   saveFavorites(favs);
-  home(true);
+  rerenderInPlace();
 }
 
 function hasPendingSync() {
@@ -627,7 +626,7 @@ async function signOutGoogle() {
 function toggleAccountMenu(e) {
   if (e) e.stopPropagation();
   accountMenuOpen = !accountMenuOpen;
-  renderCurrentScreen();
+  rerenderInPlace();
 }
 
 document.addEventListener("click", e => {
@@ -637,7 +636,7 @@ document.addEventListener("click", e => {
   if (pop && pop.contains(e.target)) return;
   if (btn && btn.contains(e.target)) return;
   accountMenuOpen = false;
-  renderCurrentScreen();
+  rerenderInPlace();
 });
 
 async function syncPush() {
@@ -854,10 +853,12 @@ function accountPanelsHtml() {
 }
 
 function goHome() {
+  const wasOtherView = currentViewName !== "home";
   saveScrollFor(currentViewName);
+  scrollPositions.end = 0;
   list = null;
   accountMenuOpen = false;
-  home(true);
+  home(wasOtherView);
 }
 
 let list, i, score, played, playedAllCourses;
@@ -869,18 +870,24 @@ function isInActiveScreen() {
   return Array.isArray(list) && list.length > 0;
 }
 
-function renderCurrentScreen() {
+function rerenderInPlace() {
+  const keepY = window.scrollY || window.pageYOffset || 0;
   if (isInActiveScreen()) {
     show(typeof view === "number" ? view : i);
   } else if (currentViewName === "progress") {
-    progress(true);
+    progress(false);
   } else if (currentViewName === "rules") {
-    rules(true);
+    rules(false);
   } else if (currentViewName === "end") {
-    end(true);
+    end(true, false);
   } else {
-    home(true);
+    home(false);
   }
+  window.scrollTo({ top: keepY, left: 0, behavior: "instant" });
+}
+
+function renderCurrentScreen() {
+  rerenderInPlace();
 }
 
 function getP() { try { return JSON.parse(localStorage.getItem("toeicStats")) || {}; } catch (e) { return {}; } }
@@ -969,7 +976,10 @@ function progressText(r) {
 }
 
 function progress(restoreScroll = false) {
-  if (currentViewName && currentViewName !== "progress") saveScrollFor(currentViewName);
+  if (currentViewName && currentViewName !== "progress") {
+    saveScrollFor(currentViewName);
+    if (!restoreScroll) scrollPositions.progress = 0;
+  }
   currentViewName = "progress";
   list = null;
   const hist = getHistory();
@@ -994,11 +1004,10 @@ function onModeChange(modeVal) {
 }
 
 function onPresetChange(presetVal) {
-  saveScrollFor("home");
   const cur = getSettings();
   const nextPreset = presetVal === "custom" ? "custom" : clampCount(presetVal);
   const updated = saveSettings({ ...cur, countPreset: nextPreset });
-  home(true);
+  rerenderInPlace();
   if (nextPreset === "custom") {
     const inp = document.getElementById("customCountInput");
     if (inp) { inp.focus(); inp.select(); }
@@ -1022,11 +1031,10 @@ function onCustomCountInput(val) {
 }
 
 function onCustomCountBlur(val) {
-  saveScrollFor("home");
   const cur = getSettings();
   const clamped = clampCount(val);
   saveSettings({ ...cur, countPreset: "custom", customCount: clamped });
-  home(true);
+  rerenderInPlace();
 }
 
 function onRuleBlockSelect(ruleName, val) {
@@ -1221,7 +1229,10 @@ function home(restoreScroll = false) {
 }
 
 function rules(restoreScroll = false) {
-  if (currentViewName && currentViewName !== "rules") saveScrollFor(currentViewName);
+  if (currentViewName && currentViewName !== "rules") {
+    saveScrollFor(currentViewName);
+    if (!restoreScroll) scrollPositions.rules = 0;
+  }
   currentViewName = "rules";
   list = null;
   $.innerHTML = topHeaderHtml() + accountPanelsHtml() +
@@ -1962,15 +1973,15 @@ function bindEndStripEvents() {
   }, { passive: false });
 }
 
-function end(restoreScroll = false) {
-  if (currentViewName && currentViewName !== "end" && !restoreScroll) {
+function end(reuseContext = false, restoreScroll = false) {
+  if (currentViewName && currentViewName !== "end" && !reuseContext) {
     saveScrollFor(currentViewName);
   }
   currentViewName = "end";
 
   let done, endScore, endPlayed, isSingleCourse, isAllCourses, refStats, feedbackHtml;
 
-  if (restoreScroll && lastEndContext) {
+  if (reuseContext && lastEndContext) {
     done = lastEndContext.done;
     endScore = lastEndContext.score;
     endPlayed = lastEndContext.played;
