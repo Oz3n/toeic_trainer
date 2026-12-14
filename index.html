@@ -669,16 +669,45 @@ function end() {
 }
 
 document.addEventListener("keydown", e => {
+  const tag = e.target && e.target.tagName;
+  if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
+
   const opts = $.querySelectorAll(".opt:not([disabled])");
-  next = $.querySelector(".next"), d = /^(Digit|Numpad)([1-4])$/.exec(e.code);
-  if (e.code == "Escape" && !$.querySelector(".chk")) return home();
-  if (d && opts.length && !next) { opts[d[2] - 1].click(); e.preventDefault(); }
-  else if ((e.code == "Space" || e.code == "Enter" || e.code == "NumpadEnter") && next) { next.click(); e.preventDefault(); }
+  const nextBtn = $.querySelector(".next");
+  const d = /^(Digit|Numpad)([1-4])$/.exec(e.code);
+
+  if (e.code === "Escape" && !$.querySelector(".chk")) return home();
+
+  // In a question session (list & view defined)
+  if (Array.isArray(list) && typeof view === "number" && typeof i === "number") {
+    if (e.code === "ArrowLeft" && view > 0) {
+      show(view - 1);
+      e.preventDefault();
+      return;
+    }
+    if (view < i && (e.code === "ArrowRight" || e.code === "Space" || e.code === "Enter" || e.code === "NumpadEnter")) {
+      show(i);
+      e.preventDefault();
+      return;
+    }
+  }
+
+  if (d && opts.length && !nextBtn) {
+    opts[d[2] - 1].click();
+    e.preventDefault();
+  } else if ((e.code === "Space" || e.code === "Enter" || e.code === "NumpadEnter") && nextBtn) {
+    nextBtn.click();
+    e.preventDefault();
+  }
 });
 
 let lastSyncedUserId = null;
 
-async function applySessionUser(session) {
+function isInActiveScreen() {
+  return Array.isArray(list) && list.length > 0;
+}
+
+async function applySessionUser(session, eventName = "") {
   const nextUser = session?.user || null;
   const prevId = currentUser?.id || null;
   const nextId = nextUser?.id || null;
@@ -686,18 +715,25 @@ async function applySessionUser(session) {
 
   if (prevId !== nextId) {
     if (!nextUser) {
+      if (eventName !== "SIGNED_OUT" && document.visibilityState === "hidden") {
+        currentUser = null;
+        return;
+      }
       lastSyncedUserId = null;
       localStorage.setItem("toeicStats", JSON.stringify({}));
       localStorage.setItem("toeicHistory", JSON.stringify({}));
       localStorage.setItem("toeicFavorites", JSON.stringify([]));
-      home();
+      if (!isInActiveScreen()) home();
     } else if (lastSyncedUserId !== nextId) {
       lastSyncedUserId = nextId;
-      home();
+      if (!isInActiveScreen()) home();
       await syncPull();
     }
   } else {
-    home();
+    updateSyncIndicator();
+    if (nextUser && hasPendingSync() && navigator.onLine) {
+      syncPush();
+    }
   }
 }
 
@@ -722,10 +758,10 @@ document.addEventListener("visibilitychange", () => {
 loadRules();
 
 sb.auth.getSession().then(({ data: { session } }) => {
-  applySessionUser(session);
+  applySessionUser(session, "INITIAL_SESSION");
 });
 
-sb.auth.onAuthStateChange((_event, session) => {
-  applySessionUser(session);
+sb.auth.onAuthStateChange((event, session) => {
+  applySessionUser(session, event);
 });
 </script></body></html>
