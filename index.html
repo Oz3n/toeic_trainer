@@ -12,12 +12,13 @@ button:disabled{color:inherit}
 .custom-count-row{display:flex;align-items:center;gap:8px;margin:6px 0 10px}
 .custom-count-row input[type=number]{width:90px;padding:8px 10px;font-size:16px;border:1px solid rgba(128,128,128,.5);border-radius:8px;background:transparent;color:inherit}
 .main{background:#2563eb;color:#fff;border:0;border-radius:8px;text-align:center}
-.card{display:flex;align-items:center;gap:10px;margin:8px 0;padding:10px 12px;border:1px solid rgba(128,128,128,.4);border-radius:8px}
+.card{display:flex;align-items:center;gap:8px;margin:8px 0;padding:10px 12px;border:1px solid rgba(128,128,128,.4);border-radius:8px}
 .card.fav-card{border-color:rgba(234,179,8,.75)}
-.card div{flex:1}.card small{display:block;opacity:.7;margin-top:2px}.card button{width:auto;margin:0}
-.fav-btn{background:transparent;border:1px solid rgba(128,128,128,.4);border-radius:8px;padding:6px 10px !important;font-size:18px !important;line-height:1}
+.card div{flex:1;min-width:0}.card small{display:block;opacity:.7;margin-top:2px}.card button{width:auto;margin:0}
+.fav-btn{background:transparent;border:1px solid rgba(128,128,128,.4);border-radius:8px;padding:6px 9px !important;font-size:18px !important;line-height:1}
 .fav-btn.is-fav{border-color:rgba(234,179,8,.9);color:#eab308}
-.chk{width:20px;height:20px}.bar{display:flex;gap:8px}.bar button{text-align:center}
+.block-select{max-width:108px;padding:6px 6px;font-size:14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+.chk{width:20px;height:20px;flex-shrink:0}.bar{display:flex;gap:8px}.bar button{text-align:center}
 h3{margin:1.4em 0 .4em}
 .track{height:10px;border-radius:5px;background:rgba(128,128,128,.3);overflow:hidden;margin:4px 0}.track i{display:block;height:100%;background:#2563eb}.pr{margin:12px 0}.pr small{opacity:.7}
 .why{margin-top:12px;padding:8px 12px;border-left:4px solid #2563eb;font-size:15px}
@@ -58,6 +59,7 @@ const SB_PUBLISHABLE_KEY = "sb_publishable_M_re4NfAALbdETQXnufVew_Q8BAK8Lv";
 const sb = supabase.createClient(SB_PROJECT_URL, SB_PUBLISHABLE_KEY);
 
 let currentUser = null;
+let selectedRuleBlocks = {}; // { [ruleName]: number | null }
 
 const DEFAULT_SETTINGS = {
   mode: 0,           // 0 = Regular (easy -> hard), 1 = Random
@@ -157,7 +159,6 @@ async function syncPush() {
   try {
     const { error } = await sb.from("user_progress").upsert(payloadWithMeta);
     if (error) {
-      // Fallback if favorites / settings columns haven't been added to user_progress yet
       const { error: fallbackErr } = await sb.from("user_progress").upsert({
         user_id: currentUser.id,
         stats: getP(),
@@ -226,17 +227,13 @@ const shuffle = a => a.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).
 function getP() { try { return JSON.parse(localStorage.getItem("toeicStats")) || {}; } catch (e) { return {}; } }
 function record(r, k, ok) {
   const p = getP(), s = (p[r] = p[r] || {}), x = (s[k] = s[k] || [0, 0, 0]);
-  x[0]++; x[1] += ok ? 1 : 0; x[2] = ok ? 1 : 0; // answers, correct answers, last answer correct?
+  x[0]++; x[1] += ok ? 1 : 0; x[2] = ok ? 1 : 0;
   try { localStorage.setItem("toeicStats", JSON.stringify(p)); syncPush();} catch (e) {}
 }
 
 function getHistory() { try { return JSON.parse(localStorage.getItem("toeicHistory")) || {}; } catch (e) { return {}; } }
 function saveHistory(h) { try { localStorage.setItem("toeicHistory", JSON.stringify(h)); syncPush();} catch (e) {} }
 
-// Session history policy:
-// - Single course (played.length === 1): record in that course's recent sessions [date, c, t]
-// - All courses (playedAllCourses === true): record with course count [date, c, t, courseCount]
-// - Several courses, but NOT all courses: do NOT add to recent sessions (still counted in mastery / overall progress)
 function logHistory(r, items, courseCount = null) {
   if (!items.length) return;
   const now = new Date();
@@ -269,7 +266,7 @@ function histList(entries) {
     const [date, c, t, courseCount] = item;
     const pct = t ? Math.round(100 * c / t) : 0;
     const courseTag = courseCount ? ` · ${courseCount} courses` : "";
-    return `<div class="pr"><small>${date} — ${c}/${t} (${pct}%)${courseTag}</small><div class="track"><i style="width:${pct}%"></i></div></div>`;
+    return `<div class="pr"><small>${date} — ${c}/${t} (${pct}%)${courseTag}</small><div class="track"><i style="width:${pct}%;background:#8BCEF7"></i></div></div>`;
   }).join("");
 }
 
@@ -277,7 +274,7 @@ function resetProgress() {
   if (confirm("Delete all progress?")) { try { localStorage.removeItem("toeicStats"); syncPush();} catch (e) {} home(); }
 }
 
-function stat(r, part) { // part undefined = whole rule
+function stat(r, part) {
   const s = getP()[r] || {}, map = RULES[r].map, o = { n: 0, seen: 0, ok: 0, a: 0, c: 0 };
   RULES[r].q.forEach((_, k) => {
     if (part !== undefined && (map ? map[k] : 0) != part) return;
@@ -313,7 +310,7 @@ function progress() {
       (RULES[r].parts || []).forEach((p, j) => { html += bar(p, stat(r, j)) + histList(rh.parts[j]); });
       return html + `</details>`;
     }).join("") +
-    `<p><small>Mastered = questions whose last answer was correct. Accuracy = all answers ever given. Session history shows single-course sessions and all-courses sessions (with course count); multi-course subsets count toward mastery and overall progress without cluttering recent sessions.</small></p>`;
+    `<p><small>Mastered = questions whose last answer was correct. Accuracy = all answers ever given. Blue bars = rule mastery; light-blue bars (#8BCEF7) = session history.</small></p>`;
 }
 
 function onModeChange(modeVal) {
@@ -354,12 +351,39 @@ function onCustomCountBlur(val) {
   home();
 }
 
+function onRuleBlockSelect(ruleName, val) {
+  if (val === "" || val === "all") {
+    selectedRuleBlocks[ruleName] = null;
+  } else {
+    const bIdx = parseInt(val, 10);
+    selectedRuleBlocks[ruleName] = Number.isNaN(bIdx) ? null : bIdx;
+  }
+}
+
 function getOrderedRuleNames() {
   const allNames = Object.keys(RULES);
   const favSet = new Set(getFavorites());
   const favs = allNames.filter(r => favSet.has(r));
   const others = allNames.filter(r => !favSet.has(r));
   return [...favs, ...others];
+}
+
+function buildBlockDropdown(ruleName) {
+  const qCount = RULES[ruleName].q.length;
+  const numBlocks = Math.ceil(qCount / BLOCK);
+  const currentSel = selectedRuleBlocks[ruleName] ?? null;
+  const safeRule = encodeURIComponent(ruleName);
+
+  let opts = `<option value="all" ${currentSel === null ? "selected" : ""}>All blocks</option>`;
+  for (let b = 0; b < numBlocks; b++) {
+    const startIdx = b * BLOCK;
+    const endIdx = Math.min(qCount, (b + 1) * BLOCK);
+    const bLen = endIdx - startIdx;
+    const labelName = (RULES[ruleName].blocks && RULES[ruleName].blocks[b]) ? ` – ${RULES[ruleName].blocks[b]}` : "";
+    opts += `<option value="${b}" ${currentSel === b ? "selected" : ""}>B${b + 1}${labelName} (${bLen})</option>`;
+  }
+
+  return `<select class="block-select" title="Select a block to review" onchange="onRuleBlockSelect(decodeURIComponent('${safeRule}'), this.value)">${opts}</select>`;
 }
 
 function home() {
@@ -412,8 +436,9 @@ function home() {
       return `<div class="card ${isFav ? "fav-card" : ""}">
         <input type="checkbox" class="chk" data-rule="${safeRule}">
         <button class="fav-btn ${isFav ? "is-fav" : ""}" title="${isFav ? "Remove from favorites" : "Add to favorites"}" onclick="toggleFavorite(decodeURIComponent('${safeRule}'))">${isFav ? "★" : "☆"}</button>
+        ${buildBlockDropdown(r)}
         <div><b>${r}</b> (${RULES[r].q.length} questions)<small>${progressText(r)}</small></div>
-        <button onclick="start([decodeURIComponent('${safeRule}')])">→</button>
+        <button onclick="start([decodeURIComponent('${safeRule}')], selectedRuleBlocks[decodeURIComponent('${safeRule}')] ?? null)">→</button>
       </div>`;
     }).join("") +
     `<div class="bar"><button onclick="document.querySelectorAll('.chk').forEach(c=>c.checked=true)">Select all</button>
@@ -440,7 +465,6 @@ function sampleRegularBalanced(candidates, targetCount) {
   const totalAvailable = candidates.length;
   const desired = Math.min(targetCount, totalAvailable);
 
-  // Group candidates by block index (0 = easiest block, 1 = next block, ...)
   const byBlock = new Map();
   candidates.forEach(item => {
     const b = Math.floor(item.k / BLOCK);
@@ -452,7 +476,6 @@ function sampleRegularBalanced(candidates, targetCount) {
   const shuffledPools = new Map();
   blockKeys.forEach(b => shuffledPools.set(b, shuffle(byBlock.get(b))));
 
-  // Distribute desired questions evenly across blocks
   const quotas = new Map();
   const numBlocks = blockKeys.length;
   const base = Math.floor(desired / numBlocks);
@@ -465,7 +488,6 @@ function sampleRegularBalanced(candidates, targetCount) {
     allocated += qForBlock;
   });
 
-  // Redistribute remaining quota if any block had fewer questions than its share
   let deficit = desired - allocated;
   while (deficit > 0) {
     let progressed = false;
@@ -483,7 +505,6 @@ function sampleRegularBalanced(candidates, targetCount) {
     if (!progressed) break;
   }
 
-  // Build final list ordered from earliest block (easy) to latest block (hard)
   const selected = [];
   blockKeys.forEach(b => {
     const qForBlock = quotas.get(b);
@@ -493,19 +514,22 @@ function sampleRegularBalanced(candidates, targetCount) {
   return selected;
 }
 
-function start(names) {
+function start(names, specificBlock = null) {
   const settings = getSettings();
   const random = settings.mode == 1;
   const targetCount = getEffectiveQuestionCount(settings);
   const allRuleNames = Object.keys(RULES);
 
   played = names;
-  playedAllCourses = names.length === allRuleNames.length && allRuleNames.length > 0;
+  playedAllCourses = (specificBlock === null || specificBlock === undefined) &&
+    names.length === allRuleNames.length && allRuleNames.length > 0;
 
   const candidates = [];
   names.forEach(r => {
     if (!RULES[r]) return;
     RULES[r].q.forEach((q, k) => {
+      const bIdx = Math.floor(k / BLOCK);
+      if (specificBlock !== null && specificBlock !== undefined && bIdx !== specificBlock) return;
       candidates.push({
         r, k, q,
         opts: shuffle([q[1], q[2], q[3], q[4]])
@@ -513,9 +537,11 @@ function start(names) {
     });
   });
 
+  // Maximizes naturally to available questions in the block/selection (e.g., if 40 selected and block has 20, takes 20)
+  const cappedCount = Math.min(targetCount, candidates.length);
   list = random
-    ? shuffle(candidates).slice(0, Math.min(targetCount, candidates.length))
-    : sampleRegularBalanced(candidates, targetCount);
+    ? shuffle(candidates).slice(0, cappedCount)
+    : sampleRegularBalanced(candidates, cappedCount);
 
   i = 0;
   score = 0;
@@ -572,7 +598,6 @@ function end() {
     const items = done.filter(x => x.r == r);
     if (!items.length) return;
 
-    // Record in session history only for single-course sessions or all-courses sessions
     if (isSingleCourse) {
       logHistory(r, items, null);
     } else if (isAllCourses) {
