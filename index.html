@@ -9,9 +9,14 @@ button{display:block;width:100%;margin:6px 0;padding:10px;font-size:16px;cursor:
 button:disabled{color:inherit}
 .ok{background:rgba(60,180,60,.4)}.ko{background:rgba(220,60,60,.4)}
 .seg{display:flex;gap:8px;margin:8px 0}.seg label{flex:1;margin:0;padding:8px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-align:center;cursor:pointer}.seg label:has(input:checked){background:#2563eb;color:#fff}.seg input{display:none}
+.custom-count-row{display:flex;align-items:center;gap:8px;margin:6px 0 10px}
+.custom-count-row input[type=number]{width:90px;padding:8px 10px;font-size:16px;border:1px solid rgba(128,128,128,.5);border-radius:8px;background:transparent;color:inherit}
 .main{background:#2563eb;color:#fff;border:0;border-radius:8px;text-align:center}
 .card{display:flex;align-items:center;gap:10px;margin:8px 0;padding:10px 12px;border:1px solid rgba(128,128,128,.4);border-radius:8px}
+.card.fav-card{border-color:rgba(234,179,8,.75)}
 .card div{flex:1}.card small{display:block;opacity:.7;margin-top:2px}.card button{width:auto;margin:0}
+.fav-btn{background:transparent;border:1px solid rgba(128,128,128,.4);border-radius:8px;padding:6px 10px !important;font-size:18px !important;line-height:1}
+.fav-btn.is-fav{border-color:rgba(234,179,8,.9);color:#eab308}
 .chk{width:20px;height:20px}.bar{display:flex;gap:8px}.bar button{text-align:center}
 h3{margin:1.4em 0 .4em}
 .track{height:10px;border-radius:5px;background:rgba(128,128,128,.3);overflow:hidden;margin:4px 0}.track i{display:block;height:100%;background:#2563eb}.pr{margin:12px 0}.pr small{opacity:.7}
@@ -24,8 +29,8 @@ h3{margin:1.4em 0 .4em}
 <div id="app"></div>
 <script>
 /* ===========================================================
-   RULES ARE LOADED EXTERNALLY FROM ./rules.json
-   To add or edit rules, update rules.json directly.
+   RULES ARE LOADED EXTERNALLY FROM ./data/rules.json
+   To add or edit rules, update data/rules.json directly.
    =========================================================== */
 let RULES = {};
 let rulesStatus = "loading"; // "loading" | "ready" | "error"
@@ -39,7 +44,7 @@ async function loadRules() {
     rulesStatus = "ready";
     rulesErrorMsg = "";
   } catch (err) {
-    console.error("Erreur lors du chargement de rules.json :", err);
+    console.error("Erreur lors du chargement de data/rules.json :", err);
     rulesStatus = "error";
     rulesErrorMsg = err.message || "Erreur inconnue";
   }
@@ -54,6 +59,75 @@ const sb = supabase.createClient(SB_PROJECT_URL, SB_PUBLISHABLE_KEY);
 
 let currentUser = null;
 
+const DEFAULT_SETTINGS = {
+  mode: 0,           // 0 = Regular (easy -> hard), 1 = Random
+  countPreset: 20,   // 20 | 30 | 40 | "custom"
+  customCount: 20    // 1..100 when countPreset === "custom"
+};
+
+function clampCount(val) {
+  const n = parseInt(val, 10);
+  if (Number.isNaN(n)) return 20;
+  return Math.max(1, Math.min(100, n));
+}
+
+function getSettings() {
+  try {
+    const raw = JSON.parse(localStorage.getItem("toeicSettings")) || {};
+    const mode = raw.mode == 1 ? 1 : 0;
+    const countPreset = [20, 30, 40, "custom"].includes(raw.countPreset) ? raw.countPreset : 20;
+    const customCount = clampCount(raw.customCount ?? 20);
+    return { mode, countPreset, customCount };
+  } catch (e) {
+    return { ...DEFAULT_SETTINGS };
+  }
+}
+
+function saveSettings(nextSettings) {
+  const clean = {
+    mode: nextSettings.mode == 1 ? 1 : 0,
+    countPreset: [20, 30, 40, "custom"].includes(nextSettings.countPreset) ? nextSettings.countPreset : 20,
+    customCount: clampCount(nextSettings.customCount ?? 20)
+  };
+  try {
+    localStorage.setItem("toeicSettings", JSON.stringify(clean));
+    syncPush();
+  } catch (e) {}
+  return clean;
+}
+
+function getEffectiveQuestionCount(settings = getSettings()) {
+  if (settings.countPreset === "custom") return clampCount(settings.customCount);
+  return clampCount(settings.countPreset);
+}
+
+function getFavorites() {
+  try {
+    const arr = JSON.parse(localStorage.getItem("toeicFavorites")) || [];
+    return Array.isArray(arr) ? arr : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function saveFavorites(favArr) {
+  const unique = [...new Set(favArr)];
+  try {
+    localStorage.setItem("toeicFavorites", JSON.stringify(unique));
+    syncPush();
+  } catch (e) {}
+  return unique;
+}
+
+function toggleFavorite(ruleName) {
+  const favs = getFavorites();
+  const idx = favs.indexOf(ruleName);
+  if (idx >= 0) favs.splice(idx, 1);
+  else favs.push(ruleName);
+  saveFavorites(favs);
+  home();
+}
+
 async function signInWithGoogle() {
   await sb.auth.signInWithOAuth({
     provider: "google",
@@ -66,19 +140,32 @@ async function signOutGoogle() {
   currentUser = null;
   localStorage.setItem("toeicStats", JSON.stringify({}));
   localStorage.setItem("toeicHistory", JSON.stringify({}));
+  localStorage.setItem("toeicFavorites", JSON.stringify([]));
   home();
 }
 
 async function syncPush() {
   if (!currentUser) return; // Pas connecté : on garde uniquement en local
+  const payloadWithMeta = {
+    user_id: currentUser.id,
+    stats: getP(),
+    history: getHistory(),
+    favorites: getFavorites(),
+    settings: getSettings(),
+    updated_at: new Date().toISOString()
+  };
   try {
-    const { error } = await sb.from("user_progress").upsert({
-      user_id: currentUser.id,
-      stats: getP(),
-      history: getHistory(),
-      updated_at: new Date().toISOString()
-    });
-    if (error) console.error("Erreur syncPush:", error);
+    const { error } = await sb.from("user_progress").upsert(payloadWithMeta);
+    if (error) {
+      // Fallback if favorites / settings columns haven't been added to user_progress yet
+      const { error: fallbackErr } = await sb.from("user_progress").upsert({
+        user_id: currentUser.id,
+        stats: getP(),
+        history: getHistory(),
+        updated_at: new Date().toISOString()
+      });
+      if (fallbackErr) console.error("Erreur syncPush:", fallbackErr);
+    }
   } catch (e) {
     console.error("Erreur réseau syncPush:", e);
   }
@@ -88,13 +175,14 @@ async function syncPull() {
   if (!currentUser) {
     localStorage.setItem("toeicStats", JSON.stringify({}));
     localStorage.setItem("toeicHistory", JSON.stringify({}));
+    localStorage.setItem("toeicFavorites", JSON.stringify([]));
     home();
     return;
   }
   try {
     const { data, error } = await sb
       .from("user_progress")
-      .select("stats, history")
+      .select("*")
       .eq("user_id", currentUser.id)
       .maybeSingle();
 
@@ -106,9 +194,22 @@ async function syncPull() {
     if (data) {
       localStorage.setItem("toeicStats", JSON.stringify(data.stats || {}));
       localStorage.setItem("toeicHistory", JSON.stringify(data.history || {}));
+      if (Array.isArray(data.favorites)) {
+        localStorage.setItem("toeicFavorites", JSON.stringify(data.favorites));
+      }
+      if (data.settings && typeof data.settings === "object") {
+        const s = data.settings;
+        const clean = {
+          mode: s.mode == 1 ? 1 : 0,
+          countPreset: [20, 30, 40, "custom"].includes(s.countPreset) ? s.countPreset : 20,
+          customCount: clampCount(s.customCount ?? 20)
+        };
+        localStorage.setItem("toeicSettings", JSON.stringify(clean));
+      }
     } else {
       localStorage.setItem("toeicStats", JSON.stringify({}));
       localStorage.setItem("toeicHistory", JSON.stringify({}));
+      localStorage.setItem("toeicFavorites", JSON.stringify([]));
     }
     home();
   } catch (e) {
@@ -117,7 +218,7 @@ async function syncPull() {
 }
 
 
-let list, i, score, played;
+let list, i, score, played, playedAllCourses;
 const BLOCK = 20; // questions per block
 const $ = document.getElementById("app");
 const shuffle = a => a.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
@@ -131,7 +232,12 @@ function record(r, k, ok) {
 
 function getHistory() { try { return JSON.parse(localStorage.getItem("toeicHistory")) || {}; } catch (e) { return {}; } }
 function saveHistory(h) { try { localStorage.setItem("toeicHistory", JSON.stringify(h)); syncPush();} catch (e) {} }
-function logHistory(r, items) {
+
+// Session history policy:
+// - Single course (played.length === 1): record in that course's recent sessions [date, c, t]
+// - All courses (playedAllCourses === true): record with course count [date, c, t, courseCount]
+// - Several courses, but NOT all courses: do NOT add to recent sessions (still counted in mastery / overall progress)
+function logHistory(r, items, courseCount = null) {
   if (!items.length) return;
   const now = new Date();
   const date = now.getFullYear() + "-" +
@@ -141,21 +247,29 @@ function logHistory(r, items) {
     String(now.getMinutes()).padStart(2, "0");
   const h = getHistory();
   const rec = h[r] = h[r] || { whole: [], parts: {} };
-  rec.whole.push([date, items.filter(x => x.ok).length, items.length]);
+  const c = items.filter(x => x.ok).length;
+  const t = items.length;
+  const entry = courseCount ? [date, c, t, courseCount] : [date, c, t];
+  rec.whole.push(entry);
   const map = RULES[r].map, byPart = {};
   items.forEach(x => { const p = map ? +map[x.k] : 0; (byPart[p] = byPart[p] || []).push(x); });
   for (const p in byPart) {
     rec.parts[p] = rec.parts[p] || [];
-    rec.parts[p].push([date, byPart[p].filter(x => x.ok).length, byPart[p].length]);
+    const pc = byPart[p].filter(x => x.ok).length;
+    const pt = byPart[p].length;
+    rec.parts[p].push(courseCount ? [date, pc, pt, courseCount] : [date, pc, pt]);
   }
   saveHistory(h);
 }
+
 function histList(entries) {
   if (!entries || !entries.length) return "";
   const sorted = entries.slice().sort((a, b) => a[0] < b[0] ? 1 : -1);
-  return sorted.map(([date, c, t]) => {
+  return sorted.map(item => {
+    const [date, c, t, courseCount] = item;
     const pct = t ? Math.round(100 * c / t) : 0;
-    return `<div class="pr"><small>${date} — ${c}/${t} (${pct}%)</small><div class="track"><i style="width:${pct}%"></i></div></div>`;
+    const courseTag = courseCount ? ` · ${courseCount} courses` : "";
+    return `<div class="pr"><small>${date} — ${c}/${t} (${pct}%)${courseTag}</small><div class="track"><i style="width:${pct}%"></i></div></div>`;
   }).join("");
 }
 
@@ -199,29 +313,109 @@ function progress() {
       (RULES[r].parts || []).forEach((p, j) => { html += bar(p, stat(r, j)) + histList(rh.parts[j]); });
       return html + `</details>`;
     }).join("") +
-    `<p><small>Mastered = questions whose last answer was correct. Accuracy = all answers ever given. Session history shows each time you finished or left this rule, most recent first.</small></p>`;
+    `<p><small>Mastered = questions whose last answer was correct. Accuracy = all answers ever given. Session history shows single-course sessions and all-courses sessions (with course count); multi-course subsets count toward mastery and overall progress without cluttering recent sessions.</small></p>`;
+}
+
+function onModeChange(modeVal) {
+  const cur = getSettings();
+  saveSettings({ ...cur, mode: Number(modeVal) == 1 ? 1 : 0 });
+}
+
+function onPresetChange(presetVal) {
+  const cur = getSettings();
+  const nextPreset = presetVal === "custom" ? "custom" : clampCount(presetVal);
+  const updated = saveSettings({ ...cur, countPreset: nextPreset });
+  home();
+  if (nextPreset === "custom") {
+    const inp = document.getElementById("customCountInput");
+    if (inp) { inp.focus(); inp.select(); }
+  }
+  return updated;
+}
+
+function onCustomCountInput(val) {
+  const cur = getSettings();
+  const parsed = parseInt(val, 10);
+  const clamped = Number.isNaN(parsed) ? cur.customCount : clampCount(parsed);
+  try {
+    localStorage.setItem("toeicSettings", JSON.stringify({
+      ...cur,
+      countPreset: "custom",
+      customCount: clamped
+    }));
+    syncPush();
+  } catch (e) {}
+}
+
+function onCustomCountBlur(val) {
+  const cur = getSettings();
+  const clamped = clampCount(val);
+  saveSettings({ ...cur, countPreset: "custom", customCount: clamped });
+  home();
+}
+
+function getOrderedRuleNames() {
+  const allNames = Object.keys(RULES);
+  const favSet = new Set(getFavorites());
+  const favs = allNames.filter(r => favSet.has(r));
+  const others = allNames.filter(r => !favSet.has(r));
+  return [...favs, ...others];
 }
 
 function home() {
- const authBar = currentUser ? `<p><small>Connecté : <b>${currentUser.email}</b> — <a href="#" onclick="signOutGoogle();return false">Se déconnecter</a></small></p>`: `<p><button class="nav" onclick="signInWithGoogle()">Se connecter avec Google</button></p>`;
- if (rulesStatus === "loading") {
-   $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2><p>Chargement des règles...</p>`;
-   return;
- }
- if (rulesStatus === "error") {
-   $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2><p style="color:#a42828">Impossible de charger <code>data/rules.json</code> (${rulesErrorMsg}). Vérifie que le fichier est bien présent au même niveau que <code>index.html</code>.</p>`;
-   return;
- }
-$.innerHTML = `${authBar}<h2>TOEIC Trainer</h2>
-    <h3>1. Mode</h3>
-    <div class="seg"><label><input type="radio" name="mode" value="0" checked>Regular (easy → hard)</label>
-    <label><input type="radio" name="mode" value="1">Random</label></div>
+  const authBar = currentUser
+    ? `<p><small>Connecté : <b>${currentUser.email}</b> — <a href="#" onclick="signOutGoogle();return false">Se déconnecter</a></small></p>`
+    : `<p><button class="nav" onclick="signInWithGoogle()">Se connecter avec Google</button></p>`;
+
+  if (rulesStatus === "loading") {
+    $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2><p>Chargement des règles...</p>`;
+    return;
+  }
+  if (rulesStatus === "error") {
+    $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2><p style="color:#a42828">Impossible de charger <code>data/rules.json</code> (${rulesErrorMsg}). Vérifie que le fichier est bien présent au même niveau que <code>index.html</code>.</p>`;
+    return;
+  }
+
+  const settings = getSettings();
+  const favSet = new Set(getFavorites());
+  const orderedRules = getOrderedRuleNames();
+  const isCustom = settings.countPreset === "custom";
+  const effectiveCount = getEffectiveQuestionCount(settings);
+
+  const customInputHtml = isCustom
+    ? `<div class="custom-count-row">
+        <label for="customCountInput"><small>Questions (1–100):</small></label>
+        <input id="customCountInput" type="number" min="1" max="100" value="${settings.customCount}"
+          oninput="onCustomCountInput(this.value)" onblur="onCustomCountBlur(this.value)">
+      </div>`
+    : "";
+
+  $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2>
+    <h3>1. Settings</h3>
+    <div class="seg">
+      <label><input type="radio" name="mode" value="0" ${settings.mode === 0 ? "checked" : ""} onchange="onModeChange(this.value)">Regular (easy → hard)</label>
+      <label><input type="radio" name="mode" value="1" ${settings.mode === 1 ? "checked" : ""} onchange="onModeChange(this.value)">Random</label>
+    </div>
+    <div class="seg">
+      <label><input type="radio" name="qcount" value="20" ${settings.countPreset === 20 ? "checked" : ""} onchange="onPresetChange(this.value)">20</label>
+      <label><input type="radio" name="qcount" value="30" ${settings.countPreset === 30 ? "checked" : ""} onchange="onPresetChange(this.value)">30</label>
+      <label><input type="radio" name="qcount" value="40" ${settings.countPreset === 40 ? "checked" : ""} onchange="onPresetChange(this.value)">40</label>
+      <label><input type="radio" name="qcount" value="custom" ${isCustom ? "checked" : ""} onchange="onPresetChange(this.value)">Other</label>
+    </div>
+    ${customInputHtml}
     <h3>2. Practice</h3>
-    <button class="main" onclick="start(Object.keys(RULES))">General mode: all rules</button>
-    <p><small>Or tick several rules below, or press → to train just one.</small></p>` +
-    Object.keys(RULES).map((r, n) => `<div class="card"><input type="checkbox" class="chk" value="${n}">
-      <div><b>${r}</b> (${RULES[r].q.length} questions)<small>${progressText(r)}</small></div>
-      <button onclick="start([Object.keys(RULES)[${n}]])">→</button></div>`).join("") +
+    <button class="main" onclick="start(Object.keys(RULES))">General mode: all rules (${effectiveCount} questions)</button>
+    <p><small>Or tick several rules below, or press → to train just one. ★ = favorite (pinned first).</small></p>` +
+    orderedRules.map(r => {
+      const isFav = favSet.has(r);
+      const safeRule = encodeURIComponent(r);
+      return `<div class="card ${isFav ? "fav-card" : ""}">
+        <input type="checkbox" class="chk" data-rule="${safeRule}">
+        <button class="fav-btn ${isFav ? "is-fav" : ""}" title="${isFav ? "Remove from favorites" : "Add to favorites"}" onclick="toggleFavorite(decodeURIComponent('${safeRule}'))">${isFav ? "★" : "☆"}</button>
+        <div><b>${r}</b> (${RULES[r].q.length} questions)<small>${progressText(r)}</small></div>
+        <button onclick="start([decodeURIComponent('${safeRule}')])">→</button>
+      </div>`;
+    }).join("") +
     `<div class="bar"><button onclick="document.querySelectorAll('.chk').forEach(c=>c.checked=true)">Select all</button>
       <button class="main" onclick="startChecked()">Start selected</button></div>
     <h3>3. Progress</h3>` + bar("All rules", total()) + `
@@ -230,23 +424,102 @@ $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2>
 }
 
 function rules() {
-  $.innerHTML = `<button onclick="home()">Back</button><h2>Rules</h2>` + Object.keys(RULES).map(r =>
-    `<details><summary><b>${r}</b></summary>${RULES[r].full || RULES[r].tip}</details>`).join("");
+  $.innerHTML = `<button onclick="home()">Back</button><h2>Rules</h2>` + getOrderedRuleNames().map(r => {
+    const isFav = getFavorites().includes(r);
+    return `<details><summary><b>${isFav ? "★ " : ""}${r}</b></summary>${RULES[r].full || RULES[r].tip}</details>`;
+  }).join("");
 }
 
 function startChecked() {
-  const names = [...document.querySelectorAll(".chk:checked")].map(c => Object.keys(RULES)[c.value]);
+  const names = [...document.querySelectorAll(".chk:checked")].map(c => decodeURIComponent(c.dataset.rule));
   if (names.length) start(names); else alert("Select at least one rule.");
 }
 
+function sampleRegularBalanced(candidates, targetCount) {
+  if (!candidates.length || targetCount <= 0) return [];
+  const totalAvailable = candidates.length;
+  const desired = Math.min(targetCount, totalAvailable);
+
+  // Group candidates by block index (0 = easiest block, 1 = next block, ...)
+  const byBlock = new Map();
+  candidates.forEach(item => {
+    const b = Math.floor(item.k / BLOCK);
+    if (!byBlock.has(b)) byBlock.set(b, []);
+    byBlock.get(b).push(item);
+  });
+
+  const blockKeys = [...byBlock.keys()].sort((a, b) => a - b);
+  const shuffledPools = new Map();
+  blockKeys.forEach(b => shuffledPools.set(b, shuffle(byBlock.get(b))));
+
+  // Distribute desired questions evenly across blocks
+  const quotas = new Map();
+  const numBlocks = blockKeys.length;
+  const base = Math.floor(desired / numBlocks);
+  const rem = desired % numBlocks;
+  let allocated = 0;
+
+  blockKeys.forEach((b, idx) => {
+    const qForBlock = Math.min(shuffledPools.get(b).length, base + (idx < rem ? 1 : 0));
+    quotas.set(b, qForBlock);
+    allocated += qForBlock;
+  });
+
+  // Redistribute remaining quota if any block had fewer questions than its share
+  let deficit = desired - allocated;
+  while (deficit > 0) {
+    let progressed = false;
+    for (const b of blockKeys) {
+      if (deficit <= 0) break;
+      const pool = shuffledPools.get(b);
+      const curQ = quotas.get(b);
+      if (curQ < pool.length) {
+        quotas.set(b, curQ + 1);
+        allocated++;
+        deficit--;
+        progressed = true;
+      }
+    }
+    if (!progressed) break;
+  }
+
+  // Build final list ordered from earliest block (easy) to latest block (hard)
+  const selected = [];
+  blockKeys.forEach(b => {
+    const qForBlock = quotas.get(b);
+    selected.push(...shuffledPools.get(b).slice(0, qForBlock));
+  });
+
+  return selected;
+}
+
 function start(names) {
-  const random = document.querySelector("input[name=mode]:checked").value == 1;
-  played = names; list = [];
-  names.forEach(r => RULES[r].q.forEach((q, k) => list.push({ 
-  r, k, q, 
-  opts: shuffle([q[1], q[2], q[3], q[4]]) })));
-  list = random ? shuffle(list) : shuffle(list).sort((a, b) => Math.floor(a.k / BLOCK) - Math.floor(b.k / BLOCK));
-  i = 0; score = 0; show();
+  const settings = getSettings();
+  const random = settings.mode == 1;
+  const targetCount = getEffectiveQuestionCount(settings);
+  const allRuleNames = Object.keys(RULES);
+
+  played = names;
+  playedAllCourses = names.length === allRuleNames.length && allRuleNames.length > 0;
+
+  const candidates = [];
+  names.forEach(r => {
+    if (!RULES[r]) return;
+    RULES[r].q.forEach((q, k) => {
+      candidates.push({
+        r, k, q,
+        opts: shuffle([q[1], q[2], q[3], q[4]])
+      });
+    });
+  });
+
+  list = random
+    ? shuffle(candidates).slice(0, Math.min(targetCount, candidates.length))
+    : sampleRegularBalanced(candidates, targetCount);
+
+  i = 0;
+  score = 0;
+  show();
 }
 
 function show(v) {
@@ -289,11 +562,23 @@ function advance() { i++; show(i); }
 
 function end() {
   const done = list.filter(x => x.ok !== undefined);
-  let h = `<button onclick="home()">Menu</button><h2>${score} / ${done.length}</h2>`;
+  const allCount = Object.keys(RULES).length;
+  const isSingleCourse = played && played.length === 1;
+  const isAllCourses = Boolean(playedAllCourses);
+  const allTag = isAllCourses ? ` <small>(${allCount} courses)</small>` : "";
+
+  let h = `<button onclick="home()">Menu</button><h2>${score} / ${done.length}${allTag}</h2>`;
   played.forEach(r => {
     const items = done.filter(x => x.r == r);
     if (!items.length) return;
-    logHistory(r, items);
+
+    // Record in session history only for single-course sessions or all-courses sessions
+    if (isSingleCourse) {
+      logHistory(r, items, null);
+    } else if (isAllCourses) {
+      logHistory(r, items, allCount);
+    }
+
     h += `<h2>${r}</h2><p><small>${progressText(r)}</small></p>`;
     for (let b = 0; b < Math.ceil(RULES[r].q.length / BLOCK); b++) {
       const g = items.filter(x => Math.floor(x.k / BLOCK) == b), bad = g.filter(x => !x.ok);
@@ -328,6 +613,7 @@ async function applySessionUser(session) {
       lastSyncedUserId = null;
       localStorage.setItem("toeicStats", JSON.stringify({}));
       localStorage.setItem("toeicHistory", JSON.stringify({}));
+      localStorage.setItem("toeicFavorites", JSON.stringify([]));
       home();
     } else if (lastSyncedUserId !== nextId) {
       lastSyncedUserId = nextId;
