@@ -62,7 +62,7 @@ h3{margin:1.2em 0 .4em}
 
 .strip-wrapper{display:flex;align-items:center;gap:6px;margin:10px 0 12px}
 .strip-arrow{width:30px !important;height:38px !important;margin:0 !important;padding:0 !important;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(128,128,128,.4);border-radius:8px;background:transparent;color:inherit;font-size:20px;line-height:1}
-.strip-track{display:flex;gap:7px;overflow-x:auto;scroll-behavior:smooth;padding:6px 2px;scrollbar-width:thin;flex:1;min-width:0}
+.strip-track{display:flex;gap:7px;overflow-x:auto;scroll-behavior:auto;will-change:scroll-position;-webkit-overflow-scrolling:touch;padding:6px 2px;scrollbar-width:thin;flex:1;min-width:0}
 .q-box{width:36px !important;height:36px !important;margin:0 !important;padding:0 !important;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;border-radius:9px;font-size:13px;font-weight:700;border:1.5px solid rgba(128,128,128,.45);background:transparent;color:inherit;transition:transform .12s ease,box-shadow .12s ease}
 .q-box.q-ok{border-color:rgba(52,168,83,.85);color:#22c55e;background:rgba(34,197,94,.12)}
 .q-box.q-ko{border-color:rgba(239,68,68,.85);color:#ef4444;background:rgba(239,68,68,.12)}
@@ -75,6 +75,21 @@ h3{margin:1.2em 0 .4em}
 .correction-panel .c-sent{font-weight:600;margin-bottom:8px}
 .correction-panel .c-ans{font-size:14px;margin-bottom:6px}
 .correction-panel .c-why{margin-top:8px;padding:8px 10px;border-left:3px solid #2563eb;font-size:14px;opacity:.92}
+
+
+/* Reference stats card on end screen */
+.ref-stats-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0 14px;padding:12px;border:1px solid rgba(128,128,128,.35);border-radius:12px;background:rgba(128,128,128,.06)}
+.ref-stat-item{padding:8px 10px;border-radius:8px;background:rgba(128,128,128,.08)}
+.ref-stat-label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.4px;opacity:.72;margin-bottom:3px}
+.ref-stat-val{font-size:16px;font-weight:700}
+.ref-stat-sub{display:block;font-size:11px;opacity:.72;margin-top:2px}
+
+.end-actions-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 6px}
+.home-pill-btn{width:auto !important;margin:0 !important;padding:7px 14px !important;font-size:14px !important;font-weight:600;border-radius:9px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);color:inherit}
+.home-pill-btn:hover{background:rgba(37,99,235,.16);border-color:rgba(37,99,235,.65)}
+
+.danger-reset-btn{width:auto !important;margin:18px 0 8px !important;padding:10px 16px !important;font-size:14px !important;font-weight:600;border-radius:9px;border:1px solid rgba(239,68,68,.7);background:rgba(239,68,68,.1);color:#ef4444;text-align:center}
+.danger-reset-btn:hover{background:rgba(239,68,68,.2)}
 
 /* Session HUD below top bar */
 .session-hud{margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(128,128,128,.25)}
@@ -626,7 +641,8 @@ function progress() {
       (RULES[r].parts || []).forEach((p, j) => { html += bar(p, stat(r, j)) + histList(rh.parts[j]); });
       return html + `</details>`;
     }).join("") +
-    `<p><small>Mastered = questions whose last answer was correct. Accuracy = all answers ever given. Blue bars = rule mastery; light-blue bars (#8BCEF7) = session history.</small></p>`;
+    `<p><small>Mastered = questions whose last answer was correct. Accuracy = all answers ever given. Blue bars = rule mastery; light-blue bars (#8BCEF7) = session history.</small></p>
+    <button class="danger-reset-btn" onclick="resetProgress()">Reset progress</button>`;
 }
 
 function onModeChange(modeVal) {
@@ -760,8 +776,7 @@ function home() {
     `<div class="bar"><button onclick="document.querySelectorAll('.chk').forEach(c=>c.checked=true)">Select all</button>
       <button class="main" onclick="startChecked()">Start selected</button></div>
     <h3>3. Progress</h3>` + bar("All rules", total()) + `
-    <div class="bar"><button onclick="progress()">Detailed progress</button><button onclick="rules()">Rules</button></div>
-    <p><small><a href="#" onclick="resetProgress();return false">Reset progress</a></small></p>`;
+    <div class="bar"><button onclick="progress()">Detailed progress</button><button onclick="rules()">Rules</button></div>`;
 }
 
 function rules() {
@@ -1101,16 +1116,18 @@ function getBlockBaselinePct(ruleName, blockIdx) {
   return getRuleBaselinePct(ruleName);
 }
 
-function buildSessionFeedback(doneItems, isSingleCourse) {
-  if (!doneItems.length) return "";
-  const sessionPct = (100 * doneItems.filter(x => x.ok).length) / doneItems.length;
+function computeSessionReference(doneItems, isSingleCourse) {
+  const sessionCorrect = doneItems.filter(x => x.ok).length;
+  const sessionTotal = doneItems.length;
+  const sessionPct = sessionTotal ? (100 * sessionCorrect) / sessionTotal : 0;
 
   let referencePct = 0;
+  let refLabel = "";
   if (isSingleCourse) {
     const r = doneItems[0].r;
     referencePct = getRuleBaselinePct(r);
+    refLabel = `${r} avg`;
   } else {
-    // Weighted average across rules present in the session
     const byRule = new Map();
     doneItems.forEach(x => byRule.set(x.r, (byRule.get(x.r) || 0) + 1));
     let weightedSum = 0;
@@ -1120,9 +1137,113 @@ function buildSessionFeedback(doneItems, isSingleCourse) {
       totalWeight += count;
     });
     referencePct = totalWeight ? weightedSum / totalWeight : 50;
+    refLabel = "Weighted rule avg";
   }
 
   const diff = sessionPct - referencePct;
+  let targetLabel = "";
+  let targetGap = null;
+
+  if (diff < -5) {
+    if (isSingleCourse) {
+      const r = doneItems[0].r;
+      const blockGroups = new Map();
+      doneItems.forEach(x => {
+        const b = Math.floor(x.k / BLOCK);
+        if (!blockGroups.has(b)) blockGroups.set(b, []);
+        blockGroups.get(b).push(x);
+      });
+      let worstBlock = null;
+      let worstGap = -5;
+      blockGroups.forEach((items, b) => {
+        const bPct = (100 * items.filter(x => x.ok).length) / items.length;
+        const bBase = getBlockBaselinePct(r, b);
+        const gap = bPct - bBase;
+        if (gap < worstGap) {
+          worstGap = gap;
+          worstBlock = b;
+        }
+      });
+      if (worstBlock !== null) {
+        targetLabel = (RULES[r].blocks && RULES[r].blocks[worstBlock])
+          ? `Block ${worstBlock + 1} – ${RULES[r].blocks[worstBlock]}`
+          : `Block ${worstBlock + 1}`;
+        targetGap = worstGap;
+      }
+    } else {
+      const ruleGroups = new Map();
+      doneItems.forEach(x => {
+        if (!ruleGroups.has(x.r)) ruleGroups.set(x.r, []);
+        ruleGroups.get(x.r).push(x);
+      });
+      let worstRule = null;
+      let worstGap = -5;
+      ruleGroups.forEach((items, r) => {
+        const rPct = (100 * items.filter(x => x.ok).length) / items.length;
+        const rBase = getRuleBaselinePct(r);
+        const gap = rPct - rBase;
+        if (gap < worstGap) {
+          worstGap = gap;
+          worstRule = r;
+        }
+      });
+      if (worstRule !== null) {
+        targetLabel = worstRule;
+        targetGap = worstGap;
+      }
+    }
+  }
+
+  return {
+    sessionPct,
+    referencePct,
+    refLabel,
+    diff,
+    targetLabel,
+    targetGap
+  };
+}
+
+function renderReferenceStatsCard(ref) {
+  const sPct = Math.round(ref.sessionPct);
+  const rPct = Math.round(ref.referencePct);
+  const dRound = Math.round(ref.diff);
+  const dSign = dRound > 0 ? `+${dRound}%` : `${dRound}%`;
+  const dColor = dRound > 5 ? "#22c55e" : (dRound < -5 ? "#ef4444" : "inherit");
+
+  const focusCard = ref.targetLabel
+    ? `<div class="ref-stat-item">
+        <span class="ref-stat-label">Focus target</span>
+        <span class="ref-stat-val" style="font-size:14px">${ref.targetLabel}</span>
+        <small class="ref-stat-sub">${Math.round(ref.targetGap)}% vs avg</small>
+      </div>`
+    : "";
+
+  return `<div class="ref-stats-card">
+    <div class="ref-stat-item">
+      <span class="ref-stat-label">Session</span>
+      <span class="ref-stat-val">${sPct}%</span>
+      <small class="ref-stat-sub">Current accuracy</small>
+    </div>
+    <div class="ref-stat-item">
+      <span class="ref-stat-label">${ref.refLabel}</span>
+      <span class="ref-stat-val">${rPct}%</span>
+      <small class="ref-stat-sub">Stats baseline</small>
+    </div>
+    <div class="ref-stat-item">
+      <span class="ref-stat-label">Vs average</span>
+      <span class="ref-stat-val" style="color:${dColor}">${dSign}</span>
+      <small class="ref-stat-sub">${Math.abs(dRound) <= 5 ? "On par (±5%)" : (dRound > 0 ? "Above avg" : "Below avg")}</small>
+    </div>
+    ${focusCard}
+  </div>`;
+}
+
+function buildSessionFeedback(doneItems, isSingleCourse, precomputedRef = null) {
+  if (!doneItems.length) return "";
+  const ref = precomputedRef || computeSessionReference(doneItems, isSingleCourse);
+  const diff = ref.diff;
+
   let mainMsg = "";
   if (diff > 18) {
     mainMsg = pickNonRepeating(PHRASE_BANK.highPraise);
@@ -1136,55 +1257,9 @@ function buildSessionFeedback(doneItems, isSingleCourse) {
     mainMsg = pickNonRepeating(PHRASE_BANK.strongEncourage);
   }
 
-  // Only suggest a specific weak target when noticeably below average (< -5% gap)
   let targetMsg = "";
-  if (diff < -5) {
-    if (isSingleCourse) {
-      const r = doneItems[0].r;
-      const blockGroups = new Map();
-      doneItems.forEach(x => {
-        const b = Math.floor(x.k / BLOCK);
-        if (!blockGroups.has(b)) blockGroups.set(b, []);
-        blockGroups.get(b).push(x);
-      });
-      let worstBlock = null;
-      let worstGap = -5; // must be strictly worse than -5%
-      blockGroups.forEach((items, b) => {
-        const bPct = (100 * items.filter(x => x.ok).length) / items.length;
-        const bBase = getBlockBaselinePct(r, b);
-        const gap = bPct - bBase;
-        if (gap < worstGap) {
-          worstGap = gap;
-          worstBlock = b;
-        }
-      });
-      if (worstBlock !== null) {
-        const bLabel = (RULES[r].blocks && RULES[r].blocks[worstBlock])
-          ? `Block ${worstBlock + 1} – ${RULES[r].blocks[worstBlock]}`
-          : `Block ${worstBlock + 1}`;
-        targetMsg = pickNonRepeating(PHRASE_BANK.focusTarget).replace("{target}", `<b>${bLabel}</b>`);
-      }
-    } else {
-      const ruleGroups = new Map();
-      doneItems.forEach(x => {
-        if (!ruleGroups.has(x.r)) ruleGroups.set(x.r, []);
-        ruleGroups.get(x.r).push(x);
-      });
-      let worstRule = null;
-      let worstGap = -5; // must be strictly worse than -5%
-      ruleGroups.forEach((items, r) => {
-        const rPct = (100 * items.filter(x => x.ok).length) / items.length;
-        const rBase = getRuleBaselinePct(r);
-        const gap = rPct - rBase;
-        if (gap < worstGap) {
-          worstGap = gap;
-          worstRule = r;
-        }
-      });
-      if (worstRule !== null) {
-        targetMsg = pickNonRepeating(PHRASE_BANK.focusTarget).replace("{target}", `<b>${worstRule}</b>`);
-      }
-    }
+  if (diff < -5 && ref.targetLabel) {
+    targetMsg = pickNonRepeating(PHRASE_BANK.focusTarget).replace("{target}", `<b>${ref.targetLabel}</b>`);
   }
 
   return `<div class="feedback-box"><p>${mainMsg}</p>${targetMsg ? `<p>${targetMsg}</p>` : ""}</div>`;
@@ -1224,17 +1299,26 @@ function selectEndQuestion(idx) {
 function scrollEndStripBy(deltaPx) {
   const track = document.getElementById("endQuestionStrip");
   if (!track) return;
-  track.scrollBy({ left: deltaPx, behavior: "smooth" });
+  track.scrollLeft += deltaPx;
 }
 
 function bindEndStripEvents() {
   const track = document.getElementById("endQuestionStrip");
   if (!track) return;
-  // Both vertical wheel (deltaY) and horizontal wheel (deltaX) scroll horizontally
   track.addEventListener("wheel", e => {
-    const delta = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
-    if (delta !== 0) {
-      track.scrollLeft += delta;
+    const rawDelta = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    if (rawDelta === 0) return;
+    const maxScroll = track.scrollWidth - track.clientWidth;
+    if (maxScroll <= 0) return;
+    const nextLeft = track.scrollLeft + rawDelta;
+    if (nextLeft >= 0 && nextLeft <= maxScroll) {
+      track.scrollLeft = nextLeft;
+      e.preventDefault();
+    } else if (rawDelta < 0 && track.scrollLeft > 0) {
+      track.scrollLeft = 0;
+      e.preventDefault();
+    } else if (rawDelta > 0 && track.scrollLeft < maxScroll) {
+      track.scrollLeft = maxScroll;
       e.preventDefault();
     }
   }, { passive: false });
@@ -1252,7 +1336,11 @@ function end() {
   const allTag = isAllCourses ? ` <small>(${allCount} courses)</small>` : "";
   const pctScore = done.length ? Math.round((100 * score) / done.length) : 0;
 
-  // Log history first so feedback compares against prior stats cleanly
+  // Compute reference & feedback against historical baseline BEFORE logging this session
+  const refStats = computeSessionReference(done, isSingleCourse);
+  const feedbackHtml = buildSessionFeedback(done, isSingleCourse, refStats);
+  const refCardHtml = done.length ? renderReferenceStatsCard(refStats) : "";
+
   played.forEach(r => {
     const items = done.filter(x => x.r == r);
     if (!items.length) return;
@@ -1263,18 +1351,21 @@ function end() {
     }
   });
 
-  const feedbackHtml = buildSessionFeedback(done, isSingleCourse);
-
   const stripHtml = done.length
-    ? `<div class="strip-wrapper">
-        <button class="strip-arrow" title="Scroll left" aria-label="Scroll left" onclick="scrollEndStripBy(-180)">‹</button>
+    ? `<div class="end-actions-bar">
+        <span style="font-size:13px;opacity:.75">Questions (${done.length})</span>
+        <button class="home-pill-btn" onclick="goHome()">Home</button>
+      </div>
+      <div class="strip-wrapper">
+        <button class="strip-arrow" title="Scroll left" aria-label="Scroll left" onclick="scrollEndStripBy(-220)">‹</button>
         <div id="endQuestionStrip" class="strip-track">
           ${done.map((x, idx) => `<button class="q-box ${x.ok ? "q-ok" : "q-ko"}" onclick="selectEndQuestion(${idx})" title="Question ${idx + 1}">${idx + 1}</button>`).join("")}
         </div>
-        <button class="strip-arrow" title="Scroll right" aria-label="Scroll right" onclick="scrollEndStripBy(180)">›</button>
+        <button class="strip-arrow" title="Scroll right" aria-label="Scroll right" onclick="scrollEndStripBy(220)">›</button>
       </div>
       <div id="endCorrectionPanel" class="correction-panel" style="display:none"></div>`
-    : `<p><small>No questions answered in this session.</small></p>`;
+    : `<div class="end-actions-bar"><span></span><button class="home-pill-btn" onclick="goHome()">Home</button></div>
+       <p><small>No questions answered in this session.</small></p>`;
 
   let rulesAccordionsHtml = "";
   played.forEach(r => {
@@ -1297,6 +1388,7 @@ function end() {
   $.innerHTML = topHeaderHtml() + accountPanelsHtml() +
     `<h2>${score} / ${done.length}${allTag}</h2>
     <p><small>${pctScore}% session accuracy</small></p>
+    ${refCardHtml}
     ${feedbackHtml}
     ${stripHtml}
     <h3>Rules</h3>
