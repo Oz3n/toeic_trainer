@@ -2,9 +2,12 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TOEIC Trainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark}
-body{font:16px system-ui;max-width:600px;margin:2em auto;padding:0 1em}
+body{font:16px system-ui;max-width:640px;margin:1.2em auto 2.5em;padding:0 1em}
 button{display:block;width:100%;margin:6px 0;padding:10px;font-size:16px;cursor:pointer;text-align:left}
 button:disabled{color:inherit}
 .ok{background:rgba(60,180,60,.4)}.ko{background:rgba(220,60,60,.4)}
@@ -19,11 +22,49 @@ button:disabled{color:inherit}
 .fav-btn.is-fav{border-color:rgba(234,179,8,.9);color:#eab308}
 .block-select{max-width:108px;padding:6px 6px;font-size:14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;background:transparent;color:inherit;cursor:pointer}
 .chk{width:20px;height:20px;flex-shrink:0}.bar{display:flex;gap:8px}.bar button{text-align:center}
-h3{margin:1.4em 0 .4em}
+h3{margin:1.2em 0 .4em}
 .track{height:10px;border-radius:5px;background:rgba(128,128,128,.3);overflow:hidden;margin:4px 0}.track i{display:block;height:100%;background:#2563eb}.pr{margin:12px 0}.pr small{opacity:.7}
 .why{margin-top:12px;padding:8px 12px;border-left:4px solid #2563eb;font-size:15px}
 .nav{width:auto;display:inline-block;margin:4px 6px 4px 0}
 .rulebox{margin-top:8px}
+
+/* Top NYT-style Header */
+.top-header{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:6px 0 12px;border-bottom:1px solid rgba(128,128,128,.35);margin-bottom:14px}
+.top-left-spacer{min-height:36px}
+.nyt-title{grid-column:2;justify-self:center;margin:0;padding:0 8px;font-family:"UnifrakturMaguntia",Georgia,"Times New Roman",serif;font-size:28px;font-weight:400;line-height:1.15;letter-spacing:.3px;cursor:pointer;background:none;border:0;color:inherit;width:auto;text-align:center;white-space:nowrap}
+.top-right{grid-column:3;justify-self:end;display:flex;align-items:center;gap:8px}
+.sync-box{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(128,128,128,.45);border-radius:8px;font-size:16px;user-select:none;background:transparent}
+.sync-box.is-syncing .sync-glyph{display:inline-block;animation:spin360 .9s linear infinite}
+.sync-box.is-saved{border-color:rgba(60,180,60,.65);color:#22c55e}
+.sync-box.is-error{border-color:rgba(220,60,60,.75);color:#ef4444}
+@keyframes spin360{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+.account-btn{width:auto !important;margin:0 !important;padding:6px 10px !important;font-size:13px !important;border:1px solid rgba(128,128,128,.45);border-radius:8px;background:transparent;color:inherit;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.account-icon-btn{width:34px !important;height:34px !important;padding:0 !important}
+
+.account-popover{margin:0 0 14px;padding:12px 14px;border:1px solid rgba(128,128,128,.45);border-radius:10px;background:rgba(128,128,128,.08)}
+.account-popover .meta{font-size:13px;opacity:.8;margin-bottom:8px;word-break:break-word}
+.pseudo-row{display:flex;gap:8px;align-items:center;margin:8px 0}
+.pseudo-row input{flex:1;padding:7px 10px;font-size:14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;background:transparent;color:inherit}
+.pseudo-row button{width:auto !important;margin:0 !important;padding:7px 12px !important;font-size:14px !important;border-radius:8px}
+.logout-btn{width:auto !important;margin:8px 0 0 !important;padding:6px 12px !important;font-size:13px !important;border:1px solid rgba(220,60,60,.65) !important;color:#ef4444 !important;background:transparent !important;border-radius:8px}
+
+.onboarding-card{margin:12px 0 16px;padding:14px;border:1px solid rgba(37,99,235,.55);border-radius:10px;background:rgba(37,99,235,.08)}
+.onboarding-card h4{margin:0 0 6px}
+.onboarding-actions{display:flex;gap:8px;margin-top:8px}
+.onboarding-actions button{width:auto !important;margin:0 !important;padding:7px 14px !important;font-size:14px !important;border-radius:8px}
+
+/* Session HUD below top bar */
+.session-hud{margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(128,128,128,.25)}
+.session-meta-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;margin-bottom:6px}
+.session-rule-block{font-weight:600;opacity:.88;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.session-hud-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.session-score{font-weight:700;font-size:14px}
+.finish-pill{width:auto !important;margin:0 !important;padding:5px 11px !important;font-size:13px !important;font-weight:600;border-radius:999px;border:1px solid rgba(128,128,128,.5);background:rgba(128,128,128,.12);color:inherit}
+.finish-pill:hover{background:rgba(220,60,60,.18);border-color:rgba(220,60,60,.65)}
+.session-bar-row{display:flex;align-items:center;gap:10px}
+.session-bar-row .track{flex:1;margin:0}
+.session-bar-count{font-size:13px;font-weight:600;opacity:.85;white-space:nowrap}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head><body>
@@ -52,7 +93,7 @@ async function loadRules() {
         RULES = JSON.parse(cached);
         rulesStatus = "ready";
         rulesErrorMsg = "";
-        home();
+        renderCurrentScreen();
         return;
       }
     } catch (e) {}
@@ -60,7 +101,7 @@ async function loadRules() {
     rulesStatus = "error";
     rulesErrorMsg = err.message || "Erreur inconnue";
   }
-  home();
+  renderCurrentScreen();
 }
 
 // ---- Engine (no need to touch) ----
@@ -71,6 +112,9 @@ const sb = supabase.createClient(SB_PROJECT_URL, SB_PUBLISHABLE_KEY);
 
 let currentUser = null;
 let selectedRuleBlocks = {}; // { [ruleName]: number | null }
+let accountMenuOpen = false;
+let syncState = "saved"; // "syncing" | "saved" | "error"
+let showFirstLoginPseudoModal = false;
 
 const DEFAULT_SETTINGS = {
   mode: 0,           // 0 = Regular (easy -> hard), 1 = Random
@@ -115,6 +159,35 @@ function getEffectiveQuestionCount(settings = getSettings()) {
   return clampCount(settings.countPreset);
 }
 
+function getUsername() {
+  try {
+    return localStorage.getItem("toeicUsername") || "";
+  } catch (e) {
+    return "";
+  }
+}
+
+function setUsernameLocal(name) {
+  const clean = (name || "").trim();
+  try {
+    localStorage.setItem("toeicUsername", clean);
+  } catch (e) {}
+  return clean;
+}
+
+function saveUsername(name) {
+  const clean = setUsernameLocal(name);
+  showFirstLoginPseudoModal = false;
+  setPendingSync(true);
+  syncPush();
+  renderCurrentScreen();
+}
+
+function skipFirstLoginPseudo() {
+  showFirstLoginPseudoModal = false;
+  renderCurrentScreen();
+}
+
 function getFavorites() {
   try {
     const arr = JSON.parse(localStorage.getItem("toeicFavorites")) || [];
@@ -149,21 +222,39 @@ function hasPendingSync() {
 
 function setPendingSync(pending) {
   try { localStorage.setItem("toeicPendingSync", pending ? "1" : "0"); } catch (e) {}
-  updateSyncIndicator();
+  if (pending && !navigator.onLine) {
+    syncState = "error";
+  }
+  updateSyncBoxUI();
 }
 
-function getSyncStatusLabel() {
-  if (!currentUser) return hasPendingSync() ? "Local only (pending login)" : "Local only";
-  if (!navigator.onLine || hasPendingSync()) return "Saved locally · pending sync";
-  return "Synced";
-}
+function updateSyncBoxUI() {
+  const box = document.getElementById("syncStatusBox");
+  if (!box) return;
+  box.classList.remove("is-syncing", "is-saved", "is-error");
+  let glyph = "✓";
+  let title = "Saved";
 
-function updateSyncIndicator() {
-  const el = document.getElementById("syncStatusBadge");
-  if (el) el.textContent = getSyncStatusLabel();
+  if (syncState === "syncing") {
+    box.classList.add("is-syncing");
+    glyph = "↻";
+    title = "Syncing...";
+  } else if (syncState === "error" || (!navigator.onLine && hasPendingSync())) {
+    box.classList.add("is-error");
+    glyph = "✕";
+    title = "Sync issue / offline (saved locally)";
+  } else {
+    box.classList.add("is-saved");
+    glyph = "✓";
+    title = "Saved & synced";
+  }
+  box.title = title;
+  box.innerHTML = `<span class="sync-glyph">${glyph}</span>`;
 }
 
 async function signInWithGoogle() {
+  syncState = "syncing";
+  updateSyncBoxUI();
   await sb.auth.signInWithOAuth({
     provider: "google",
     options: { redirectTo: window.location.origin + window.location.pathname }
@@ -171,49 +262,83 @@ async function signInWithGoogle() {
 }
 
 async function signOutGoogle() {
+  accountMenuOpen = false;
+  showFirstLoginPseudoModal = false;
   await sb.auth.signOut();
   currentUser = null;
+  lastSyncedUserId = null;
   localStorage.setItem("toeicStats", JSON.stringify({}));
   localStorage.setItem("toeicHistory", JSON.stringify({}));
   localStorage.setItem("toeicFavorites", JSON.stringify([]));
+  localStorage.setItem("toeicUsername", "");
+  setPendingSync(false);
+  syncState = "saved";
+  list = null;
   home();
+}
+
+function toggleAccountMenu() {
+  accountMenuOpen = !accountMenuOpen;
+  renderCurrentScreen();
 }
 
 async function syncPush() {
   if (!currentUser) {
-    updateSyncIndicator();
-    return; // Pas connecté : on garde uniquement en local
+    syncState = "saved";
+    updateSyncBoxUI();
+    return;
   }
   if (!navigator.onLine) {
+    syncState = "error";
     setPendingSync(true);
     return;
   }
-  const payloadWithMeta = {
+
+  syncState = "syncing";
+  updateSyncBoxUI();
+
+  const payloadFull = {
     user_id: currentUser.id,
     stats: getP(),
     history: getHistory(),
     favorites: getFavorites(),
     settings: getSettings(),
+    username: getUsername(),
     updated_at: new Date().toISOString()
   };
+
   try {
-    const { error } = await sb.from("user_progress").upsert(payloadWithMeta);
+    const { error } = await sb.from("user_progress").upsert(payloadFull);
     if (error) {
+      // Fallback if username/favorites/settings columns are not all present yet
       const { error: fallbackErr } = await sb.from("user_progress").upsert({
         user_id: currentUser.id,
         stats: getP(),
         history: getHistory(),
+        favorites: getFavorites(),
+        settings: getSettings(),
         updated_at: new Date().toISOString()
       });
       if (fallbackErr) {
-        console.error("Erreur syncPush:", fallbackErr);
-        setPendingSync(true);
-        return;
+        const { error: baseErr } = await sb.from("user_progress").upsert({
+          user_id: currentUser.id,
+          stats: getP(),
+          history: getHistory(),
+          updated_at: new Date().toISOString()
+        });
+        if (baseErr) {
+          console.error("Erreur syncPush:", baseErr);
+          syncState = "error";
+          setPendingSync(true);
+          return;
+        }
       }
     }
+    syncState = "saved";
     setPendingSync(false);
   } catch (e) {
-    console.error("Erreur réseau syncPush (mis en file d'attente locale) :", e);
+    console.error("Erreur réseau syncPush:", e);
+    syncState = "error";
     setPendingSync(true);
   }
 }
@@ -223,12 +348,19 @@ async function syncPull() {
     localStorage.setItem("toeicStats", JSON.stringify({}));
     localStorage.setItem("toeicHistory", JSON.stringify({}));
     localStorage.setItem("toeicFavorites", JSON.stringify([]));
-    home();
+    localStorage.setItem("toeicUsername", "");
+    syncState = "saved";
+    if (!isInActiveScreen()) home();
     return;
   }
+
   if (hasPendingSync() && navigator.onLine) {
     await syncPush();
   }
+
+  syncState = "syncing";
+  updateSyncBoxUI();
+
   try {
     const { data, error } = await sb
       .from("user_progress")
@@ -238,9 +370,12 @@ async function syncPull() {
 
     if (error) {
       console.error("Erreur syncPull:", error);
+      syncState = "error";
+      updateSyncBoxUI();
       return;
     }
 
+    let remoteUsername = "";
     if (data) {
       localStorage.setItem("toeicStats", JSON.stringify(data.stats || {}));
       localStorage.setItem("toeicHistory", JSON.stringify(data.history || {}));
@@ -256,22 +391,120 @@ async function syncPull() {
         };
         localStorage.setItem("toeicSettings", JSON.stringify(clean));
       }
+      if (typeof data.username === "string") {
+        remoteUsername = data.username.trim();
+        setUsernameLocal(remoteUsername);
+      }
     } else {
       localStorage.setItem("toeicStats", JSON.stringify({}));
       localStorage.setItem("toeicHistory", JSON.stringify({}));
       localStorage.setItem("toeicFavorites", JSON.stringify([]));
+      setUsernameLocal("");
     }
-    home();
+
+    const promptedKey = "toeicPseudoPrompted_" + currentUser.id;
+    const alreadyPrompted = localStorage.getItem(promptedKey) === "1";
+    if (!remoteUsername && !alreadyPrompted) {
+      localStorage.setItem(promptedKey, "1");
+      showFirstLoginPseudoModal = true;
+    } else {
+      showFirstLoginPseudoModal = false;
+    }
+
+    syncState = hasPendingSync() ? "error" : "saved";
+    if (!isInActiveScreen()) home();
+    else updateSyncBoxUI();
   } catch (e) {
     console.error("Erreur réseau syncPull:", e);
+    syncState = "error";
+    updateSyncBoxUI();
   }
 }
 
+function topHeaderHtml() {
+  const syncClass = syncState === "syncing"
+    ? "sync-box is-syncing"
+    : (syncState === "error" || (!navigator.onLine && hasPendingSync()))
+      ? "sync-box is-error"
+      : "sync-box is-saved";
+  const syncGlyph = syncState === "syncing"
+    ? '<span class="sync-glyph">↻</span>'
+    : (syncState === "error" || (!navigator.onLine && hasPendingSync()))
+      ? '<span class="sync-glyph">✕</span>'
+      : '<span class="sync-glyph">✓</span>';
+
+  const accountControl = currentUser
+    ? `<button class="account-btn account-icon-btn" title="Account (${currentUser.email})" onclick="toggleAccountMenu()" aria-label="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+        </svg>
+      </button>`
+    : `<button class="account-btn" onclick="signInWithGoogle()">Se connecter avec Google</button>`;
+
+  return `<header class="top-header">
+    <div class="top-left-spacer"></div>
+    <button class="nyt-title" title="Main menu" onclick="goHome()">TOEIC Trainer</button>
+    <div class="top-right">
+      <div id="syncStatusBox" class="${syncClass}" title="Sync status">${syncGlyph}</div>
+      ${accountControl}
+    </div>
+  </header>`;
+}
+
+function accountPanelsHtml() {
+  let html = "";
+
+  if (currentUser && showFirstLoginPseudoModal) {
+    const curPseudo = getUsername();
+    html += `<div class="onboarding-card">
+      <h4>Bienvenue ! Choisis un pseudo (optionnel)</h4>
+      <p><small>Tu pourras toujours le modifier plus tard dans le menu de ton compte.</small></p>
+      <div class="pseudo-row">
+        <input id="firstPseudoInput" type="text" maxlength="32" placeholder="Ton pseudo..." value="${curPseudo.replace(/"/g, "&quot;")}">
+        <button class="main" onclick="saveUsername(document.getElementById('firstPseudoInput').value)">Valider</button>
+        <button onclick="skipFirstLoginPseudo()">Passer</button>
+      </div>
+    </div>`;
+  }
+
+  if (currentUser && accountMenuOpen) {
+    const curPseudo = getUsername();
+    html += `<div class="account-popover">
+      <div class="meta">Connecté : <b>${currentUser.email}</b>${curPseudo ? ` · Pseudo : <b>${curPseudo}</b>` : ""}</div>
+      <div class="pseudo-row">
+        <input id="accountPseudoInput" type="text" maxlength="32" placeholder="Définir un pseudo..." value="${curPseudo.replace(/"/g, "&quot;")}">
+        <button class="main" onclick="saveUsername(document.getElementById('accountPseudoInput').value)">Enregistrer</button>
+      </div>
+      <button class="logout-btn" onclick="signOutGoogle()">Se déconnecter</button>
+    </div>`;
+  }
+
+  return html;
+}
+
+function goHome() {
+  list = null;
+  accountMenuOpen = false;
+  home();
+}
 
 let list, i, score, played, playedAllCourses;
 const BLOCK = 20; // questions per block
 const $ = document.getElementById("app");
 const shuffle = a => a.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+
+function isInActiveScreen() {
+  return Array.isArray(list) && list.length > 0;
+}
+
+function renderCurrentScreen() {
+  if (isInActiveScreen()) {
+    show(typeof view === "number" ? view : i);
+  } else {
+    home();
+  }
+}
 
 function getP() { try { return JSON.parse(localStorage.getItem("toeicStats")) || {}; } catch (e) { return {}; } }
 function record(r, k, ok) {
@@ -281,7 +514,7 @@ function record(r, k, ok) {
 }
 
 function getHistory() { try { return JSON.parse(localStorage.getItem("toeicHistory")) || {}; } catch (e) { return {}; } }
-function saveHistory(h) { try { localStorage.setItem("toeicHistory", JSON.stringify(h)); syncPush();} catch (e) {} }
+function saveHistory(h) { try { localStorage.setItem("toeicHistory", JSON.stringify(h)); setPendingSync(true); syncPush();} catch (e) {} }
 
 function logHistory(r, items, courseCount = null) {
   if (!items.length) return;
@@ -350,8 +583,10 @@ function progressText(r) {
 }
 
 function progress() {
+  list = null;
   const hist = getHistory();
-  $.innerHTML = `<button onclick="home()">Menu</button><h2>Progress</h2>` + bar("Overall", total()) +
+  $.innerHTML = topHeaderHtml() + accountPanelsHtml() +
+    `<h2>Progress</h2>` + bar("Overall", total()) +
     Object.keys(RULES).map(r => {
       const rh = hist[r] || { whole: [], parts: {} };
       let html = `<details><summary><b>${r}</b> · ${progressText(r)}</summary>` +
@@ -437,17 +672,15 @@ function buildBlockDropdown(ruleName) {
 }
 
 function home() {
-  const syncBadge = `<span id="syncStatusBadge" style="opacity:.75">${getSyncStatusLabel()}</span>`;
-  const authBar = currentUser
-    ? `<p><small>Connecté : <b>${currentUser.email}</b> · ${syncBadge} — <a href="#" onclick="signOutGoogle();return false">Se déconnecter</a></small></p>`
-    : `<p><button class="nav" onclick="signInWithGoogle()">Se connecter avec Google</button> <small>${syncBadge}</small></p>`;
+  list = null;
+  const header = topHeaderHtml() + accountPanelsHtml();
 
   if (rulesStatus === "loading") {
-    $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2><p>Chargement des règles...</p>`;
+    $.innerHTML = `${header}<p>Chargement des règles...</p>`;
     return;
   }
   if (rulesStatus === "error") {
-    $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2><p style="color:#a42828">Impossible de charger <code>data/rules.json</code> (${rulesErrorMsg}). Vérifie que le fichier est bien présent au même niveau que <code>index.html</code>.</p>`;
+    $.innerHTML = `${header}<p style="color:#a42828">Impossible de charger <code>data/rules.json</code> (${rulesErrorMsg}). Vérifie que le fichier est bien présent au même niveau que <code>index.html</code>.</p>`;
     return;
   }
 
@@ -465,7 +698,7 @@ function home() {
       </div>`
     : "";
 
-  $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2>
+  $.innerHTML = `${header}
     <h3>1. Settings</h3>
     <div class="seg">
       <label><input type="radio" name="mode" value="0" ${settings.mode === 0 ? "checked" : ""} onchange="onModeChange(this.value)">Regular (easy → hard)</label>
@@ -500,7 +733,9 @@ function home() {
 }
 
 function rules() {
-  $.innerHTML = `<button onclick="home()">Back</button><h2>Rules</h2>` + getOrderedRuleNames().map(r => {
+  list = null;
+  $.innerHTML = topHeaderHtml() + accountPanelsHtml() +
+    `<h2>Rules</h2>` + getOrderedRuleNames().map(r => {
     const isFav = getFavorites().includes(r);
     return `<details><summary><b>${isFav ? "★ " : ""}${r}</b></summary>${RULES[r].full || RULES[r].tip}</details>`;
   }).join("");
@@ -588,7 +823,6 @@ function start(names, specificBlock = null) {
     });
   });
 
-  // Maximizes naturally to available questions in the block/selection (e.g., if 40 selected and block has 20, takes 20)
   const cappedCount = Math.min(targetCount, candidates.length);
   list = random
     ? shuffle(candidates).slice(0, cappedCount)
@@ -596,17 +830,36 @@ function start(names, specificBlock = null) {
 
   i = 0;
   score = 0;
+  accountMenuOpen = false;
   show();
 }
 
 function show(v) {
   view = v === undefined ? i : v;
-  if (view >= list.length) return end();
+  if (!Array.isArray(list) || view >= list.length) return end();
   const it = list[view], [sentence, good, w1, w2, w3, why] = it.q, opts = it.opts;
   const answered = it.ok !== undefined;
-  let html = `<small>${it.r} · block ${Math.floor(it.k / BLOCK) + 1} · ${view + 1}/${list.length} · score ${score} ·
-    <a href="#" onclick="home();return false">menu</a> · <a href="#" onclick="end();return false">finish</a></small>
+  const blockNum = Math.floor(it.k / BLOCK) + 1;
+  const qNum = view + 1;
+  const qTotal = list.length;
+  const qPct = qTotal ? Math.round(100 * qNum / qTotal) : 0;
+
+  let html = topHeaderHtml() + accountPanelsHtml() + `
+    <div class="session-hud">
+      <div class="session-meta-top">
+        <span class="session-rule-block">${it.r} · Block ${blockNum}</span>
+        <div class="session-hud-right">
+          <span class="session-score">${score}/${qTotal}</span>
+          <button class="finish-pill" onclick="end()">Finish</button>
+        </div>
+      </div>
+      <div class="session-bar-row">
+        <div class="track"><i style="width:${qPct}%"></i></div>
+        <span class="session-bar-count">${qNum}/${qTotal}</span>
+      </div>
+    </div>
     <h3>${sentence}</h3>`;
+
   html += opts.map((o, n) => {
     let cls = "opt";
     if (answered) cls += o == good ? " ok" : (o == it.pick ? " ko" : "");
@@ -638,13 +891,14 @@ function show(v) {
 function advance() { i++; show(i); }
 
 function end() {
-  const done = list.filter(x => x.ok !== undefined);
+  const done = Array.isArray(list) ? list.filter(x => x.ok !== undefined) : [];
+  list = null;
   const allCount = Object.keys(RULES).length;
   const isSingleCourse = played && played.length === 1;
   const isAllCourses = Boolean(playedAllCourses);
   const allTag = isAllCourses ? ` <small>(${allCount} courses)</small>` : "";
 
-  let h = `<button onclick="home()">Menu</button><h2>${score} / ${done.length}${allTag}</h2>`;
+  let h = topHeaderHtml() + accountPanelsHtml() + `<h2>${score} / ${done.length}${allTag}</h2>`;
   played.forEach(r => {
     const items = done.filter(x => x.r == r);
     if (!items.length) return;
@@ -676,9 +930,8 @@ document.addEventListener("keydown", e => {
   const nextBtn = $.querySelector(".next");
   const d = /^(Digit|Numpad)([1-4])$/.exec(e.code);
 
-  if (e.code === "Escape" && !$.querySelector(".chk")) return home();
+  if (e.code === "Escape" && !$.querySelector(".chk")) return goHome();
 
-  // In a question session (list & view defined)
   if (Array.isArray(list) && typeof view === "number" && typeof i === "number") {
     if (e.code === "ArrowLeft" && view > 0) {
       show(view - 1);
@@ -703,10 +956,6 @@ document.addEventListener("keydown", e => {
 
 let lastSyncedUserId = null;
 
-function isInActiveScreen() {
-  return Array.isArray(list) && list.length > 0;
-}
-
 async function applySessionUser(session, eventName = "") {
   const nextUser = session?.user || null;
   const prevId = currentUser?.id || null;
@@ -720,9 +969,11 @@ async function applySessionUser(session, eventName = "") {
         return;
       }
       lastSyncedUserId = null;
+      showFirstLoginPseudoModal = false;
       localStorage.setItem("toeicStats", JSON.stringify({}));
       localStorage.setItem("toeicHistory", JSON.stringify({}));
       localStorage.setItem("toeicFavorites", JSON.stringify([]));
+      localStorage.setItem("toeicUsername", "");
       if (!isInActiveScreen()) home();
     } else if (lastSyncedUserId !== nextId) {
       lastSyncedUserId = nextId;
@@ -730,7 +981,7 @@ async function applySessionUser(session, eventName = "") {
       await syncPull();
     }
   } else {
-    updateSyncIndicator();
+    updateSyncBoxUI();
     if (nextUser && hasPendingSync() && navigator.onLine) {
       syncPush();
     }
@@ -741,12 +992,13 @@ window.addEventListener("online", () => {
   if (currentUser && hasPendingSync()) {
     syncPush();
   } else {
-    updateSyncIndicator();
+    updateSyncBoxUI();
   }
 });
 
 window.addEventListener("offline", () => {
-  updateSyncIndicator();
+  syncState = "error";
+  updateSyncBoxUI();
 });
 
 document.addEventListener("visibilitychange", () => {
