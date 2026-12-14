@@ -4,7 +4,7 @@ You are generating a new English grammar/usage rule entry for a TOEIC Trainer ap
 You have NO prior conversation context. Follow every rule below strictly.
 
 ## 1. Inputs & Non-Overlap Check
-- You will be given a rule name (or topic), a target number of questions (typically 60, 80, 100, or 120, grouped in blocks of 20), and optionally existing rules/questions from `data/rules.json`.
+- You will be given a rule name (or topic), you will ask the number of question (generally about 500), grouped in blocks), and optionally existing rules/questions from `data/rules.json`.
 - Before writing questions, check all provided existing rules, parts, and questions:
   - Do NOT duplicate existing questions or repeat the exact same sentence template/trap already covered elsewhere.
   - If part of the requested rule already exists, focus on the uncovered angles and nuances.
