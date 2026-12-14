@@ -42,9 +42,20 @@ async function loadRules() {
     const res = await fetch("./data/rules.json", { cache: "no-cache" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     RULES = await res.json();
+    try { localStorage.setItem("toeicRulesCache", JSON.stringify(RULES)); } catch (e) {}
     rulesStatus = "ready";
     rulesErrorMsg = "";
   } catch (err) {
+    try {
+      const cached = localStorage.getItem("toeicRulesCache");
+      if (cached) {
+        RULES = JSON.parse(cached);
+        rulesStatus = "ready";
+        rulesErrorMsg = "";
+        home();
+        return;
+      }
+    } catch (e) {}
     console.error("Erreur lors du chargement de data/rules.json :", err);
     rulesStatus = "error";
     rulesErrorMsg = err.message || "Erreur inconnue";
@@ -93,6 +104,7 @@ function saveSettings(nextSettings) {
   };
   try {
     localStorage.setItem("toeicSettings", JSON.stringify(clean));
+    setPendingSync(true);
     syncPush();
   } catch (e) {}
   return clean;
@@ -116,6 +128,7 @@ function saveFavorites(favArr) {
   const unique = [...new Set(favArr)];
   try {
     localStorage.setItem("toeicFavorites", JSON.stringify(unique));
+    setPendingSync(true);
     syncPush();
   } catch (e) {}
   return unique;
@@ -128,6 +141,26 @@ function toggleFavorite(ruleName) {
   else favs.push(ruleName);
   saveFavorites(favs);
   home();
+}
+
+function hasPendingSync() {
+  try { return localStorage.getItem("toeicPendingSync") === "1"; } catch (e) { return false; }
+}
+
+function setPendingSync(pending) {
+  try { localStorage.setItem("toeicPendingSync", pending ? "1" : "0"); } catch (e) {}
+  updateSyncIndicator();
+}
+
+function getSyncStatusLabel() {
+  if (!currentUser) return hasPendingSync() ? "Local only (pending login)" : "Local only";
+  if (!navigator.onLine || hasPendingSync()) return "Saved locally · pending sync";
+  return "Synced";
+}
+
+function updateSyncIndicator() {
+  const el = document.getElementById("syncStatusBadge");
+  if (el) el.textContent = getSyncStatusLabel();
 }
 
 async function signInWithGoogle() {
@@ -147,7 +180,14 @@ async function signOutGoogle() {
 }
 
 async function syncPush() {
-  if (!currentUser) return; // Pas connecté : on garde uniquement en local
+  if (!currentUser) {
+    updateSyncIndicator();
+    return; // Pas connecté : on garde uniquement en local
+  }
+  if (!navigator.onLine) {
+    setPendingSync(true);
+    return;
+  }
   const payloadWithMeta = {
     user_id: currentUser.id,
     stats: getP(),
@@ -165,10 +205,16 @@ async function syncPush() {
         history: getHistory(),
         updated_at: new Date().toISOString()
       });
-      if (fallbackErr) console.error("Erreur syncPush:", fallbackErr);
+      if (fallbackErr) {
+        console.error("Erreur syncPush:", fallbackErr);
+        setPendingSync(true);
+        return;
+      }
     }
+    setPendingSync(false);
   } catch (e) {
-    console.error("Erreur réseau syncPush:", e);
+    console.error("Erreur réseau syncPush (mis en file d'attente locale) :", e);
+    setPendingSync(true);
   }
 }
 
@@ -179,6 +225,9 @@ async function syncPull() {
     localStorage.setItem("toeicFavorites", JSON.stringify([]));
     home();
     return;
+  }
+  if (hasPendingSync() && navigator.onLine) {
+    await syncPush();
   }
   try {
     const { data, error } = await sb
@@ -228,7 +277,7 @@ function getP() { try { return JSON.parse(localStorage.getItem("toeicStats")) ||
 function record(r, k, ok) {
   const p = getP(), s = (p[r] = p[r] || {}), x = (s[k] = s[k] || [0, 0, 0]);
   x[0]++; x[1] += ok ? 1 : 0; x[2] = ok ? 1 : 0;
-  try { localStorage.setItem("toeicStats", JSON.stringify(p)); syncPush();} catch (e) {}
+  try { localStorage.setItem("toeicStats", JSON.stringify(p)); setPendingSync(true); syncPush();} catch (e) {}
 }
 
 function getHistory() { try { return JSON.parse(localStorage.getItem("toeicHistory")) || {}; } catch (e) { return {}; } }
@@ -271,7 +320,7 @@ function histList(entries) {
 }
 
 function resetProgress() {
-  if (confirm("Delete all progress?")) { try { localStorage.removeItem("toeicStats"); syncPush();} catch (e) {} home(); }
+  if (confirm("Delete all progress?")) { try { localStorage.removeItem("toeicStats"); setPendingSync(true); syncPush();} catch (e) {} home(); }
 }
 
 function stat(r, part) {
@@ -340,6 +389,7 @@ function onCustomCountInput(val) {
       countPreset: "custom",
       customCount: clamped
     }));
+    setPendingSync(true);
     syncPush();
   } catch (e) {}
 }
@@ -387,9 +437,10 @@ function buildBlockDropdown(ruleName) {
 }
 
 function home() {
+  const syncBadge = `<span id="syncStatusBadge" style="opacity:.75">${getSyncStatusLabel()}</span>`;
   const authBar = currentUser
-    ? `<p><small>Connecté : <b>${currentUser.email}</b> — <a href="#" onclick="signOutGoogle();return false">Se déconnecter</a></small></p>`
-    : `<p><button class="nav" onclick="signInWithGoogle()">Se connecter avec Google</button></p>`;
+    ? `<p><small>Connecté : <b>${currentUser.email}</b> · ${syncBadge} — <a href="#" onclick="signOutGoogle();return false">Se déconnecter</a></small></p>`
+    : `<p><button class="nav" onclick="signInWithGoogle()">Se connecter avec Google</button> <small>${syncBadge}</small></p>`;
 
   if (rulesStatus === "loading") {
     $.innerHTML = `${authBar}<h2>TOEIC Trainer</h2><p>Chargement des règles...</p>`;
@@ -649,6 +700,24 @@ async function applySessionUser(session) {
     home();
   }
 }
+
+window.addEventListener("online", () => {
+  if (currentUser && hasPendingSync()) {
+    syncPush();
+  } else {
+    updateSyncIndicator();
+  }
+});
+
+window.addEventListener("offline", () => {
+  updateSyncIndicator();
+});
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && navigator.onLine && currentUser && hasPendingSync()) {
+    syncPush();
+  }
+});
 
 loadRules();
 
