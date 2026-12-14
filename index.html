@@ -119,9 +119,9 @@ async function loadRules() {
         return;
       }
     } catch (e) {}
-    console.error("Erreur lors du chargement de data/rules.json :", err);
+    console.error("Error loading data/rules.json:", err);
     rulesStatus = "error";
-    rulesErrorMsg = err.message || "Erreur inconnue";
+    rulesErrorMsg = err.message || "Unknown error";
   }
   renderCurrentScreen();
 }
@@ -458,12 +458,12 @@ function accountPopoverHtml() {
   if (!currentUser || !accountMenuOpen) return "";
   const curPseudo = getUsername();
   return `<div id="accountPopover" class="account-popover" onclick="event.stopPropagation()">
-    <div class="meta"><b>${currentUser.email}</b>${curPseudo ? `<br>Pseudo : <b>${curPseudo}</b>` : ""}</div>
+    <div class="meta"><b>${currentUser.email}</b>${curPseudo ? `<br>Username: <b>${curPseudo}</b>` : ""}</div>
     <div class="pseudo-row">
-      <input id="accountPseudoInput" type="text" maxlength="32" placeholder="Pseudo..." value="${curPseudo.replace(/"/g, "&quot;")}">
+      <input id="accountPseudoInput" type="text" maxlength="32" placeholder="Username..." value="${curPseudo.replace(/"/g, "&quot;")}">
       <button class="main" onclick="saveUsername(document.getElementById('accountPseudoInput').value)">OK</button>
     </div>
-    <button class="logout-btn" onclick="signOutGoogle()">Se déconnecter</button>
+    <button class="logout-btn" onclick="signOutGoogle()">Sign out</button>
   </div>`;
 }
 
@@ -486,7 +486,7 @@ function topHeaderHtml() {
           <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
         </svg>
       </button>`
-    : `<button class="account-btn" onclick="signInWithGoogle()">Se connecter avec Google</button>`;
+    : `<button class="account-btn" onclick="signInWithGoogle()">Sign in with Google</button>`;
 
   return `<header class="top-header">
     <div class="top-left-spacer"></div>
@@ -503,12 +503,12 @@ function accountPanelsHtml() {
   if (currentUser && showFirstLoginPseudoModal) {
     const curPseudo = getUsername();
     return `<div class="onboarding-card">
-      <h4>Bienvenue ! Choisis un pseudo (optionnel)</h4>
-      <p><small>Tu pourras toujours le modifier plus tard dans le menu de ton compte.</small></p>
+      <h4>Welcome! Choose a username (optional)</h4>
+      <p><small>You can always change it later in your account menu.</small></p>
       <div class="pseudo-row">
-        <input id="firstPseudoInput" type="text" maxlength="32" placeholder="Ton pseudo..." value="${curPseudo.replace(/"/g, "&quot;")}">
-        <button class="main" onclick="saveUsername(document.getElementById('firstPseudoInput').value)">Valider</button>
-        <button onclick="skipFirstLoginPseudo()">Passer</button>
+        <input id="firstPseudoInput" type="text" maxlength="32" placeholder="Your username..." value="${curPseudo.replace(/"/g, "&quot;")}">
+        <button class="main" onclick="saveUsername(document.getElementById('firstPseudoInput').value)">Save</button>
+        <button onclick="skipFirstLoginPseudo()">Skip</button>
       </div>
     </div>`;
   }
@@ -708,11 +708,11 @@ function home() {
   const header = topHeaderHtml() + accountPanelsHtml();
 
   if (rulesStatus === "loading") {
-    $.innerHTML = `${header}<p>Chargement des règles...</p>`;
+    $.innerHTML = `${header}<p>Loading rules...</p>`;
     return;
   }
   if (rulesStatus === "error") {
-    $.innerHTML = `${header}<p style="color:#a42828">Impossible de charger <code>data/rules.json</code> (${rulesErrorMsg}). Vérifie que le fichier est bien présent au même niveau que <code>index.html</code>.</p>`;
+    $.innerHTML = `${header}<p style="color:#a42828">Unable to load <code>data/rules.json</code> (${rulesErrorMsg}). Make sure the file is located next to <code>index.html</code>.</p>`;
     return;
   }
 
@@ -927,128 +927,128 @@ function advance() { i++; show(i); }
 
 const PHRASE_BANK = {
   highPraise: [
-    "Nettement au-dessus de ta moyenne habituelle : belle dynamique sur cette session !",
-    "Un vrai bond en avant par rapport à ton niveau moyen, bravo pour la régularité.",
-    "Tu as largement dépassé ta moyenne habituelle, la mécanique commence à bien rentrer.",
-    "Super performance au-dessus de ta moyenne : tu as gardé une excellente lucidité.",
-    "Très au-dessus de tes standards habituels, on sent que les automatismes prennent forme.",
-    "Score bien supérieur à ta moyenne : tu as su éviter les pièges classiques.",
-    "Belle envolée par rapport à ta moyenne, ton attention a clairement payé.",
-    "Tu as mis la barre très haut comparé à ta moyenne habituelle, bien joué !",
-    "Résultat franchement au-dessus de ta moyenne : solide maîtrise sur l'ensemble.",
-    "Une session très réussie qui dépasse nettement ta moyenne habituelle.",
-    "Tu as fait parler la précision aujourd'hui, bien au-dessus de ta moyenne.",
-    "Écart positif très marqué face à ta moyenne : cap super encourageant.",
-    "Excellente session au-dessus de ta moyenne, tu as gardé le bon rythme.",
-    "Tu as pris une belle avance sur ta moyenne habituelle, continue sur cette lancée.",
-    "Très belle remontée au-dessus de ta moyenne, les réflexes sont là.",
-    "Performance remarquable au-dessus de ta moyenne : rien à redire sur l'engagement.",
-    "Tu as clairement haussé le niveau par rapport à ta moyenne habituelle.",
-    "Un score très au-dessus de ta moyenne qui valide tes révisions récentes.",
-    "Superbe écart positif sur ta moyenne, ta lecture des phrases était affûtée.",
-    "Au-dessus de ta moyenne avec de la marge : voilà une session qui fait plaisir."
+    "Well above your usual average: great momentum on this session!",
+    "A real leap forward compared to your average score—nice consistency.",
+    "You comfortably beat your usual average; the rules are clearly sinking in.",
+    "Strong performance well above your average: sharp focus throughout.",
+    "Far ahead of your usual baseline—your reflexes are really taking shape.",
+    "Way above your average score: you dodged the classic traps cleanly.",
+    "A solid jump over your usual average; your attention clearly paid off.",
+    "You set the bar high compared to your usual average—well done!",
+    "Decisively above your average: confident execution from start to finish.",
+    "A standout session that beats your usual average by a wide margin.",
+    "Precision paid off today—well ahead of your usual average.",
+    "Strong positive gap over your average: very encouraging trajectory.",
+    "Excellent run well above your average; you kept a steady pace.",
+    "You pulled well ahead of your usual average—keep this streak going.",
+    "Great push above your average; the patterns are clicking into place.",
+    "Impressive session well above your usual baseline—sharp work.",
+    "You clearly raised your level compared to your usual average.",
+    "Well above your average score, validating your recent practice.",
+    "Big positive margin over your average; your sentence reading was spot-on.",
+    "Above your average with room to spare—a session that builds real confidence."
   ],
   goodPraise: [
-    "Au-dessus de ta moyenne habituelle, c'est du bon travail.",
-    "Petit plus sympa par rapport à ta moyenne : tu progresses dans le bon sens.",
-    "Score légèrement supérieur à ta moyenne, la régularité porte ses fruits.",
-    "Au-dessus de ta moyenne : tu as géré les points clés avec assurance.",
-    "Une petite longueur d'avance sur ta moyenne habituelle, bien joué.",
-    "Résultat au-dessus de ta moyenne, tu gardes une bonne constance.",
-    "Tu passes au-dessus de ta moyenne habituelle, belle solidité sur la durée.",
-    "Légèrement au-dessus de ta moyenne : les bons réflexes s'installent tranquillement.",
-    "Un score au-dessus de ta moyenne qui confirme une bonne concentration.",
-    "Au-dessus de ta moyenne habituelle, rien d'anodin sur ce format.",
-    "Bonne session au-dessus de ta moyenne, tu as bien cerné les attendus.",
-    "Un peu au-dessus de ta moyenne : tu fais tourner les bonnes habitudes.",
-    "Tu te situes au-dessus de ta moyenne habituelle, c'est très propre.",
-    "Écart positif encourageant au-dessus de ta moyenne, garde ce cap.",
-    "Au-dessus de ta moyenne : tu as limité les hésitations inutiles.",
-    "Session bien menée, un cran au-dessus de ta moyenne habituelle.",
-    "Tu dépasses ta moyenne habituelle, la progression est visible.",
-    "Bon score au-dessus de ta moyenne, tu restes bien calé sur les règles.",
-    "Au-dessus de ta moyenne : un rythme sain et des choix pertinents.",
-    "Tu prends un léger avantage sur ta moyenne habituelle, continue ainsi.",
-    "Résultat supérieur à ta moyenne, belle tenue du début à la fin.",
-    "Au-dessus de ta moyenne : une étape positive de plus."
+    "Above your usual average—solid work on this set.",
+    "A nice step ahead of your average: moving in the right direction.",
+    "Slightly above your average score; steady practice is paying off.",
+    "Above your average: you handled the key grammar points cleanly.",
+    "A small edge over your usual average—well played.",
+    "Above your average score; you're keeping a reliable rhythm.",
+    "You edged past your usual average—good consistency.",
+    "Slightly above your average: good instincts are settling in.",
+    "A score above your average that reflects solid concentration.",
+    "Above your usual average—nothing accidental about that result.",
+    "Good session above your average; you spotted the key cues.",
+    "A notch above your average: your habits are working well.",
+    "You landed above your usual average—very clean run.",
+    "Encouraging positive margin above your average; stay on this track.",
+    "Above your average: you avoided unnecessary second-guessing.",
+    "Well-paced session, a step ahead of your usual average.",
+    "You topped your usual average—clear signs of progress.",
+    "Solid score above your average; you stayed locked into the rules.",
+    "Above your average: steady tempo and smart choices.",
+    "You gained a slight edge over your usual average—keep it up.",
+    "Higher than your average score, with strong composure throughout.",
+    "Above your average: another solid step forward."
   ],
   steady: [
-    "Dans ta moyenne habituelle : continue tranquillement, tu es sur ton rythme.",
-    "Aligné avec ta moyenne : rien d'alarmant, poursuis simplement tes sessions.",
-    "Tout à fait dans ta moyenne, la régularité reste ta meilleure alliée.",
-    "Pile dans ta moyenne habituelle : garde cette constance sans te mettre de pression.",
-    "Niveau fidèle à ta moyenne, continue d'avancer pas à pas.",
-    "Dans la zone de ta moyenne : le socle est stable, il n'y a qu'à poursuivre.",
-    "Score cohérent avec ta moyenne habituelle, continue sur ce fil.",
-    "Dans ta moyenne : une session normale, le travail régulier fera la différence.",
-    "Très proche de ta moyenne habituelle : poursuis tes entraînements à ce rythme.",
-    "Dans ta moyenne : tu maintiens ton niveau, continue d'accumuler de l'expérience.",
-    "Résultat en ligne avec ta moyenne, rien à forcer, continue simplement.",
-    "Dans ta moyenne habituelle : bonne continuité, garde l'habitude.",
-    "Tout est cohérent avec ta moyenne : poursuite logique de ta préparation.",
-    "Dans ta moyenne : continue à pratiquer calmement, les progrès suivent.",
-    "Niveau conforme à ta moyenne habituelle, reste sur cette dynamique régulière.",
-    "Dans ta moyenne : tu tiens la cadence, continue sans te disperser.",
-    "Résultat très voisin de ta moyenne, poursuis tes séries comme ça.",
-    "Dans ta moyenne habituelle : une base régulière, continue d'enchaîner.",
-    "Aligné sur ta moyenne : rien à dramatiser, continue ton entraînement.",
-    "Dans ta moyenne : la constance paie toujours sur la durée, poursuis."
+    "Right around your usual average: keep going steadily, you're on pace.",
+    "In line with your average: nothing to worry about, just keep practicing.",
+    "Squarely in your average range—consistency is your best asset.",
+    "Right on your usual average: keep this steady rhythm without pressure.",
+    "Consistent with your average level; keep building step by step.",
+    "Inside your usual average zone: your foundation is stable.",
+    "Score matches your usual average—stay on this steady path.",
+    "Right in your average: a normal session, and steady reps make the difference.",
+    "Very close to your usual average: keep training at this pace.",
+    "In your average range: you're holding your level while gaining reps.",
+    "Result aligned with your average—no need to force anything, just continue.",
+    "Right around your usual average: good continuity, keep the habit alive.",
+    "Completely consistent with your average: a natural step in your prep.",
+    "In your average zone: keep practicing calmly and the gains will follow.",
+    "Matches your usual average—stay with this steady routine.",
+    "Right on your average: you're holding the pace cleanly.",
+    "Very close to your average score; keep rolling through your sets.",
+    "In your usual average range: a solid baseline to build from.",
+    "Aligned with your average: nothing dramatic, just steady progress.",
+    "Right in your average: consistency always pays off over time."
   ],
   gentleEncourage: [
-    "Un peu en dessous de ta moyenne habituelle, mais rien d'inquiétant : ça arrive.",
-    "Légèrement sous ta moyenne, garde le cap et refais quelques séries tranquillement.",
-    "Petit recul par rapport à ta moyenne habituelle, tu vas vite recoller.",
-    "Sous ta moyenne cette fois-ci, ce n'est qu'une session : continue sans te décourager.",
-    "Un léger cran sous ta moyenne habituelle, rien qui remette en cause ton niveau.",
-    "En dessous de ta moyenne : quelques nuances t'ont échappé, tu les reverras vite.",
-    "Un peu sous ta moyenne habituelle, garde la même régularité et ça repartira.",
-    "Légère baisse face à ta moyenne, prends appui sur les corrections pour rebondir.",
-    "Sous ta moyenne habituelle sur ce tour, la prochaine session sera plus fluide.",
-    "Un peu en dessous de ta moyenne : rien de grave, continue à pratiquer.",
-    "Petit écart sous ta moyenne habituelle, reste confiant et poursuis.",
-    "Légèrement en dessous de ta moyenne, chaque session aide à ancrer les règles.",
-    "Sous ta moyenne habituelle, garde ton calme : la progression n'est jamais linéaire.",
-    "Un petit passage sous ta moyenne, tu as déjà montré que tu sais faire mieux.",
-    "En dessous de ta moyenne habituelle, rien d'alarmant : continue simplement.",
-    "Légèrement sous ta moyenne : relis les explications des erreurs et passe à la suite.",
-    "Un peu en dessous de ta moyenne habituelle, le rythme va revenir naturellement.",
-    "Sous ta moyenne sur cette session, garde l'élan et continue tes révisions."
+    "Slightly below your usual average, nothing to worry about—it happens.",
+    "A touch under your average; stay steady and run another set soon.",
+    "Small dip compared to your usual average—you'll bounce right back.",
+    "Below your average this time, just one session: keep going without stress.",
+    "A slight notch under your usual average, nothing that changes your real level.",
+    "Under your average: a few subtle traps slipped by, easy to clean up.",
+    "Slightly under your usual average; keep your routine and it will click back.",
+    "Small dip against your average—use the explanations below to rebound.",
+    "Below your usual average on this round; the next session will feel smoother.",
+    "A little under your average: no big deal, just keep practicing.",
+    "Minor gap below your usual average; stay confident and keep at it.",
+    "Slightly below your average—every session helps lock the rules in.",
+    "Under your usual average, stay calm: progress is never strictly linear.",
+    "A small dip under your average; you've already shown you can score higher.",
+    "Below your usual average, nothing alarming—just keep moving forward.",
+    "Slightly under your average: review the quick explanations and carry on.",
+    "A bit below your usual average; your rhythm will come right back.",
+    "Under your average on this set; keep your momentum going."
   ],
   strongEncourage: [
-    "Plus bas que ta moyenne habituelle aujourd'hui, mais c'est l'occasion de cibler ce qui a bloqué.",
-    "Session en retrait par rapport à ta moyenne : souffle un coup et reprends calmement.",
-    "Nettement sous ta moyenne habituelle cette fois, garde confiance et repars sur une série propre.",
-    "En retrait face à ta moyenne : chaque erreur repérée ici t'évite de la faire plus tard.",
-    "Sous ta moyenne habituelle sur ce passage, ne lâche rien, ça va payer ensuite.",
-    "Un score en deçà de ta moyenne : prends le temps de lire les « Why? » et continue.",
-    "Plus difficile que ta moyenne habituelle, mais ce sont souvent ces sessions qui font progresser.",
-    "En dessous de ta moyenne : garde la tête froide, la régularité finit toujours par payer.",
-    "Session plus accrochée que ta moyenne habituelle, continue à ton rythme sans te brusquer.",
-    "Sous ta moyenne sur ce coup-ci, rien n'est perdu : revois les points clés calmement.",
-    "Un peu plus dur que ta moyenne habituelle, persévère et reviens dessus plus tard.",
-    "En retrait par rapport à ta moyenne : c'est le bon moment pour consolider les bases.",
-    "Sous ta moyenne habituelle, garde l'énergie : une session ne résume pas ton niveau.",
-    "Plus bas que ta moyenne sur ce tour, continue d'avancer avec méthode.",
-    "En dessous de ta moyenne habituelle, reste mobilisé : les automatismes reviennent vite.",
-    "Session en demi-teinte face à ta moyenne, poursuis tes entraînements sereinement."
+    "Lower than your usual average today, a good chance to spot what tripped you up.",
+    "A tougher session compared to your average—take a breather and reset calmly.",
+    "Noticeably below your usual average this time; stay confident and reset on a fresh set.",
+    "Behind your usual average: every mistake caught here is one less on test day.",
+    "Below your usual average on this run—stick with it, the payoff comes next.",
+    "A score below your average: take a quick look at the explanations and keep going.",
+    "Rougher than your usual average, though these sessions often drive the biggest gains.",
+    "Under your average: keep a cool head, steady practice always pays off.",
+    "More challenging than your usual average; keep your pace without rushing.",
+    "Below your average this round, nothing lost—review the key points calmly.",
+    "Tougher than your usual average; hang in there and revisit this set later.",
+    "Behind your usual average: a good moment to reinforce the core rules.",
+    "Below your usual average, keep your energy up—one session doesn't define your level.",
+    "Lower than your average on this pass; keep working through methodically.",
+    "Under your usual average, stay focused—your instincts will sharpen back up.",
+    "Mixed session compared to your average; keep practicing steadily."
   ],
   focusTarget: [
-    "Si tu veux cibler un point précis, concentre-toi en priorité sur {target}.",
-    "C'est surtout sur {target} que l'écart est le plus marqué : un bon axe à retravailler.",
-    "Tu peux mettre l'accent sur {target} lors de ta prochaine session.",
-    "Piste de travail prioritaire : {target}, où tu as eu un peu plus de mal que d'habitude.",
-    "Un petit focus sur {target} te permettra de gagner en aisance sur ce point.",
-    "{target} ressort comme le secteur le plus intéressant à revoir en priorité.",
-    "Si tu choisis un seul point à retravailler maintenant, vise {target}.",
-    "L'écart le plus net se situe sur {target} : un bon candidat pour un entraînement ciblé.",
-    "À travailler en priorité si tu veux remonter la pente : {target}.",
-    "Tu gagneras vite en confort en repassant un peu de temps sur {target}.",
-    "Point d'attention principal de la session : {target}.",
-    "Un passage ciblé sur {target} ferait du bien à ton niveau sur ce chapitre.",
-    "Le bloc/chapitre le plus sollicité par les écarts reste {target}.",
-    "Si tu veux optimiser ta prochaine série, regarde du côté de {target}.",
-    "Axe de progression le plus clair ici : {target}.",
-    "Un petit détour par {target} te permettra de verrouiller ce point."
+    "If you want to target one specific area, focus first on {target}.",
+    "The widest gap showed up on {target}: a great area to drill next.",
+    "Consider putting extra focus on {target} in your next session.",
+    "Top priority to review: {target}, where you dipped more than usual.",
+    "A quick focused run on {target} will build more comfort here.",
+    "{target} stands out as the best area to revisit first.",
+    "If you pick just one thing to drill right now, aim for {target}.",
+    "The clearest gap is on {target}—a strong candidate for targeted practice.",
+    "Best area to work on first to bounce back: {target}.",
+    "You'll gain easy points by spending a little extra time on {target}.",
+    "Main takeaway area from this session: {target}.",
+    "A targeted pass through {target} would strengthen this topic.",
+    "The area with the biggest dip is {target}.",
+    "To get the most out of your next set, look closely at {target}.",
+    "Your clearest room for improvement right now is {target}.",
+    "A short detour into {target} will help lock this point down."
   ]
 };
 
