@@ -1,0 +1,1225 @@
+{
+  "type": "full",
+  "rule": "Translating 'depuis': tenses with 'for' and 'since'",
+  "tip": "Translating 'depuis' into English relies on 'for' (duration) vs. 'since' (starting point) and perfect tenses. 1) 'For' introduces a duration (for 10 minutes, 2 hours, 6 months, 3 years, centuries, a long time), while 'since' introduces a precise date, year, time, or starting event (since May 10th, 2010, last year, 10 o'clock, yesterday, the last war, I was a child, my father died). 2) French present + 'depuis' (including 'Cela fait 2 ans que' / 'Il y a 2 ans que' / 'Voilà 2 ans que') -> English PRESENT PERFECT SIMPLE or CONTINUOUS + 'for' / 'since' (He has been living in Paris for 2 years / since last year). Use the simple form for stative verbs incompatible with '-ing' (He has known her for 10 years). 3) Questions: 'Depuis combien de temps + présent' -> 'How long + present perfect' (How long have you been learning English?); 'Depuis quand' -> 'Since when' or 'How long'. 4) French imparfait + 'depuis' -> English PAST PERFECT SIMPLE or CONTINUOUS (He had been sleeping for 3 hours when she arrived). Without a specified duration, use past continuous (He was sleeping when she arrived). 5) Subordinate clause after 'since' (= 'depuis que'): use PRETERITE if the starting event is completed in the past (He has been working in Paris since he met her), or PRESENT PERFECT if the state/action is still ongoing (He has been working in Paris since he has known her). Note: causal 'since' (= 'puisque') can be followed by a normal present tense (Since you're late, we won't have time to go).",
+  "blocks": [
+    "Choosing between 'for' (duration) and 'since' (starting point / date / event)",
+    "French present + 'depuis' -> English present perfect simple or continuous + 'for' / 'since'",
+    "Questions: 'Depuis combien de temps' ('How long') & 'Depuis quand' ('Since when' / 'How long')",
+    "French imparfait + 'depuis' -> English past perfect simple or continuous (vs. past continuous without duration)",
+    "Clauses after 'since' (= 'depuis que'): Preterite (past point) vs. Present perfect (ongoing) vs. Causal 'since' (= 'puisque')"
+  ],
+  "parts": [
+    "1. Choosing between 'for' (duration) and 'since' (starting point / date / event)",
+    "2. French present + 'depuis' -> English present perfect simple or continuous + 'for' / 'since'",
+    "3. Questions: 'Depuis combien de temps' ('How long') & 'Depuis quand' ('Since when' / 'How long')",
+    "4. French imparfait + 'depuis' -> English past perfect simple or continuous (vs. past continuous without duration)",
+    "5. Clauses after 'since' (= 'depuis que'): Preterite (past point) vs. Present perfect (ongoing) vs. Causal 'since' (= 'puisque')"
+  ],
+  "map": "000000000000000000000000000000111111111111111111111111111111222222222222222222222222222222333333333333333333333333333333444444444444444444444444444444",
+  "why": [
+    "✔ <b>for</b>: 'over six months' expresses a duration (a length of time), which requires 'for'.<br>✘ <b>since</b>: 'since' introduces a specific starting point in time (a date, hour, or past event), never a duration. <i>We have been running simulations since October. (starting month, whereas a 6-month duration takes 'for')</i><br>✘ <b>ago</b>: 'ago' is placed after a duration with a past simple verb, not before a duration with present perfect. <i>We started the simulations six months ago. (past simple + 'ago', whereas ongoing present perfect takes 'for')</i><br>✘ <b>during</b>: 'during' means 'within the course of' a named period, not an ongoing duration up to now. <i>We ran extra tests during the autumn semester. (named period, not 'for over six months')</i>",
+    "✔ <b>since</b>: 'September 2024' is a precise starting point (a specific month and year), which requires 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for two years'), not a calendar starting point. <i>He has been studying there for two years. (duration takes 'for', whereas 'September 2024' takes 'since')</i><br>✘ <b>from</b>: 'from' is used with 'to/until' for closed intervals or with past/future verbs, not with present perfect up to now. <i>He studied in Lyon from 2022 to 2024. (closed past range, whereas ongoing up to now takes 'since')</i><br>✘ <b>ago</b>: 'ago' follows a duration with past simple, never preceding a date. <i>He enrolled at the school two years ago. (past simple + duration + 'ago', not 'ago September 2024')</i>",
+    "✔ <b>since</b>: 'she was fourteen years old' is a starting event/point in the past, mirroring the textbook example 'since I was a child'.<br>✘ <b>for</b>: 'for' introduces a measurable duration (e.g., 'for eight years'), not a past clause marking the start. <i>She has been practicing photography for eight years. (duration takes 'for', whereas a starting clause takes 'since')</i><br>✘ <b>when</b>: 'when' introduces a single past event with past simple, not an ongoing span up to the present. <i>She bought her first camera when she was fourteen. (past simple event, whereas present perfect up to now takes 'since')</i><br>✘ <b>during</b>: 'during' must be followed by a noun phrase, never a subject + verb clause. <i>She took hundreds of portraits during her teenage years. (noun phrase, not a finite clause)</i>",
+    "✔ <b>for</b>: mirroring the textbook example 'for a long time', this phrase expresses an indefinite duration and requires 'for'.<br>✘ <b>since</b>: 'since' cannot precede a duration phrase like 'a long time'; it requires a specific starting point. <i>It has been online since last winter. (specific starting point takes 'since', whereas 'a long time' takes 'for')</i><br>✘ <b>ago</b>: 'ago' comes after a duration with past simple ('a long time ago'), never before it with present perfect. <i>I uploaded that STL file a long time ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>while</b>: 'while' is a conjunction followed by a clause, not a preposition before a duration noun. <i>Downloads increased while I was updating the page. (conjunction + clause, not 'while a long time')</i>",
+    "✔ <b>since</b>: mirroring the textbook example 'since 10 o'clock', a specific clock time marking the start of an ongoing action takes 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for two hours'), not a clock time like 'ten o'clock'. <i>We have been waiting at the gate for two hours. (duration takes 'for', whereas 'ten o'clock' takes 'since')</i><br>✘ <b>from</b>: 'from' requires an endpoint ('from ten to twelve') or a non-present-perfect verb. <i>The gate is open from ten o'clock until noon. (closed range, whereas ongoing up to now takes 'since')</i><br>✘ <b>at</b>: 'at ten o'clock' pinpoints a single moment in time, not an ongoing span up to the present. <i>Our flight leaves at ten o'clock tomorrow. (point in time, not duration from 10:00 until now)</i>",
+    "✔ <b>for</b>: 'more than thirty years' is a duration, which requires 'for'.<br>✘ <b>since</b>: 'since' requires a starting year or event (e.g., 'since 1995'), not a count of years. <i>He has been restoring watches since 1995. (starting year takes 'since', whereas 'thirty years' takes 'for')</i><br>✘ <b>during</b>: 'during' refers to events occurring within a bounded period, not a continuous span up to now. <i>He learned watchmaking during his apprenticeship. (bounded period, not 'during thirty years')</i><br>✘ <b>ago</b>: 'ago' follows a duration with a past simple verb, never preceding a duration with present perfect. <i>He opened his workshop thirty years ago. (past simple + 'ago', whereas present perfect takes 'for')</i>",
+    "✔ <b>since</b>: mirroring the textbook example 'since yesterday', a specific past day/time marking the start takes 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for twenty-four hours'), not a named day like 'yesterday afternoon'. <i>The fiber connection has been down for twenty-four hours. (duration takes 'for', whereas 'yesterday afternoon' takes 'since')</i><br>✘ <b>from</b>: 'from' does not pair with present perfect to express an ongoing state up to the present. <i>Maintenance was scheduled from yesterday afternoon to midnight. (closed past range, not ongoing)</i><br>✘ <b>ago</b>: 'ago' cannot precede 'yesterday afternoon'; it follows a duration with past simple. <i>The outage started twenty-four hours ago. (past simple + duration + 'ago')</i>",
+    "✔ <b>for</b>: mirroring the textbook example 'for centuries', an uncounted plural duration takes 'for'.<br>✘ <b>since</b>: 'since' must be followed by a specific starting point (e.g., 'since the Middle Ages'), not 'centuries'. <i>Vaulted arches have been studied since the Middle Ages. (starting era takes 'since', whereas 'centuries' takes 'for')</i><br>✘ <b>during</b>: 'during' does not express an unbroken span extending into the present with present perfect. <i>New techniques emerged during the nineteenth century. (past period, not 'during centuries')</i><br>✘ <b>ago</b>: 'ago' is used with past simple after a duration ('centuries ago'), not before 'centuries'. <i>Builders perfected stone vaults centuries ago. (past simple + 'ago', whereas present perfect takes 'for')</i>",
+    "✔ <b>since</b>: mirroring the textbook example 'since May (10th)', a calendar date marking the start of a period takes 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for six weeks'), never a specific calendar date. <i>We haven't had rain for six weeks. (duration takes 'for', whereas 'May 10th' takes 'since')</i><br>✘ <b>on</b>: 'on May 10th' refers to a single day in the past, not the entire span from May 10th until today. <i>It rained heavily on May 10th. (single past day with past simple, not present perfect)</i><br>✘ <b>from</b>: 'from' requires a closing boundary ('from May 10th to June 1st'), unlike open-ended 'since'. <i>The dry spell lasted from May 10th to June 1st. (closed range, whereas ongoing takes 'since')</i>",
+    "✔ <b>for</b>: mirroring the textbook example 'for 10 minutes', a short duration of ten minutes takes 'for'.<br>✘ <b>since</b>: 'since' requires a starting clock time (e.g., 'since 2:15 p.m.'), not a duration in minutes. <i>It has been running since 2:15 p.m. (clock time takes 'since', whereas 'ten minutes' takes 'for')</i><br>✘ <b>ago</b>: 'ago' follows a duration with past simple ('ten minutes ago'), never preceding it. <i>I turned the air conditioner on ten minutes ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>in</b>: 'in ten minutes' points to the future (or completion time), not a duration leading up to now. <i>The room will cool down in ten minutes. (future timeframe, not present perfect)</i>",
+    "✔ <b>since</b>: mirroring the textbook example 'since the last war', a major historical event marking the starting point takes 'since'.<br>✘ <b>for</b>: 'for' requires a duration (e.g., 'for eighty years'), not a historical turning point. <i>Trade has expanded steadily for eighty years. (duration takes 'for', whereas 'the end of the last war' takes 'since')</i><br>✘ <b>during</b>: 'during' means 'at the same time as' a war, not 'from the end of that war until now'. <i>Alpine trade collapsed during the last war. (simultaneous past period, not post-war up to now)</i><br>✘ <b>after</b>: 'after' is typically used with past simple for completed events rather than present perfect up to now. <i>Trade recovered rapidly after the war ended. (past simple narrative, whereas present perfect takes 'since')</i>",
+    "✔ <b>for</b>: mirroring the textbook example 'for 2 hours', a two-hour duration requires 'for'.<br>✘ <b>since</b>: 'since' takes a starting clock time (e.g., 'since 9:00 a.m.'), not 'two hours'. <i>I have been compiling the code since 9:00 a.m. (starting hour takes 'since', whereas 'two hours' takes 'for')</i><br>✘ <b>ago</b>: 'ago' follows a duration with past simple ('two hours ago'), not before 'two hours'. <i>I started compiling the project two hours ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>while</b>: 'while' is a conjunction before a clause, not a preposition before a duration noun. <i>Errors appeared while I was compiling the library. (conjunction + clause, not 'while two hours')</i>",
+    "✔ <b>since</b>: mirroring the textbook example 'since my father died', a specific past event expressed as a clause takes 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for twelve years'), never a past-event clause. <i>She has lived there for twelve years. (duration takes 'for', whereas 'my grandfather passed away' takes 'since')</i><br>✘ <b>when</b>: 'when' + past simple describes a single past moment, not a continuous span up to the present. <i>She moved to the farmhouse when she retired. (past simple event, whereas present perfect takes 'since')</i><br>✘ <b>until</b>: 'until' marks the end point of an action, whereas 'since' marks its starting point. <i>She lived in Lyon until my grandfather retired. (endpoint, not starting point)</i>",
+    "✔ <b>since</b>: mirroring the textbook example 'since 2010', a specific calendar year marking the start takes 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for sixteen years'), not a specific year like '2010'. <i>The archives have been open for sixteen years. (duration takes 'for', whereas '2010' takes 'since')</i><br>✘ <b>in</b>: 'in 2010' locates a single past action with past simple, not a continuous state up to today. <i>The library digitized its archives in 2010. (single past year with past simple, not present perfect)</i><br>✘ <b>from</b>: 'from' requires an explicit end year ('from 2010 to 2020'), unlike open-ended 'since'. <i>The pilot program ran from 2010 to 2015. (closed range, whereas ongoing takes 'since')</i>",
+    "✔ <b>since</b>: mirroring the textbook example 'since last year', a specific past time marker ('last year') takes 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for one year'), not the point reference 'last year'. <i>We have been renting this flat for one year. (duration takes 'for', whereas 'last year' takes 'since')</i><br>✘ <b>in</b>: 'in last year' is ungrammatical; 'last year' alone takes past simple for a finished event. <i>We signed the apartment lease last year. (finished past action, not ongoing present perfect)</i><br>✘ <b>ago</b>: 'ago' cannot be combined with 'last year'; it follows a count of years ('one year ago'). <i>We moved into the apartment one year ago. (past simple + count + 'ago')</i>",
+    "✔ <b>for</b>: 'almost forty-five minutes' is a duration of time, which requires 'for'.<br>✘ <b>since</b>: 'since' requires a starting clock time (e.g., 'since 11:15 a.m.'), not a duration in minutes. <i>It has been backing up files since 11:15 a.m. (starting time takes 'since', whereas 'forty-five minutes' takes 'for')</i><br>✘ <b>ago</b>: 'ago' follows a duration with past simple, not before a duration with present perfect. <i>The backup process began forty-five minutes ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>during</b>: 'during' refers to when something happens inside a named period, not an ongoing duration up to now. <i>The drive stayed cool during the entire transfer. (named period, not 'during forty-five minutes')</i>",
+    "✔ <b>since</b>: 'the day we moved in' identifies the exact starting point of the period, requiring 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for eight months'), not a specific starting day. <i>Nobody has touched it for eight months. (duration takes 'for', whereas 'the day we moved in' takes 'since')</i><br>✘ <b>on</b>: 'on the day we moved in' refers only to that single day, not the whole period from then until now. <i>We hung the barometer on the day we moved in. (single past day with past simple, not present perfect)</i><br>✘ <b>when</b>: 'when we moved in' takes a past simple verb for a single completed action. <i>We noticed the barometer when we moved in. (past simple event, not ongoing present perfect)</i>",
+    "✔ <b>since</b>: 'early January' is a specific starting point in the calendar, which requires 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for several weeks'), not a named month. <i>They have been processing visas for several weeks. (duration takes 'for', whereas 'early January' takes 'since')</i><br>✘ <b>in</b>: 'in early January' pinpoints a past moment with past simple, not an ongoing process up to now. <i>The new portal launched in early January. (single past event, whereas ongoing present perfect takes 'since')</i><br>✘ <b>from</b>: 'from' requires an endpoint ('from January to March'), unlike open-ended 'since'. <i>The office was closed from January to March. (closed period, whereas ongoing takes 'since')</i>",
+    "✔ <b>for</b>: 'three weeks' is a duration, so 'for' is required.<br>✘ <b>since</b>: 'since' requires a starting date or day (e.g., 'since the start of the month'), not 'three weeks'. <i>I have been looking for one since the start of the month. (starting point takes 'since', whereas 'three weeks' takes 'for')</i><br>✘ <b>ago</b>: 'ago' follows a duration with past simple ('three weeks ago'), never preceding it. <i>My old drill broke down three weeks ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>during</b>: 'during' is used with named periods ('during the holidays'), not a count of weeks up to now. <i>I repaired several shelves during the holidays. (named period, not 'during three weeks')</i>",
+    "✔ <b>since</b>: 'we switched from FTB Skies to Techopolis 3' is a past starting event expressed as a clause, requiring 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for two months'), never a past-event clause. <i>Our channel has grown steadily for two months. (duration takes 'for', whereas a starting clause takes 'since')</i><br>✘ <b>when</b>: 'when we switched' describes a single past moment with past simple, not the entire period since then. <i>Views jumped when we switched modpacks. (past simple event, whereas present perfect takes 'since')</i><br>✘ <b>after</b>: 'after' is normally paired with past simple for completed past sequences rather than present perfect up to now. <i>Engagement improved right after we uploaded episode one. (past simple sequence, whereas present perfect takes 'since')</i>",
+    "✔ <b>since</b>: 'the start of the summer break' is a specific starting point in time, requiring 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for ten weeks'), not a starting milestone. <i>The hall has been closed for ten weeks. (duration takes 'for', whereas 'the start of the summer break' takes 'since')</i><br>✘ <b>during</b>: 'during the summer break' means 'at some point within the break', not 'continuously from its start until now'. <i>Workers replaced the ceiling panels during the summer break. (past simple within a period, not ongoing up to now)</i><br>✘ <b>from</b>: 'from' requires a closing boundary ('from July to September'), unlike open-ended 'since'. <i>Renovations ran from July to September. (closed range, whereas ongoing takes 'since')</i>",
+    "✔ <b>for</b>: 'nearly a fortnight' (nearly two weeks) is a duration, so 'for' is required.<br>✘ <b>since</b>: 'since' requires a specific starting date or day (e.g., 'since last Monday'), not a duration. <i>We have been discussing the lease since last Monday. (starting day takes 'since', whereas 'a fortnight' takes 'for')</i><br>✘ <b>ago</b>: 'ago' comes after a duration with past simple ('a fortnight ago'), never before it. <i>We first mentioned subletting a fortnight ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>while</b>: 'while' is a conjunction followed by a verb clause, not a preposition before a noun phrase. <i>We reviewed the contract while we were having lunch. (conjunction + clause, not 'while a fortnight')</i>",
+    "✔ <b>since</b>: 'his university days in Lyon' marks the starting period in the past, requiring 'since'.<br>✘ <b>for</b>: 'for' takes a measurable duration (e.g., 'for forty years'), not a named life stage. <i>That lens has belonged to him for forty years. (duration takes 'for', whereas 'his university days' takes 'since')</i><br>✘ <b>during</b>: 'during his university days' would mean he owned it only then, not continuously up to the present. <i>He bought that lens during his university days. (single past purchase with past simple, not ongoing present perfect)</i><br>✘ <b>when</b>: 'when' must be followed by a subject + verb clause, not a noun phrase. <i>He bought it when he was a student in Lyon. (clause, not a noun phrase)</i>",
+    "✔ <b>since</b>: 'midnight' is a precise clock time marking the start of the run, requiring 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for eleven hours'), not a clock time like 'midnight'. <i>The script has been running for eleven hours. (duration takes 'for', whereas 'midnight' takes 'since')</i><br>✘ <b>at</b>: 'at midnight' pinpoints a single moment (start time), not an ongoing span up to now. <i>The cron job started automatically at midnight. (single past moment with past simple, not present perfect)</i><br>✘ <b>from</b>: 'from' requires an endpoint ('from midnight to 6:00 a.m.'), unlike open-ended 'since'. <i>The server backed up data from midnight to 6:00 a.m. (closed range, whereas ongoing takes 'since')</i>",
+    "✔ <b>for</b>: 'more than half a year' expresses a duration, which requires 'for'.<br>✘ <b>since</b>: 'since' requires a starting month or event (e.g., 'since last spring'), not a duration. <i>They have been planning the trip since last spring. (starting point takes 'since', whereas 'half a year' takes 'for')</i><br>✘ <b>ago</b>: 'ago' follows a duration with past simple ('half a year ago'), never preceding it. <i>They started planning the trip half a year ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>during</b>: 'during' does not express an unbroken duration extending into the present with present perfect. <i>They booked their flights during the autumn break. (single event within a period, not ongoing duration)</i>",
+    "✔ <b>since</b>: 'the coastal storm destroyed the wooden pier' is a specific past event marking the start of the period, requiring 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for three months'), never a past-event clause. <i>No one has sailed there for three months. (duration takes 'for', whereas a starting event clause takes 'since')</i><br>✘ <b>when</b>: 'when' + past simple describes a single past moment, not an unbroken span up to today. <i>The pier collapsed when the storm hit the coast. (past simple event, not ongoing present perfect)</i><br>✘ <b>until</b>: 'until' marks the end of an action, whereas 'since' marks its starting event. <i>Boats docked there until the storm destroyed the pier. (endpoint, not starting point)</i>",
+    "✔ <b>since</b>: 'the day we unboxed it' is the exact starting point, requiring 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for eight weeks'), not a specific starting date/event. <i>It has been running smoothly for eight weeks. (duration takes 'for', whereas 'the day we unboxed it' takes 'since')</i><br>✘ <b>on</b>: 'on the day we unboxed it' refers only to that single day, not the whole period up to now. <i>We installed Homebrew on the day we unboxed it. (single past day with past simple, not present perfect)</i><br>✘ <b>from</b>: 'from' is not used with present perfect to express an ongoing state up to the present. <i>We transferred our files from morning to night. (closed range, whereas ongoing takes 'since')</i>",
+    "✔ <b>since</b>: 'it opened in 2001' is a past starting event expressed as a clause, requiring 'since'.<br>✘ <b>for</b>: 'for' introduces a duration (e.g., 'for twenty-five years'), never a past-event clause. <i>The line has operated for twenty-five years. (duration takes 'for', whereas 'it opened in 2001' takes 'since')</i><br>✘ <b>when</b>: 'when it opened in 2001' pinpoints a single past event with past simple, not an ongoing span up to now. <i>Travel times dropped when the line opened in 2001. (past simple event, not present perfect)</i><br>✘ <b>in</b>: 'in 2001' is a prepositional phrase, whereas 'it opened in 2001' is a full clause requiring 'since'. <i>The high-speed line officially opened in 2001. (simple past event without a clause)</i>",
+    "✔ <b>since</b>: 'Thanksgiving dinner' is a specific past event marking the starting point, requiring 'since'.<br>✘ <b>for</b>: 'for' takes a duration (e.g., 'for three weeks'), not a named past event. <i>I haven't eaten any for three weeks. (duration takes 'for', whereas 'Thanksgiving dinner' takes 'since')</i><br>✘ <b>at</b>: 'at Thanksgiving dinner' pinpoints a single meal in the past, not the entire period since then. <i>We ate potimarron gratin at Thanksgiving dinner. (single past occasion with past simple, not present perfect)</i><br>✘ <b>during</b>: 'during' refers to what happened inside an event, not the period following it up to now. <i>Everyone praised the gratin during Thanksgiving dinner. (within the event, not 'since Thanksgiving dinner')</i>",
+    "✔ <b>for</b>: 'forty-eight consecutive hours' is a duration of time, requiring 'for'.<br>✘ <b>since</b>: 'since' requires a starting day or clock time (e.g., 'since Sunday morning'), not a count of hours. <i>It has maintained stability since Sunday morning. (starting point takes 'since', whereas 'forty-eight hours' takes 'for')</i><br>✘ <b>ago</b>: 'ago' follows a duration with past simple ('forty-eight hours ago'), never preceding it. <i>We aligned the mirrors forty-eight hours ago. (past simple + 'ago', whereas present perfect takes 'for')</i><br>✘ <b>during</b>: 'during' does not express an unbroken span up to the present with present perfect. <i>Data was logged automatically during the experiment. (named event, not 'during forty-eight hours')</i>",
+    "✔ <b>have been living</b>: mirroring the textbook example ('He has been living in Paris for / since last year'), French present + 'depuis' ('habitent depuis plus d'un an') translates into English PRESENT PERFECT CONTINUOUS ('have been living').<br>✘ <b>are living</b>: present continuous 'are living' cannot be used with 'for' or 'since' to express a duration that started in the past and continues now (a classic French interference error from 'ils habitent depuis...'). <i>They are living in Marseille right now. (current moment without 'for/since', whereas duration up to now requires present perfect)</i><br>✘ <b>live</b>: present simple 'live' cannot express an ongoing duration up to the present with 'for over a year'. <i>They live near the Prado. (general fact without duration, whereas 'for over a year' requires present perfect)</i><br>✘ <b>lived</b>: past simple 'lived' means they no longer live there, whereas 'now' shows the situation continues. <i>They lived in Lyon for two years before moving. (finished past stay, whereas ongoing stay takes 'have been living')</i>",
+    "✔ <b>has known</b>: mirroring the textbook rule ('on utilise plus volontiers la forme continue du present perfect, sauf avec les verbes qui sont incompatibles avec be + -ing. Ex. He has known her for 10 years'), stative verb 'know' takes PRESENT PERFECT SIMPLE ('has known').<br>✘ <b>has been knowing</b>: 'know' is a stative verb incompatible with 'be + -ing', so present perfect continuous 'has been knowing' is ungrammatical. <i>He has known her for ten years. (stative verb 'know' must use present perfect simple, never '-ing')</i><br>✘ <b>knows</b>: present simple 'knows' cannot combine with 'for nearly three years' to translate French 'il connaît depuis...'. <i>He knows his lab partner very well. (general state without duration, whereas 'for... years' requires 'has known')</i><br>✘ <b>knew</b>: past simple 'knew' implies they are no longer in contact or one has passed away. <i>He knew him in high school. (finished past context, whereas ongoing acquaintance takes 'has known')</i>",
+    "✔ <b>has been learning</b>: mirroring the textbook 'Be careful!' note ('Cela fait 2 ans qu'il apprend l'anglais / Voilà 2 ans qu'il apprend l'anglais / Il y a 2 ans qu'il apprend l'anglais / Il apprend l'anglais depuis 2 ans -> He has been learning English for 2 years'), action verb 'learn' takes PRESENT PERFECT CONTINUOUS.<br>✘ <b>is learning</b>: present continuous 'is learning' cannot be paired with 'for two years' to express an ongoing past-to-present duration. <i>He is learning English this semester. (current activity without 'for/since', whereas 'for two years' requires present perfect)</i><br>✘ <b>learns</b>: present simple 'learns' expresses a general habit, not a two-year duration up to now. <i>He learns ten new words every day. (habit without duration, whereas 'for two years' requires 'has been learning')</i><br>✘ <b>learned</b>: past simple 'learned' implies he stopped learning English in the past. <i>He learned Spanish in secondary school. (finished past period, whereas ongoing learning takes 'has been learning')</i>",
+    "✔ <b>has shared</b>: stative/possession verb 'share' (an ongoing arrangement) takes PRESENT PERFECT SIMPLE ('has shared') with 'since'.<br>✘ <b>is sharing</b>: present continuous 'is sharing' cannot pair with 'since...' to express an ongoing duration up to now. <i>She is sharing her screen right now. (immediate action without 'since', whereas ongoing duration requires present perfect)</i><br>✘ <b>shares</b>: present simple 'shares' cannot combine with 'since I started...' to translate French 'partage depuis que...'. <i>She shares an Apple Family plan with me. (general fact without 'since', whereas 'since...' requires 'has shared')</i><br>✘ <b>shared</b>: past simple 'shared' implies the subscription sharing ended in the past. <i>She shared her account with us last summer. (finished past period, whereas ongoing takes 'has shared')</i>",
+    "✔ <b>have been printing</b>: action verb 'print' with 'for the past four months' (French present + 'depuis') takes PRESENT PERFECT CONTINUOUS ('have been printing').<br>✘ <b>are printing</b>: present continuous 'are printing' cannot be used with 'for the past four months' to link past and present. <i>We are printing a new prototype right now. (immediate action without 'for/since', whereas duration requires present perfect)</i><br>✘ <b>print</b>: present simple 'print' expresses a routine without duration, not an ongoing four-month span. <i>We print functional parts in matte PLA. (general fact without duration, whereas 'for... months' takes present perfect)</i><br>✘ <b>printed</b>: past simple 'printed' implies we stopped printing four months ago or finished the project. <i>We printed twenty boxes last week. (finished past action, whereas ongoing takes 'have been printing')</i>",
+    "✔ <b>has owned</b>: 'own' is a stative verb incompatible with 'be + -ing', so it requires PRESENT PERFECT SIMPLE ('has owned').<br>✘ <b>has been owning</b>: 'own' is a stative verb of possession and cannot take the continuous '-ing' form. <i>She has owned that camera for three years. (stative verb 'own' must use present perfect simple, never '-ing')</i><br>✘ <b>owns</b>: present simple 'owns' cannot combine with 'since her first year...' to translate French 'possède depuis...'. <i>She owns two Canon cameras. (general fact without 'since', whereas 'since...' requires 'has owned')</i><br>✘ <b>owned</b>: past simple 'owned' implies she no longer owns the camera. <i>She owned a compact camera before buying the Canon. (finished past possession, whereas ongoing takes 'has owned')</i>",
+    "✔ <b>have been assembling</b>: action verb 'assemble' with 'since January 2026' (French 'je monte des meubles depuis janvier 2026') takes PRESENT PERFECT CONTINUOUS ('have been assembling').<br>✘ <b>am assembling</b>: present continuous 'am assembling' cannot pair with 'since January 2026' to express a past-to-present duration. <i>I am assembling a bookshelf right now. (immediate action without 'since', whereas duration requires present perfect)</i><br>✘ <b>assemble</b>: present simple 'assemble' cannot combine with 'since January 2026'. <i>I assemble furniture on weekends. (habit without 'since', whereas 'since January 2026' requires present perfect)</i><br>✘ <b>assembled</b>: past simple 'assembled' implies the freelance activity happened only in January and stopped. <i>I assembled three wardrobes in January. (finished past action, whereas ongoing takes 'have been assembling')</i>",
+    "✔ <b>has been working</b>: action/work verb 'work' with 'for twenty-two years' (French 'travaille depuis 22 ans') takes PRESENT PERFECT CONTINUOUS ('has been working').<br>✘ <b>is working</b>: present continuous 'is working' cannot combine with 'for twenty-two years'. <i>He is working in the optics lab right now. (current moment without 'for', whereas duration requires present perfect)</i><br>✘ <b>works</b>: present simple 'works' cannot express an ongoing twenty-two-year span up to now. <i>He works at Centrale Méditerranée. (general fact without 'for', whereas 'for 22 years' takes present perfect)</i><br>✘ <b>worked</b>: past simple 'worked' implies he has retired or left the research group. <i>He worked in Zurich before moving to Marseille. (finished past career stage, whereas ongoing takes 'has been working')</i>",
+    "✔ <b>have been talking</b>: action verb 'talk' with 'for over eight months' (French 'Cela fait plus de huit mois qu'on parle de...') takes PRESENT PERFECT CONTINUOUS ('have been talking').<br>✘ <b>are talking</b>: present continuous 'are talking' cannot combine with 'for over eight months' to bridge past and present. <i>We are talking about Vienna right now. (immediate action without 'for', whereas duration requires present perfect)</i><br>✘ <b>talk</b>: present simple 'talk' cannot combine with 'for over eight months'. <i>We talk about our travel plans every evening. (habit without 'for', whereas 'for... months' takes present perfect)</i><br>✘ <b>talked</b>: past simple 'talked' implies the discussions are over. <i>We talked about Vienna yesterday evening. (finished past conversation, whereas ongoing takes 'have been talking')</i>",
+    "✔ <b>have been</b>: 'be' is a stative verb incompatible with 'be + -ing', so French 'je suis membre depuis l'automne dernier' translates as PRESENT PERFECT SIMPLE ('have been').<br>✘ <b>have been being</b>: stative verb 'be' does not take the continuous form for ongoing membership/states. <i>I have been a member for six months. (stative 'be' uses present perfect simple 'have been', not 'have been being')</i><br>✘ <b>am</b>: present simple 'am' cannot combine with 'since last autumn' (a classic French interference trap). <i>I am a member of the partnership team. (general fact without 'since', whereas 'since...' requires 'have been')</i><br>✘ <b>was</b>: past simple 'was' implies I am no longer a member. <i>I was in the association during my first year. (finished past membership, whereas ongoing takes 'have been')</i>",
+    "✔ <b>has been feeding</b>: action verb 'feed' with 'for six months' (French 'alimente depuis six mois') takes PRESENT PERFECT CONTINUOUS ('has been feeding').<br>✘ <b>is feeding</b>: present continuous 'is feeding' cannot combine with 'for six months'. <i>The form is feeding data into the sheet right now. (immediate action without 'for', whereas duration takes present perfect)</i><br>✘ <b>feeds</b>: present simple 'feeds' cannot express an ongoing six-month duration up to now. <i>The form feeds responses into Google Sheets. (general function without 'for', whereas 'for six months' takes present perfect)</i><br>✘ <b>fed</b>: past simple 'fed' implies the automation stopped working. <i>It fed fifty entries into the sheet last month. (finished past event, whereas ongoing takes 'has been feeding')</i>",
+    "✔ <b>have liked</b>: stative emotion verb 'like' is incompatible with 'be + -ing', so it requires PRESENT PERFECT SIMPLE ('have liked').<br>✘ <b>have been liking</b>: 'like' is a stative verb and cannot take the continuous '-ing' form. <i>They have liked each other for years. (stative verb 'like' must use present perfect simple, never '-ing')</i><br>✘ <b>like</b>: present simple 'like' cannot combine with 'since their very first day...'. <i>They like working together on lab projects. (general state without 'since', whereas 'since...' requires 'have liked')</i><br>✘ <b>liked</b>: past simple 'liked' implies they no longer like each other. <i>They liked their first-year physics teacher. (past state, whereas ongoing takes 'have liked')</i>",
+    "✔ <b>have been trying</b>: action verb 'try' with 'for the past two hours' (French 'j'essaie depuis deux heures') takes PRESENT PERFECT CONTINUOUS ('have been trying').<br>✘ <b>am trying</b>: present continuous 'am trying' cannot pair with 'for the past two hours'. <i>I am trying to fix the microphone gain right now. (immediate effort without 'for', whereas duration requires present perfect)</i><br>✘ <b>try</b>: present simple 'try' expresses a habit, not an ongoing two-hour effort. <i>I always try to record lossless audio. (habit without 'for', whereas 'for two hours' takes present perfect)</i><br>✘ <b>tried</b>: past simple 'tried' implies I gave up or finished trying in the past. <i>I tried three different filters yesterday. (finished past attempt, whereas ongoing takes 'have been trying')</i>",
+    "✔ <b>has been</b>: stative verb 'be' with 'since I bought my Apple Watch' (French 'mon iPhone est en silencieux depuis que...') takes PRESENT PERFECT SIMPLE ('has been').<br>✘ <b>is</b>: present simple 'is' cannot combine with 'since I bought...' (French interference error). <i>My iPhone is always in silent mode. (general fact without 'since', whereas 'since...' requires 'has been')</i><br>✘ <b>has been being</b>: stative verb 'be' is incompatible with 'be + -ing' for continuous states. <i>It has been in silent mode for two years. (stative 'be' uses 'has been', never 'has been being')</i><br>✘ <b>was</b>: past simple 'was' implies the iPhone is no longer in silent mode. <i>It was in silent mode during the exam yesterday. (finished past period, whereas ongoing takes 'has been')</i>",
+    "✔ <b>have been working</b>: action verb 'work' with 'for nearly three weeks' (French 'Cela fait presque trois semaines que nous travaillons...') takes PRESENT PERFECT CONTINUOUS ('have been working').<br>✘ <b>are working</b>: present continuous 'are working' cannot combine with 'for nearly three weeks'. <i>We are working on the slides right now. (current moment without 'for', whereas duration requires present perfect)</i><br>✘ <b>work</b>: present simple 'work' cannot express an ongoing three-week duration up to now. <i>We work together in the library every Tuesday. (habit without 'for', whereas 'for three weeks' takes present perfect)</i><br>✘ <b>worked</b>: past simple 'worked' implies the work is already finished and over. <i>We worked on the report all weekend. (finished past period, whereas ongoing takes 'have been working')</i>",
+    "✔ <b>has had</b>: stative possession verb 'have' (= 'possess') is incompatible with 'be + -ing', so it requires PRESENT PERFECT SIMPLE ('has had').<br>✘ <b>has been having</b>: when 'have' means 'possess/own', it is stative and cannot take the continuous '-ing' form. <i>He has had that camera for a year. (stative possession 'have' uses 'has had', never 'has been having')</i><br>✘ <b>has</b>: present simple 'has' cannot combine with 'for almost a year now' (French 'il a cet appareil depuis presque un an'). <i>He has a full-frame mirrorless camera. (general fact without 'for', whereas 'for a year' requires 'has had')</i><br>✘ <b>had</b>: past simple 'had' implies he sold or no longer owns the camera. <i>He had an older APS-C body before upgrading. (finished past possession, whereas ongoing takes 'has had')</i>",
+    "✔ <b>has been raining</b>: mirroring the textbook 'Be careful!' note ('Voilà X qu'il... -> present perfect + for'), weather action verb 'rain' takes PRESENT PERFECT CONTINUOUS ('has been raining').<br>✘ <b>is raining</b>: present continuous 'is raining' cannot combine with 'for three days'. <i>Look outside, it is raining right now. (current moment without 'for', whereas 'for three days' requires present perfect)</i><br>✘ <b>rains</b>: present simple 'rains' expresses a general climate habit, not a continuous three-day downpour. <i>It rarely rains in Marseille in July. (general habit without 'for', whereas 'for three days' takes present perfect)</i><br>✘ <b>rained</b>: past simple 'rained' implies the rain has stopped. <i>It rained heavily last Tuesday. (finished past event, whereas ongoing rain takes 'has been raining')</i>",
+    "✔ <b>have been trying</b>: action verb 'try' with 'since nine o'clock this morning' takes PRESENT PERFECT CONTINUOUS ('have been trying').<br>✘ <b>am trying</b>: present continuous 'am trying' cannot combine with 'since nine o'clock this morning'. <i>I am trying to solve problem four right now. (current effort without 'since', whereas duration takes present perfect)</i><br>✘ <b>try</b>: present simple 'try' cannot combine with 'since nine o'clock this morning'. <i>I try every problem before checking the solution. (habit without 'since', whereas 'since...' takes present perfect)</i><br>✘ <b>tried</b>: past simple 'tried' implies the attempt happened and ended in the past. <i>I tried solving it last night without success. (finished past attempt, whereas ongoing takes 'have been trying')</i>",
+    "✔ <b>has been studying</b>: action verb 'study' with 'since the start of the term' (French 'elle étudie depuis la rentrée') takes PRESENT PERFECT CONTINUOUS ('has been studying').<br>✘ <b>is studying</b>: present continuous 'is studying' cannot combine with 'since the start of the term'. <i>She is studying in the studio this afternoon. (current moment without 'since', whereas duration requires present perfect)</i><br>✘ <b>studies</b>: present simple 'studies' cannot combine with 'since the start of the term'. <i>She studies architecture and photography. (general fact without 'since', whereas 'since...' takes present perfect)</i><br>✘ <b>studied</b>: past simple 'studied' implies she no longer studies there. <i>She studied art history in high school. (finished past study, whereas ongoing takes 'has been studying')</i>",
+    "✔ <b>haven't heard</b>: negative stative/perceptual result 'not hear (from/about)' over a duration ('for two weeks' — French 'nous n'avons pas eu de nouvelles depuis deux semaines') takes PRESENT PERFECT SIMPLE ('haven't heard').<br>✘ <b>aren't hearing</b>: present continuous 'aren't hearing' cannot combine with 'for two weeks'. <i>I'm not hearing any static on the line now. (immediate perception without 'for', whereas duration takes present perfect)</i><br>✘ <b>don't hear</b>: present simple 'don't hear' cannot combine with 'for two weeks'. <i>We rarely hear from the administrative office. (habit without 'for', whereas 'for two weeks' takes present perfect)</i><br>✘ <b>didn't hear</b>: past simple 'didn't hear' refers to a finished past timeframe rather than up to the present moment. <i>We didn't hear back from them yesterday. (finished past day, whereas up to now takes 'haven't heard')</i>",
+    "✔ <b>has been spinning</b>: action verb 'spin' with 'ever since I launched...' takes PRESENT PERFECT CONTINUOUS ('has been spinning').<br>✘ <b>is spinning</b>: present continuous 'is spinning' cannot combine with 'ever since I launched...'. <i>The fan is spinning fast right now. (immediate action without 'since', whereas duration takes present perfect)</i><br>✘ <b>spins</b>: present simple 'spins' cannot combine with 'ever since I launched...'. <i>The fan spins up whenever the CPU reaches 85°C. (general habit without 'since', whereas 'since...' takes present perfect)</i><br>✘ <b>spun</b>: past simple 'spun' implies the fan stopped spinning. <i>The fan spun loudly during the benchmark yesterday. (finished past event, whereas ongoing takes 'has been spinning')</i>",
+    "✔ <b>have been building</b>: action verb 'build' with 'for nearly a year' (French 'ils construisent depuis presque un an') takes PRESENT PERFECT CONTINUOUS ('have been building').<br>✘ <b>are building</b>: present continuous 'are building' cannot combine with 'for nearly a year'. <i>They are building a new station near the stadium. (current project without 'for', whereas duration requires present perfect)</i><br>✘ <b>build</b>: present simple 'build' cannot combine with 'for nearly a year'. <i>They build public transit lines across Provence. (general activity without 'for', whereas 'for... year' takes present perfect)</i><br>✘ <b>built</b>: past simple 'built' implies construction is already finished. <i>They built the first line twenty years ago. (finished past construction, whereas ongoing takes 'have been building')</i>",
+    "✔ <b>have kept</b>: stative/continuous-state verb 'keep' with 'since I found it...' takes PRESENT PERFECT SIMPLE ('have kept').<br>✘ <b>am keeping</b>: present continuous 'am keeping' cannot combine with 'since I found it...'. <i>I am keeping the card in my desk drawer for now. (temporary present without 'since', whereas duration takes present perfect)</i><br>✘ <b>keep</b>: present simple 'keep' cannot combine with 'since I found it...'. <i>I keep all my rare cards in protective sleeves. (general habit without 'since', whereas 'since...' takes present perfect)</i><br>✘ <b>kept</b>: past simple 'kept' implies I no longer keep it in the sleeve. <i>I kept my childhood cards in a shoebox. (finished past habit, whereas ongoing takes 'have kept')</i>",
+    "✔ <b>have been debugging</b>: mirroring the textbook 'Be careful!' note ('Cela fait 3 heures que je... -> present perfect continuous + for'), action verb 'debug' takes 'have been debugging'.<br>✘ <b>am debugging</b>: present continuous 'am debugging' cannot combine with 'for three hours' (French interference from 'je débogue depuis trois heures'). <i>I am debugging the parser module right now. (current moment without 'for', whereas duration requires present perfect)</i><br>✘ <b>debug</b>: present simple 'debug' cannot combine with 'for three hours'. <i>I debug my scripts in VS Code. (general habit without 'for', whereas 'for three hours' takes present perfect)</i><br>✘ <b>debugged</b>: past simple 'debugged' implies the debugging session is finished. <i>I debugged the simulation code yesterday afternoon. (finished past session, whereas ongoing takes 'have been debugging')</i>",
+    "✔ <b>have been staying</b>: action/temporary residence verb 'stay' with 'for two weeks now' takes PRESENT PERFECT CONTINUOUS ('have been staying').<br>✘ <b>are staying</b>: present continuous 'are staying' cannot combine with 'for two weeks now'. <i>We are staying near Gasometer this semester. (current arrangement without 'for', whereas duration requires present perfect)</i><br>✘ <b>stay</b>: present simple 'stay' cannot combine with 'for two weeks now'. <i>We usually stay in student residences when traveling. (habit without 'for', whereas 'for two weeks' takes present perfect)</i><br>✘ <b>stayed</b>: past simple 'stayed' implies the stay is already over. <i>We stayed in a hotel in Amsterdam for one night. (finished past stay, whereas ongoing takes 'have been staying')</i>",
+    "✔ <b>has spoken</b>: stative ability/skill verb 'speak (a language)' with 'since she spent...' takes PRESENT PERFECT SIMPLE ('has spoken').<br>✘ <b>has been speaking</b>: general ability to speak a language is stative and takes 'has spoken' rather than 'has been speaking' with 'since...'. <i>She has spoken German since childhood. (general language ability uses present perfect simple, not '-ing')</i><br>✘ <b>speaks</b>: present simple 'speaks' cannot combine with 'since she spent...' (French 'elle parle allemand depuis qu'elle a passé...'). <i>She speaks three languages fluently. (general fact without 'since', whereas 'since...' requires 'has spoken')</i><br>✘ <b>spoke</b>: past simple 'spoke' implies she forgot or stopped speaking German. <i>She spoke German every day while living in Munich. (finished past period, whereas ongoing ability takes 'has spoken')</i>",
+    "✔ <b>has been sitting</b>: verb 'sit' (describing ongoing placement) with 'since we mounted...' takes PRESENT PERFECT CONTINUOUS ('has been sitting').<br>✘ <b>is sitting</b>: present continuous 'is sitting' cannot combine with 'since we mounted...'. <i>The projector is sitting on the top shelf right now. (immediate state without 'since', whereas duration takes present perfect)</i><br>✘ <b>sits</b>: present simple 'sits' cannot combine with 'since we mounted...'. <i>The projector sits opposite the white wall. (general fact without 'since', whereas 'since...' takes present perfect)</i><br>✘ <b>sat</b>: past simple 'sat' implies the projector is no longer there. <i>The projector sat on a cardboard box before we built the shelf. (finished past state, whereas ongoing takes 'has been sitting')</i>",
+    "✔ <b>have been collaborating</b>: mirroring the textbook 'Be careful!' note ('Il y a 5 ans qu'ils... -> present perfect + for'), action verb 'collaborate' takes PRESENT PERFECT CONTINUOUS ('have been collaborating').<br>✘ <b>are collaborating</b>: present continuous 'are collaborating' cannot combine with 'for five years'. <i>They are collaborating on a new paper this term. (current project without 'for', whereas duration requires present perfect)</i><br>✘ <b>collaborate</b>: present simple 'collaborate' cannot combine with 'for five years'. <i>They collaborate with researchers in Zurich. (general habit without 'for', whereas 'for five years' takes present perfect)</i><br>✘ <b>collaborated</b>: past simple 'collaborated' implies the collaboration has ended. <i>They collaborated on a laser experiment in 2022. (finished past project, whereas ongoing takes 'have been collaborating')</i>",
+    "✔ <b>haven't understood</b>: stative mental verb 'understand' is incompatible with 'be + -ing', so it requires PRESENT PERFECT SIMPLE ('haven't understood').<br>✘ <b>haven't been understanding</b>: 'understand' is a stative cognitive verb and cannot take the continuous '-ing' form. <i>I haven't understood this chapter since Monday. (stative 'understand' uses present perfect simple, never '-ing')</i><br>✘ <b>don't understand</b>: present simple 'don't understand' cannot combine with 'ever since we replaced...'. <i>I don't understand why the circuit is oscillating. (current state without 'since', whereas 'since...' takes 'haven't understood')</i><br>✘ <b>didn't understand</b>: past simple 'didn't understand' refers to a finished past state rather than up to the present. <i>I didn't understand the derivation during yesterday's lecture. (finished past event, whereas up to now takes 'haven't understood')</i>",
+    "✔ <b>have been brewing</b>: action verb 'brew' with 'since we bought...' (French 'nous préparons du café filtre depuis que...') takes PRESENT PERFECT CONTINUOUS ('have been brewing').<br>✘ <b>are brewing</b>: present continuous 'are brewing' cannot combine with 'since we bought...'. <i>We are brewing a fresh pot of coffee right now. (immediate action without 'since', whereas duration requires present perfect)</i><br>✘ <b>brew</b>: present simple 'brew' cannot combine with 'since we bought...'. <i>We brew filter coffee every morning before class. (habit without 'since', whereas 'since...' takes present perfect)</i><br>✘ <b>brewed</b>: past simple 'brewed' implies we stopped brewing coffee. <i>We brewed espresso exclusively before buying the grinder. (finished past habit, whereas ongoing takes 'have been brewing')</i>",
+    "✔ <b>How long have you been learning</b>: mirroring the textbook example ('How long have you been learning English? — Depuis combien de temps apprenez-vous l'anglais ?'), 'Depuis combien de temps + présent' translates as 'How long + present perfect'.<br>✘ <b>Since how long are you learning</b>: 'Since how long' does not exist in English, and present continuous 'are you learning' cannot express a past-to-present duration. <i>How long have you been learning English? ('How long' + present perfect replaces 'Since how long + present')</i><br>✘ <b>How long do you learn</b>: present simple 'do you learn' cannot translate 'Depuis combien de temps + présent' for an ongoing activity. <i>How often do you learn new vocabulary? (frequency takes present simple, whereas duration takes 'How long have you been learning')</i><br>✘ <b>Since when do you learn</b>: present simple 'do you learn' fails to use the required present perfect for an ongoing duration up to now. <i>Since when have you been learning English? (requires present perfect, never present simple 'do you learn')</i>",
+    "✔ <b>How long have you known</b>: stative verb 'know' is incompatible with 'be + -ing', so 'Depuis combien de temps connais-tu...' translates as 'How long + present perfect simple' ('How long have you known').<br>✘ <b>How long have you been knowing</b>: 'know' is a stative verb and cannot take the continuous '-ing' form. <i>How long have you known Alexia? (stative 'know' requires simple 'have you known', never '-ing')</i><br>✘ <b>How long do you know</b>: present simple 'do you know' cannot express duration up to the present. <i>Do you know Alexia? (yes/no fact takes present simple, whereas duration requires 'How long have you known')</i><br>✘ <b>Since how long have you known</b>: 'Since how long' is ungrammatical in English; always use 'How long' (or 'Since when' for a starting point). <i>How long have you known her? (never 'Since how long')</i>",
+    "✔ <b>How long have they been living</b>: 'Depuis combien de temps habitent-ils...' uses 'How long + present perfect continuous' for an ongoing action/residence.<br>✘ <b>How long are they living</b>: present continuous 'are they living' cannot ask about duration up to the present. <i>Where are they living this semester? (location without duration takes 'are they living', whereas duration takes 'have they been living')</i><br>✘ <b>Since how long have they lived</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long have they been living there? (never 'Since how long')</i><br>✘ <b>How long did they live</b>: past simple 'did they live' asks about a finished past stay, not where they currently live. <i>How long did they live in Lyon before moving? (finished past stay, whereas ongoing takes 'have they been living')</i>",
+    "✔ <b>Since when have you been using</b>: mirroring the textbook rule ('Depuis quand se traduit par Since when ou par How long'), 'Since when + present perfect continuous' translates 'Depuis quand utilises-tu...'.<br>✘ <b>Since when do you use</b>: present simple 'do you use' cannot express an ongoing action that started in the past and continues now. <i>Since when have you been using it? (requires present perfect, never present simple 'do you use')</i><br>✘ <b>Since how long have you used</b>: 'Since how long' is ungrammatical in English; it conflates 'Since when' and 'How long'. <i>How long have you been using it? (use 'How long' or 'Since when', never 'Since how long')</i><br>✘ <b>From when are you using</b>: 'From when' with present continuous 'are you using' is ungrammatical for past-to-present duration. <i>Since when have you been using that system? (use 'Since when' + present perfect)</i>",
+    "✔ <b>How long have you been running</b>: 'Depuis combien de temps gères-tu...' uses 'How long + present perfect continuous' for an ongoing activity.<br>✘ <b>How long are you running</b>: present continuous 'are you running' cannot ask about duration up to now. <i>What kind of service are you running? (without duration, continuous works; with duration, present perfect is mandatory)</i><br>✘ <b>How long do you run</b>: present simple 'do you run' cannot express an ongoing duration from the past until today. <i>How many jobs do you run per week? (frequency takes present simple, whereas duration takes 'How long have you been running')</i><br>✘ <b>Since how long have you run</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have you been running the service? (never 'Since how long')</i>",
+    "✔ <b>How long has she had</b>: stative possession verb 'have' (= 'own') takes 'How long + present perfect simple' ('How long has she had').<br>✘ <b>How long has she been having</b>: when 'have' means 'possess/own', it is stative and cannot take the continuous '-ing' form. <i>How long has she had that camera? (stative possession 'have' uses simple 'has she had', never '-ing')</i><br>✘ <b>How long does she have</b>: present simple 'does she have' cannot ask about duration up to the present. <i>Does she have a full-frame camera? (yes/no fact takes present simple, whereas duration requires 'How long has she had')</i><br>✘ <b>Since how long has she had</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long has she had it? (never 'Since how long')</i>",
+    "✔ <b>How long have you been waiting</b>: 'Depuis combien de temps attendez-vous...' translates as 'How long + present perfect continuous' ('How long have you been waiting').<br>✘ <b>How long are you waiting</b>: present continuous 'are you waiting' cannot express a past-to-present duration. <i>Which gate are you waiting at? (location without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do you wait</b>: present simple 'do you wait' asks about a general habit, not a current ongoing wait. <i>How long do you usually wait between flights? (habit takes present simple, whereas current wait takes 'How long have you been waiting')</i><br>✘ <b>Since how long have you waited</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have you been waiting here? (never 'Since how long')</i>",
+    "✔ <b>Since when has he been working</b>: 'Depuis quand travaille-t-il...' translates as 'Since when + present perfect continuous' ('Since when has he been working').<br>✘ <b>Since when does he work</b>: present simple 'does he work' fails to use present perfect for an action continuing into the present. <i>Since when has he been working there? (requires present perfect, never present simple 'does he work')</i><br>✘ <b>Since how long has he worked</b>: 'Since how long' is ungrammatical in English; use 'Since when' or 'How long'. <i>How long has he been working there? (never 'Since how long')</i><br>✘ <b>From when is he working</b>: 'From when' with present continuous is ungrammatical for an ongoing past-to-present action. <i>Since when has he been working in that division? (use 'Since when' + present perfect)</i>",
+    "✔ <b>How long has Alexia been</b>: stative verb 'be' is incompatible with 'be + -ing', so 'Depuis combien de temps Alexia est-elle membre...' uses 'How long + present perfect simple' ('How long has Alexia been').<br>✘ <b>How long has Alexia been being</b>: stative verb 'be' cannot take the continuous '-ing' form for ongoing states. <i>How long has she been a member? (stative 'be' uses simple 'has... been', never 'has... been being')</i><br>✘ <b>How long is Alexia</b>: present simple 'is Alexia' cannot ask about duration up to the present. <i>Is Alexia a member of the club? (yes/no fact takes present simple, whereas duration requires 'How long has... been')</i><br>✘ <b>Since how long has Alexia been</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long has Alexia been a member? (never 'Since how long')</i>",
+    "✔ <b>How long have you been recording</b>: 'Depuis combien de temps enregistres-tu...' uses 'How long + present perfect continuous' ('How long have you been recording').<br>✘ <b>How long are you recording</b>: present continuous 'are you recording' cannot express duration from the past until now. <i>What modpack are you recording right now? (current activity without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do you record</b>: present simple 'do you record' asks about a habit, not how long the series has been running. <i>How many hours do you record per week? (habit takes present simple, whereas duration takes 'How long have you been recording')</i><br>✘ <b>Since how long have you recorded</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have you been recording the series? (never 'Since how long')</i>",
+    "✔ <b>Since when have you been running</b>: 'Depuis quand fais-tu tourner ce modèle...' translates as 'Since when + present perfect continuous' ('Since when have you been running').<br>✘ <b>Since when do you run</b>: present simple 'do you run' cannot express an ongoing action up to the present. <i>Since when have you been running it? (requires present perfect, never present simple 'do you run')</i><br>✘ <b>Since how long have you run</b>: 'Since how long' is ungrammatical in English; use 'Since when' or 'How long'. <i>How long have you been running it? (never 'Since how long')</i><br>✘ <b>Since when are you running</b>: present continuous 'are you running' cannot pair with 'Since when' for a past-to-present span. <i>Since when have you been running local models? (use present perfect, not present continuous)</i>",
+    "✔ <b>How long have you owned</b>: stative verb 'own' is incompatible with 'be + -ing', so 'Depuis combien de temps possèdes-tu...' takes 'How long + present perfect simple' ('How long have you owned').<br>✘ <b>How long have you been owning</b>: 'own' is a stative verb and cannot take the continuous '-ing' form. <i>How long have you owned those watches? (stative 'own' uses simple 'have you owned', never '-ing')</i><br>✘ <b>How long do you own</b>: present simple 'do you own' cannot ask about duration up to the present. <i>Do you own any vintage watches? (yes/no fact takes present simple, whereas duration requires 'How long have you owned')</i><br>✘ <b>Since how long have you owned</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long have you owned them? (never 'Since how long')</i>",
+    "✔ <b>How long have the students been trying</b>: 'Depuis combien de temps les étudiants essaient-ils...' uses 'How long + present perfect continuous' ('How long have the students been trying').<br>✘ <b>How long are the students trying</b>: present continuous 'are... trying' cannot ask about duration up to now. <i>What are the students trying to align? (current activity without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do the students try</b>: present simple 'do... try' asks about a habit, not an ongoing effort. <i>How often do they try new configurations? (habit takes present simple, whereas duration takes 'How long have... been trying')</i><br>✘ <b>Since how long have the students tried</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have they been trying? (never 'Since how long')</i>",
+    "✔ <b>Since when have you been practicing</b>: 'Depuis quand pratiques-tu l'espagnol...' translates as 'Since when + present perfect continuous' ('Since when have you been practicing').<br>✘ <b>Since when do you practice</b>: present simple 'do you practice' fails to use present perfect for an ongoing past-to-present activity. <i>Since when have you been practicing Spanish? (requires present perfect, never present simple 'do you practice')</i><br>✘ <b>Since how long have you practiced</b>: 'Since how long' is ungrammatical in English; use 'Since when' or 'How long'. <i>How long have you been practicing Spanish? (never 'Since how long')</i><br>✘ <b>Since when are you practicing</b>: present continuous 'are you practicing' cannot pair with 'Since when' to bridge past and present. <i>Since when have you been practicing? (use present perfect, not present continuous)</i>",
+    "✔ <b>How long have you known</b>: stative verb 'know' is incompatible with 'be + -ing', so it requires 'How long + present perfect simple' ('How long have you known').<br>✘ <b>How long have you been knowing</b>: 'know' is a stative verb and cannot take the continuous '-ing' form. <i>How long have you known how to do that? (stative 'know' uses simple 'have you known', never '-ing')</i><br>✘ <b>How long do you know</b>: present simple 'do you know' cannot ask about duration up to the present. <i>Do you know how to use Laplace transforms? (yes/no fact takes present simple, whereas duration requires 'How long have you known')</i><br>✘ <b>Since how long have you known</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long have you known that method? (never 'Since how long')</i>",
+    "✔ <b>How long has your brother been</b>: stative verb 'be' is incompatible with 'be + -ing', so 'Depuis combien de temps ton frère est-il dans la cuisine...' uses 'How long + present perfect simple' ('How long has your brother been').<br>✘ <b>How long has your brother been being</b>: stative verb 'be' cannot take the continuous '-ing' form for ongoing location. <i>How long has he been in the kitchen? (stative 'be' uses simple 'has... been', never 'has... been being')</i><br>✘ <b>How long is your brother</b>: present simple 'is your brother' cannot ask about duration up to the present. <i>Is your brother in the kitchen right now? (current location without duration takes 'is', whereas duration requires 'has... been')</i><br>✘ <b>Since how long has your brother been</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long has he been there? (never 'Since how long')</i>",
+    "✔ <b>How long have you been using</b>: 'Depuis combien de temps utilises-tu...' uses 'How long + present perfect continuous' ('How long have you been using').<br>✘ <b>How long are you using</b>: present continuous 'are you using' cannot ask about duration up to the present. <i>Which e-reader are you using these days? (current habit without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do you use</b>: present simple 'do you use' asks about a general habit, not how long you've been using it. <i>How many hours a day do you use it? (daily habit takes present simple, whereas duration takes 'How long have you been using')</i><br>✘ <b>Since how long have you used</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have you been using it? (never 'Since how long')</i>",
+    "✔ <b>Since when has the escalator been</b>: stative verb 'be' with 'Depuis quand...' translates as 'Since when + present perfect simple' ('Since when has the escalator been').<br>✘ <b>Since when is the escalator</b>: present simple 'is the escalator' cannot ask about a state that began in the past and continues now. <i>Since when has it been broken? (requires present perfect 'has... been', never present simple 'is')</i><br>✘ <b>Since how long has the escalator been</b>: 'Since how long' is ungrammatical in English; use 'Since when' or 'How long'. <i>How long has the escalator been out of service? (never 'Since how long')</i><br>✘ <b>Since when has the escalator been being</b>: stative verb 'be' does not take '-ing' for ongoing states. <i>Since when has it been out of order? (use simple 'has... been', never 'has... been being')</i>",
+    "✔ <b>How long have you been selling</b>: 'Depuis combien de temps vends-tu...' uses 'How long + present perfect continuous' ('How long have you been selling').<br>✘ <b>How long are you selling</b>: present continuous 'are you selling' cannot ask about duration up to the present. <i>What items are you selling on Vinted right now? (current listings without duration take continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do you sell</b>: present simple 'do you sell' cannot express an ongoing duration up to now. <i>How often do you sell items online? (frequency takes present simple, whereas duration takes 'How long have you been selling')</i><br>✘ <b>Since how long have you sold</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have you been selling on Vinted? (never 'Since how long')</i>",
+    "✔ <b>How long have you known</b>: stative verb 'know' is incompatible with 'be + -ing', so 'Depuis combien de temps sais-tu...' takes 'How long + present perfect simple' ('How long have you known').<br>✘ <b>How long have you been knowing</b>: 'know' is a stative verb and cannot take the continuous '-ing' form. <i>How long have you known about the allowance? (stative 'know' uses simple 'have you known', never '-ing')</i><br>✘ <b>How long do you know</b>: present simple 'do you know' cannot ask about duration up to the present. <i>Do you know whether baggage is covered? (yes/no fact takes present simple, whereas duration requires 'How long have you known')</i><br>✘ <b>Since how long have you known</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long have you known that? (never 'Since how long')</i>",
+    "✔ <b>How long has she been waiting</b>: 'Depuis combien de temps attend-elle...' uses 'How long + present perfect continuous' ('How long has she been waiting').<br>✘ <b>How long is she waiting</b>: present continuous 'is she waiting' cannot ask about duration up to the present. <i>Who is she waiting for outside? (current action without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long does she wait</b>: present simple 'does she wait' asks about a general habit, not a current wait. <i>How long does she usually wait for the bus? (habit takes present simple, whereas current wait takes 'How long has she been waiting')</i><br>✘ <b>Since how long has she waited</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long has she been waiting? (never 'Since how long')</i>",
+    "✔ <b>Since when have you been using</b>: 'Depuis quand utilises-tu...' translates as 'Since when + present perfect continuous' ('Since when have you been using').<br>✘ <b>Since when do you use</b>: present simple 'do you use' cannot express a past-to-present duration. <i>Since when have you been using Notion? (requires present perfect, never present simple 'do you use')</i><br>✘ <b>Since how long have you used</b>: 'Since how long' is ungrammatical in English; use 'Since when' or 'How long'. <i>How long have you been using Notion? (never 'Since how long')</i><br>✘ <b>Since when are you using</b>: present continuous 'are you using' cannot pair with 'Since when' for an ongoing duration. <i>Since when have you been using that workspace? (use present perfect, not present continuous)</i>",
+    "✔ <b>How long have you two been talking</b>: 'Depuis combien de temps vous parlez-vous...' uses 'How long + present perfect continuous' ('How long have you two been talking').<br>✘ <b>How long are you two talking</b>: present continuous 'are... talking' cannot ask about duration up to the present. <i>What are you two talking about? (topic without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do you two talk</b>: present simple 'do... talk' asks about a habit, not an ongoing conversation. <i>How often do you two talk on the phone? (habit takes present simple, whereas ongoing conversation takes 'How long have... been talking')</i><br>✘ <b>Since how long have you two talked</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have you been talking? (never 'Since how long')</i>",
+    "✔ <b>How long have they been renting</b>: 'Depuis combien de temps louent-ils...' uses 'How long + present perfect continuous' ('How long have they been renting').<br>✘ <b>How long are they renting</b>: present continuous 'are they renting' cannot ask about duration up to the present. <i>Which apartment are they renting this spring? (current arrangement without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do they rent</b>: present simple 'do they rent' cannot express an ongoing duration up to now. <i>How much rent do they pay per month? (fact takes present simple, whereas duration takes 'How long have they been renting')</i><br>✘ <b>Since how long have they rented</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have they been renting it? (never 'Since how long')</i>",
+    "✔ <b>Since when have you been</b>: stative verb 'be' with 'Depuis quand...' translates as 'Since when + present perfect simple' ('Since when have you been').<br>✘ <b>Since when are you</b>: present simple 'are you' cannot ask about a state that started in the past and continues now. <i>Since when have you been interested in that? (requires present perfect 'have you been', never present simple 'are you')</i><br>✘ <b>Since how long have you been</b>: 'Since how long' is ungrammatical in English; use 'Since when' or 'How long'. <i>How long have you been interested in it? (never 'Since how long')</i><br>✘ <b>Since when have you been being</b>: stative verb 'be' does not take '-ing' for ongoing states. <i>Since when have you been interested? (use simple 'have you been', never 'have you been being')</i>",
+    "✔ <b>How long has Enzo been working</b>: 'Depuis combien de temps Enzo travaille-t-il...' uses 'How long + present perfect continuous' ('How long has Enzo been working').<br>✘ <b>How long is Enzo working</b>: present continuous 'is Enzo working' cannot ask about duration up to the present. <i>What project is Enzo working on today? (current task without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long does Enzo work</b>: present simple 'does Enzo work' asks about a habit, not an ongoing project duration. <i>How many hours does Enzo work each day? (habit takes present simple, whereas duration takes 'How long has... been working')</i><br>✘ <b>Since how long has Enzo worked</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long has Enzo been working on it? (never 'Since how long')</i>",
+    "✔ <b>How long have you had</b>: stative possession verb 'have' takes 'How long + present perfect simple' ('How long have you had').<br>✘ <b>How long have you been having</b>: when 'have' means 'possess/hold an account', it is stative and cannot take '-ing'. <i>How long have you had that bank account? (stative 'have' uses simple 'have you had', never '-ing')</i><br>✘ <b>How long do you have</b>: present simple 'do you have' cannot ask about duration up to the present. <i>Do you have an online bank account? (yes/no fact takes present simple, whereas duration requires 'How long have you had')</i><br>✘ <b>Since how long have you had</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long have you had it? (never 'Since how long')</i>",
+    "✔ <b>Since when has he been serving</b>: 'Depuis quand occupe-t-il ce poste...' translates as 'Since when + present perfect continuous' ('Since when has he been serving').<br>✘ <b>Since when does he serve</b>: present simple 'does he serve' fails to use present perfect for an ongoing role up to now. <i>Since when has he been serving on the board? (requires present perfect, never present simple 'does he serve')</i><br>✘ <b>Since how long has he served</b>: 'Since how long' is ungrammatical in English; use 'Since when' or 'How long'. <i>How long has he been serving in that role? (never 'Since how long')</i><br>✘ <b>Since when is he serving</b>: present continuous 'is he serving' cannot pair with 'Since when' for an ongoing duration. <i>Since when has he been serving as president? (use present perfect, not present continuous)</i>",
+    "✔ <b>How long have they been standing</b>: 'Depuis combien de temps sont-ils debout / attendent-ils...' uses 'How long + present perfect continuous' ('How long have they been standing').<br>✘ <b>How long are they standing</b>: present continuous 'are they standing' cannot ask about duration up to the present. <i>Why are they standing near the gate? (reason without duration takes continuous, whereas duration takes present perfect)</i><br>✘ <b>How long do they stand</b>: present simple 'do they stand' asks about a habit, not a current ongoing action. <i>How long do guards usually stand at the gate? (habit takes present simple, whereas current action takes 'How long have... been standing')</i><br>✘ <b>Since how long have they stood</b>: 'Since how long' is ungrammatical in English; always use 'How long' or 'Since when'. <i>How long have they been standing there? (never 'Since how long')</i>",
+    "✔ <b>How long have you known</b>: stative verb 'know' is incompatible with 'be + -ing', so it requires 'How long + present perfect simple' ('How long have you known').<br>✘ <b>How long have you been knowing</b>: 'know' is a stative verb and cannot take the continuous '-ing' form. <i>How long have you known about the layover? (stative 'know' uses simple 'have you known', never '-ing')</i><br>✘ <b>How long do you know</b>: present simple 'do you know' cannot ask about duration up to the present. <i>Do you know how long the layover is? (yes/no fact takes present simple, whereas duration requires 'How long have you known')</i><br>✘ <b>Since how long have you known</b>: 'Since how long' is ungrammatical in English; use 'How long' or 'Since when'. <i>How long have you known that? (never 'Since how long')</i>",
+    "✔ <b>had been sleeping</b>: mirroring the textbook example ('He had been sleeping for 3 hours when she arrived — Il dormait depuis 3 heures quand elle est arrivée'), French imparfait + 'depuis' + duration translates as PAST PERFECT CONTINUOUS ('had been sleeping').<br>✘ <b>was sleeping</b>: past continuous 'was sleeping' is used only when NO duration is given ('He was sleeping when she arrived'); adding 'for 3 hours' requires the past perfect. <i>He was sleeping when she arrived. (no duration -> past continuous, whereas 'for 3 hours' requires 'had been sleeping')</i><br>✘ <b>has been sleeping</b>: present perfect 'has been sleeping' anchors the action to the present, clashing with past simple 'arrived'. <i>He has been sleeping for three hours now. (up to present, whereas past reference 'arrived' requires 'had been sleeping')</i><br>✘ <b>slept</b>: past simple 'slept' does not convey an ongoing action already in progress for three hours prior to 'arrived'. <i>He slept for three hours yesterday afternoon. (standalone completed nap, whereas background duration before 'arrived' takes 'had been sleeping')</i>",
+    "✔ <b>was sleeping</b>: mirroring the textbook contrast ('Dans l'exemple ci-dessus, notez que si on n'indiquait pas de précision sur la durée de l'action, le temps changerait : Ex. He was sleeping when she arrived'), without a duration expression, English uses PAST CONTINUOUS ('was sleeping').<br>✘ <b>had been sleeping</b>: without a specified duration ('for...' / 'since...'), English uses simple past continuous 'was sleeping' rather than past perfect continuous. <i>He had been sleeping for three hours when she arrived. (duration takes 'had been sleeping', whereas no duration takes 'was sleeping')</i><br>✘ <b>has been sleeping</b>: present perfect 'has been sleeping' clashes with past simple 'unlocked'. <i>He has been sleeping since noon. (present timeframe, whereas past 'unlocked' requires 'was sleeping')</i><br>✘ <b>slept</b>: past simple 'slept' would mean he started sleeping *after* she unlocked the door, not that he was already asleep. <i>He woke up when she unlocked the door. (sequential past simple, whereas background action in progress takes 'was sleeping')</i>",
+    "✔ <b>had known</b>: stative verb 'know' is incompatible with 'be + -ing', so French imparfait + 'depuis' ('ils se connaissaient depuis dix ans quand...') translates as PAST PERFECT SIMPLE ('had known').<br>✘ <b>had been knowing</b>: 'know' is a stative verb and cannot take the continuous '-ing' form. <i>They had known each other for ten years. (stative 'know' uses simple 'had known', never '-ing')</i><br>✘ <b>knew</b>: past simple 'knew' fails to express the ten-year duration leading up to the past decision ('decided'). <i>They knew each other in high school. (general past state without 'for 10 years' + past milestone)</i><br>✘ <b>have known</b>: present perfect 'have known' links to the present, clashing with past simple 'decided'. <i>They have known each other for ten years now. (up to present, whereas past 'decided' requires 'had known')</i>",
+    "✔ <b>had been running</b>: French imparfait + 'depuis' ('je faisais tourner la simulation depuis près de quarante minutes quand...') translates as PAST PERFECT CONTINUOUS ('had been running').<br>✘ <b>was running</b>: past continuous 'was running' cannot combine with 'for nearly forty minutes' to express prior duration before 'threw'. <i>I was running the simulation when it crashed. (no duration -> 'was running', whereas 'for... minutes' requires 'had been running')</i><br>✘ <b>have been running</b>: present perfect 'have been running' clashes with past simple 'threw'. <i>I have been running it for forty minutes now. (up to present, whereas past 'threw' requires 'had been running')</i><br>✘ <b>ran</b>: past simple 'ran' does not show that the action was still in progress when the error occurred. <i>I ran the script twice yesterday. (completed past actions, whereas interrupted ongoing duration takes 'had been running')</i>",
+    "✔ <b>was running</b>: because NO duration ('for...' / 'since...') is specified, the interrupted background action in the past uses PAST CONTINUOUS ('was running').<br>✘ <b>had been running</b>: without a duration phrase, English uses past continuous 'was running' rather than past perfect continuous. <i>I had been running it for an hour when the power went out. (duration takes 'had been running', whereas no duration takes 'was running')</i><br>✘ <b>have been running</b>: present perfect 'have been running' clashes with past simple 'went out'. <i>I have been running tests all morning. (up to present, whereas past 'went out' requires 'was running')</i><br>✘ <b>ran</b>: past simple 'ran' implies the simulation happened *after* the power went out, rather than being interrupted by it. <i>I saved my work after the power came back. (sequential past simple, whereas interrupted action takes 'was running')</i>",
+    "✔ <b>had been living</b>: French imparfait + 'depuis' ('elle habitait à Vienne depuis six mois quand...') translates as PAST PERFECT CONTINUOUS ('had been living').<br>✘ <b>was living</b>: past continuous 'was living' cannot combine with 'for six months' to express duration prior to 'realized'. <i>She was living in Vienna when we visited her. (no duration -> 'was living', whereas 'for six months' requires 'had been living')</i><br>✘ <b>has been living</b>: present perfect 'has been living' clashes with past simple 'realized'. <i>She has been living in Vienna for six months now. (up to present, whereas past 'realized' requires 'had been living')</i><br>✘ <b>lived</b>: past simple 'lived' does not clearly convey the ongoing six-month span leading up to 'realized'. <i>She lived in Vienna in 2025. (standalone past fact, whereas duration before 'realized' takes 'had been living')</i>",
+    "✔ <b>had been waiting</b>: French imparfait + 'depuis' ('nous attendions depuis plus d'une heure quand...') translates as PAST PERFECT CONTINUOUS ('had been waiting').<br>✘ <b>were waiting</b>: past continuous 'were waiting' cannot combine with 'for over an hour' to express duration before 'announced'. <i>We were waiting on the platform when the announcement came. (no duration -> 'were waiting', whereas 'for over an hour' requires 'had been waiting')</i><br>✘ <b>have been waiting</b>: present perfect 'have been waiting' clashes with past simple 'announced'. <i>We have been waiting for over an hour now. (up to present, whereas past 'announced' requires 'had been waiting')</i><br>✘ <b>waited</b>: past simple 'waited' fails to show the continuous waiting still in progress at the moment of the announcement. <i>We waited for an hour and then went home. (sequential completed actions, whereas ongoing at 'announced' takes 'had been waiting')</i>",
+    "✔ <b>were waiting</b>: with NO duration specified, the background action in progress when the train arrived takes PAST CONTINUOUS ('were waiting').<br>✘ <b>had been waiting</b>: without a duration expression, English uses past continuous 'were waiting' rather than past perfect continuous. <i>We had been waiting for twenty minutes when the train pulled in. (duration takes 'had been waiting', whereas no duration takes 'were waiting')</i><br>✘ <b>have been waiting</b>: present perfect 'have been waiting' clashes with past simple 'pulled in'. <i>We have been waiting since 8:00 a.m. (up to present, whereas past 'pulled in' requires 'were waiting')</i><br>✘ <b>waited</b>: past simple 'waited' suggests we started waiting *after* the train pulled in. <i>We boarded the train when it pulled in. (sequential past simple, whereas background action in progress takes 'were waiting')</i>",
+    "✔ <b>had owned</b>: stative verb 'own' is incompatible with 'be + -ing', so French imparfait + 'depuis' ('il possédait ce MacBook depuis près de quatre ans quand...') takes PAST PERFECT SIMPLE ('had owned').<br>✘ <b>had been owning</b>: 'own' is a stative verb of possession and cannot take the continuous '-ing' form. <i>He had owned that laptop for four years. (stative 'own' uses simple 'had owned', never '-ing')</i><br>✘ <b>owned</b>: past simple 'owned' does not express the four-year duration culminating at the past decision ('decided'). <i>He owned an M2 MacBook before buying the M5. (general past fact without 'for four years' + past milestone)</i><br>✘ <b>has owned</b>: present perfect 'has owned' clashes with past simple 'decided'. <i>He has owned the M5 model for two months now. (up to present, whereas past 'decided' requires 'had owned')</i>",
+    "✔ <b>had been printing</b>: French imparfait + 'depuis' ('l'imprimante imprimait depuis cinq heures quand...') translates as PAST PERFECT CONTINUOUS ('had been printing').<br>✘ <b>was printing</b>: past continuous 'was printing' cannot combine with 'for five hours' to express duration before 'tangled'. <i>The printer was printing a Gridfinity box when the spool tangled. (no duration -> 'was printing', whereas 'for five hours' requires 'had been printing')</i><br>✘ <b>has been printing</b>: present perfect 'has been printing' clashes with past simple 'tangled'. <i>The printer has been printing for five hours now. (up to present, whereas past 'tangled' requires 'had been printing')</i><br>✘ <b>printed</b>: past simple 'printed' does not show that the print was still actively running when the tangle happened. <i>It printed the entire baseplate overnight. (completed past job, whereas interrupted duration takes 'had been printing')</i>",
+    "✔ <b>was printing</b>: with NO duration specified, the background action in progress when we walked in takes PAST CONTINUOUS ('was printing').<br>✘ <b>had been printing</b>: without a duration phrase, English uses past continuous 'was printing' rather than past perfect continuous. <i>It had been printing for two hours when we walked in. (duration takes 'had been printing', whereas no duration takes 'was printing')</i><br>✘ <b>has been printing</b>: present perfect 'has been printing' clashes with past simple 'walked'. <i>It has been printing since 10:00 a.m. (up to present, whereas past 'walked' requires 'was printing')</i><br>✘ <b>printed</b>: past simple 'printed' would imply it started printing *after* we walked into the workshop. <i>We turned the printer on when we walked in. (sequential past simple, whereas action in progress takes 'was printing')</i>",
+    "✔ <b>had been working</b>: French imparfait + 'depuis' ('elle travaillait dans cet hôpital depuis 28 ans quand...') translates as PAST PERFECT CONTINUOUS ('had been working').<br>✘ <b>was working</b>: past continuous 'was working' cannot combine with 'for twenty-eight years' to express duration before 'retired'. <i>She was working on the night shift when I called her. (no duration -> 'was working', whereas 'for 28 years' requires 'had been working')</i><br>✘ <b>has been working</b>: present perfect 'has been working' clashes with past simple 'retired'. <i>She has been enjoying her retirement since last summer. (up to present, whereas past 'retired' requires 'had been working')</i><br>✘ <b>worked</b>: past simple 'worked' fails to express the continuous twenty-eight-year span leading directly up to 'retired'. <i>She worked in Lyon before moving south. (general past period without 'when she retired' milestone)</i>",
+    "✔ <b>had been advertising</b>: French imparfait + 'depuis' ('je proposais cette montre depuis six mois quand...') translates as PAST PERFECT CONTINUOUS ('had been advertising').<br>✘ <b>was advertising</b>: past continuous 'was advertising' cannot combine with 'for six months' to express prior duration before 'bought'. <i>I was advertising several watches online last autumn. (no duration -> 'was advertising', whereas 'for six months' requires 'had been advertising')</i><br>✘ <b>have been advertising</b>: present perfect 'have been advertising' clashes with past simple 'bought'. <i>I have been advertising my old camera for two weeks now. (up to present, whereas past 'bought' requires 'had been advertising')</i><br>✘ <b>advertised</b>: past simple 'advertised' does not highlight the continuous six-month duration culminating in the sale. <i>I advertised the watch on three different platforms. (completed past action, whereas duration before 'bought' takes 'had been advertising')</i>",
+    "✔ <b>had been revising</b>: French imparfait + 'depuis' ('nous révisions depuis trois heures quand...') translates as PAST PERFECT CONTINUOUS ('had been revising').<br>✘ <b>were revising</b>: past continuous 'were revising' cannot combine with 'for three hours' to express prior duration before 'reminded'. <i>We were revising quantum mechanics when the guard walked by. (no duration -> 'were revising', whereas 'for three hours' requires 'had been revising')</i><br>✘ <b>have been revising</b>: present perfect 'have been revising' clashes with past simple 'reminded'. <i>We have been revising for three hours now. (up to present, whereas past 'reminded' requires 'had been revising')</i><br>✘ <b>revised</b>: past simple 'revised' does not show that the study session was still ongoing when the guard arrived. <i>We revised all afternoon and left at 8:00 p.m. (sequential completed actions, whereas ongoing at 'reminded' takes 'had been revising')</i>",
+    "✔ <b>were revising</b>: with NO duration specified, the background action interrupted by the fire alarm takes PAST CONTINUOUS ('were revising').<br>✘ <b>had been revising</b>: without a duration expression, English uses past continuous 'were revising' rather than past perfect continuous. <i>We had been revising for two hours when the alarm went off. (duration takes 'had been revising', whereas no duration takes 'were revising')</i><br>✘ <b>have been revising</b>: present perfect 'have been revising' clashes with past simple 'went off'. <i>We have been revising since 2:00 p.m. (up to present, whereas past 'went off' requires 'were revising')</i><br>✘ <b>revised</b>: past simple 'revised' would imply we started revising *after* the alarm went off. <i>We evacuated the building when the alarm went off. (sequential past simple, whereas interrupted action takes 'were revising')</i>",
+    "✔ <b>had been</b>: stative verb 'be' is incompatible with 'be + -ing', so French imparfait + 'depuis' ('elle était membre depuis deux ans quand...') takes PAST PERFECT SIMPLE ('had been').<br>✘ <b>had been being</b>: stative verb 'be' cannot take the continuous '-ing' form for ongoing membership. <i>She had been a member for two years. (stative 'be' uses simple 'had been', never 'had been being')</i><br>✘ <b>was</b>: past simple 'was' does not express the two-year duration leading up to 'became'. <i>She was a student at Centrale Méditerranée. (general past state without 'for two years' + past milestone)</i><br>✘ <b>has been</b>: present perfect 'has been' clashes with past simple 'became'. <i>She has been Head of Partnerships since March. (up to present, whereas past 'became' requires 'had been')</i>",
+    "✔ <b>had been recording</b>: French imparfait + 'depuis' ('la piste enregistrait depuis vingt minutes avant que...') translates as PAST PERFECT CONTINUOUS ('had been recording').<br>✘ <b>was recording</b>: past continuous 'was recording' cannot combine with 'for twenty minutes' to express prior duration before 'noticed'. <i>OBS was recording my screen when the game crashed. (no duration -> 'was recording', whereas 'for twenty minutes' requires 'had been recording')</i><br>✘ <b>has been recording</b>: present perfect 'has been recording' clashes with past simple 'noticed'. <i>OBS has been recording for twenty minutes now. (up to present, whereas past 'noticed' requires 'had been recording')</i><br>✘ <b>recorded</b>: past simple 'recorded' does not show the continuous twenty-minute span prior to 'noticed'. <i>OBS recorded a two-hour video yesterday. (completed past file, whereas duration before 'noticed' takes 'had been recording')</i>",
+    "✔ <b>was editing</b>: with NO duration specified, the background action interrupted by the disconnection takes PAST CONTINUOUS ('was editing').<br>✘ <b>had been editing</b>: without a duration expression, English uses past continuous 'was editing' rather than past perfect continuous. <i>I had been editing for an hour when the drive disconnected. (duration takes 'had been editing', whereas no duration takes 'was editing')</i><br>✘ <b>have been editing</b>: present perfect 'have been editing' clashes with past simple 'disconnected'. <i>I have been editing this episode all afternoon. (up to present, whereas past 'disconnected' requires 'was editing')</i><br>✘ <b>edited</b>: past simple 'edited' would mean I started editing *after* the drive disconnected. <i>I reconnected the drive when it disconnected. (sequential past simple, whereas interrupted action takes 'was editing')</i>",
+    "✔ <b>had been living</b>: French imparfait + 'depuis' ('ils habitaient dans cet appartement depuis 2021 quand...') translates as PAST PERFECT CONTINUOUS ('had been living').<br>✘ <b>were living</b>: past continuous 'were living' cannot combine with 'since 2021' to express duration up to a past event ('decided'). <i>They were living near the Old Port in 2022. (no 'since' + milestone -> 'were living', whereas 'since 2021' + 'when... decided' requires 'had been living')</i><br>✘ <b>have been living</b>: present perfect 'have been living' clashes with past simple 'decided'. <i>They have been living in their new flat since last year. (up to present, whereas past 'decided' requires 'had been living')</i><br>✘ <b>lived</b>: past simple 'lived' does not clearly convey the continuous span from 2021 right up to 'decided'. <i>They lived there for several years before moving abroad. (general past period without 'when... decided')</i>",
+    "✔ <b>had been complaining</b>: French imparfait + 'depuis' ('il se plaignait depuis des semaines quand...') translates as PAST PERFECT CONTINUOUS ('had been complaining').<br>✘ <b>was complaining</b>: past continuous 'was complaining' cannot combine with 'for weeks' to express prior duration before 'sent'. <i>He was complaining about the delay when I met him. (no duration -> 'was complaining', whereas 'for weeks' requires 'had been complaining')</i><br>✘ <b>has been complaining</b>: present perfect 'has been complaining' clashes with past simple 'sent'. <i>He has been complaining about it for weeks now. (up to present, whereas past 'sent' requires 'had been complaining')</i><br>✘ <b>complained</b>: past simple 'complained' fails to convey the ongoing repetition over weeks leading up to 'sent'. <i>He complained to the office yesterday morning. (single past action, whereas ongoing duration takes 'had been complaining')</i>",
+    "✔ <b>was drawing</b>: with NO duration specified, the background action in progress when I brought coffee takes PAST CONTINUOUS ('was drawing').<br>✘ <b>had been drawing</b>: without a duration expression, English uses past continuous 'was drawing' rather than past perfect continuous. <i>She had been drawing for two hours when I brought her coffee. (duration takes 'had been drawing', whereas no duration takes 'was drawing')</i><br>✘ <b>has been drawing</b>: present perfect 'has been drawing' clashes with past simple 'brought'. <i>She has been drawing all morning. (up to present, whereas past 'brought' requires 'was drawing')</i><br>✘ <b>drew</b>: past simple 'drew' would suggest she started drawing *after* I brought her the coffee. <i>She thanked me when I brought her the coffee. (sequential past simple, whereas background action takes 'was drawing')</i>",
+    "✔ <b>had been searching</b>: French imparfait + 'depuis' ('nous cherchions depuis presque deux mois quand...') translates as PAST PERFECT CONTINUOUS ('had been searching').<br>✘ <b>were searching</b>: past continuous 'were searching' cannot combine with 'for almost two months' to express prior duration before 'offered'. <i>We were searching online listings when he called. (no duration -> 'were searching', whereas 'for... months' requires 'had been searching')</i><br>✘ <b>have been searching</b>: present perfect 'have been searching' clashes with past simple 'offered'. <i>We have been searching for two months now. (up to present, whereas past 'offered' requires 'had been searching')</i><br>✘ <b>searched</b>: past simple 'searched' does not convey the continuous two-month search culminating in 'offered'. <i>We searched several housing websites last week. (completed past action, whereas duration before 'offered' takes 'had been searching')</i>",
+    "✔ <b>had been receiving</b>: French imparfait + 'depuis' ('le récepteur recevait des paquets depuis quarante minutes quand...') translates as PAST PERFECT CONTINUOUS ('had been receiving').<br>✘ <b>was receiving</b>: past continuous 'was receiving' cannot combine with 'for forty minutes' to express prior duration before 'rolled in'. <i>The receiver was receiving strong signals when we tested it. (no duration -> 'was receiving', whereas 'for forty minutes' requires 'had been receiving')</i><br>✘ <b>has been receiving</b>: present perfect 'has been receiving' clashes with past simple 'rolled in'. <i>The receiver has been receiving data since noon. (up to present, whereas past 'rolled in' requires 'had been receiving')</i><br>✘ <b>received</b>: past simple 'received' does not show that transmission was still in progress when the fog arrived. <i>The receiver received ten thousand packets during the test. (completed past total, whereas ongoing duration takes 'had been receiving')</i>",
+    "✔ <b>was aligning</b>: with NO duration specified, the background action in progress when the neighbor knocked takes PAST CONTINUOUS ('was aligning').<br>✘ <b>had been aligning</b>: without a duration expression, English uses past continuous 'was aligning' rather than past perfect continuous. <i>I had been aligning the brackets for twenty minutes when she knocked. (duration takes 'had been aligning', whereas no duration takes 'was aligning')</i><br>✘ <b>have been aligning</b>: present perfect 'have been aligning' clashes with past simple 'knocked'. <i>I have been aligning shelves all morning. (up to present, whereas past 'knocked' requires 'was aligning')</i><br>✘ <b>aligned</b>: past simple 'aligned' would imply I aligned the bracket *after* opening the door. <i>I opened the door when the neighbor knocked. (sequential past simple, whereas background action takes 'was aligning')</i>",
+    "✔ <b>had had</b>: stative possession verb 'have' is incompatible with 'be + -ing', so French imparfait + 'depuis' ('elle avait cet objectif depuis moins d'une semaine quand...') takes PAST PERFECT SIMPLE ('had had').<br>✘ <b>had been having</b>: when 'have' means 'possess/own', it is stative and cannot take the continuous '-ing' form. <i>She had had the lens for a week when it broke. (stative possession 'have' uses simple 'had had', never '-ing')</i><br>✘ <b>had</b>: past simple 'had' does not express the prior duration ('for less than a week') leading up to 'stopped'. <i>She had a 50mm lens in her camera bag. (general past possession without 'for... week' + past event)</i><br>✘ <b>has had</b>: present perfect 'has had' clashes with past simple 'stopped'. <i>She has had the replacement lens for two months now. (up to present, whereas past 'stopped' requires 'had had')</i>",
+    "✔ <b>had been standing</b>: French imparfait + 'depuis' ('ils faisaient la queue depuis 45 minutes quand...') translates as PAST PERFECT CONTINUOUS ('had been standing').<br>✘ <b>were standing</b>: past continuous 'were standing' cannot combine with 'for forty-five minutes' to express prior duration before 'opened'. <i>They were standing near the counter when we spotted them. (no duration -> 'were standing', whereas 'for 45 minutes' requires 'had been standing')</i><br>✘ <b>have been standing</b>: present perfect 'have been standing' clashes with past simple 'opened'. <i>They have been standing in line since 7:00 a.m. (up to present, whereas past 'opened' requires 'had been standing')</i><br>✘ <b>stood</b>: past simple 'stood' does not convey the ongoing queue still in progress when the new lane opened. <i>They stood in line and then walked to security. (sequential completed actions, whereas ongoing at 'opened' takes 'had been standing')</i>",
+    "✔ <b>were giving</b>: with NO duration specified, the background action interrupted by the lamp dimming takes PAST CONTINUOUS ('were giving').<br>✘ <b>had been giving</b>: without a duration expression, English uses past continuous 'were giving' rather than past perfect continuous. <i>They had been giving their talk for ten minutes when the lamp dimmed. (duration takes 'had been giving', whereas no duration takes 'were giving')</i><br>✘ <b>have been giving</b>: present perfect 'have been giving' clashes with past simple 'dimmed'. <i>They have been giving presentations all morning. (up to present, whereas past 'dimmed' requires 'were giving')</i><br>✘ <b>gave</b>: past simple 'gave' would imply they gave the talk *after* the lamp dimmed. <i>They switched to the backup projector when the lamp dimmed. (sequential past simple, whereas interrupted action takes 'were giving')</i>",
+    "✔ <b>had been living</b>: French imparfait + 'depuis' ('il habitait à Marseille depuis sa première année quand...') translates as PAST PERFECT CONTINUOUS ('had been living').<br>✘ <b>was living</b>: past continuous 'was living' cannot combine with 'since his first year...' to express duration up to a past event ('received'). <i>He was living in Marseille in 2025. (no 'since' + milestone -> 'was living', whereas 'since...' + 'when... received' requires 'had been living')</i><br>✘ <b>has been living</b>: present perfect 'has been living' clashes with past simple 'received'. <i>He has been living in Vienna since February. (up to present, whereas past 'received' requires 'had been living')</i><br>✘ <b>lived</b>: past simple 'lived' does not express the continuous span from first year right up to 'received'. <i>He lived in Marseille before moving to Austria. (general past period without 'when he received')</i>",
+    "✔ <b>had been making</b>: French imparfait + 'depuis' ('nous fabriquions notre lessive depuis plus d'un an quand...') translates as PAST PERFECT CONTINUOUS ('had been making').<br>✘ <b>were making</b>: past continuous 'were making' cannot combine with 'for over a year' to express prior duration before 'shared'. <i>We were making a fresh batch of detergent when you called. (no duration -> 'were making', whereas 'for over a year' requires 'had been making')</i><br>✘ <b>have been making</b>: present perfect 'have been making' clashes with past simple 'shared'. <i>We have been making our own detergent for over a year now. (up to present, whereas past 'shared' requires 'had been making')</i><br>✘ <b>made</b>: past simple 'made' fails to convey the ongoing habit over a year leading up to 'shared'. <i>We made two liters of detergent last Sunday. (single past batch, whereas ongoing duration takes 'had been making')</i>",
+    "✔ <b>had wondered</b>: stative mental verb 'wonder' (or simple duration state) with 'for two days' before a past discovery ('spotted') takes PAST PERFECT SIMPLE ('had wondered').<br>✘ <b>was wondering</b>: past continuous 'was wondering' cannot combine with 'for two days' to express prior duration before 'spotted'. <i>I was wondering about the circuit when I spotted the error. (no duration -> 'was wondering', whereas 'for two days' requires 'had wondered')</i><br>✘ <b>have wondered</b>: present perfect 'have wondered' clashes with past simple 'spotted'. <i>I have wondered about that for two days now. (up to present, whereas past 'spotted' requires 'had wondered')</i><br>✘ <b>wondered</b>: past simple 'wondered' does not clearly show the two-day duration culminating in the past discovery. <i>I wondered why the LED didn't light up. (general past thought without 'for two days' + milestone)</i>",
+    "✔ <b>bought</b>: mirroring the textbook example ('He has been working in Paris since he met her — Il travaille à Paris depuis qu'il l'a rencontrée'), the action in the 'since'-clause ('buying the laptop') is a completed past event, so English uses the PRETERITE ('bought').<br>✘ <b>has bought</b>: buying the laptop is a single completed past event, not a state still continuing now, so preterite 'bought' is required. <i>He has worked faster since he has owned the M5. (ongoing possession 'own' takes present perfect, whereas single action 'buy' takes preterite 'bought')</i><br>✘ <b>buys</b>: present simple 'buys' is ungrammatical in a temporal 'since'-clause referring to a past event. <i>He works fast whenever he buys new gear. ('whenever' + habit, not temporal 'since')</i><br>✘ <b>will buy</b>: future 'will buy' clashes with the past starting event of a 'since'-clause. <i>He will work faster when he buys a new laptop. (future 'when'-clause, not past 'since'-clause)</i>",
+    "✔ <b>has practiced</b>: mirroring the textbook contrast ('He has been working in Paris since he has known her — Il travaille à Paris depuis qu'il la connaît'), when the action/state in the 'since'-clause is STILL ONGOING, English uses the PRESENT PERFECT ('has practiced').<br>✘ <b>practiced</b>: preterite 'practiced' would imply he practiced once in the past and stopped, whereas he is still actively practicing now. <i>He felt better after he practiced yesterday. (finished past event takes preterite, whereas ongoing activity takes 'has practiced')</i><br>✘ <b>practices</b>: present simple 'practices' is not used in a temporal 'since'-clause (= 'depuis que') to express an ongoing duration. <i>He practices German every evening. (standalone habit, whereas temporal 'since'-clause takes 'has practiced')</i><br>✘ <b>will practice</b>: future 'will practice' cannot follow temporal 'since' (= 'depuis que'). <i>He will improve when he practices more. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>are</b>: mirroring the textbook 'Be careful!' note ('Since peut aussi être suivi entre autres d'un présent lorsqu'il a le sens de puisque : Ex. Since you're late, we won't have time to go'), causal 'since' (= 'puisque') takes PRESENT SIMPLE ('are').<br>✘ <b>have been</b>: present perfect 'have been' would turn 'since' into temporal 'depuis que' ('since you have been late'), whereas the meaning here is causal 'puisque' ('since you are already late'). <i>We've been waiting since you've been late. (temporal duration vs. causal reason 'Since you are late')</i><br>✘ <b>were</b>: past simple 'were' clashes with the current situation and future result 'we won't have time'. <i>Since you were late yesterday, we missed the train. (past cause + past result, not present cause + future result)</i><br>✘ <b>will be</b>: future 'will be' clashes with 'already', which describes a present fact. <i>Since you're already late, let's hurry. (present fact takes 'are', not 'will be')</i>",
+    "✔ <b>switched</b>: switching cameras is a single completed past event, so the temporal 'since'-clause (= 'depuis qu'elle est passée...') requires the PRETERITE ('switched').<br>✘ <b>has switched</b>: switching to full-frame happened once in the past; use preterite 'switched' for completed past starting events. <i>She has taken great photos since she has had the R6. (ongoing possession 'have' takes present perfect, whereas single transition 'switch' takes preterite)</i><br>✘ <b>switches</b>: present simple 'switches' cannot refer to a past starting point after temporal 'since'. <i>She gets better light whenever she switches lenses. ('whenever' + habit, not temporal 'since')</i><br>✘ <b>had switched</b>: past perfect 'had switched' belongs with a past-perfect main clause ('She had been taking... since she had switched'), not present perfect 'has been taking'. <i>She had taken great shots since she had switched cameras. (past-in-the-past context, whereas present perfect main clause takes preterite)</i>",
+    "✔ <b>have known</b>: mirroring the exact textbook example ('since he has known her'), 'knowing each other' is a continuous state still true today, so the 'since'-clause takes PRESENT PERFECT ('have known').<br>✘ <b>knew</b>: because 'know' is a state that still continues right now, English uses present perfect 'have known' rather than preterite 'knew'. <i>We met in 2024, and we have worked together since we have known each other. (ongoing state takes 'have known', whereas 'meet' takes preterite 'met')</i><br>✘ <b>know</b>: present simple 'know' is ungrammatical in a temporal 'since'-clause (= 'depuis que'). <i>We know each other very well. (standalone state, whereas temporal 'since'-clause requires 'have known')</i><br>✘ <b>will know</b>: future 'will know' cannot follow temporal 'since'. <i>We'll collaborate once we know the schedule. (future 'once'-clause, not temporal 'since')</i>",
+    "✔ <b>predicts</b>: here 'since' means 'puisque / étant donné que' (causal 'since'), so it takes PRESENT SIMPLE ('predicts').<br>✘ <b>predicted</b>: past simple 'predicted' refers to an outdated forecast rather than the current forecast guiding tonight's plan. <i>Yesterday's forecast predicted rain. (past report, whereas current reason takes present 'predicts')</i><br>✘ <b>will predict</b>: the forecast already predicts clear skies right now; causal 'since' takes present simple 'predicts'. <i>Since it predicts clear skies, let's set up the gear. (present state takes 'predicts', not 'will predict')</i><br>✘ <b>had predicted</b>: past perfect 'had predicted' clashes with the present/future suggestion 'let's set up'. <i>The forecast had predicted fog before the wind shifted. (past-in-the-past, not current reason)</i>",
+    "✔ <b>improved</b>: improving the audio setup was a completed past action that triggered the growth, so the temporal 'since'-clause takes the PRETERITE ('improved').<br>✘ <b>have improved</b>: because 'improved' refers to a specific past change made to the workflow, English uses preterite 'improved'. <i>Views have grown since we have been uploading weekly. (ongoing action takes present perfect, whereas specific past change takes preterite)</i><br>✘ <b>improve</b>: present simple 'improve' cannot follow temporal 'since' (= 'depuis que') to mark a past event. <i>Views rise whenever we improve our thumbnails. ('whenever' + habit, not temporal 'since')</i><br>✘ <b>will improve</b>: future 'will improve' cannot follow temporal 'since'. <i>Watch time will grow when we improve the audio. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>has lived</b>: living in Austria is an ongoing situation that still continues right now, so the temporal 'since'-clause takes PRESENT PERFECT ('has lived').<br>✘ <b>lived</b>: preterite 'lived' would imply she no longer lives in Austria, clashing with her ongoing weekend exploration. <i>She visited many museums while she lived in Austria. (finished past stay takes preterite, whereas ongoing residence takes 'has lived')</i><br>✘ <b>lives</b>: present simple 'lives' is ungrammatical in a temporal 'since'-clause (= 'depuis qu'elle habite...'). <i>She lives near Gasometer in Vienna. (standalone fact, whereas temporal 'since'-clause requires 'has lived')</i><br>✘ <b>will live</b>: future 'will live' cannot follow temporal 'since'. <i>She'll explore the city when she lives there. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>are</b>: here 'since' means 'puisque' (causal 'since' = 'because'), so it is followed by PRESENT SIMPLE ('are').<br>✘ <b>have been</b>: present perfect 'have been' would mean 'ever since you became fluent', whereas the speaker is simply stating a current reason ('puisque tu es bilingue'). <i>Since you're fluent, please check my draft. (causal 'puisque' takes present 'are', not 'have been')</i><br>✘ <b>were</b>: past simple 'were' implies the listener is no longer fluent. <i>When you were in London, your English improved rapidly. (past timeframe, not current ability)</i><br>✘ <b>will be</b>: future 'will be' clashes with asking for help right now. <i>Since you are fluent, your feedback will be invaluable. (current ability takes 'are', not 'will be')</i>",
+    "✔ <b>silenced</b>: enabling the 'Silence Unknown Callers' setting was a single completed past action, so the temporal 'since'-clause takes the PRETERITE ('silenced').<br>✘ <b>have silenced</b>: because turning on the setting was a single completed past event, preterite 'silenced' is required. <i>I've had peace since I've been using this filter. (ongoing use takes present perfect, whereas one-time toggle takes preterite)</i><br>✘ <b>silence</b>: present simple 'silence' cannot refer to a past starting action after temporal 'since'. <i>I get fewer interruptions when I silence notifications. ('when' + habit, not temporal 'since')</i><br>✘ <b>will silence</b>: future 'will silence' cannot follow temporal 'since'. <i>I'll get fewer spam calls when I silence unknown numbers. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>have connected</b>: maintaining an active integration between Tally.so and Google Sheets is an ongoing state still in effect today, so PRESENT PERFECT ('have connected' / 'have had connected') is appropriate here.<br>✘ <b>connect</b>: present simple 'connect' is ungrammatical in a temporal 'since'-clause (= 'depuis que'). <i>They connect forms to spreadsheets for every client. (standalone habit, whereas temporal 'since'-clause requires 'have connected')</i><br>✘ <b>will connect</b>: future 'will connect' cannot follow temporal 'since'. <i>They'll save time once they connect the form. (future 'once'-clause, not temporal 'since')</i><br>✘ <b>are connecting</b>: present continuous 'are connecting' describes an action happening right at this second, not a past-to-present span. <i>They are connecting the webhook right now. (immediate action, not temporal 'since'-clause)</i>",
+    "✔ <b>doesn't board</b>: here 'since' means 'puisque' (causal 'since'), and scheduled departure times use PRESENT SIMPLE ('doesn't board').<br>✘ <b>hasn't boarded</b>: present perfect 'hasn't boarded' would mean 'ever since it didn't board' (nonsensical), rather than causal 'puisque'. <i>Since the plane doesn't board until 3:45, let's relax. (causal 'puisque' + timetable takes present simple 'doesn't board')</i><br>✘ <b>didn't board</b>: past simple 'didn't board' refers to a past flight, clashing with 'we have plenty of time'. <i>Yesterday's flight didn't board on time. (past event, not an upcoming 3:45 p.m. flight)</i><br>✘ <b>hadn't boarded</b>: past perfect 'hadn't boarded' clashes with present 'we have plenty of time'. <i>The plane hadn't boarded yet when we reached the gate. (past-in-the-past, not current plan)</i>",
+    "✔ <b>printed</b>: 3D-printing the trays was a completed past action that created the current clean state, so the temporal 'since'-clause takes the PRETERITE ('printed').<br>✘ <b>have printed</b>: because printing that set of trays is a completed past event, preterite 'printed' is required. <i>My desk has stayed tidy since I've been using Gridfinity. (ongoing use takes present perfect, whereas completed print takes preterite)</i><br>✘ <b>print</b>: present simple 'print' cannot mark a past starting event after temporal 'since'. <i>My desk gets messy whenever I print large prototypes. ('whenever' + habit, not temporal 'since')</i><br>✘ <b>will print</b>: future 'will print' cannot follow temporal 'since'. <i>My desk will look cleaner when I print the trays. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>has avoided</b>: avoiding caffeine in the afternoon is an ongoing habit that continues right up to the present, so the temporal 'since'-clause takes PRESENT PERFECT ('has avoided').<br>✘ <b>avoided</b>: preterite 'avoided' would suggest a single past occasion rather than an ongoing daily habit still in force. <i>He felt jittery when he drank espresso at 5:00 p.m. (single past occasion takes preterite, whereas ongoing habit takes 'has avoided')</i><br>✘ <b>avoids</b>: present simple 'avoids' is ungrammatical in a temporal 'since'-clause (= 'depuis qu'il évite...'). <i>He avoids caffeine after 2:00 p.m. (standalone habit, whereas temporal 'since'-clause requires 'has avoided')</i><br>✘ <b>will avoid</b>: future 'will avoid' cannot follow temporal 'since'. <i>He'll sleep better when he avoids afternoon coffee. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>are</b>: here 'since' means 'puisque / étant donné que' (causal 'since'), so it takes PRESENT SIMPLE ('are').<br>✘ <b>have been</b>: present perfect 'have been' would shift the meaning to temporal duration ('ever since you became familiar'), rather than a logical premise ('puisque tu maîtrises déjà...'). <i>Since you are familiar with Python, Julia will feel intuitive. (causal 'puisque' takes present 'are')</i><br>✘ <b>were</b>: past simple 'were' implies you have forgotten MATLAB and Python. <i>You were familiar with MATLAB during your internship. (past context, not current knowledge)</i><br>✘ <b>will be</b>: future 'will be' clashes with 'already', which describes a present state. <i>Since you're already comfortable with Python, let's start. (present fact takes 'are', not 'will be')</i>",
+    "✔ <b>replaced</b>: replacing the router was a single completed past action, so the temporal 'since'-clause takes the PRETERITE ('replaced').<br>✘ <b>has replaced</b>: because replacing the router happened once in the past, preterite 'replaced' is required. <i>The connection has been fast since we've had the new router. (ongoing possession takes present perfect, whereas single replacement takes preterite)</i><br>✘ <b>replaces</b>: present simple 'replaces' cannot mark a past event after temporal 'since'. <i>The connection drops whenever the router restarts. ('whenever' + habit, not temporal 'since')</i><br>✘ <b>will replace</b>: future 'will replace' cannot follow temporal 'since'. <i>The Wi-Fi will improve when he replaces the router. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>has worked</b>: working in the international lab team is an ongoing situation still continuing now, so the temporal 'since'-clause takes PRESENT PERFECT ('has worked').<br>✘ <b>worked</b>: preterite 'worked' would imply she no longer works in that team, clashing with her ongoing progress. <i>She improved rapidly while she worked in London. (finished past job takes preterite, whereas ongoing job takes 'has worked')</i><br>✘ <b>works</b>: present simple 'works' is ungrammatical in a temporal 'since'-clause (= 'depuis qu'elle travaille...'). <i>She works in an international research group. (standalone fact, whereas temporal 'since'-clause requires 'has worked')</i><br>✘ <b>will work</b>: future 'will work' cannot follow temporal 'since'. <i>She'll gain confidence when she works abroad. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>owns</b>: here 'since' means 'puisque' (causal 'since'), and stative possession takes PRESENT SIMPLE ('owns').<br>✘ <b>has owned</b>: present perfect 'has owned' would mean 'ever since neither of us owned a car', whereas the meaning is causal 'puisque'. <i>Since neither of us owns a car, we'll buy transit passes. (causal 'puisque' takes present simple 'owns')</i><br>✘ <b>owned</b>: past simple 'owned' refers to the past rather than our upcoming semester in Vienna. <i>Neither of us owned a car during high school. (past fact, not current/upcoming situation)</i><br>✘ <b>will own</b>: stative verb 'own' in a causal 'since'-clause uses present simple 'owns' for a settled fact. <i>Since we don't own a car, public transit is ideal. (present fact takes 'owns', not 'will own')</i>",
+    "✔ <b>found</b>: finding the recipe book was a single completed past event, so the temporal 'since'-clause takes the PRETERITE ('found').<br>✘ <b>have found</b>: because finding the book happened once in the past, preterite 'found' is required. <i>I've cooked better meals since I've owned that cookbook. (ongoing ownership takes present perfect, whereas single discovery takes preterite)</i><br>✘ <b>find</b>: present simple 'find' cannot mark a past starting event after temporal 'since'. <i>I try new recipes whenever I find fresh squash at the market. ('whenever' + habit, not temporal 'since')</i><br>✘ <b>will find</b>: future 'will find' cannot follow temporal 'since'. <i>I'll cook more squash when I find a good recipe. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>has practiced</b>: practicing breathing techniques every morning is an ongoing habit still continuing now, so the temporal 'since'-clause takes PRESENT PERFECT ('has practiced').<br>✘ <b>practiced</b>: preterite 'practiced' would imply a single past practice rather than an ongoing daily routine. <i>He felt calmer after he practiced breathing before the test. (single past occasion takes preterite, whereas ongoing habit takes 'has practiced')</i><br>✘ <b>practices</b>: present simple 'practices' is ungrammatical in a temporal 'since'-clause (= 'depuis qu'il pratique...'). <i>He practices breathing exercises every morning. (standalone habit, whereas temporal 'since'-clause requires 'has practiced')</i><br>✘ <b>will practice</b>: future 'will practice' cannot follow temporal 'since'. <i>He'll feel calmer when he practices those techniques. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>is</b>: here 'since' means 'puisque' (causal 'since' = 'because'), so it takes PRESENT SIMPLE ('is').<br>✘ <b>has been</b>: present perfect 'has been' would shift the focus to how long it has been sitting there ('depuis qu'il est arrivé'), rather than the causal premise 'puisque le colis est déjà au relais'. <i>Since the parcel is already there, let's pick it up. (causal 'puisque' takes present 'is')</i><br>✘ <b>was</b>: past simple 'was' implies the parcel is no longer at the locker. <i>The parcel was delivered to the locker at noon. (past delivery event, not current location)</i><br>✘ <b>will be</b>: future 'will be' clashes with 'already', which indicates present availability. <i>Since it is already at the locker, we can grab it now. (present state takes 'is', not 'will be')</i>",
+    "✔ <b>installed</b>: installing the weatherstripping tape was a single completed past action, so the temporal 'since'-clause takes the PRETERITE ('installed').<br>✘ <b>have installed</b>: because installing the tape was a single completed past job, preterite 'installed' is required. <i>The flat has stayed warm since we've had insulated windows. (ongoing state takes present perfect, whereas single installation takes preterite)</i><br>✘ <b>install</b>: present simple 'install' cannot mark a past starting event after temporal 'since'. <i>Rooms stay warmer when you install proper insulation. ('when' + general truth, not temporal 'since')</i><br>✘ <b>will install</b>: future 'will install' cannot follow temporal 'since'. <i>The flat will stay warmer when we install the tape. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>have attended</b>: attending German classes together is an ongoing activity still in progress, so the temporal 'since'-clause takes PRESENT PERFECT ('have attended').<br>✘ <b>attended</b>: preterite 'attended' would imply the classes are finished and over, whereas they are still attending them. <i>We learned basic phrases when we attended a summer course. (finished past course takes preterite, whereas ongoing classes take 'have attended')</i><br>✘ <b>attend</b>: present simple 'attend' is ungrammatical in a temporal 'since'-clause (= 'depuis que nous suivons...'). <i>We attend German classes twice a week. (standalone habit, whereas temporal 'since'-clause requires 'have attended')</i><br>✘ <b>will attend</b>: future 'will attend' cannot follow temporal 'since'. <i>We'll learn more when we attend classes in Vienna. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>have</b>: here 'since' means 'puisque' (causal 'since'), and stative possession takes PRESENT SIMPLE ('have').<br>✘ <b>have had</b>: present perfect 'have had' would mean 'ever since you got the coordinates', rather than the causal premise 'puisque tu as les coordonnées'. <i>Since you have the address, please share the link. (causal 'puisque' takes present simple 'have')</i><br>✘ <b>had</b>: past simple 'had' implies you no longer have the coordinates. <i>You had the coordinates saved on your old phone. (past possession, not current possession)</i><br>✘ <b>will have</b>: future 'will have' clashes with asking you to pin them right now. <i>Since you have the coordinates right there, send them over. (present possession takes 'have', not 'will have')</i>",
+    "✔ <b>set</b>: setting the Apple Watch alarm was a single completed past action, so the temporal 'since'-clause takes the PRETERITE ('set').<br>✘ <b>have set</b>: because configuring the alarm was a single completed past action, preterite 'set' is required. <i>I've woken up on time since I've been using a silent alarm. (ongoing use takes present perfect, whereas one-time setup takes preterite)</i><br>✘ <b>sets</b>: present simple 'sets' disagrees with subject 'I' and cannot mark a past event after temporal 'since'. <i>I always set two alarms before an early exam. (habit without 'since', not temporal 'since'-clause)</i><br>✘ <b>will set</b>: future 'will set' cannot follow temporal 'since'. <i>I won't oversleep when I set my watch alarm. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>have interacted</b>: interacting with their audience in the comments is an ongoing practice that still continues today, so PRESENT PERFECT ('have interacted') fits the ongoing state.<br>✘ <b>interacted</b>: preterite 'interacted' would suggest they interacted once in the past and stopped. <i>They gained subscribers after they interacted during the livestream. (single past stream takes preterite, whereas ongoing practice takes 'have interacted')</i><br>✘ <b>interact</b>: present simple 'interact' is ungrammatical in a temporal 'since'-clause (= 'depuis qu'ils interagissent...'). <i>They interact with viewers after every upload. (standalone habit, whereas temporal 'since'-clause requires 'have interacted')</i><br>✘ <b>will interact</b>: future 'will interact' cannot follow temporal 'since'. <i>Viewers will stay loyal when they interact more. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>is</b>: here 'since' means 'puisque' (causal 'since' = 'because'), describing a current state with PRESENT SIMPLE ('is').<br>✘ <b>has been</b>: present perfect 'has been' would focus on duration ('ever since it dropped to 5%'), whereas the speaker is giving an immediate causal reason ('puisque la batterie est à 5 %'). <i>Since the battery is nearly dead, let's change it now. (causal 'puisque' takes present 'is')</i><br>✘ <b>was</b>: past simple 'was' refers to a past battery state rather than the current level. <i>The battery was low at the end of yesterday's shoot. (past state, not current level)</i><br>✘ <b>will be</b>: future 'will be' clashes with swapping the battery right now because it is already at 5%. <i>Since it is down to 5%, I need a spare right away. (present state takes 'is', not 'will be')</i>",
+    "✔ <b>left</b>: leaving/moving his phone out of the bedroom (as a decisive past change) takes the PRETERITE ('left') in a temporal 'since'-clause.<br>✘ <b>has left</b>: when viewed as the specific past decision/event that initiated the change, English uses preterite 'left'. <i>He has slept better since he has kept his phone in the kitchen. (ongoing state 'keep' takes present perfect, whereas initial action 'leave' takes preterite)</i><br>✘ <b>leaves</b>: present simple 'leaves' is ungrammatical in a temporal 'since'-clause (= 'depuis que'). <i>He leaves his phone in the hallway every night. (standalone habit, whereas temporal 'since'-clause requires past/perfect)</i><br>✘ <b>will leave</b>: future 'will leave' cannot follow temporal 'since'. <i>He'll wake up fresher when he leaves his phone outside. (future 'when'-clause, not temporal 'since')</i>",
+    "✔ <b>have known</b>: mirroring the textbook example ('since he has known her'), 'knowing our neighbors' is an ongoing state still true today, so the 'since'-clause takes PRESENT PERFECT ('have known').<br>✘ <b>knew</b>: because 'know' is a state continuing right up to the present moment, English uses present perfect 'have known' rather than preterite 'knew'. <i>We felt welcome the day we met them, and we've felt at home since we have known them. (ongoing state takes 'have known', whereas 'meet' takes preterite 'met')</i><br>✘ <b>know</b>: present simple 'know' is ungrammatical in a temporal 'since'-clause (= 'depuis que nous connaissons...'). <i>We know all our neighbors by first name. (standalone state, whereas temporal 'since'-clause requires 'have known')</i><br>✘ <b>will know</b>: future 'will know' cannot follow temporal 'since'. <i>We'll feel more settled once we know the neighbors. (future 'once'-clause, not temporal 'since')</i>",
+    "✔ <b>is</b>: here 'since' means 'puisque' (causal 'since' = 'because'), so it takes PRESENT SIMPLE ('is').<br>✘ <b>has been</b>: present perfect 'has been' would mean 'ever since everyone became ready', rather than the immediate causal premise 'puisque tout le monde est prêt'. <i>Since everyone is ready, let's get started. (causal 'puisque' takes present 'is')</i><br>✘ <b>was</b>: past simple 'was' refers to the past, clashing with 'let's begin' right now. <i>Everyone was ready ten minutes ago. (past statement, not current readiness)</i><br>✘ <b>will be</b>: future 'will be' clashes with starting the seminar right now. <i>Since everyone is ready now, please take your seats. (present state takes 'is', not 'will be')</i>"
+  ],
+  "full": "<h3>Translating <i>Depuis</i>: Tenses with <i>For</i> and <i>Since</i></h3><p><b>1. <i>For</i> (Duration) vs. <i>Since</i> (Starting Point)</b></p><ul><li><b><i>For</i></b> introduces a period of time / duration: <i>for 10 minutes / 2 hours / 6 months / 3 years / centuries / a long time</i>.</li><li><b><i>Since</i></b> introduces a precise date, year, hour, or starting event: <i>since May (10th) / 2010 / last year / 10 o'clock / yesterday / the last war / I was a child / my father died</i>.</li></ul><p><b>2. French Present + <i>depuis</i> &rarr; Present Perfect Simple or Continuous</b></p><ul><li><b>Continuous preferred for action verbs:</b> <i>He <b>has been living</b> in Paris <b>for</b> 2 years / <b>since</b> last year.</i> (Also translates <i>Cela fait 2 ans qu'il... / Voilà 2 ans qu'il... / Il y a 2 ans qu'il...</i>).</li><li><b>Simple required for stative verbs (incompatible with <i>be + -ing</i>):</b> <i>He <b>has known</b> her <b>for</b> 10 years.</i></li></ul><p><b>3. Questions: <i>Depuis combien de temps</i> &amp; <i>Depuis quand</i></b></p><ul><li><i>Depuis combien de temps + présent</i> &rarr; <i><b>How long</b> + present perfect</i>: <i><b>How long have you been learning</b> English?</i></li><li><i>Depuis quand</i> &rarr; <i><b>Since when</b></i> or <i><b>How long</b></i>.</li></ul><p><b>4. French Imparfait + <i>depuis</i> &rarr; Past Perfect Simple or Continuous</b></p><ul><li><b>With a specified duration:</b> <i>He <b>had been sleeping</b> for 3 hours when she arrived.</i> (<i>Il dormait depuis 3 heures quand elle est arrivée.</i>)</li><li><b>Without a specified duration (cf. past continuous):</b> <i>He <b>was sleeping</b> when she arrived.</i> (<i>Il dormait quand elle est arrivée.</i>)</li></ul><p><b>5. Clauses After <i>Since</i> (<i>depuis que</i> vs. <i>puisque</i>)</b></p><ul><li><b>Preterite</b> when the starting event is a completed past action: <i>He has been working in Paris since he <b>met</b> her.</i></li><li><b>Present perfect</b> when the state/action in the <i>since</i>-clause is still ongoing: <i>He has been working in Paris since he <b>has known</b> her.</i></li><li><b>Causal <i>since</i> (= <i>puisque</i>):</b> takes normal tenses such as the present: <i><b>Since you're</b> late, we won't have time to go.</i></li></ul>",
+  "q": [
+    [
+      "Our computational neuroscience lab has been running neural network simulations ___ over six months.",
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    [
+      "Enzo has been studying civil and electrical engineering at Centrale Méditerranée ___ September 2024.",
+      "since",
+      "for",
+      "from",
+      "ago"
+    ],
+    [
+      "Alexia has been practicing studio portrait photography ___ she was fourteen years old.",
+      "since",
+      "for",
+      "when",
+      "during"
+    ],
+    [
+      "That custom Gridfinity SD card holder design has been sitting on Cults3D ___ a long time without any updates.",
+      "for",
+      "since",
+      "ago",
+      "while"
+    ],
+    [
+      "We have been waiting at the Lyon-Saint Exupéry boarding gate ___ ten o'clock this morning.",
+      "since",
+      "for",
+      "from",
+      "at"
+    ],
+    [
+      "My father has been restoring vintage mechanical watches in his workshop ___ more than thirty years.",
+      "for",
+      "since",
+      "during",
+      "ago"
+    ],
+    [
+      "The municipal fiber-optic network in our Marseille neighborhood has been offline ___ yesterday afternoon.",
+      "since",
+      "for",
+      "from",
+      "ago"
+    ],
+    [
+      "Stone arches and vaulted cathedrals have fascinated structural engineers ___ centuries.",
+      "for",
+      "since",
+      "during",
+      "ago"
+    ],
+    [
+      "We haven't had a single rainy weekend in Provence ___ May 10th.",
+      "since",
+      "for",
+      "on",
+      "from"
+    ],
+    [
+      "The thermal air conditioner in the living room has been running quietly ___ ten minutes.",
+      "for",
+      "since",
+      "ago",
+      "in"
+    ],
+    [
+      "International trade across the Alpine passes has expanded dramatically ___ the end of the last war.",
+      "since",
+      "for",
+      "during",
+      "after"
+    ],
+    [
+      "I have been trying to compile this C++ optical simulation without warnings ___ two hours.",
+      "for",
+      "since",
+      "ago",
+      "while"
+    ],
+    [
+      "My grandmother has lived in that stone farmhouse overlooking the valley ___ my grandfather passed away.",
+      "since",
+      "for",
+      "when",
+      "until"
+    ],
+    [
+      "The university library has kept its digital archives open to exchange students ___ 2010.",
+      "since",
+      "for",
+      "in",
+      "from"
+    ],
+    [
+      "We have been renting this bright two-room apartment near the Prado ___ last year.",
+      "since",
+      "for",
+      "in",
+      "ago"
+    ],
+    [
+      "That external Corsair SSD has been backing up our 4K gameplay footage ___ almost forty-five minutes.",
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    [
+      "Nobody has touched the antique barometer on the hallway wall ___ the day we moved in.",
+      "since",
+      "for",
+      "on",
+      "when"
+    ],
+    [
+      "The Austrian embassy has been processing student visa applications electronically ___ early January.",
+      "since",
+      "for",
+      "in",
+      "from"
+    ],
+    [
+      "I have been looking for a compact Ryobi 18V brushless drill at a fair secondhand price ___ three weeks.",
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    [
+      "Our channel's subscriber count has grown steadily ___ we switched from FTB Skies to Techopolis 3.",
+      "since",
+      "for",
+      "when",
+      "after"
+    ],
+    [
+      "The main lecture hall at Centrale Méditerranée has been undergoing acoustic renovations ___ the start of the summer break.",
+      "since",
+      "for",
+      "during",
+      "from"
+    ],
+    [
+      "We have been discussing the subletting terms with our close friend ___ nearly a fortnight.",
+      "for",
+      "since",
+      "ago",
+      "while"
+    ],
+    [
+      "That vintage Canon FD 50mm prime lens has belonged to my uncle ___ his university days in Lyon.",
+      "since",
+      "for",
+      "during",
+      "when"
+    ],
+    [
+      "The automated web-scraping script has been collecting real-estate listings without a single crash ___ midnight.",
+      "since",
+      "for",
+      "at",
+      "from"
+    ],
+    [
+      "They have been planning their four-month exchange stay in Vienna ___ more than half a year.",
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    [
+      "No one has sailed across that shallow lagoon ___ the coastal storm destroyed the wooden pier.",
+      "since",
+      "for",
+      "when",
+      "until"
+    ],
+    [
+      "Our MacBook Air M5 has been running local language models smoothly ___ the day we unboxed it.",
+      "since",
+      "for",
+      "on",
+      "from"
+    ],
+    [
+      "The high-speed TGV line between Paris and Marseille has carried millions of passengers ___ it opened in 2001.",
+      "since",
+      "for",
+      "when",
+      "in"
+    ],
+    [
+      "I haven't eaten any homemade potimarron gratin ___ Thanksgiving dinner.",
+      "since",
+      "for",
+      "at",
+      "during"
+    ],
+    [
+      "The optical bench laser has maintained phase-lock stability ___ forty-eight consecutive hours.",
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    [
+      "Enzo and Alexia ___ in their apartment near the Prado in Marseille for over a year now.",
+      "have been living",
+      "are living",
+      "live",
+      "lived"
+    ],
+    [
+      "Enzo ___ his lab partner from Centrale Méditerranée for nearly three years.",
+      "has known",
+      "has been knowing",
+      "knows",
+      "knew"
+    ],
+    [
+      "It's been two years since he started, or more naturally: he ___ English with podcasts and TOEIC drills for two years.",
+      "has been learning",
+      "is learning",
+      "learns",
+      "learned"
+    ],
+    [
+      "My mother ___ an Apple Family subscription with me since I started my engineering degree.",
+      "has shared",
+      "is sharing",
+      "shares",
+      "shared"
+    ],
+    [
+      "We ___ custom Gridfinity storage boxes in matte PLA for the past four months.",
+      "have been printing",
+      "are printing",
+      "print",
+      "printed"
+    ],
+    [
+      "Alexia ___ that Canon EOS M50 Mark II camera since her first year of photography school.",
+      "has owned",
+      "has been owning",
+      "owns",
+      "owned"
+    ],
+    [
+      "I ___ furniture and installing heavy-duty wall anchors across Marseille since January 2026.",
+      "have been assembling",
+      "am assembling",
+      "assemble",
+      "assembled"
+    ],
+    [
+      "Our physics professor ___ in the quantum optics research group for twenty-two years.",
+      "has been working",
+      "is working",
+      "works",
+      "worked"
+    ],
+    [
+      "We ___ about this exchange semester in Vienna for over eight months!",
+      "have been talking",
+      "are talking",
+      "talk",
+      "talked"
+    ],
+    [
+      "I ___ a member of the student festival association Les Massiliades since last autumn.",
+      "have been",
+      "have been being",
+      "am",
+      "was"
+    ],
+    [
+      "Our automated Tally.so form ___ new client bookings directly into Google Sheets for six months.",
+      "has been feeding",
+      "is feeding",
+      "feeds",
+      "fed"
+    ],
+    [
+      "They ___ each other since their very first day of preparatory classes in Lyon.",
+      "have liked",
+      "have been liking",
+      "like",
+      "liked"
+    ],
+    [
+      "I ___ to optimize the audio chain in OBS Studio for the past two hours.",
+      "have been trying",
+      "am trying",
+      "try",
+      "tried"
+    ],
+    [
+      "My iPhone ___ permanently in silent mode since I bought my Apple Watch.",
+      "has been",
+      "is",
+      "has been being",
+      "was"
+    ],
+    [
+      "We ___ on the Wilson-Cowan neural rate model presentation for nearly three weeks.",
+      "have been working",
+      "are working",
+      "work",
+      "worked"
+    ],
+    [
+      "He ___ that second-hand Canon R6 Mark II body for almost a year now.",
+      "has had",
+      "has been having",
+      "has",
+      "had"
+    ],
+    [
+      "Voilà trois jours qu'il pleut sur Marseille : it ___ non-stop in Marseille for three days.",
+      "has been raining",
+      "is raining",
+      "rains",
+      "rained"
+    ],
+    [
+      "I ___ to understand this non-linear differential equation since nine o'clock this morning.",
+      "have been trying",
+      "am trying",
+      "try",
+      "tried"
+    ],
+    [
+      "She ___ architectural design at the Marseille school of architecture since the start of the term.",
+      "has been studying",
+      "is studying",
+      "studies",
+      "studied"
+    ],
+    [
+      "We ___ about the scholarship confirmation from the international office for two weeks.",
+      "haven't heard",
+      "aren't hearing",
+      "don't hear",
+      "didn't hear"
+    ],
+    [
+      "The cooling fan on my laptop ___ loudly ever since I launched the local 14B parameter model.",
+      "has been spinning",
+      "is spinning",
+      "spins",
+      "spun"
+    ],
+    [
+      "They ___ the renovated tramway extension toward the southern districts for nearly a year.",
+      "have been building",
+      "are building",
+      "build",
+      "built"
+    ],
+    [
+      "I ___ that French holographic Dragonite card in a protective sleeve since I found it at the flea market.",
+      "have kept",
+      "am keeping",
+      "keep",
+      "kept"
+    ],
+    [
+      "Cela fait trois heures que je débogue ce script Python : I ___ this Python script for three hours.",
+      "have been debugging",
+      "am debugging",
+      "debug",
+      "debugged"
+    ],
+    [
+      "We ___ in Vienna at Viennabase 11 for two weeks now and already feel right at home.",
+      "have been staying",
+      "are staying",
+      "stay",
+      "stayed"
+    ],
+    [
+      "My partner ___ fluent German since she spent an exchange year in Munich during high school.",
+      "has spoken",
+      "has been speaking",
+      "speaks",
+      "spoke"
+    ],
+    [
+      "The Philips NeoPix projector ___ in the bedroom since we mounted the wall shelf last weekend.",
+      "has been sitting",
+      "is sitting",
+      "sits",
+      "sat"
+    ],
+    [
+      "Il y a cinq ans qu'ils collaborent sur des projets d'optique : they ___ on optics projects for five years.",
+      "have been collaborating",
+      "are collaborating",
+      "collaborate",
+      "collaborated"
+    ],
+    [
+      "I ___ why the feedback loop oscillates at 50 Hz ever since we replaced the capacitor.",
+      "haven't understood",
+      "haven't been understanding",
+      "don't understand",
+      "didn't understand"
+    ],
+    [
+      "We ___ filter coffee every single morning since we bought that burr grinder in Marseille.",
+      "have been brewing",
+      "are brewing",
+      "brew",
+      "brewed"
+    ],
+    [
+      "___ English with podcasts and interactive TOEIC exercises?",
+      "How long have you been learning",
+      "Since how long are you learning",
+      "How long do you learn",
+      "Since when do you learn"
+    ],
+    [
+      "___ your partner Alexia? — For almost three years now!",
+      "How long have you known",
+      "How long have you been knowing",
+      "How long do you know",
+      "Since how long have you known"
+    ],
+    [
+      "___ in that student residence near the Gasometer metro station in Vienna?",
+      "How long have they been living",
+      "How long are they living",
+      "Since how long have they lived",
+      "How long did they live"
+    ],
+    [
+      "___ that Gridfinity modular storage system on your workbench?",
+      "Since when have you been using",
+      "Since when do you use",
+      "Since how long have you used",
+      "From when are you using"
+    ],
+    [
+      "___ your freelance furniture assembly service on LeBonCoin and AlloVoisins?",
+      "How long have you been running",
+      "How long are you running",
+      "How long do you run",
+      "Since how long have you run"
+    ],
+    [
+      "___ that Canon EOS R6 Mark II mirrorless camera?",
+      "How long has she had",
+      "How long has she been having",
+      "How long does she have",
+      "Since how long has she had"
+    ],
+    [
+      "___ for the connecting KLM flight at Amsterdam Schiphol airport?",
+      "How long have you been waiting",
+      "How long are you waiting",
+      "How long do you wait",
+      "Since how long have you waited"
+    ],
+    [
+      "___ in the equipment division at Eiffage Construction Sud-Est?",
+      "Since when has he been working",
+      "Since when does he work",
+      "Since how long has he worked",
+      "From when is he working"
+    ],
+    [
+      "___ a member of the university photography club in Marseille?",
+      "How long has Alexia been",
+      "How long has Alexia been being",
+      "How long is Alexia",
+      "Since how long has Alexia been"
+    ],
+    [
+      "___ your Techopolis 3 modded Minecraft series on YouTube?",
+      "How long have you been recording",
+      "How long are you recording",
+      "How long do you record",
+      "Since how long have you recorded"
+    ],
+    [
+      "___ this local large language model on your MacBook Air M5?",
+      "Since when have you been running",
+      "Since when do you run",
+      "Since how long have you run",
+      "Since when are you running"
+    ],
+    [
+      "___ that vintage watch collection from your grandfather?",
+      "How long have you owned",
+      "How long have you been owning",
+      "How long do you own",
+      "Since how long have you owned"
+    ],
+    [
+      "___ to establish a stable free-space optical link across the lab roof?",
+      "How long have the students been trying",
+      "How long are the students trying",
+      "How long do the students try",
+      "Since how long have the students tried"
+    ],
+    [
+      "___ Spanish for your upcoming group presentation on corporate greenwashing?",
+      "Since when have you been practicing",
+      "Since when do you practice",
+      "Since how long have you practiced",
+      "Since when are you practicing"
+    ],
+    [
+      "___ how to solve second-order differential equations with Laplace transforms?",
+      "How long have you known",
+      "How long have you been knowing",
+      "How long do you know",
+      "Since how long have you known"
+    ],
+    [
+      "___ in the kitchen making that homemade chocolate-butter spread?",
+      "How long has your brother been",
+      "How long has your brother been being",
+      "How long is your brother",
+      "Since how long has your brother been"
+    ],
+    [
+      "___ that Xteink X4 Pro e-reader with custom CrossPoint firmware?",
+      "How long have you been using",
+      "How long are you using",
+      "How long do you use",
+      "Since how long have you used"
+    ],
+    [
+      "___ out of service on the RTM metro line in Marseille?",
+      "Since when has the escalator been",
+      "Since when is the escalator",
+      "Since how long has the escalator been",
+      "Since when has the escalator been being"
+    ],
+    [
+      "___ refurbished iPhones and collectible Pokémon cards on Vinted?",
+      "How long have you been selling",
+      "How long are you selling",
+      "How long do you sell",
+      "Since how long have you sold"
+    ],
+    [
+      "___ that your university is covering the KLM baggage allowance?",
+      "How long have you known",
+      "How long have you been knowing",
+      "How long do you know",
+      "Since how long have you known"
+    ],
+    [
+      "___ for the final architecture jury results in Marseille?",
+      "How long has she been waiting",
+      "How long is she waiting",
+      "How long does she wait",
+      "Since how long has she waited"
+    ],
+    [
+      "___ the Notion Second Brain workspace to organize your engineering courses?",
+      "Since when have you been using",
+      "Since when do you use",
+      "Since how long have you used",
+      "Since when are you using"
+    ],
+    [
+      "___ to each other? You seem like lifelong friends!",
+      "How long have you two been talking",
+      "How long are you two talking",
+      "How long do you two talk",
+      "Since how long have you two talked"
+    ],
+    [
+      "___ that studio apartment in Vienna's 11th district?",
+      "How long have they been renting",
+      "How long are they renting",
+      "How long do they rent",
+      "Since how long have they rented"
+    ],
+    [
+      "___ interested in computational neuroscience and neural rate models?",
+      "Since when have you been",
+      "Since when are you",
+      "Since how long have you been",
+      "Since when have you been being"
+    ],
+    [
+      "___ on that Fusion 360 cooling structure for the Ohm.me project?",
+      "How long has Enzo been working",
+      "How long is Enzo working",
+      "How long does Enzo work",
+      "Since how long has Enzo worked"
+    ],
+    [
+      "___ that BoursoBank account for your freelance handyman income?",
+      "How long have you had",
+      "How long have you been having",
+      "How long do you have",
+      "Since how long have you had"
+    ],
+    [
+      "___ as Head of Partnerships for the student festival association?",
+      "Since when has he been serving",
+      "Since when does he serve",
+      "Since how long has he served",
+      "Since when is he serving"
+    ],
+    [
+      "___ outside the main entrance of the Parc des Expositions?",
+      "How long have they been standing",
+      "How long are they standing",
+      "How long do they stand",
+      "Since how long have they stood"
+    ],
+    [
+      "___ that your connecting flight in Amsterdam has a two-hour layover?",
+      "How long have you known",
+      "How long have you been knowing",
+      "How long do you know",
+      "Since how long have you known"
+    ],
+    [
+      "He ___ soundly for three hours when his partner finally arrived home from her evening photography shoot.",
+      "had been sleeping",
+      "was sleeping",
+      "has been sleeping",
+      "slept"
+    ],
+    [
+      "He ___ soundly on the sofa when his partner unlocked the front door.",
+      "was sleeping",
+      "had been sleeping",
+      "has been sleeping",
+      "slept"
+    ],
+    [
+      "They ___ each other for ten years when they finally decided to rent an apartment together in Marseille.",
+      "had known",
+      "had been knowing",
+      "knew",
+      "have known"
+    ],
+    [
+      "I ___ the Python turbulence simulation for nearly forty minutes when the terminal suddenly threw a memory error.",
+      "had been running",
+      "was running",
+      "have been running",
+      "ran"
+    ],
+    [
+      "I ___ the Python turbulence simulation in VS Code when the lab power suddenly went out.",
+      "was running",
+      "had been running",
+      "have been running",
+      "ran"
+    ],
+    [
+      "She ___ in Vienna for six months when she realized she wanted to extend her architecture studies there.",
+      "had been living",
+      "was living",
+      "has been living",
+      "lived"
+    ],
+    [
+      "We ___ at the Lyon-Part-Dieu platform for over an hour when the loudspeaker finally announced the delay.",
+      "had been waiting",
+      "were waiting",
+      "have been waiting",
+      "waited"
+    ],
+    [
+      "We ___ on the platform at Lyon-Part-Dieu when the high-speed train pulled in.",
+      "were waiting",
+      "had been waiting",
+      "have been waiting",
+      "waited"
+    ],
+    [
+      "Enzo ___ that old MacBook Air M2 for nearly four years when he decided to upgrade to the M5 model.",
+      "had owned",
+      "had been owning",
+      "owned",
+      "has owned"
+    ],
+    [
+      "The 3D printer ___ smoothly for five hours when the matte PLA filament spool unexpectedly tangled.",
+      "had been printing",
+      "was printing",
+      "has been printing",
+      "printed"
+    ],
+    [
+      "The 3D printer ___ a batch of custom snowball makers when we walked into the workshop.",
+      "was printing",
+      "had been printing",
+      "has been printing",
+      "printed"
+    ],
+    [
+      "My mother ___ in that Lyon hospital for twenty-eight years when she finally retired last summer.",
+      "had been working",
+      "was working",
+      "has been working",
+      "worked"
+    ],
+    [
+      "I ___ that vintage watch on LeBonCoin for six months when a collector from Paris finally bought it.",
+      "had been advertising",
+      "was advertising",
+      "have been advertising",
+      "advertised"
+    ],
+    [
+      "We ___ in the library study room for three hours when the security guard reminded us it was closing time.",
+      "had been revising",
+      "were revising",
+      "have been revising",
+      "revised"
+    ],
+    [
+      "We ___ our statistical physics notes in the library when the fire alarm went off.",
+      "were revising",
+      "had been revising",
+      "have been revising",
+      "revised"
+    ],
+    [
+      "She ___ a member of the organizing committee for two years when she became Head of Partnerships.",
+      "had been",
+      "had been being",
+      "was",
+      "has been"
+    ],
+    [
+      "The audio track in OBS ___ silently for twenty minutes before I noticed the microphone cable was unplugged.",
+      "had been recording",
+      "was recording",
+      "has been recording",
+      "recorded"
+    ],
+    [
+      "I ___ my gameplay footage in CapCut Desktop when my external drive accidentally disconnected.",
+      "was editing",
+      "had been editing",
+      "have been editing",
+      "edited"
+    ],
+    [
+      "They ___ in that flat near the Old Port since 2021 when the landlord decided to sell the building.",
+      "had been living",
+      "were living",
+      "have been living",
+      "lived"
+    ],
+    [
+      "He ___ about the administrative error for weeks when the registrar finally sent a corrected transcript.",
+      "had been complaining",
+      "was complaining",
+      "has been complaining",
+      "complained"
+    ],
+    [
+      "Alexia ___ architectural sketches on her iPad when I brought her a cup of filter coffee.",
+      "was drawing",
+      "had been drawing",
+      "has been drawing",
+      "drew"
+    ],
+    [
+      "We ___ for a reliable subtenant for almost two months when our close friend offered to take the flat.",
+      "had been searching",
+      "were searching",
+      "have been searching",
+      "searched"
+    ],
+    [
+      "The optical receiver ___ clean data packets for forty minutes when thick coastal fog rolled in.",
+      "had been receiving",
+      "was receiving",
+      "has been receiving",
+      "received"
+    ],
+    [
+      "I ___ the wall bracket with my Parkside cross-line laser level when the neighbor knocked on the door.",
+      "was aligning",
+      "had been aligning",
+      "have been aligning",
+      "aligned"
+    ],
+    [
+      "She ___ that second-hand Canon lens for less than a week when the autofocus motor stopped working.",
+      "had had",
+      "had been having",
+      "had",
+      "has had"
+    ],
+    [
+      "They ___ in line at the KLM bag-drop counter for forty-five minutes when an agent opened a priority lane.",
+      "had been standing",
+      "were standing",
+      "have been standing",
+      "stood"
+    ],
+    [
+      "The students ___ an English presentation on Gustave Eiffel when the projector lamp suddenly dimmed.",
+      "were giving",
+      "had been giving",
+      "have been giving",
+      "gave"
+    ],
+    [
+      "He ___ in Marseille since his first year of engineering school when he received his TU Wien acceptance letter.",
+      "had been living",
+      "was living",
+      "has been living",
+      "lived"
+    ],
+    [
+      "We ___ homemade liquid laundry detergent from Marseille soap flakes for over a year when we shared the recipe.",
+      "had been making",
+      "were making",
+      "have been making",
+      "made"
+    ],
+    [
+      "I ___ why the feedback loop was unstable for two days when I spotted the reversed polarity on the breadboard.",
+      "had wondered",
+      "was wondering",
+      "have wondered",
+      "wondered"
+    ],
+    [
+      "Enzo has been working much faster on his CAD models since he ___ his MacBook Air M5.",
+      "bought",
+      "has bought",
+      "buys",
+      "will buy"
+    ],
+    [
+      "He has been feeling much more confident in his Austrian daily life since he ___ German with his neighbors.",
+      "has practiced",
+      "practiced",
+      "practices",
+      "will practice"
+    ],
+    [
+      "Since you ___ already late for the Marseille Saint-Charles shuttle, we won't have time to grab coffee first.",
+      "are",
+      "have been",
+      "were",
+      "will be"
+    ],
+    [
+      "Alexia has been taking incredible low-light street photos since she ___ to a full-frame sensor.",
+      "switched",
+      "has switched",
+      "switches",
+      "had switched"
+    ],
+    [
+      "We have been collaborating closely on optics research since we ___ each other in our first-year lab.",
+      "have known",
+      "knew",
+      "know",
+      "will know"
+    ],
+    [
+      "Since the weather forecast ___ clear skies tonight, let's set up the optical receiver on the roof terrace.",
+      "predicts",
+      "predicted",
+      "will predict",
+      "had predicted"
+    ],
+    [
+      "Our YouTube channel's watch time has doubled since we ___ the audio levels in CapCut.",
+      "improved",
+      "have improved",
+      "improve",
+      "will improve"
+    ],
+    [
+      "She has been exploring Vienna's historic architecture every weekend since she ___ in Austria.",
+      "has lived",
+      "lived",
+      "lives",
+      "will live"
+    ],
+    [
+      "Since you ___ fluent in both French and English, could you proofread my exchange motivation letter?",
+      "are",
+      "have been",
+      "were",
+      "will be"
+    ],
+    [
+      "I haven't received a single spam call on my iPhone since I ___ unknown callers in Settings.",
+      "silenced",
+      "have silenced",
+      "silence",
+      "will silence"
+    ],
+    [
+      "They have saved dozens of hours of manual data entry since they ___ Tally.so to Google Sheets.",
+      "have connected",
+      "connect",
+      "will connect",
+      "are connecting"
+    ],
+    [
+      "Since our flight from Lyon ___ until 3:45 p.m., we have plenty of time to review our notes at the café.",
+      "doesn't board",
+      "hasn't boarded",
+      "didn't board",
+      "hadn't boarded"
+    ],
+    [
+      "My desk setup has been much cleaner since I ___ those Gridfinity organizer trays.",
+      "printed",
+      "have printed",
+      "print",
+      "will print"
+    ],
+    [
+      "He has been sleeping much better at night since he ___ caffeine after two o'clock in the afternoon.",
+      "has avoided",
+      "avoided",
+      "avoids",
+      "will avoid"
+    ],
+    [
+      "Since you ___ already familiar with MATLAB and Python, learning Julia for numerical modeling will be effortless.",
+      "are",
+      "have been",
+      "were",
+      "will be"
+    ],
+    [
+      "We haven't had a single Wi-Fi dropout in the bedroom since the technician ___ the fiber router.",
+      "replaced",
+      "has replaced",
+      "replaces",
+      "will replace"
+    ],
+    [
+      "She has gained tremendous confidence in spoken English since she ___ in an international lab team.",
+      "has worked",
+      "worked",
+      "works",
+      "will work"
+    ],
+    [
+      "Since neither of us ___ a car in Vienna, we'll rely entirely on the U-Bahn and tram network.",
+      "owns",
+      "has owned",
+      "owned",
+      "will own"
+    ],
+    [
+      "I have been cooking much more varied vegetarian dishes since I ___ that recipe book on autumn produce.",
+      "found",
+      "have found",
+      "find",
+      "will find"
+    ],
+    [
+      "He has been much calmer during oral exams since he ___ mindfulness breathing techniques every morning.",
+      "has practiced",
+      "practiced",
+      "practices",
+      "will practice"
+    ],
+    [
+      "Since the parcel from Boulanger ___ already at the pickup locker, let's collect it on our way home.",
+      "is",
+      "has been",
+      "was",
+      "will be"
+    ],
+    [
+      "Our apartment has stayed noticeably warmer in winter since we ___ weatherstripping tape around the balcony door.",
+      "installed",
+      "have installed",
+      "install",
+      "will install"
+    ],
+    [
+      "We have learned a great deal about Austrian culture since we ___ German classes together.",
+      "have attended",
+      "attended",
+      "attend",
+      "will attend"
+    ],
+    [
+      "Since you ___ the exact coordinates of the hardware store, could you pin them on our shared map?",
+      "have",
+      "have had",
+      "had",
+      "will have"
+    ],
+    [
+      "I haven't missed a single morning lecture since I ___ my Apple Watch alarm to vibrate silently.",
+      "set",
+      "have set",
+      "sets",
+      "will set"
+    ],
+    [
+      "They have built a loyal community of modded Minecraft viewers since they ___ with their audience in the comments.",
+      "have interacted",
+      "interacted",
+      "interact",
+      "will interact"
+    ],
+    [
+      "Since the battery on my camera ___ down to five percent, I'll swap in a fresh spare before the ceremony starts.",
+      "is",
+      "has been",
+      "was",
+      "will be"
+    ],
+    [
+      "He has been much more productive in the mornings since he ___ his smartphone out of the bedroom.",
+      "left",
+      "has left",
+      "leaves",
+      "will leave"
+    ],
+    [
+      "We have felt completely at ease in our new neighborhood since we ___ our friendly downstairs neighbors.",
+      "have known",
+      "knew",
+      "know",
+      "will know"
+    ],
+    [
+      "Since everyone ___ ready to present their slides, let's begin the computational neuroscience seminar.",
+      "is",
+      "has been",
+      "was",
+      "will be"
+    ]
+  ]
+}

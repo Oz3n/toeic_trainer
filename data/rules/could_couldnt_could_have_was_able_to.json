@@ -1,0 +1,1223 @@
+{
+  "Could, couldn't, could have, couldn't have & was able to": {
+    "tip": "Use 'could' for permanent past ability, past permission, conditional ability, polite requests, or present/future possibility. Use 'was/were able to' (managed to) for a single specific past achievement—though in the negative ('couldn't' / 'wasn't able to'), both work. Use 'could have + past participle' for unrealized past possibility/eventuality or reproach/regret, and 'couldn't have + past participle' for past impossibility (unlike 'might not have', which means 'might not have succeeded').",
+    "blocks": [
+      "could / couldn't: past ability, permission & inability",
+      "could: conditional, polite requests & future possibility",
+      "could have + past participle (possibility, reproach, regret)",
+      "couldn't have + past participle vs might not have",
+      "could vs was/were able to (general vs specific past)"
+    ],
+    "parts": [
+      "1. could / couldn't: past ability, permission & inability",
+      "2. could: conditional, polite requests & future possibility",
+      "3. could have + past participle (possibility, reproach, regret)",
+      "4. couldn't have + past participle vs might not have",
+      "5. could vs was/were able to (general vs specific past)"
+    ],
+    "map": "000000000000000000000000000000111111111111111111111111111111222222222222222222222222222222333333333333333333333333333333444444444444444444444444444444",
+    "full": "\n<h3>Could / couldn't / could have / couldn't have / was able to</h3>\n<p><b>1. Values of could / couldn't</b></p>\n<ul><li><b>Past physical/intellectual ability or material possibility:</b> <i>I could play badminton when I was young.</i></li><li><b>Past permission:</b> <i>In those days only the over-21s could vote.</i></li><li><b>Past inability or impossibility:</b> <i>I couldn't start the car.</i></li><li><b>Conditional ability (interchangeable with <i>would be able to</i>):</b> <i>She could help you if you wanted her to.</i></li><li><b>Polite conditional, inquiries &amp; permission requests:</b> <i>Could I use your phone, please?</i></li><li><b>Present or future possibility (interchangeable with <i>may / might</i>):</b> <i>Don't forget your umbrella, it could rain.</i></li></ul>\n<p><b>2. Could have + past participle (<i>aurais pu</i>)</b></p>\n<ul><li><b>Unrealized past eventuality (= <i>might have</i>, NOT <i>would have been able to</i>):</b> <i>It could have snowed.</i></li><li><b>Unrealized past possibility (= <i>would have been able to</i>, NOT <i>might have</i>):</b> <i>I could have come if you had asked me to.</i></li><li><b>Reproach or regret:</b> <i>You could have tried to give him another chance.</i></li></ul>\n<p><b>3. Couldn't have + past participle</b></p>\n<ul><li><b>Past impossibility (= <i>wouldn't have been able to</i>):</b> <i>You couldn't have won. He was too good!</i></li><li><b>Contrast with <i>might not have</i>:</b> <i>He might not have won</i> means \"he might have failed to win\" (uncertainty, not impossibility).</li></ul>\n<p><b>4. Difference between could and was/were able to</b></p>\n<ul><li><i>Could</i> expresses a permanent or general past ability, whereas <i>was/were able to</i> expresses a single punctual achievement (<i>managed to / succeeded in</i>): <i>As he could read Chinese, he was able to translate the document.</i></li><li>In the negative form, this distinction disappears: <i>couldn't</i> and <i>wasn't/weren't able to</i> are both used for single past events.</li></ul>\n",
+    "q": [
+      [
+        "When I worked at our Zurich branch in my twenties, I ___ speak German almost every day.",
+        "could",
+        "can",
+        "could have",
+        "can't",
+        "✔ <b>could</b>: expresses recurring physical/intellectual ability in the past ('When I worked... in my twenties')..<br>✘ <b>can</b>: present tense modal, which conflicts with the past time clause 'When I worked'.. <i>I can speak German now. (present ability)</i><br>✘ <b>could have</b>: refers to an unrealized past possibility ('aurais pu') rather than an actual past habit/ability.. <i>I could have taken German lessons in school, but I chose Spanish. (unrealized past)</i><br>✘ <b>can't</b>: present negative modal, mismatching both tense and meaning.. <i>I can't speak German anymore. (present inability)</i>"
+      ],
+      [
+        "This morning the battery was completely dead, so I ___ start the delivery van.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past inability / material impossibility ('Je n'ai pas pu faire démarrer...')..<br>✘ <b>can't</b>: present tense, which contradicts 'This morning... was completely dead'.. <i>I can't start the car right now. (present)</i><br>✘ <b>could</b>: affirmative modal, which contradicts 'the battery was completely dead'.. <i>I could start it easily after charging the battery. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('started').. <i>I couldn't have started it without jumper cables. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "In the 1990s, only senior managers ___ access the company's external financial database.",
+        "could",
+        "can",
+        "could have",
+        "couldn't have",
+        "✔ <b>could</b>: expresses past permission ('In the 1990s, only senior managers were allowed to...')..<br>✘ <b>can</b>: present tense, which does not match 'In the 1990s'.. <i>Today, all analysts can access the database. (present permission)</i><br>✘ <b>could have</b>: implies an unrealized possibility rather than an established past rule.. <i>They could have accessed it if they had asked IT. (unrealized past)</i><br>✘ <b>couldn't have</b>: expresses past impossibility, contradicting 'only senior managers'.. <i>Junior interns couldn't have accessed those files without a password. (past impossibility)</i>"
+      ],
+      [
+        "Before the new highway opened last year, commuters ___ reach the industrial park in under an hour.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past material impossibility ('Before the new highway opened last year')..<br>✘ <b>can't</b>: present tense, which conflicts with 'Before... opened last year'.. <i>Drivers can't reach the site during rush hour today. (present)</i><br>✘ <b>could</b>: affirmative form, contradicting the improvement implied by 'Before the new highway opened'.. <i>Now drivers could—or rather can—make the trip in 30 minutes. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('reached').. <i>They couldn't have reached it in 20 minutes back then. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "When Sarah was an engineering student, she ___ solve differential equations in her head.",
+        "could",
+        "can",
+        "could have",
+        "was able",
+        "✔ <b>could</b>: expresses general intellectual ability in the past ('When Sarah was...')..<br>✘ <b>can</b>: present tense modal, mismatching 'When Sarah was a student'.. <i>Sarah can solve complex problems quickly today. (present)</i><br>✘ <b>could have</b>: expresses an unrealized past action rather than an actual past skill.. <i>She could have solved it if she had had a calculator. (unrealized past)</i><br>✘ <b>was able</b>: incomplete without 'to' ('was able to') and better suited to a single event than a general skill.. <i>She was able to solve the final bonus problem. (single event + to)</i>"
+      ],
+      [
+        "We ___ hear the keynote speaker clearly because the microphone in the back row was broken.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses physical inability in the past ('was broken')..<br>✘ <b>can't</b>: present tense, mismatching the past verb 'was broken'.. <i>We can't hear him right now. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'the microphone... was broken'.. <i>We could hear everything once they fixed the mic. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('heard').. <i>They couldn't have heard the announcement without speakers. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "Under the old company policy, employees ___ carry over up to ten unused vacation days into the next year.",
+        "could",
+        "can",
+        "could have",
+        "couldn't have",
+        "✔ <b>could</b>: expresses permission under a former rule ('Under the old company policy')..<br>✘ <b>can</b>: present tense, which contradicts 'Under the old company policy'.. <i>Under the current policy, staff can carry over five days. (present)</i><br>✘ <b>could have</b>: implies an unfulfilled option rather than a standing past rule.. <i>He could have carried over his days if he hadn't taken December off. (unrealized past)</i><br>✘ <b>couldn't have</b>: negative past impossibility, contradicting 'up to ten unused vacation days'.. <i>Staff couldn't have taken more than three weeks at once. (past impossibility)</i>"
+      ],
+      [
+        "I ___ open the encrypted archive yesterday because the client forgot to send the password.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past impossibility ('yesterday... forgot to send')..<br>✘ <b>can't</b>: present tense, mismatching 'yesterday'.. <i>I can't open the file right now. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'forgot to send the password'.. <i>I could open it as soon as she emailed the password. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('opened').. <i>Nobody couldn't—rather, nobody could have opened it without the key. (with V-ed)</i>"
+      ],
+      [
+        "My grandfather ___ read blueprints without glasses until he was eighty years old.",
+        "could",
+        "can",
+        "could have",
+        "can't",
+        "✔ <b>could</b>: expresses a permanent physical ability in the past ('until he was eighty')..<br>✘ <b>can</b>: present tense modal, mismatching 'until he was eighty'.. <i>He can still read fine print today. (present)</i><br>✘ <b>could have</b>: expresses an unrealized possibility rather than an actual past ability.. <i>He could have retired earlier if he had wanted to. (unrealized past)</i><br>✘ <b>can't</b>: present negative modal, mismatching both tense and meaning.. <i>He can't read small text without a magnifier now. (present)</i>"
+      ],
+      [
+        "During the power blackout last Tuesday, none of the cash registers ___ process credit card payments.",
+        "could",
+        "can",
+        "couldn't",
+        "could have",
+        "✔ <b>could</b>: with 'none of the cash registers', positive 'could' expresses past impossibility without a double negative..<br>✘ <b>can</b>: present tense, mismatching 'last Tuesday'.. <i>Today, all terminals can process contactless cards. (present)</i><br>✘ <b>couldn't</b>: double negative ('none... couldn't') is ungrammatical in standard English.. <i>The cash registers couldn't process cards during the blackout. (without 'none')</i><br>✘ <b>could have</b>: implies an unrealized possibility rather than what actually happened during the blackout.. <i>The store could have lost thousands of euros if the outage had lasted longer. (unrealized past)</i>"
+      ],
+      [
+        "Twenty years ago, passengers ___ board domestic flights without taking off their shoes at security.",
+        "could",
+        "can",
+        "could have",
+        "couldn't have",
+        "✔ <b>could</b>: expresses past permission / historical rule ('Twenty years ago')..<br>✘ <b>can</b>: present tense, mismatching 'Twenty years ago'.. <i>Nowadays, travelers can use digital boarding passes. (present)</i><br>✘ <b>could have</b>: implies an unrealized possibility rather than a normal past practice.. <i>They could have taken an earlier flight if they had arrived sooner. (unrealized past)</i><br>✘ <b>couldn't have</b>: expresses past impossibility, the opposite of historical airport rules.. <i>Passengers couldn't have boarded without a paper ticket back then. (past impossibility)</i>"
+      ],
+      [
+        "She ___ attend the supplier audit in Lyon last week because she was recovering from the flu.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past inability / impossibility ('last week... was recovering')..<br>✘ <b>can't</b>: present tense, mismatching 'last week'.. <i>She can't attend today's call either. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'because she was recovering from the flu'.. <i>She could attend the follow-up meeting once she recovered. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('attended').. <i>She couldn't have attended while in the hospital. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "Before smartphones existed, travelers ___ check train schedules only by calling the station or reading paper timetables.",
+        "could",
+        "can",
+        "could have",
+        "couldn't",
+        "✔ <b>could</b>: expresses past material possibility ('Before smartphones existed... only by...')..<br>✘ <b>can</b>: present tense, mismatching 'Before smartphones existed'.. <i>Today, passengers can check live delays on their phones. (present)</i><br>✘ <b>could have</b>: expresses an unrealized possibility rather than how travelers actually checked schedules.. <i>They could have booked by phone if the counter was closed. (unrealized past)</i><br>✘ <b>couldn't</b>: negative modal, which conflicts with 'only by calling...' (would need 'couldn't... except by').. <i>They couldn't buy tickets online back then. (negative)</i>"
+      ],
+      [
+        "We ___ park anywhere near the convention center yesterday because every lot was completely full.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past material impossibility ('yesterday... was completely full')..<br>✘ <b>can't</b>: present tense, mismatching 'yesterday'.. <i>You can't park in front of the main entrance today. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'every lot was completely full'.. <i>We could park in the underground garage on Sunday. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('parked').. <i>We couldn't have parked closer even if we had arrived at 7 AM. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "When he lived in Montreal, David ___ switch effortlessly between French and English during client calls.",
+        "could",
+        "can",
+        "could have",
+        "was able",
+        "✔ <b>could</b>: expresses a general/permanent intellectual skill in the past ('When he lived in Montreal')..<br>✘ <b>can</b>: present tense, mismatching 'When he lived'.. <i>David can still switch languages effortlessly today. (present)</i><br>✘ <b>could have</b>: implies an unrealized possibility rather than an actual past skill.. <i>He could have worked as a translator if he had chosen that career. (unrealized past)</i><br>✘ <b>was able</b>: missing 'to' ('was able to') and less natural than 'could' for a repeated past skill.. <i>He was able to translate the contract on short notice. (single event + to)</i>"
+      ],
+      [
+        "I ___ understand a word of the technical briefing because the presenter spoke far too fast.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past inability to understand ('spoke far too fast')..<br>✘ <b>can't</b>: present tense, mismatching 'spoke'.. <i>I can't understand this manual without diagrams. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'spoke far too fast'.. <i>I could understand every point once he slowed down. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('understood').. <i>Nobody couldn't—rather, nobody could have understood him at that speed. (with V-ed)</i>"
+      ],
+      [
+        "In the early days of our startup, all five co-founders ___ fit around a single kitchen table.",
+        "could",
+        "can",
+        "could have",
+        "couldn't have",
+        "✔ <b>could</b>: expresses physical/material possibility in the past ('In the early days of our startup')..<br>✘ <b>can</b>: present tense, mismatching 'In the early days'.. <i>Today, our 200 employees can barely fit in the auditorium. (present)</i><br>✘ <b>could have</b>: implies an unrealized possibility rather than a factual description of the past.. <i>We could have rented a bigger office, but we wanted to save cash. (unrealized past)</i><br>✘ <b>couldn't have</b>: expresses past impossibility, contradicting the anecdote.. <i>Fifty people couldn't have fit in that tiny apartment. (past impossibility)</i>"
+      ],
+      [
+        "Sorry I didn't call you back last night—I ___ get any mobile signal inside the underground parking garage.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past material impossibility ('last night... inside the underground parking garage')..<br>✘ <b>can't</b>: present tense, mismatching 'last night'.. <i>I can't get a signal in the basement right now. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'Sorry I didn't call you back'.. <i>I could call you as soon as I drove out of the garage. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('gotten').. <i>I couldn't have called you without Wi-Fi. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "Before the security upgrade, anyone with a guest badge ___ enter the cafeteria without an escort.",
+        "could",
+        "can",
+        "could have",
+        "couldn't",
+        "✔ <b>could</b>: expresses past permission ('Before the security upgrade')..<br>✘ <b>can</b>: present tense, mismatching 'Before the security upgrade'.. <i>Now, only permanent staff can enter without an escort. (present)</i><br>✘ <b>could have</b>: implies an unrealized event rather than a former access rule.. <i>A visitor could have walked in unnoticed before the turnstiles were installed. (unrealized event)</i><br>✘ <b>couldn't</b>: negative modal, contradicting the contrast with 'Before the security upgrade'.. <i>Guests couldn't enter the server room even back then. (negative)</i>"
+      ],
+      [
+        "The courier ___ deliver the prototype before 5:00 PM yesterday because the main bridge was closed for repairs.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past impossibility ('yesterday... was closed for repairs')..<br>✘ <b>can't</b>: present tense, mismatching 'yesterday'.. <i>The courier can't deliver to that zone on Sundays. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'was closed for repairs'.. <i>He could deliver it early the next morning. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('delivered').. <i>He couldn't have delivered it on time given the traffic closure. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "At age sixteen, she ___ already code simple automation scripts in Python.",
+        "could",
+        "can",
+        "could have",
+        "was able",
+        "✔ <b>could</b>: expresses general intellectual ability in the past ('At age sixteen')..<br>✘ <b>can</b>: present tense, mismatching 'At age sixteen'.. <i>She can build full-stack web apps now. (present)</i><br>✘ <b>could have</b>: expresses an unrealized possibility rather than an actual skill she had at sixteen.. <i>She could have entered the national coding olympiad if she had known about it. (unrealized past)</i><br>✘ <b>was able</b>: incomplete without 'to' ('was able to').. <i>She was able to finish the script before midnight. (single event + to)</i>"
+      ],
+      [
+        "We ___ see the runway lights at all through the dense fog when our plane approached Amsterdam.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past physical inability to see ('when our plane approached')..<br>✘ <b>can't</b>: present tense, mismatching 'when our plane approached'.. <i>We can't see the mountains today because of the haze. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'through the dense fog'.. <i>We could see the city clearly once we descended below the clouds. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('seen').. <i>The pilot couldn't have seen the runway without instrument guidance. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "Years ago, customers ___ pay for railway tickets directly on board without paying a surcharge.",
+        "could",
+        "can",
+        "could have",
+        "couldn't have",
+        "✔ <b>could</b>: expresses past permission / former policy ('Years ago')..<br>✘ <b>can</b>: present tense, mismatching 'Years ago'.. <i>Today, passengers can buy tickets via the mobile app. (present)</i><br>✘ <b>could have</b>: implies an unrealized option rather than a former standard rule.. <i>You could have bought a cheaper ticket online if you had booked ahead. (unrealized past)</i><br>✘ <b>couldn't have</b>: expresses past impossibility, contradicting the historical comparison.. <i>Travelers couldn't have used contactless cards in 1985. (past impossibility)</i>"
+      ],
+      [
+        "He ___ finish the quarterly tax filing on Friday because the accounting server crashed at 4:00 PM.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past impossibility ('on Friday... crashed at 4:00 PM')..<br>✘ <b>can't</b>: present tense, mismatching 'on Friday'.. <i>He can't submit the form until IT restores access. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'the accounting server crashed'.. <i>He could finish it on Monday morning once the backup was restored. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('finished').. <i>He couldn't have finished it without access to the ledger. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "When I shared an office with two colleagues, I ___ rarely concentrate without wearing noise-canceling headphones.",
+        "could",
+        "can",
+        "could have",
+        "couldn't",
+        "✔ <b>could</b>: with 'rarely', positive 'could' expresses limited past ability without creating a double negative..<br>✘ <b>can</b>: present tense, mismatching 'When I shared'.. <i>I can concentrate much better in my new quiet office. (present)</i><br>✘ <b>could have</b>: expresses an unrealized possibility rather than a past work habit.. <i>I could have requested a desk transfer earlier if I had known a room was free. (unrealized past)</i><br>✘ <b>couldn't</b>: combining negative 'couldn't' with 'rarely' produces an unnatural double negative.. <i>I couldn't concentrate at all without headphones. (without 'rarely')</i>"
+      ],
+      [
+        "They ___ open the emergency exit door because a heavy pallet had been stacked right in front of it.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past physical impossibility ('had been stacked')..<br>✘ <b>can't</b>: present tense, mismatching 'had been stacked'.. <i>You can't block emergency exits at any time. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting the obstruction.. <i>They could open the door once the pallet was moved. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('opened').. <i>One person couldn't have moved that heavy pallet alone. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "During the summer internship, interns ___ join the weekly engineering design reviews if they finished their daily tasks.",
+        "could",
+        "can",
+        "could have",
+        "couldn't have",
+        "✔ <b>could</b>: expresses past permission / opportunity ('During the summer internship')..<br>✘ <b>can</b>: present tense, mismatching 'During the summer internship'.. <i>Interns can attend design reviews every Thursday. (present)</i><br>✘ <b>could have</b>: implies an unrealized possibility rather than a regular opportunity during the internship.. <i>He could have joined the final review, but he had to catch his train home. (unrealized past)</i><br>✘ <b>couldn't have</b>: expresses past impossibility, contradicting the condition 'if they finished'.. <i>Interns couldn't have approved final drawings without a senior engineer. (past impossibility)</i>"
+      ],
+      [
+        "I ___ remember the client's room number, so I had to ask the hotel receptionist.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past mental inability ('so I had to ask')..<br>✘ <b>can't</b>: present tense, mismatching 'so I had to ask'.. <i>I can't remember his extension right now. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'so I had to ask'.. <i>I could remember his name, just not his room number. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('remembered').. <i>She couldn't have remembered the code without writing it down. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "Before the bridge was built in 1998, residents ___ cross the river only by ferry.",
+        "could",
+        "can",
+        "could have",
+        "couldn't",
+        "✔ <b>could</b>: expresses past material possibility ('Before the bridge was built... only by ferry')..<br>✘ <b>can</b>: present tense, mismatching 'Before the bridge was built in 1998'.. <i>Today, cars can cross the bridge in two minutes. (present)</i><br>✘ <b>could have</b>: expresses an unrealized possibility rather than the actual historical situation.. <i>They could have taken the night ferry if they had missed the evening boat. (unrealized past)</i><br>✘ <b>couldn't</b>: negative modal, which conflicts with 'only by ferry'.. <i>Residents couldn't drive across the river before 1998. (negative)</i>"
+      ],
+      [
+        "We ___ reach anyone at the Vienna housing office yesterday afternoon because their phone lines were down.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: expresses past impossibility ('yesterday afternoon... were down')..<br>✘ <b>can't</b>: present tense, mismatching 'yesterday afternoon'.. <i>We can't reach them right now because it's lunch hour. (present)</i><br>✘ <b>could</b>: affirmative modal, contradicting 'their phone lines were down'.. <i>We could reach them first thing this morning. (affirmative)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('reached').. <i>Nobody couldn't—rather, nobody could have reached them while the lines were down. (with V-ed)</i>"
+      ],
+      [
+        "___ I borrow your digital multimeter for ten minutes to test this circuit board?",
+        "Could",
+        "Can't have",
+        "Could have",
+        "Was able to",
+        "✔ <b>Could</b>: polite conditional request for permission ('Est-ce que je pourrais utiliser...')..<br>✘ <b>Can't have</b>: expresses past disbelief, not a polite present request.. <i>He can't have borrowed the multimeter; it's still in my drawer. (past deduction)</i><br>✘ <b>Could have</b>: expresses an unrealized past action, not a present request.. <i>You could have borrowed mine yesterday if you had asked. (unrealized past)</i><br>✘ <b>Was able to</b>: indicative past statement, not a polite request.. <i>I was able to test the board before lunch. (past statement)</i>"
+      ],
+      [
+        "Don't forget to pack a waterproof jacket for Vienna—it ___ rain later this afternoon.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses present or future possibility / eventuality, interchangeable with 'may / might' ('il pourrait pleuvoir')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching 'later this afternoon'.. <i>It couldn't have rained last night; the streets are completely dry. (past impossibility)</i><br>✘ <b>could have</b>: expresses an unrealized past eventuality, mismatching 'later this afternoon'.. <i>It could have rained yesterday, so I'm glad we brought umbrellas. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching 'later this afternoon'.. <i>We were able to walk around the city before the rain started. (past)</i>"
+      ],
+      [
+        "She ___ help you review the structural calculations tomorrow if you wanted her to.",
+        "could",
+        "can",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses conditional ability ('could + bare infinitive' paired with 'if you wanted', interchangeable with 'would be able to')..<br>✘ <b>can</b>: indicative present, less harmonious with the second-conditional 'if you wanted'.. <i>She can help you today if you want her to. (first conditional)</i><br>✘ <b>could have</b>: past conditional ('aurais pu'), which would require 'if you had wanted'.. <i>She could have helped you yesterday if you had wanted her to. (third conditional)</i><br>✘ <b>was able to</b>: indicative past, which contradicts the hypothetical 'if you wanted'.. <i>She was able to help us last week. (past fact)</i>"
+      ],
+      [
+        "___ you tell me which platform the express train to Vienna Airport departs from?",
+        "Could",
+        "Couldn't have",
+        "Could have",
+        "Were able to",
+        "✔ <b>Could</b>: polite conditional inquiry ('Demande de renseignements polie')..<br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite question.. <i>They couldn't have caught the express train; it left early. (past impossibility)</i><br>✘ <b>Could have</b>: refers to an unrealized past possibility, not a live inquiry.. <i>You could have taken the airport bus instead. (unrealized past)</i><br>✘ <b>Were able to</b>: indicative past form, not a polite request.. <i>Were you able to find the right platform? (past inquiry)</i>"
+      ],
+      [
+        "We should leave for the station a bit early, because rush-hour traffic ___ delay our taxi.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses future possibility / eventuality (= 'may / might delay')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching the forward-looking advice 'We should leave... early'.. <i>Traffic couldn't have delayed them; they took the subway. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past event rather than a future risk.. <i>Traffic could have delayed us if we hadn't left at 7:00 AM. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching future possibility.. <i>The driver was able to avoid the traffic jam. (past)</i>"
+      ],
+      [
+        "If we had a second 3D printer in the lab, we ___ produce twice as many prototypes per week.",
+        "could",
+        "can",
+        "could have",
+        "were able to",
+        "✔ <b>could</b>: expresses conditional capability ('If we had..., we could...' = 'would be able to')..<br>✘ <b>can</b>: indicative present, mismatching the hypothetical past subjunctive 'If we had'.. <i>If we get a second printer, we can double output. (first conditional)</i><br>✘ <b>could have</b>: past conditional ('aurais pu'), which requires 'If we had had'.. <i>If we had had a second printer last month, we could have finished sooner. (third conditional)</i><br>✘ <b>were able to</b>: indicative past, mismatching the hypothetical 'If we had'.. <i>Last week we were able to print twelve parts. (past fact)</i>"
+      ],
+      [
+        "___ you please send over the signed internship agreement before Friday afternoon?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Was able to",
+        "✔ <b>Could</b>: polite conditional request ('Pourriez-vous m'envoyer...')..<br>✘ <b>Could have</b>: refers to an unrealized past action, contradicting 'before Friday afternoon'.. <i>You could have sent it earlier this week. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite request.. <i>She couldn't have sent it without the director's stamp. (past impossibility)</i><br>✘ <b>Was able to</b>: indicative past, ungrammatical as a polite request here.. <i>He was able to send the agreement on time. (past statement)</i>"
+      ],
+      [
+        "Be careful with that glassware; if it falls off the bench, it ___ shatter easily.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses present/future eventuality (= 'might shatter')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching 'if it falls'.. <i>It couldn't have shattered on that thick rubber mat. (past impossibility)</i><br>✘ <b>could have</b>: expresses an unrealized past event, mismatching 'if it falls'.. <i>It could have shattered when it slipped earlier! (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching a future warning.. <i>She was able to catch the beaker before it fell. (past)</i>"
+      ],
+      [
+        "I ___ pick you up from the airport on Tuesday if my afternoon lecture finished by 4:00 PM.",
+        "could",
+        "can",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: conditional ability ('could' = 'would be able to') matching 'if my afternoon lecture finished'..<br>✘ <b>can</b>: indicative present, mismatching the hypothetical 'if... finished'.. <i>I can pick you up if my lecture finishes early. (first conditional)</i><br>✘ <b>could have</b>: third-conditional past ('aurais pu'), which requires 'if... had finished'.. <i>I could have picked you up yesterday if my lecture had finished earlier. (third conditional)</i><br>✘ <b>was able to</b>: indicative past, mismatching the hypothetical 'if'.. <i>I was able to pick her up at the terminal. (past fact)</i>"
+      ],
+      [
+        "___ I speak with the head of the partnerships department, please?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Able to",
+        "✔ <b>Could</b>: polite conditional request on the phone or at reception..<br>✘ <b>Could have</b>: refers to a past opportunity, not a live phone request.. <i>I could have spoken with her at the conference, but she was busy. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite request.. <i>He couldn't have spoken with her; she was on a flight. (past impossibility)</i><br>✘ <b>Able to</b>: missing finite verb ('Am I able to...') and less idiomatic for polite phone etiquette.. <i>May I speak with the manager, please? (formal modal)</i>"
+      ],
+      [
+        "Keep a backup copy on an external drive—your laptop ___ crash right before the deadline.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses future eventuality / risk (= 'may / might crash')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching the preventive advice.. <i>The laptop couldn't have crashed from overheating; it was barely warm. (past impossibility)</i><br>✘ <b>could have</b>: expresses an unrealized past risk rather than a future warning.. <i>Your laptop could have crashed if you hadn't closed those heavy apps. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching a future risk.. <i>IT was able to recover the corrupted drive. (past)</i>"
+      ],
+      [
+        "If the client agreed to extend the timeline by two weeks, our team ___ add the custom analytics dashboard.",
+        "could",
+        "can",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses conditional capability ('If the client agreed..., our team could...' = 'would be able to')..<br>✘ <b>can</b>: indicative present, mismatching 'If the client agreed'.. <i>If the client agrees, we can add the dashboard. (first conditional)</i><br>✘ <b>could have</b>: past conditional, which would require 'If the client had agreed'.. <i>If the client had agreed last month, we could have added it. (third conditional)</i><br>✘ <b>was able to</b>: indicative past, mismatching the hypothetical 'If'.. <i>Our team was able to build the dashboard in ten days. (past fact)</i>"
+      ],
+      [
+        "___ you possibly lower the volume of the projector fan, or is that the minimum setting?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Were able to",
+        "✔ <b>Could</b>: polite conditional request ('Could you possibly...')..<br>✘ <b>Could have</b>: refers to an unrealized past action, not a live request.. <i>You could have lowered it before the movie started. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite request.. <i>They couldn't have lowered the noise without replacing the fan. (past impossibility)</i><br>✘ <b>Were able to</b>: indicative past question, not a polite request.. <i>Were you able to adjust the brightness? (past question)</i>"
+      ],
+      [
+        "We shouldn't rule out the railway strike yet; it ___ still affect next week's deliveries.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses future possibility (= 'may / might still affect next week's deliveries')..<br>✘ <b>couldn't have</b>: expresses past impossibility, contradicting 'next week's deliveries'.. <i>The strike couldn't have affected last month's shipments. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past event, contradicting 'next week's deliveries'.. <i>The strike could have delayed our order, but it was called off. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, contradicting 'next week's deliveries'.. <i>Logistics was able to reroute the trucks. (past)</i>"
+      ],
+      [
+        "___ we reschedule our weekly sync from Monday morning to Tuesday afternoon?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Was able to",
+        "✔ <b>Could</b>: polite conditional proposal / request for permission..<br>✘ <b>Could have</b>: refers to an unrealized past option, not a live scheduling request.. <i>We could have rescheduled it yesterday if you had emailed me. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a scheduling request.. <i>We couldn't have rescheduled it on such short notice. (past impossibility)</i><br>✘ <b>Was able to</b>: indicative past, ungrammatical with 'we' and as a request.. <i>We were able to move the meeting to Tuesday. (past statement)</i>"
+      ],
+      [
+        "If you lived closer to the campus in Marseille, you ___ cycle there in fifteen minutes.",
+        "could",
+        "can",
+        "could have",
+        "were able to",
+        "✔ <b>could</b>: conditional possibility ('If you lived..., you could...' = 'would be able to')..<br>✘ <b>can</b>: indicative present, mismatching 'If you lived'.. <i>If you live near the Prado, you can cycle to campus easily. (first conditional)</i><br>✘ <b>could have</b>: past conditional, which would require 'If you had lived'.. <i>If you had lived closer last year, you could have cycled every day. (third conditional)</i><br>✘ <b>were able to</b>: indicative past, mismatching the hypothetical 'If you lived'.. <i>Yesterday he was able to cycle there in twelve minutes. (past fact)</i>"
+      ],
+      [
+        "Hold onto that spare power adapter—it ___ come in handy during our trip to Austria.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses future eventuality (= 'may / might come in handy')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching 'during our trip'.. <i>That adapter couldn't have worked in the UK without a plug converter. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past event rather than an upcoming trip.. <i>That adapter could have saved us if our main charger had broken. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching future utility.. <i>I was able to find a spare adapter in my backpack. (past)</i>"
+      ],
+      [
+        "___ you let me know as soon as the lab results are uploaded to the shared folder?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Were able to",
+        "✔ <b>Could</b>: polite conditional request ('Pourriez-vous me prévenir...')..<br>✘ <b>Could have</b>: refers to an unrealized past action, not a forward-looking request.. <i>You could have let me know earlier today. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite request.. <i>She couldn't have notified us before the upload finished. (past impossibility)</i><br>✘ <b>Were able to</b>: indicative past question, not a polite request.. <i>Were you able to download the lab results? (past question)</i>"
+      ],
+      [
+        "Even a small delay in customs clearance ___ push our product launch back by a full week.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses present/future eventuality (= 'may / might push')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching the forward-looking warning.. <i>Customs couldn't have delayed the parcel; it was shipped domestically. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past event rather than a general/future risk.. <i>A customs delay could have ruined our launch last spring. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching a hypothetical risk.. <i>Our broker was able to clear the shipment in two hours. (past)</i>"
+      ],
+      [
+        "If we had a slightly larger budget, we ___ hire a freelance photographer for the product shoot.",
+        "could",
+        "can",
+        "could have",
+        "were able to",
+        "✔ <b>could</b>: conditional ability ('If we had..., we could...' = 'would be able to')..<br>✘ <b>can</b>: indicative present, mismatching 'If we had'.. <i>If we get extra budget, we can hire a photographer. (first conditional)</i><br>✘ <b>could have</b>: past conditional, which would require 'If we had had'.. <i>If we had had a bigger budget last month, we could have hired a studio. (third conditional)</i><br>✘ <b>were able to</b>: indicative past, mismatching the hypothetical 'If we had'.. <i>We were able to hire a great photographer for the event. (past fact)</i>"
+      ],
+      [
+        "___ I ask how long the warranty lasts on this refurbished camera body?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Was able to",
+        "✔ <b>Could</b>: polite conditional inquiry ('Demande de renseignements polie')..<br>✘ <b>Could have</b>: refers to an unrealized past question, not a live inquiry.. <i>You could have asked the seller before placing the order. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite inquiry.. <i>He couldn't have asked about the warranty; the shop was closed. (past impossibility)</i><br>✘ <b>Was able to</b>: indicative past statement, not a polite question.. <i>I was able to get a two-year warranty on the camera. (past statement)</i>"
+      ],
+      [
+        "Take an extra memory card with you; we ___ take hundreds of RAW photos at the exhibition.",
+        "could",
+        "couldn't have",
+        "could have",
+        "were able to",
+        "✔ <b>could</b>: expresses future possibility (= 'may / might take hundreds of RAW photos')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching 'Take an extra memory card'.. <i>We couldn't have taken that many photos without a spare battery. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past event rather than an upcoming exhibition.. <i>We could have taken more photos if the battery hadn't died. (unrealized past)</i><br>✘ <b>were able to</b>: past achievement, mismatching future advice.. <i>We were able to back up all the RAW files last night. (past)</i>"
+      ],
+      [
+        "___ you direct me to the human resources office on the fourth floor?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Were able to",
+        "✔ <b>Could</b>: polite conditional inquiry asking for directions..<br>✘ <b>Could have</b>: refers to a past opportunity, not a live question.. <i>Someone could have directed you if you had asked at reception. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite request.. <i>He couldn't have found the office without a map. (past impossibility)</i><br>✘ <b>Were able to</b>: indicative past question, not a polite request.. <i>Were you able to locate the HR office? (past question)</i>"
+      ],
+      [
+        "She ___ easily lead the international marketing team if she decided to apply for the position.",
+        "could",
+        "can",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: conditional ability ('could' = 'would be able to') paired with 'if she decided'..<br>✘ <b>can</b>: indicative present, mismatching 'if she decided'.. <i>She can lead the team if she decides to apply. (first conditional)</i><br>✘ <b>could have</b>: past conditional, which would require 'if she had decided'.. <i>She could have led the team if she had applied last year. (third conditional)</i><br>✘ <b>was able to</b>: indicative past, mismatching the hypothetical 'if she decided'.. <i>She was able to lead the project during her manager's leave. (past fact)</i>"
+      ],
+      [
+        "Don't leave your toolbox unattended in the hallway; someone ___ trip over it.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses immediate/future eventuality (= 'might trip over it')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching the warning.. <i>Nobody couldn't—rather, nobody could have tripped over it; it was locked away. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past incident rather than a current warning.. <i>Someone could have tripped over that cable yesterday! (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching a safety warning.. <i>The technician was able to clear the hallway quickly. (past)</i>"
+      ],
+      [
+        "___ we have a quick word after the lecture about the computational neuroscience assignment?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Were able to",
+        "✔ <b>Could</b>: polite conditional request ('Est-ce que nous pourrions discuter...')..<br>✘ <b>Could have</b>: refers to an unrealized past action, not a request for after the lecture.. <i>We could have discussed it yesterday during office hours. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite request.. <i>We couldn't have discussed it then because the professor had to leave. (past impossibility)</i><br>✘ <b>Were able to</b>: indicative past question, not a polite request.. <i>Were we able to cover all topics during the meeting? (past question)</i>"
+      ],
+      [
+        "If the supplier offered a 10% bulk discount, we ___ place the entire annual order this month.",
+        "could",
+        "can",
+        "could have",
+        "were able to",
+        "✔ <b>could</b>: conditional capability ('If the supplier offered..., we could...' = 'would be able to')..<br>✘ <b>can</b>: indicative present, mismatching 'If the supplier offered'.. <i>If the supplier offers a discount, we can order today. (first conditional)</i><br>✘ <b>could have</b>: past conditional, which would require 'If the supplier had offered'.. <i>If they had offered a discount last quarter, we could have ordered more. (third conditional)</i><br>✘ <b>were able to</b>: indicative past, mismatching the hypothetical 'If'.. <i>We were able to negotiate a 10% discount last week. (past fact)</i>"
+      ],
+      [
+        "Keep checking your inbox this evening—the university ___ send out the final room assignments today.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses present/future possibility (= 'may / might send out')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching 'this evening... today'.. <i>They couldn't have sent the email yesterday; the system was offline. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past event rather than something still possible today.. <i>They could have sent it earlier, but they waited for final confirmations. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching 'this evening'.. <i>The coordinator was able to assign all rooms before noon. (past)</i>"
+      ],
+      [
+        "___ you double-check the dimensions on this CAD drawing before I export the STL file?",
+        "Could",
+        "Could have",
+        "Couldn't have",
+        "Was able to",
+        "✔ <b>Could</b>: polite conditional request ('Pourriez-vous vérifier...')..<br>✘ <b>Could have</b>: refers to an unrealized past action, mismatching 'before I export'.. <i>You could have checked the dimensions before printing the prototype. (unrealized past)</i><br>✘ <b>Couldn't have</b>: expresses past impossibility, not a polite request.. <i>He couldn't have checked the file without Fusion 360 installed. (past impossibility)</i><br>✘ <b>Was able to</b>: indicative past statement, not a polite request.. <i>I was able to verify every dimension on the drawing. (past statement)</i>"
+      ],
+      [
+        "Expanding into the Austrian market ___ significantly boost our second-half revenue if executed well.",
+        "could",
+        "couldn't have",
+        "could have",
+        "was able to",
+        "✔ <b>could</b>: expresses future possibility / potential (= 'may / might boost')..<br>✘ <b>couldn't have</b>: expresses past impossibility, mismatching 'if executed well'.. <i>That expansion couldn't have boosted last year's figures; we hadn't launched yet. (past impossibility)</i><br>✘ <b>could have</b>: refers to an unrealized past event rather than a future strategy.. <i>Expanding earlier could have boosted our Q1 revenue. (unrealized past)</i><br>✘ <b>was able to</b>: past achievement, mismatching a conditional future outcome.. <i>The company was able to enter two new markets last year. (past)</i>"
+      ],
+      [
+        "I ___ to the seminar yesterday if you had asked me to, but nobody mentioned it.",
+        "could have come",
+        "could come",
+        "was able to come",
+        "might come",
+        "✔ <b>could have come</b>: expresses an unrealized past possibility ('J'aurais pu venir si tu me l'avais demandé' = 'would have been able to come')..<br>✘ <b>could come</b>: simple past/conditional modal without 'have + V-ed', which cannot express a third-conditional past result.. <i>I could come tomorrow if you wanted me to. (second conditional)</i><br>✘ <b>was able to come</b>: expresses an actual past achievement, contradicting 'if you had asked me to, but nobody mentioned it'.. <i>I was able to come because you reminded me. (actual past event)</i><br>✘ <b>might come</b>: present/future possibility, mismatching 'yesterday... if you had asked'.. <i>I might come tomorrow if I finish early. (future possibility)</i>"
+      ],
+      [
+        "You ___ to give the junior intern another chance instead of criticizing him in front of the whole team!",
+        "could have tried",
+        "could try",
+        "were able to try",
+        "can try",
+        "✔ <b>could have tried</b>: expresses reproach / criticism about a past action ('Tu aurais bien pu lui donner une autre chance')..<br>✘ <b>could try</b>: lacks 'have + past participle' needed to reproach someone for a past event.. <i>You could try explaining it more patiently next time. (future suggestion)</i><br>✘ <b>were able to try</b>: states an actual past achievement rather than a reproach.. <i>She was able to help the intern improve his code. (past fact)</i><br>✘ <b>can try</b>: present modal, which does not express reproach for a past incident.. <i>You can try again tomorrow. (present/future)</i>"
+      ],
+      [
+        "We were very lucky with the weather during our mountain hike—it ___ heavily all afternoon!",
+        "could have snowed",
+        "could snow",
+        "was able to snow",
+        "can snow",
+        "✔ <b>could have snowed</b>: expresses an unrealized past eventuality ('Il aurait pu neiger' = 'might have snowed')..<br>✘ <b>could snow</b>: lacks 'have + past participle' needed for a past eventuality.. <i>It could snow tomorrow according to the forecast. (future eventuality)</i><br>✘ <b>was able to snow</b>: not used for weather eventualities ('was able to' implies human/agent effort/success).. <i>The rescue team was able to reach the cabin before the storm. (agent effort)</i><br>✘ <b>can snow</b>: present general possibility, mismatching 'We were very lucky... all afternoon'.. <i>It can snow in the Alps even in late April. (general truth)</i>"
+      ],
+      [
+        "Honestly, you ___ me that the client meeting had been moved to 9:00 AM—I walked in twenty minutes late!",
+        "could have told",
+        "could tell",
+        "were able to tell",
+        "can tell",
+        "✔ <b>could have told</b>: expresses reproach ('Tu aurais pu me prévenir !')..<br>✘ <b>could tell</b>: lacks 'have + past participle' needed to criticize someone for failing to act in the past.. <i>You could tell me tomorrow morning. (future suggestion)</i><br>✘ <b>were able to tell</b>: states that the person actually did tell the speaker, contradicting 'I walked in twenty minutes late'.. <i>Thank you for being able to tell me in advance. (actual past)</i><br>✘ <b>can tell</b>: present modal, mismatching the past event ('walked in twenty minutes late').. <i>You can tell me after the class. (present)</i>"
+      ],
+      [
+        "Looking back at my first year at university, I ___ much harder in electromagnetism.",
+        "could have studied",
+        "could study",
+        "was able to study",
+        "can study",
+        "✔ <b>could have studied</b>: expresses regret about a past behavior ('J'aurais pu travailler beaucoup plus')..<br>✘ <b>could study</b>: lacks 'have + past participle' needed to express past regret.. <i>I could study with you tonight if you want. (conditional/future)</i><br>✘ <b>was able to study</b>: states a factual past achievement rather than regret.. <i>I was able to pass the exam after a week of revision. (past fact)</i><br>✘ <b>can study</b>: present modal, mismatching 'Looking back at my first year'.. <i>I can study in the library this afternoon. (present)</i>"
+      ],
+      [
+        "If we had left Marseille an hour earlier, we ___ the traffic jam near Lyon completely.",
+        "could have avoided",
+        "could avoid",
+        "were able to avoid",
+        "can avoid",
+        "✔ <b>could have avoided</b>: expresses an unrealized past possibility in a third conditional ('If we had left..., we could have avoided...')..<br>✘ <b>could avoid</b>: lacks 'have + past participle' required after 'If we had left'.. <i>If we leave early tomorrow, we can avoid traffic. (first conditional)</i><br>✘ <b>were able to avoid</b>: states an actual past achievement, contradicting the counterfactual 'If we had left... earlier'.. <i>By taking the back roads, we were able to avoid the jam. (actual past)</i><br>✘ <b>can avoid</b>: present modal, mismatching the counterfactual past condition.. <i>Drivers can avoid tolls by using the national road. (general present)</i>"
+      ],
+      [
+        "Drive more carefully on icy roads! You ___ a serious accident back at that intersection.",
+        "could have caused",
+        "could cause",
+        "were able to cause",
+        "can cause",
+        "✔ <b>could have caused</b>: expresses an unrealized past eventuality ('Tu aurais pu provoquer un accident' = 'might have caused')..<br>✘ <b>could cause</b>: lacks 'have + past participle' needed to refer to 'back at that intersection'.. <i>Speeding on ice could cause an accident. (general/future risk)</i><br>✘ <b>were able to cause</b>: implies intentional/managed achievement, completely inappropriate for narrowly avoiding an accident.. <i>The driver was able to stop just in time. (positive achievement)</i><br>✘ <b>can cause</b>: present general possibility, mismatching 'back at that intersection'.. <i>Black ice can cause skidding even at low speeds. (general truth)</i>"
+      ],
+      [
+        "You ___ at least sent a quick text message to let us know your train was delayed!",
+        "could have",
+        "could",
+        "were able to",
+        "can",
+        "✔ <b>could have</b>: expresses reproach ('Tu aurais au moins pu envoyer un SMS !')..<br>✘ <b>could</b>: lacks 'have' before the past participle 'sent'.. <i>You could send a message next time. (future suggestion)</i><br>✘ <b>were able to</b>: cannot precede a past participle ('sent') and states an actual event rather than a reproach.. <i>You were able to send the email before boarding. (past fact)</i><br>✘ <b>can</b>: ungrammatical before past participle 'sent'.. <i>You can send a message anytime. (present)</i>"
+      ],
+      [
+        "She ___ the engineering scholarship if she had submitted her application before the March deadline.",
+        "could have won",
+        "could win",
+        "was able to win",
+        "can win",
+        "✔ <b>could have won</b>: expresses an unrealized past possibility (= 'would have been able to win')..<br>✘ <b>could win</b>: lacks 'have + past participle' needed to match 'if she had submitted'.. <i>She could win the prize if she entered the competition. (second conditional)</i><br>✘ <b>was able to win</b>: states an actual past victory, contradicting 'if she had submitted... deadline'.. <i>She was able to win the grant thanks to her strong portfolio. (past fact)</i><br>✘ <b>can win</b>: present modal, mismatching the past counterfactual condition.. <i>Any eligible student can win funding. (present)</i>"
+      ],
+      [
+        "That falling brick missed the worker by inches—it ___ him if he hadn't stepped aside.",
+        "could have hit",
+        "could hit",
+        "was able to hit",
+        "can hit",
+        "✔ <b>could have hit</b>: expresses an unrealized past eventuality ('ça aurait pu le toucher' = 'might have hit')..<br>✘ <b>could hit</b>: lacks 'have + past participle' needed for 'if he hadn't stepped aside'.. <i>A loose tool could hit someone below if not secured. (future risk)</i><br>✘ <b>was able to hit</b>: implies purposeful success, which makes no sense for a falling brick.. <i>The worker was able to step out of the way in time. (human achievement)</i><br>✘ <b>can hit</b>: present general possibility, mismatching 'missed... if he hadn't stepped aside'.. <i>Falling debris can cause severe injuries. (general truth)</i>"
+      ],
+      [
+        "I regret not taking that summer internship in Germany; I ___ so much practical experience.",
+        "could have gained",
+        "could gain",
+        "was able to gain",
+        "can gain",
+        "✔ <b>could have gained</b>: expresses regret about a missed past opportunity ('J'aurais pu acquérir tellement d'expérience')..<br>✘ <b>could gain</b>: lacks 'have + past participle' needed to express past regret.. <i>You could gain valuable skills if you applied for an internship. (second conditional)</i><br>✘ <b>was able to gain</b>: states an actual past gain, contradicting 'I regret not taking'.. <i>During my internship at Eiffage, I was able to gain hands-on experience. (past fact)</i><br>✘ <b>can gain</b>: present modal, mismatching 'I regret not taking'.. <i>Students can gain experience through lab projects. (present)</i>"
+      ],
+      [
+        "Why didn't you ask for help carrying those heavy boxes? You ___ your back!",
+        "could have injured",
+        "could injure",
+        "were able to injure",
+        "can injure",
+        "✔ <b>could have injured</b>: expresses an unrealized past eventuality / warning after the fact ('Tu aurais pu te blesser au dos !')..<br>✘ <b>could injure</b>: lacks 'have + past participle' needed to refer to the past lifting.. <i>Lifting heavy loads improperly could injure your back. (general risk)</i><br>✘ <b>were able to injure</b>: implies managed success, nonsensical for an accidental back injury.. <i>He was able to lift the box safely using a trolley. (positive achievement)</i><br>✘ <b>can injure</b>: present general possibility, mismatching 'Why didn't you ask...'.. <i>Poor posture can injure your lower back. (general truth)</i>"
+      ],
+      [
+        "They ___ the prototype a week earlier, but they decided to run extra thermal tests first.",
+        "could have shipped",
+        "could ship",
+        "were able to ship",
+        "can ship",
+        "✔ <b>could have shipped</b>: expresses an unrealized past possibility ('Ils auraient pu expédier le prototype une semaine plus tôt')..<br>✘ <b>could ship</b>: lacks 'have + past participle' needed to contrast with 'but they decided'.. <i>They could ship the order tomorrow if payment clears. (second conditional)</i><br>✘ <b>were able to ship</b>: states that they actually shipped it a week earlier, contradicting 'but they decided to run extra tests'.. <i>They were able to ship the order on Friday afternoon. (past fact)</i><br>✘ <b>can ship</b>: present modal, mismatching 'decided'.. <i>Our warehouse can ship orders within 24 hours. (present)</i>"
+      ],
+      [
+        "You ___ the instruction manual before assembling the cabinet—now the doors are upside down!",
+        "could have read",
+        "could read",
+        "were able to read",
+        "can read",
+        "✔ <b>could have read</b>: expresses mild reproach / exasperation about a past oversight ('Tu aurais pu lire la notice !')..<br>✘ <b>could read</b>: lacks 'have + past participle' needed to reproach someone for a past mistake.. <i>You could read the manual before starting the next shelf. (future suggestion)</i><br>✘ <b>were able to read</b>: states that the person actually read it, contradicting 'now the doors are upside down'.. <i>He was able to read the assembly diagram easily. (past fact)</i><br>✘ <b>can read</b>: present modal, mismatching the completed past assembly.. <i>Anyone can read the illustrated guide. (present)</i>"
+      ],
+      [
+        "If the backup generator hadn't kicked in automatically, the hospital ___ power during the storm.",
+        "could have lost",
+        "could lose",
+        "was able to lose",
+        "can lose",
+        "✔ <b>could have lost</b>: expresses an unrealized past eventuality ('l'hôpital aurait pu perdre l'électricité' = 'might have lost')..<br>✘ <b>could lose</b>: lacks 'have + past participle' needed after 'If the backup generator hadn't kicked in'.. <i>A facility without backup power could lose data during an outage. (second conditional)</i><br>✘ <b>was able to lose</b>: implies intentional achievement, nonsensical for losing power.. <i>The engineers were able to keep the power on all night. (positive achievement)</i><br>✘ <b>can lose</b>: present general possibility, mismatching the past counterfactual 'hadn't kicked in'.. <i>Old batteries can lose charge in freezing weather. (general truth)</i>"
+      ],
+      [
+        "We ___ a much cheaper apartment in Vienna if we had started searching in October instead of January.",
+        "could have found",
+        "could find",
+        "were able to find",
+        "can find",
+        "✔ <b>could have found</b>: expresses regret / unrealized past possibility ('Nous aurions pu trouver un appartement beaucoup moins cher')..<br>✘ <b>could find</b>: lacks 'have + past participle' needed to match 'if we had started'.. <i>We could find a cheaper place if we looked outside the center. (second conditional)</i><br>✘ <b>were able to find</b>: states an actual past success, contradicting 'if we had started... instead of January'.. <i>Fortunately, we were able to find a great two-person studio at Viennabase 11. (past fact)</i><br>✘ <b>can find</b>: present modal, mismatching 'if we had started'.. <i>Students can find housing through university residences. (present)</i>"
+      ],
+      [
+        "She ___ us that she wasn't coming to the rehearsal instead of leaving everyone waiting for an hour.",
+        "could have emailed",
+        "could email",
+        "was able to email",
+        "can email",
+        "✔ <b>could have emailed</b>: expresses reproach ('Elle aurait pu nous envoyer un mail !')..<br>✘ <b>could email</b>: lacks 'have + past participle' needed to criticize a past failure to act.. <i>She could email us tomorrow with her availability. (future suggestion)</i><br>✘ <b>was able to email</b>: states that she actually emailed them, contradicting 'instead of leaving everyone waiting'.. <i>She was able to email the slides just before class. (past fact)</i><br>✘ <b>can email</b>: present modal, mismatching the past incident.. <i>You can email the coordinator directly. (present)</i>"
+      ],
+      [
+        "Even without a calculator, I ___ that arithmetic error if I had double-checked the final column.",
+        "could have spotted",
+        "could spot",
+        "was able to spot",
+        "can spot",
+        "✔ <b>could have spotted</b>: expresses an unrealized past possibility ('J'aurais pu repérer cette erreur si j'avais revérifié')..<br>✘ <b>could spot</b>: lacks 'have + past participle' needed to match 'if I had double-checked'.. <i>I could spot the error if you printed the sheet larger. (second conditional)</i><br>✘ <b>was able to spot</b>: states an actual past success, contradicting 'if I had double-checked'.. <i>The auditor was able to spot the discrepancy immediately. (past fact)</i><br>✘ <b>can spot</b>: present modal, mismatching 'if I had double-checked'.. <i>A trained accountant can spot errors quickly. (present)</i>"
+      ],
+      [
+        "That chemical spill was handled just in time—toxic fumes ___ into the ventilation system.",
+        "could have spread",
+        "could spread",
+        "were able to spread",
+        "can spread",
+        "✔ <b>could have spread</b>: expresses an unrealized past eventuality ('les vapeurs auraient pu se propager' = 'might have spread')..<br>✘ <b>could spread</b>: lacks 'have + past participle' needed for 'was handled just in time'.. <i>Fumes could spread quickly if the exhaust hood failed. (second conditional)</i><br>✘ <b>were able to spread</b>: implies purposeful effort/success, which does not fit toxic fumes.. <i>The safety team was able to contain the spill immediately. (human achievement)</i><br>✘ <b>can spread</b>: present general possibility, mismatching the past incident 'was handled'.. <i>Gases can spread rapidly in unventilated rooms. (general truth)</i>"
+      ],
+      [
+        "You ___ a backup battery for your camera before leaving on a two-day shoot!",
+        "could have packed",
+        "could pack",
+        "were able to pack",
+        "can pack",
+        "✔ <b>could have packed</b>: expresses reproach / regretful advice after the fact ('Tu aurais pu emporter une batterie de rechange !')..<br>✘ <b>could pack</b>: lacks 'have + past participle' needed to refer to 'before leaving'.. <i>You could pack an extra battery for tomorrow's shoot. (future suggestion)</i><br>✘ <b>were able to pack</b>: states that the person actually packed it, contradicting the reproachful tone.. <i>I was able to pack all my gear into one carry-on bag. (past fact)</i><br>✘ <b>can pack</b>: present modal, mismatching 'before leaving'.. <i>You can pack two batteries in your hand luggage. (present)</i>"
+      ],
+      [
+        "If the flight from Lyon hadn't been delayed, we ___ our connection in Amsterdam with plenty of time to spare.",
+        "could have made",
+        "could make",
+        "were able to make",
+        "can make",
+        "✔ <b>could have made</b>: expresses an unrealized past possibility (= 'would have been able to make')..<br>✘ <b>could make</b>: lacks 'have + past participle' needed after 'If the flight... hadn't been delayed'.. <i>We could make the early connection if we traveled light. (second conditional)</i><br>✘ <b>were able to make</b>: states an actual past achievement, contradicting 'If the flight... hadn't been delayed'.. <i>Despite the short layover, we were able to make our connecting flight. (past fact)</i><br>✘ <b>can make</b>: present modal, mismatching the past counterfactual condition.. <i>Passengers can make a 50-minute connection at Schiphol if flights are on time. (general truth)</i>"
+      ],
+      [
+        "I wish I hadn't sold my old camera lens so cheaply; I ___ at least €150 more for it on LeBonCoin.",
+        "could have gotten",
+        "could get",
+        "was able to get",
+        "can get",
+        "✔ <b>could have gotten</b>: expresses regret about a past sale ('J'aurais pu en tirer au moins 150 € de plus')..<br>✘ <b>could get</b>: lacks 'have + past participle' needed to match 'I wish I hadn't sold'.. <i>You could get a good price if you listed it with the original box. (second conditional)</i><br>✘ <b>was able to get</b>: states an actual past result, contradicting 'sold... so cheaply'.. <i>I was able to get a fair price for my old laptop. (past fact)</i><br>✘ <b>can get</b>: present modal, mismatching 'I wish I hadn't sold'.. <i>You can get good deals on secondhand photography gear. (present)</i>"
+      ],
+      [
+        "It's a good thing the circuit breaker tripped—an electrical fire ___ inside the wall.",
+        "could have started",
+        "could start",
+        "was able to start",
+        "can start",
+        "✔ <b>could have started</b>: expresses an unrealized past eventuality ('un incendie aurait pu se déclarer' = 'might have started')..<br>✘ <b>could start</b>: lacks 'have + past participle' needed after 'It's a good thing the circuit breaker tripped'.. <i>A faulty wire could start a fire if left unrepaired. (second conditional)</i><br>✘ <b>was able to start</b>: implies human achievement, nonsensical for an accidental fire.. <i>The electrician was able to isolate the short circuit safely. (human achievement)</i><br>✘ <b>can start</b>: present general possibility, mismatching the past event 'tripped'.. <i>Overloaded outlets can start fires. (general truth)</i>"
+      ],
+      [
+        "You ___ me you were going to Leroy Merlin—I needed wall anchors and screws!",
+        "could have told",
+        "could tell",
+        "were able to tell",
+        "can tell",
+        "✔ <b>could have told</b>: expresses reproach ('Tu aurais pu me dire que tu allais à Leroy Merlin !')..<br>✘ <b>could tell</b>: lacks 'have + past participle' needed to reproach someone for a past trip.. <i>You could tell me next time you drive to Plan de Campagne. (future suggestion)</i><br>✘ <b>were able to tell</b>: states that the person actually told the speaker, contradicting the reproach.. <i>He was able to tell me which aisle had the anchors. (past fact)</i><br>✘ <b>can tell</b>: present modal, mismatching 'you were going'.. <i>You can tell me what tools you need. (present)</i>"
+      ],
+      [
+        "They ___ the contract yesterday afternoon, but the legal director asked to review one final clause overnight.",
+        "could have signed",
+        "could sign",
+        "were able to sign",
+        "can sign",
+        "✔ <b>could have signed</b>: expresses an unrealized past possibility ('Ils auraient pu signer le contrat hier après-midi')..<br>✘ <b>could sign</b>: lacks 'have + past participle' needed to contrast with 'yesterday afternoon, but... asked'.. <i>They could sign the contract tomorrow if everyone agreed. (second conditional)</i><br>✘ <b>were able to sign</b>: states that they actually signed it yesterday, contradicting 'but the legal director asked... overnight'.. <i>They were able to sign the agreement this morning. (past fact)</i><br>✘ <b>can sign</b>: present modal, mismatching 'yesterday afternoon'.. <i>Both parties can sign digitally. (present)</i>"
+      ],
+      [
+        "Why did you walk home in the pouring rain? You ___ me and I would have picked you up!",
+        "could have called",
+        "could call",
+        "were able to call",
+        "can call",
+        "✔ <b>could have called</b>: expresses reproach / helpful regret ('Tu aurais pu m'appeler !')..<br>✘ <b>could call</b>: lacks 'have + past participle' needed to match 'Why did you walk... and I would have picked you up'.. <i>You could call me tonight if it rains again. (future suggestion)</i><br>✘ <b>were able to call</b>: states that the person actually called, contradicting 'Why did you walk home...'.. <i>She was able to call a taxi before the storm hit. (past fact)</i><br>✘ <b>can call</b>: present modal, mismatching the past question 'Why did you walk'.. <i>You can call me anytime you need a ride. (present)</i>"
+      ],
+      [
+        "If the software update hadn't been tested in a sandbox first, it ___ the entire production database.",
+        "could have corrupted",
+        "could corrupt",
+        "was able to corrupt",
+        "can corrupt",
+        "✔ <b>could have corrupted</b>: expresses an unrealized past eventuality ('la mise à jour aurait pu corrompre la base de données' = 'might have corrupted')..<br>✘ <b>could corrupt</b>: lacks 'have + past participle' needed after 'If the software update hadn't been tested'.. <i>An untested script could corrupt live data. (second conditional)</i><br>✘ <b>was able to corrupt</b>: implies purposeful human achievement, nonsensical for a software bug.. <i>The developer was able to patch the bug before deployment. (human achievement)</i><br>✘ <b>can corrupt</b>: present general possibility, mismatching the past counterfactual 'hadn't been tested'.. <i>Malware can corrupt system files. (general truth)</i>"
+      ],
+      [
+        "I ___ the morning train to Paris, but I overslept and missed it by five minutes.",
+        "could have caught",
+        "could catch",
+        "was able to catch",
+        "can catch",
+        "✔ <b>could have caught</b>: expresses an unrealized past possibility ('J'aurais pu prendre le train du matin, mais j'ai trop dormi')..<br>✘ <b>could catch</b>: lacks 'have + past participle' needed to contrast with 'but I overslept'.. <i>I could catch an earlier train tomorrow if I set two alarms. (second conditional)</i><br>✘ <b>was able to catch</b>: states an actual past success, contradicting 'and missed it by five minutes'.. <i>Despite leaving late, I was able to catch the 8:15 train. (past fact)</i><br>✘ <b>can catch</b>: present modal, mismatching 'overslept and missed it'.. <i>You can catch the TGV every hour from Marseille. (present)</i>"
+      ],
+      [
+        "Honestly, the organizer ___ the schedule more clearly—half the students showed up at the wrong room!",
+        "could have communicated",
+        "could communicate",
+        "was able to communicate",
+        "can communicate",
+        "✔ <b>could have communicated</b>: expresses reproach about a past organizational failure ('L'organisateur aurait pu communiquer le planning plus clairement')..<br>✘ <b>could communicate</b>: lacks 'have + past participle' needed to criticize what happened ('showed up').. <i>The organizer could communicate future changes by email. (future suggestion)</i><br>✘ <b>was able to communicate</b>: states that the organizer succeeded, contradicting 'half the students showed up at the wrong room'.. <i>The representative was able to communicate the room change in time. (past fact)</i><br>✘ <b>can communicate</b>: present modal, mismatching the past event 'showed up'.. <i>Coordinators can communicate updates via the student portal. (present)</i>"
+      ],
+      [
+        "We were lucky the power outage only lasted ten minutes; all the samples in the freezer ___.",
+        "could have spoiled",
+        "could spoil",
+        "were able to spoil",
+        "can spoil",
+        "✔ <b>could have spoiled</b>: expresses an unrealized past eventuality ('tous les échantillons auraient pu être gâchés' = 'might have spoiled')..<br>✘ <b>could spoil</b>: lacks 'have + past participle' needed after 'We were lucky... only lasted ten minutes'.. <i>Biological samples could spoil if the temperature rose above -20°C. (second conditional)</i><br>✘ <b>were able to spoil</b>: implies purposeful achievement, nonsensical for lab samples spoiling.. <i>The lab technician was able to transfer the samples to a backup freezer. (human achievement)</i><br>✘ <b>can spoil</b>: present general possibility, mismatching the past event 'lasted'.. <i>Perishable reagents can spoil if left unrefrigerated. (general truth)</i>"
+      ],
+      [
+        "You ___ that race yesterday—the reigning Olympic champion was competing and finished three seconds ahead of everyone!",
+        "couldn't have won",
+        "might not have won",
+        "could have won",
+        "can't win",
+        "✔ <b>couldn't have won</b>: expresses past impossibility ('Tu n'aurais pas pu gagner ! Il était trop fort' = 'wouldn't have been able to win')..<br>✘ <b>might not have won</b>: means 'you might have failed to win' (uncertainty), whereas the context states victory was completely impossible.. <i>He might not have won the election even with higher turnout. (uncertainty)</i><br>✘ <b>could have won</b>: expresses unrealized possibility ('you could have won'), the exact opposite of 'three seconds ahead of everyone'.. <i>You could have won if you hadn't tripped at the start. (unrealized possibility)</i><br>✘ <b>can't win</b>: present modal, mismatching 'yesterday'.. <i>Nobody can beat him right now. (present)</i>"
+      ],
+      [
+        "I'm not sure why Sarah hasn't replied yet—she ___ the email before leaving the office.",
+        "might not have seen",
+        "couldn't have seen",
+        "could have seen",
+        "was able to see",
+        "✔ <b>might not have seen</b>: expresses past uncertainty ('Il se peut qu'elle n'ait pas vu l'email' = 'she might have failed to see it')..<br>✘ <b>couldn't have seen</b>: expresses absolute impossibility, contradicting 'I'm not sure why...'.. <i>She couldn't have seen the email; the server was down all day. (certain impossibility)</i><br>✘ <b>could have seen</b>: affirmative past possibility, which doesn't explain why she hasn't replied.. <i>She could have seen it and forgotten to reply. (different structure)</i><br>✘ <b>was able to see</b>: states a factual past achievement, contradicting 'I'm not sure why... hasn't replied'.. <i>She was able to see the attachment once we converted it to PDF. (past fact)</i>"
+      ],
+      [
+        "Even if we had worked through the entire weekend, we ___ a 100-page technical report in forty-eight hours.",
+        "couldn't have written",
+        "might not have written",
+        "could have written",
+        "can't write",
+        "✔ <b>couldn't have written</b>: expresses past impossibility ('Nous n'aurions pas pu rédiger un rapport de 100 pages' = 'wouldn't have been able to write')..<br>✘ <b>might not have written</b>: implies mere uncertainty ('we might have failed to write it'), too weak for an impossible 48-hour feat.. <i>Without enough data, they might not have finished the study on time. (uncertainty)</i><br>✘ <b>could have written</b>: expresses unrealized possibility, contradicting the impossibility of writing 100 pages in 48 hours.. <i>We could have written a 10-page summary in two days. (realistic possibility)</i><br>✘ <b>can't write</b>: present modal, mismatching 'Even if we had worked'.. <i>One person can't write 100 pages in two days. (present general truth)</i>"
+      ],
+      [
+        "We haven't heard from Mark since the interview—he ___ the job, so let's ask him gently how it went.",
+        "might not have gotten",
+        "couldn't have gotten",
+        "could have gotten",
+        "was able to get",
+        "✔ <b>might not have gotten</b>: expresses cautious uncertainty about a negative past outcome ('Il se peut qu'il n'ait pas obtenu le poste')..<br>✘ <b>couldn't have gotten</b>: expresses absolute impossibility, which is too harsh/certain when 'We haven't heard...'.. <i>He couldn't have gotten the job; he didn't even meet the basic degree requirement. (certain impossibility)</i><br>✘ <b>could have gotten</b>: affirmative possibility, which conflicts with the cautious tone 'let's ask him gently'.. <i>He could have gotten the offer and is still negotiating the salary. (different nuance)</i><br>✘ <b>was able to get</b>: states a past fact, contradicting 'We haven't heard from Mark'.. <i>He was able to get a second interview. (past fact)</i>"
+      ],
+      [
+        "He ___ the safe without the combination code; only the branch manager knows it.",
+        "couldn't have opened",
+        "might not have opened",
+        "could have opened",
+        "can't open",
+        "✔ <b>couldn't have opened</b>: expresses past impossibility based on evidence ('Il n'a pas pu ouvrir le coffre sans le code')..<br>✘ <b>might not have opened</b>: implies mere uncertainty ('maybe he didn't open it'), whereas without the code it was strictly impossible.. <i>The clerk might not have locked the door properly when leaving. (uncertainty)</i><br>✘ <b>could have opened</b>: affirmative possibility, contradicting 'without the combination code'.. <i>Only the manager could have opened it yesterday. (affirmative deduction)</i><br>✘ <b>can't open</b>: present modal, mismatching the past investigation context.. <i>Nobody can open that safe without the code. (present rule)</i>"
+      ],
+      [
+        "Why didn't the courier ring the doorbell? — I don't know, he ___ the apartment number on the intercom.",
+        "might not have found",
+        "couldn't have found",
+        "could have found",
+        "was able to find",
+        "✔ <b>might not have found</b>: expresses uncertainty explaining a past failure ('Il n'a peut-être pas trouvé le numéro')..<br>✘ <b>couldn't have found</b>: expresses absolute impossibility, contradicting 'I don't know'.. <i>He couldn't have found the building; the street name on the label was completely wrong. (impossibility)</i><br>✘ <b>could have found</b>: affirmative possibility, which doesn't explain why he failed to ring.. <i>He could have left it with a neighbor if he had tried. (unrealized past)</i><br>✘ <b>was able to find</b>: states a factual past success, contradicting 'Why didn't the courier ring'.. <i>The second driver was able to find our door easily. (past fact)</i>"
+      ],
+      [
+        "Without a valid Austrian motorway vignette, you ___ through the toll checkpoint without getting fined.",
+        "couldn't have driven",
+        "might not have driven",
+        "could have driven",
+        "can't drive",
+        "✔ <b>couldn't have driven</b>: expresses past impossibility ('Tu n'aurais pas pu passer sans prendre d'amende' = 'wouldn't have been able to')..<br>✘ <b>might not have driven</b>: implies mere uncertainty ('maybe you wouldn't have driven'), whereas automated cameras fine every vehicle without a vignette.. <i>They might not have taken the motorway if traffic was heavy. (uncertainty)</i><br>✘ <b>could have driven</b>: expresses unrealized possibility, contradicting 'Without a valid vignette... without getting fined'.. <i>You could have driven legally if you had bought a 10-day vignette at the border. (unrealized possibility)</i><br>✘ <b>can't drive</b>: present modal, mismatching the past counterfactual context.. <i>You can't drive on Austrian highways without a vignette. (present rule)</i>"
+      ],
+      [
+        "The package hasn't arrived yet; the supplier ___ it before the Friday afternoon cutoff.",
+        "might not have shipped",
+        "couldn't have shipped",
+        "could have shipped",
+        "was able to ship",
+        "✔ <b>might not have shipped</b>: expresses probable cause / uncertainty ('Il se peut que le fournisseur ne l'ait pas expédié avant l'heure limite')..<br>✘ <b>couldn't have shipped</b>: expresses absolute impossibility, whereas shipping before Friday was possible—just perhaps didn't happen.. <i>They couldn't have shipped it on Sunday; the warehouse is closed all weekend. (impossibility)</i><br>✘ <b>could have shipped</b>: affirmative possibility, which wouldn't explain why it hasn't arrived yet.. <i>They could have shipped it on Friday, in which case it's stuck in transit. (different structure)</i><br>✘ <b>was able to ship</b>: states a factual past shipment, contradicting 'hasn't arrived yet'.. <i>They were able to ship urgent orders on Friday. (past fact)</i>"
+      ],
+      [
+        "She ___ all twenty-five lab reports in a single evening; each one takes at least forty minutes to grade!",
+        "couldn't have graded",
+        "might not have graded",
+        "could have graded",
+        "can't grade",
+        "✔ <b>couldn't have graded</b>: expresses logical impossibility in the past ('25 × 40 min = >16 hours — impossible in one evening')..<br>✘ <b>might not have graded</b>: implies mild uncertainty ('maybe she didn't grade them'), far too weak for a mathematically impossible workload.. <i>She might not have graded your paper yet because she started with the other group. (uncertainty)</i><br>✘ <b>could have graded</b>: expresses unrealized possibility, contradicting the time math.. <i>She could have graded five or six of them in one evening. (realistic possibility)</i><br>✘ <b>can't grade</b>: present modal, mismatching 'in a single evening'.. <i>Nobody can grade 25 reports in three hours. (present general truth)</i>"
+      ],
+      [
+        "I'm surprised Tom wasn't at the farewell dinner—he ___ the invitation in his spam folder.",
+        "might not have noticed",
+        "couldn't have noticed",
+        "could have noticed",
+        "was able to notice",
+        "✔ <b>might not have noticed</b>: expresses plausible uncertainty ('Il n'a peut-être pas remarqué l'invitation dans ses spams')..<br>✘ <b>couldn't have noticed</b>: expresses absolute impossibility, which is too extreme for checking a spam folder.. <i>He couldn't have received the invitation; we had his old email address! (impossibility)</i><br>✘ <b>could have noticed</b>: affirmative possibility, which doesn't explain why he missed the dinner.. <i>He could have come if he had seen the email. (unrealized past)</i><br>✘ <b>was able to notice</b>: states a past fact, contradicting 'wasn't at the farewell dinner'.. <i>She was able to spot the message in her junk folder. (past fact)</i>"
+      ],
+      [
+        "Even with a telescope, you ___ the comet last night because the sky was completely overcast.",
+        "couldn't have seen",
+        "might not have seen",
+        "could have seen",
+        "can't see",
+        "✔ <b>couldn't have seen</b>: expresses past impossibility ('Tu n'aurais pas pu voir la comète à cause des nuages' = 'wouldn't have been able to see')..<br>✘ <b>might not have seen</b>: implies uncertainty ('maybe you didn't see it'), contradicting 'completely overcast'.. <i>If you didn't look north, you might not have seen the meteor. (uncertainty)</i><br>✘ <b>could have seen</b>: expresses unrealized possibility, contradicting 'because the sky was completely overcast'.. <i>You could have seen it clearly if the sky had been clear. (unrealized possibility)</i><br>✘ <b>can't see</b>: present modal, mismatching 'last night'.. <i>You can't see stars through thick cloud cover. (present truth)</i>"
+      ],
+      [
+        "The team didn't win the architectural competition—the jury ___ their proposal innovative enough.",
+        "might not have found",
+        "couldn't have found",
+        "could have found",
+        "was able to find",
+        "✔ <b>might not have found</b>: expresses uncertainty about the jury's subjective opinion ('Le jury n'a peut-être pas trouvé leur projet assez innovant')..<br>✘ <b>couldn't have found</b>: expresses absolute impossibility, whereas a jury theoretically could have liked it.. <i>The jury couldn't have reviewed their entry; it arrived three days after the deadline! (impossibility)</i><br>✘ <b>could have found</b>: affirmative possibility, contradicting 'The team didn't win'.. <i>Another jury could have awarded them first prize. (unrealized past)</i><br>✘ <b>was able to find</b>: states a past fact, contradicting 'didn't win'.. <i>The jury was able to reach a unanimous decision. (past fact)</i>"
+      ],
+      [
+        "He ___ the contract in person in Marseille at 10:00 AM; he was boarding a flight in Vienna at that exact moment!",
+        "couldn't have signed",
+        "might not have signed",
+        "could have signed",
+        "can't sign",
+        "✔ <b>couldn't have signed</b>: expresses physical impossibility in the past ('Il n'a pas pu signer en personne à Marseille puisqu'il était à Vienne')..<br>✘ <b>might not have signed</b>: implies mere uncertainty ('maybe he didn't sign'), contradicting the physical alibi.. <i>He might not have signed the document yet because he is still reviewing the terms. (uncertainty)</i><br>✘ <b>could have signed</b>: affirmative possibility, contradicting his presence in Vienna.. <i>His legal representative could have signed it on his behalf. (different subject)</i><br>✘ <b>can't sign</b>: present modal, mismatching 'at 10:00 AM; he was boarding'.. <i>He can't be in two cities at once. (present truth)</i>"
+      ],
+      [
+        "Why didn't Alexia join the video call? — She ___ her laptop charger at the photography studio.",
+        "might have left",
+        "couldn't have left",
+        "couldn't leave",
+        "was able to leave",
+        "✔ <b>might have left</b>: expresses plausible uncertainty / hypothesis about a past event ('Elle a peut-être laissé son chargeur au studio')..<br>✘ <b>couldn't have left</b>: expresses impossibility, which wouldn't explain why she missed the call.. <i>She couldn't have left it at the studio; she was using it at home ten minutes ago! (impossibility)</i><br>✘ <b>couldn't leave</b>: expresses past inability ('was not able to leave'), wrong meaning here.. <i>She couldn't leave the studio early because of a lighting setup. (past inability)</i><br>✘ <b>was able to leave</b>: states a factual past action, contradicting the speculative tone.. <i>She was able to borrow a charger from a classmate. (past fact)</i>"
+      ],
+      [
+        "Without the administrator's physical security key, even an experienced hacker ___ access to that offline server.",
+        "couldn't have gained",
+        "might not have gained",
+        "could have gained",
+        "can't gain",
+        "✔ <b>couldn't have gained</b>: expresses past impossibility ('n'aurait pas pu accéder' = 'wouldn't have been able to gain')..<br>✘ <b>might not have gained</b>: implies uncertainty ('might have failed to gain'), whereas physical isolation makes remote access impossible.. <i>Without the latest patch, the firewall might not have blocked the attack. (uncertainty)</i><br>✘ <b>could have gained</b>: expresses unrealized possibility, contradicting 'Without the... physical security key... offline server'.. <i>An attacker could have gained access if the server had been connected to the internet. (unrealized possibility)</i><br>✘ <b>can't gain</b>: present modal, mismatching the past counterfactual context.. <i>Hackers can't breach an air-gapped machine remotely. (present truth)</i>"
+      ],
+      [
+        "They haven't confirmed the venue yet—the hotel ___ enough conference rooms for 300 participants.",
+        "might not have had",
+        "couldn't have had",
+        "could have had",
+        "was able to have",
+        "✔ <b>might not have had</b>: expresses uncertainty about past availability ('Il se peut que l'hôtel n'ait pas eu assez de salles')..<br>✘ <b>couldn't have had</b>: expresses absolute impossibility, whereas a large hotel might or might not have had space.. <i>A boutique hotel with twenty rooms couldn't have hosted 300 guests! (impossibility)</i><br>✘ <b>could have had</b>: affirmative possibility, which wouldn't explain why they haven't confirmed.. <i>They could have booked the convention center instead. (different action)</i><br>✘ <b>was able to have</b>: states a past fact, contradicting 'haven't confirmed'.. <i>The hotel was able to accommodate all 300 guests. (past fact)</i>"
+      ],
+      [
+        "You ___ the exam without studying at all—the pass mark was 75% and half the questions were on quantum mechanics!",
+        "couldn't have passed",
+        "might not have passed",
+        "could have passed",
+        "can't pass",
+        "✔ <b>couldn't have passed</b>: expresses past impossibility ('Tu n'aurais pas pu réussir l'examen sans réviser' = 'wouldn't have been able to pass')..<br>✘ <b>might not have passed</b>: implies mild uncertainty ('maybe you wouldn't have passed'), whereas passing a 75% quantum exam with zero study was impossible.. <i>Even with a week of study, some students might not have passed that tough exam. (uncertainty)</i><br>✘ <b>could have passed</b>: expresses unrealized possibility, contradicting 'without studying at all'.. <i>You could have passed easily if you had reviewed the lecture notes. (unrealized possibility)</i><br>✘ <b>can't pass</b>: present modal, mismatching 'the pass mark was 75%'.. <i>Nobody can pass that course without solving the problem sets. (present truth)</i>"
+      ],
+      [
+        "I called the supplier twice, but nobody answered—they ___ early on Friday afternoon.",
+        "might have closed",
+        "couldn't have closed",
+        "couldn't close",
+        "were able to close",
+        "✔ <b>might have closed</b>: expresses a plausible past hypothesis ('Ils ont peut-être fermé tôt vendredi après-midi')..<br>✘ <b>couldn't have closed</b>: expresses impossibility, which wouldn't explain why nobody answered.. <i>They couldn't have closed at noon; their posted hours are until 6:00 PM! (impossibility)</i><br>✘ <b>couldn't close</b>: expresses past inability ('were unable to close'), wrong meaning here.. <i>They couldn't close the shop until the last customer left. (past inability)</i><br>✘ <b>were able to close</b>: states a past fact rather than a guess explaining the unanswered calls.. <i>They were able to close the deal before the weekend. (past fact)</i>"
+      ],
+      [
+        "He ___ ten kilometers in twenty minutes; the world record is over twenty-six minutes!",
+        "couldn't have run",
+        "might not have run",
+        "could have run",
+        "can't run",
+        "✔ <b>couldn't have run</b>: expresses physical impossibility in the past ('Il n'a pas pu courir 10 km en 20 minutes')..<br>✘ <b>might not have run</b>: implies mere uncertainty ('maybe he didn't run it'), contradicting the world record fact.. <i>Because of the rain, he might not have run his usual morning route. (uncertainty)</i><br>✘ <b>could have run</b>: expresses unrealized possibility, contradicting human physical limits.. <i>He could have run five kilometers in twenty minutes. (realistic possibility)</i><br>✘ <b>can't run</b>: present modal, mismatching the claim about a completed past run.. <i>No human can run 10 km in 20 minutes. (present truth)</i>"
+      ],
+      [
+        "Check if the attachment went through—the client ___ the revised quote if the file exceeded the 25 MB email limit.",
+        "might not have received",
+        "couldn't have received",
+        "could have received",
+        "was able to receive",
+        "✔ <b>might not have received</b>: expresses conditional/uncertain negative past outcome ('Le client n'a peut-être pas reçu le devis si le fichier dépassait 25 Mo')..<br>✘ <b>couldn't have received</b>: expresses absolute certainty, whereas 'Check if...' shows we are not yet sure whether it exceeded the limit.. <i>He couldn't have received it; you typed the wrong email address! (certain impossibility)</i><br>✘ <b>could have received</b>: affirmative possibility, which conflicts with the file-size failure condition.. <i>He could have received it if you had compressed the PDF. (unrealized past)</i><br>✘ <b>was able to receive</b>: states a past fact, contradicting 'Check if...'.. <i>He was able to download the file via the cloud link. (past fact)</i>"
+      ],
+      [
+        "Even if you had offered double the asking price, the owner ___ the house—it has been in his family for generations.",
+        "couldn't have sold",
+        "might not have sold",
+        "could have sold",
+        "can't sell",
+        "✔ <b>couldn't have sold</b>: expresses emotional/moral impossibility in the past ('Il n'aurait jamais pu vendre la maison' = 'wouldn't have been able to sell')..<br>✘ <b>might not have sold</b>: implies uncertainty ('maybe he wouldn't have sold'), weaker than the absolute refusal implied by 'for generations'.. <i>If the market had dropped, he might not have sold the property right away. (uncertainty)</i><br>✘ <b>could have sold</b>: expresses unrealized possibility, contradicting 'Even if you had offered double...'.. <i>He could have sold it for a huge profit if he had wanted to. (unrealized possibility)</i><br>✘ <b>can't sell</b>: present modal, mismatching 'Even if you had offered'.. <i>He can't bring himself to sell the family home. (present)</i>"
+      ],
+      [
+        "The lab door was still unlocked this morning; the night-shift technician ___ to lock it before leaving.",
+        "might have forgotten",
+        "couldn't have forgotten",
+        "couldn't forget",
+        "was able to forget",
+        "✔ <b>might have forgotten</b>: expresses a likely past explanation ('Le technicien a peut-être oublié de fermer la porte')..<br>✘ <b>couldn't have forgotten</b>: expresses impossibility, which contradicts finding the door unlocked.. <i>He couldn't have forgotten to lock it; the door locks automatically when closed! (impossibility)</i><br>✘ <b>couldn't forget</b>: expresses past inability, nonsensical with 'forget'.. <i>He couldn't lock the door because the key was broken. (past inability)</i><br>✘ <b>was able to forget</b>: nonsensical past achievement ('managed to forget').. <i>Security was able to lock the building at midnight. (past fact)</i>"
+      ],
+      [
+        "We ___ the summit before nightfall without headlamps and a GPS tracker—we would have gotten completely lost.",
+        "couldn't have reached",
+        "might not have reached",
+        "could have reached",
+        "can't reach",
+        "✔ <b>couldn't have reached</b>: expresses past impossibility ('Nous n'aurions pas pu atteindre le sommet' = 'wouldn't have been able to reach')..<br>✘ <b>might not have reached</b>: implies mild uncertainty ('maybe we wouldn't have reached it'), weaker than 'we would have gotten completely lost'.. <i>If the fog had rolled in earlier, we might not have reached the ridge. (uncertainty)</i><br>✘ <b>could have reached</b>: expresses unrealized possibility, contradicting 'without headlamps... gotten completely lost'.. <i>We could have reached the summit faster if we hadn't carried heavy packs. (unrealized possibility)</i><br>✘ <b>can't reach</b>: present modal, mismatching 'we would have gotten completely lost'.. <i>Hikers can't reach the peak in winter without crampons. (present truth)</i>"
+      ],
+      [
+        "Why didn't the automatic backup run last night? — The external drive ___ properly plugged into the USB-C port.",
+        "might not have been",
+        "couldn't have been",
+        "could have been",
+        "was able to be",
+        "✔ <b>might not have been</b>: expresses a plausible past hypothesis ('Le disque n'était peut-être pas bien branché')..<br>✘ <b>couldn't have been</b>: expresses certainty, whereas the speaker is offering a likely explanation.. <i>It couldn't have been plugged in; the drive was sitting in my backpack all night! (certain impossibility)</i><br>✘ <b>could have been</b>: affirmative possibility, which doesn't explain why the backup failed.. <i>It could have been a software conflict that stopped the backup. (different subject)</i><br>✘ <b>was able to be</b>: unnatural/awkward past achievement structure.. <i>IT was able to reconnect the drive this morning. (past fact)</i>"
+      ],
+      [
+        "She ___ all the furniture by herself in two hours; that wardrobe weighs over ninety kilograms!",
+        "couldn't have assembled",
+        "might not have assembled",
+        "could have assembled",
+        "can't assemble",
+        "✔ <b>couldn't have assembled</b>: expresses physical impossibility in the past ('Elle n'a pas pu monter cette armoire de 90 kg toute seule')..<br>✘ <b>might not have assembled</b>: implies uncertainty ('maybe she didn't assemble it'), contradicting the physical impossibility.. <i>She might not have assembled the desk yet because she was waiting for her drill battery to charge. (uncertainty)</i><br>✘ <b>could have assembled</b>: expresses unrealized possibility, contradicting the 90 kg weight.. <i>Two people could have assembled it in two hours. (realistic possibility)</i><br>✘ <b>can't assemble</b>: present modal, mismatching the completed past claim.. <i>One person can't lift a 90 kg wardrobe alone. (present truth)</i>"
+      ],
+      [
+        "The audience asked very few questions at the end—some participants ___ the technical terminology in English.",
+        "might not have understood",
+        "couldn't have understood",
+        "could have understood",
+        "were able to understand",
+        "✔ <b>might not have understood</b>: expresses polite uncertainty about why few questions were asked ('Certains participants n'ont peut-être pas compris')..<br>✘ <b>couldn't have understood</b>: expresses absolute impossibility, which is overly sweeping for 'some participants'.. <i>Beginners couldn't have understood that advanced quantum physics lecture without prerequisites. (impossibility)</i><br>✘ <b>could have understood</b>: affirmative possibility, which doesn't explain why they didn't ask questions.. <i>They could have understood everything and simply had no questions. (different meaning)</i><br>✘ <b>were able to understand</b>: states a past fact, contradicting the reason for few questions.. <i>Most attendees were able to follow the presentation. (past fact)</i>"
+      ],
+      [
+        "Without your detailed troubleshooting notes, I ___ the server fault before the Monday morning opening.",
+        "couldn't have fixed",
+        "might not have fixed",
+        "could have fixed",
+        "can't fix",
+        "✔ <b>couldn't have fixed</b>: expresses past impossibility ('Je n'aurais pas pu réparer la panne sans tes notes' = 'wouldn't have been able to fix')..<br>✘ <b>might not have fixed</b>: implies mere uncertainty ('maybe I wouldn't have fixed it'), understating the essential help of the notes.. <i>Without extra spare parts, we might not have finished all repairs on time. (uncertainty)</i><br>✘ <b>could have fixed</b>: expresses unrealized possibility, contradicting 'Without your detailed notes...'.. <i>I could have fixed it faster if I had had the schematic diagram. (unrealized possibility)</i><br>✘ <b>can't fix</b>: present modal, mismatching the past counterfactual context.. <i>Nobody can fix that server without the diagnostic logs. (present truth)</i>"
+      ],
+      [
+        "Don't blame the intern for the missing parcel—he ___ on duty when the delivery arrived.",
+        "might not have been",
+        "couldn't have been",
+        "could have been",
+        "was able to be",
+        "✔ <b>might not have been</b>: expresses uncertainty defending someone ('Il n'était peut-être même pas en service quand le colis est arrivé')..<br>✘ <b>couldn't have been</b>: expresses certainty, whereas 'Don't blame...' suggests a plausible possibility rather than proven fact.. <i>He couldn't have been on duty; he was on sick leave all week! (proven impossibility)</i><br>✘ <b>could have been</b>: affirmative possibility, which would implicate rather than defend him.. <i>Someone else could have signed for the parcel at reception. (different subject)</i><br>✘ <b>was able to be</b>: unnatural past achievement phrasing.. <i>The receptionist was able to sign for the delivery. (past fact)</i>"
+      ],
+      [
+        "They ___ from Lyon to Vienna in three hours by car; it's over a thousand kilometers!",
+        "couldn't have driven",
+        "might not have driven",
+        "could have driven",
+        "can't drive",
+        "✔ <b>couldn't have driven</b>: expresses physical impossibility in the past ('Ils n'ont pas pu faire Lyon-Vienne en voiture en 3 heures')..<br>✘ <b>might not have driven</b>: implies mere uncertainty ('maybe they didn't drive'), contradicting the 1,000 km distance.. <i>Because of the snow forecast, they might not have driven through the Alps. (uncertainty)</i><br>✘ <b>could have driven</b>: expresses unrealized possibility, contradicting the laws of physics/speed.. <i>They could have flown from Lyon to Vienna in about three hours including the layover. (realistic possibility)</i><br>✘ <b>can't drive</b>: present modal, mismatching the past claim.. <i>You can't drive 1,000 kilometers in three hours. (present truth)</i>"
+      ],
+      [
+        "We should send a polite follow-up email—the hiring manager ___ our message during the holiday rush.",
+        "might not have seen",
+        "couldn't have seen",
+        "could have seen",
+        "was able to see",
+        "✔ <b>might not have seen</b>: expresses reasonable uncertainty ('Le recruteur n'a peut-être pas vu notre message pendant les fêtes')..<br>✘ <b>couldn't have seen</b>: expresses absolute impossibility, whereas he simply may have missed it.. <i>He couldn't have seen it; the company's email server was offline all week! (impossibility)</i><br>✘ <b>could have seen</b>: affirmative possibility, which wouldn't motivate a gentle reminder.. <i>He could have seen it and forwarded it to the department head. (different nuance)</i><br>✘ <b>was able to see</b>: states a past fact, contradicting the need for a follow-up.. <i>He was able to review all applications in January. (past fact)</i>"
+      ],
+      [
+        "As he ___ read Chinese fluently, he was able to translate the supplier's technical manual on the spot.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for a permanent/general past ability ('As he could read Chinese...'), contrasting with punctual 'was able to translate'..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' is preferred for a permanent skill.. <i>Because he was able to read the contract, he spotted the hidden clause. (punctual + to)</i><br>✘ <b>could have</b>: expresses an unrealized past action rather than an actual language skill.. <i>He could have learned Chinese in university if he had taken the elective. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching the past main clause 'was able to translate'.. <i>Since he can read Chinese, he will translate the manual. (present/future)</i>"
+      ],
+      [
+        "The fire spread rapidly through the warehouse, but fortunately all workers ___ escape safely.",
+        "were able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>were able to</b>: uses 'were able to' for a single specific past achievement ('ont réussi à s'échapper' = 'managed to escape')..<br>✘ <b>could</b>: in affirmative single past events, 'could' describes general ability rather than succeeding in a specific emergency.. <i>In drills, workers could evacuate the building in under two minutes. (general/habitual past)</i><br>✘ <b>could have</b>: implies they didn't escape ('could have escaped'), contradicting 'fortunately... safely'.. <i>The fire could have destroyed the entire factory if firefighters hadn't arrived. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'spread rapidly'.. <i>All staff can evacuate safely via the marked exits. (present rule)</i>"
+      ],
+      [
+        "Even though the server crashed twenty minutes before the demo, our lead engineer ___ restore the backup in time.",
+        "was able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>was able to</b>: uses 'was able to' for a single punctual past achievement ('a réussi à restaurer' = 'managed to restore')..<br>✘ <b>could</b>: for a one-time past success, English requires 'was able to / managed to' rather than 'could'.. <i>Our engineer could troubleshoot complex Linux servers effortlessly. (general past skill)</i><br>✘ <b>could have</b>: implies the engineer failed to restore it ('could have restored'), contradicting 'in time'.. <i>We could have lost all our demo data without that backup. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'crashed twenty minutes before'.. <i>Our team can restore backups within minutes. (present capability)</i>"
+      ],
+      [
+        "When my mother was in high school, she ___ play the piano by ear without reading sheet music.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for a general, permanent past talent ('When my mother was in high school')..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' is standard for a general past skill.. <i>She was able to play the entire concerto at the graduation ceremony. (single event + to)</i><br>✘ <b>could have</b>: implies she never played by ear, contradicting the sentence.. <i>She could have become a concert pianist if she had pursued music. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'When my mother was in high school'.. <i>She can still play several classical pieces today. (present)</i>"
+      ],
+      [
+        "After negotiating for three hours with the landlord, we finally ___ secure a two-person studio in Vienna.",
+        "were able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>were able to</b>: uses 'were able to' for a single hard-won past achievement ('nous avons finalement réussi à obtenir')..<br>✘ <b>could</b>: for a specific single success ('finally'), 'were able to' is required instead of 'could'.. <i>Students could apply for housing online starting in October. (general past possibility)</i><br>✘ <b>could have</b>: implies they didn't get the studio, contradicting 'finally'.. <i>We could have rented a larger flat, but it was too far from TU Wien. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'After negotiating for three hours'.. <i>Students can find studios near Gasometer. (present)</i>"
+      ],
+      [
+        "Because Sarah ___ speak both French and German, she was able to mediate the dispute between the two teams.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for her permanent language competence, contrasting with punctual 'was able to mediate'..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' expresses the permanent background skill.. <i>She was able to calm both sides during yesterday's call. (single event + to)</i><br>✘ <b>could have</b>: implies she couldn't speak French and German, contradicting 'was able to mediate'.. <i>She could have joined the diplomatic corps with her language skills. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was able to mediate'.. <i>Because she can speak German, she will lead the Vienna workshop. (present/future)</i>"
+      ],
+      [
+        "The mountain pass was covered in ice, yet the experienced bus driver ___ bring everyone down safely.",
+        "was able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>was able to</b>: uses 'was able to' for a single specific past achievement ('a réussi à ramener tout le monde')..<br>✘ <b>could</b>: for a specific one-time triumph over difficulty, English uses 'was able to / managed to' rather than 'could'.. <i>He could drive heavy coaches on mountain roads in any season. (general past ability)</i><br>✘ <b>could have</b>: implies he failed to bring them down safely, contradicting 'safely'.. <i>The bus could have skidded off the road without snow chains. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was covered in ice'.. <i>Experienced drivers can handle icy conditions safely. (present)</i>"
+      ],
+      [
+        "Even in the negative form, the distinction disappears: we ___ open the jammed valve with a standard wrench.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: in the negative, 'couldn't' (just like 'weren't able to') works naturally for a single past event..<br>✘ <b>can't</b>: present tense, mismatching the past narrative context.. <i>We can't open this valve without a pipe wrench. (present)</i><br>✘ <b>could</b>: affirmative 'could' cannot be used for a single past action.. <i>We were able to open it using a long lever. (affirmative punctual past)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('opened').. <i>One person couldn't have opened that rusted valve alone. (couldn't have + V-ed)</i>"
+      ],
+      [
+        "Since Enzo ___ use Fusion 360 proficiently, he was able to model the replacement bracket in twenty minutes.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for his permanent CAD skill, paired with punctual 'was able to model' for the specific 20-minute task..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' expresses the general background ability.. <i>He was able to export the STL file right before the printer warmed up. (punctual + to)</i><br>✘ <b>could have</b>: implies he didn't know Fusion 360, contradicting 'was able to model'.. <i>He could have printed two versions if he had had more matte PLA filament. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was able to model'.. <i>Since he can use Fusion 360, he will design the enclosure. (present/future)</i>"
+      ],
+      [
+        "The train from Lyon was delayed by forty minutes, but we still ___ catch our connecting flight in Amsterdam.",
+        "were able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>were able to</b>: uses 'were able to' for a single specific past achievement ('nous avons quand même réussi à attraper notre vol')..<br>✘ <b>could</b>: for a single past success ('managed to catch'), 'were able to' is required instead of 'could'.. <i>Passengers could take hourly trains from Lyon to Paris. (general past possibility)</i><br>✘ <b>could have</b>: implies they missed the flight, contradicting 'but we still...'.. <i>We could have missed our connection if the gate hadn't been nearby. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was delayed'.. <i>Travelers can catch connecting flights at Schiphol easily. (present)</i>"
+      ],
+      [
+        "Before he retired, Dr. Weber ___ diagnose complex hydraulic failures simply by listening to the pump.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for a permanent, repeated professional ability in the past ('Before he retired')..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' is preferred for a habitual/permanent past ability.. <i>He was able to fix the main turbine just before the inspection. (single event + to)</i><br>✘ <b>could have</b>: implies he never had this skill, contradicting 'Before he retired'.. <i>He could have written a textbook on hydraulic maintenance. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'Before he retired'.. <i>Senior engineers can often spot faults immediately. (present)</i>"
+      ],
+      [
+        "Although the budget was tight, the marketing team ___ launch the campaign on schedule and under cost.",
+        "was able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>was able to</b>: uses 'was able to' for a single specific past accomplishment ('a réussi à lancer la campagne')..<br>✘ <b>could</b>: for a one-time past achievement, English requires 'was able to / managed to' instead of 'could'.. <i>The agency could design high-converting ads for any industry. (general past skill)</i><br>✘ <b>could have</b>: implies they failed to launch on schedule, contradicting 'Although the budget was tight...'.. <i>They could have spent twice as much on paid ads if they hadn't optimized targeting. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was tight'.. <i>Our team can launch campaigns quickly. (present)</i>"
+      ],
+      [
+        "Because the technician ___ read electrical schematics rapidly, he was able to isolate the short circuit in ten minutes.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for permanent professional ability, contrasting with punctual 'was able to isolate'..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' expresses the general skill.. <i>He was able to replace the blown fuse before the shift began. (single event + to)</i><br>✘ <b>could have</b>: implies he couldn't read schematics, contradicting 'was able to isolate'.. <i>He could have rewired the entire panel if spare parts had been available. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was able to isolate'.. <i>Because he can read schematics, he will lead the inspection. (present/future)</i>"
+      ],
+      [
+        "The lock on the storage cabinet was rusted shut, so maintenance ___ open it without cutting the padlock.",
+        "wasn't able to",
+        "could",
+        "could have",
+        "isn't able to",
+        "✔ <b>wasn't able to</b>: in the negative, 'wasn't able to' (just like 'couldn't') expresses a single failed past attempt..<br>✘ <b>could</b>: affirmative 'could' contradicts 'was rusted shut... without cutting the padlock'.. <i>They were able to open it after applying penetrating oil. (affirmative punctual past)</i><br>✘ <b>could have</b>: incomplete without a past participle ('opened').. <i>Nobody couldn't—rather, nobody could have opened it without bolt cutters. (with V-ed)</i><br>✘ <b>isn't able to</b>: present tense, mismatching 'was rusted shut'.. <i>We aren't able to open the cabinet right now. (present)</i>"
+      ],
+      [
+        "At the end of a long debugging session, we finally ___ pinpoint the memory leak in the Python script.",
+        "were able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>were able to</b>: uses 'were able to' for a single punctual past achievement ('nous avons finalement réussi à localiser')..<br>✘ <b>could</b>: for a single past success ('finally'), English requires 'were able to' rather than 'could'.. <i>She could write clean, efficient Python scripts in half the usual time. (general past ability)</i><br>✘ <b>could have</b>: implies they didn't find the bug, contradicting 'finally'.. <i>The leak could have crashed the server if we hadn't caught it. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'At the end of a long debugging session'.. <i>Profilers can pinpoint memory leaks automatically. (present)</i>"
+      ],
+      [
+        "When she was younger, my sister ___ run a half-marathon without getting out of breath.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for a general/permanent physical ability in the past ('When she was younger')..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' is standard for a general past capability.. <i>She was able to finish the Marseille-Cassis race in under two hours. (single event + to)</i><br>✘ <b>could have</b>: implies she never ran half-marathons, contradicting the sentence.. <i>She could have qualified for the national team if she had trained year-round. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'When she was younger'.. <i>She can still run ten kilometers easily. (present)</i>"
+      ],
+      [
+        "Despite heavy rain and poor visibility, the rescue helicopter ___ land on the narrow ridge.",
+        "was able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>was able to</b>: uses 'was able to' for a single specific past achievement ('a réussi à atterrir')..<br>✘ <b>could</b>: for a one-time past achievement under difficult conditions, 'was able to' is required instead of 'could'.. <i>The pilot could fly in almost any weather condition. (general past skill)</i><br>✘ <b>could have</b>: implies the helicopter didn't land, contradicting the sentence.. <i>The crew could have aborted the mission if the wind had picked up. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching the past narrative.. <i>Modern helicopters can land in challenging terrain. (present)</i>"
+      ],
+      [
+        "As the intern ___ use Excel macros and PivotTables well, she was able to automate the weekly sales report.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for her permanent software skill, paired with punctual 'was able to automate' for the specific project..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' expresses the general skill.. <i>She was able to finish the automation before her internship ended. (single event + to)</i><br>✘ <b>could have</b>: implies she didn't know Excel, contradicting 'was able to automate'.. <i>She could have built a full dashboard if she had stayed another month. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was able to automate'.. <i>Since she can write macros, she will streamline the workflow. (present/future)</i>"
+      ],
+      [
+        "Only two candidates ___ solve the final algorithmic puzzle within the thirty-minute time limit.",
+        "were able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>were able to</b>: uses 'were able to' for a specific past test achievement ('seuls deux candidats ont réussi à résoudre')..<br>✘ <b>could</b>: for a specific one-time achievement ('Only two candidates... within the time limit'), 'were able to' is preferred over 'could'.. <i>Top applicants could code in at least three languages. (general past ability)</i><br>✘ <b>could have</b>: implies nobody solved it, contradicting 'Only two candidates'.. <i>More candidates could have solved it if the time limit had been longer. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching the past test context.. <i>Experienced developers can solve this puzzle quickly. (present)</i>"
+      ],
+      [
+        "When we lived in the countryside, we ___ see the Milky Way clearly on every cloudless night.",
+        "could",
+        "were able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for a recurring, general past possibility ('When we lived... on every cloudless night')..<br>✘ <b>were able</b>: missing 'to' ('were able to') and 'could' is standard for repeated past perception.. <i>Last night we were able to spot Saturn through the telescope. (single event + to)</i><br>✘ <b>could have</b>: implies they never saw the Milky Way, contradicting 'on every cloudless night'.. <i>We could have taken amazing astrophotography shots if we had owned a tripod. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'When we lived'.. <i>You can see thousands of stars far from city lights. (present)</i>"
+      ],
+      [
+        "The original supplier went bankrupt last month, but our procurement team ___ find a replacement within days.",
+        "was able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>was able to</b>: uses 'was able to' for a single punctual past achievement ('a réussi à trouver un remplaçant')..<br>✘ <b>could</b>: for a specific one-time achievement, English requires 'was able to / managed to' instead of 'could'.. <i>Our buyers could negotiate favorable terms with global vendors. (general past skill)</i><br>✘ <b>could have</b>: implies they didn't find a replacement, contradicting 'but... within days'.. <i>The shutdown could have halted production if we hadn't acted fast. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'went bankrupt last month'.. <i>Our team can source components quickly. (present)</i>"
+      ],
+      [
+        "Because he ___ swim like a fish, he was able to reach the overturned kayak and tow it back to shore.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for his permanent swimming ability, contrasting with punctual 'was able to reach... and tow'..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' expresses the general physical skill.. <i>He was able to rescue the gear before it drifted away. (single event + to)</i><br>✘ <b>could have</b>: implies he couldn't swim, contradicting 'was able to reach'.. <i>The kayak could have drifted out to sea without his help. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was able to reach'.. <i>Because he can swim well, he teaches lifeguarding. (present)</i>"
+      ],
+      [
+        "I tried restarting the router three times, but I still ___ connect to the university VPN.",
+        "couldn't",
+        "can't",
+        "could",
+        "couldn't have",
+        "✔ <b>couldn't</b>: in the negative, 'couldn't' (like 'wasn't able to') works naturally for a single past failure..<br>✘ <b>can't</b>: present tense, mismatching 'I tried restarting'.. <i>I can't connect to the VPN right now. (present)</i><br>✘ <b>could</b>: affirmative 'could' contradicts 'but I still...'.. <i>I was able to connect after updating the security certificate. (affirmative punctual past)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('connected').. <i>Nobody couldn't—rather, nobody could have connected while the gateway was down. (with V-ed)</i>"
+      ],
+      [
+        "After hours of careful negotiation, the union and management finally ___ reach an agreement on overtime pay.",
+        "were able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>were able to</b>: uses 'were able to' for a single specific past achievement ('ont finalement réussi à trouver un accord')..<br>✘ <b>could</b>: for a one-time past success ('finally'), English uses 'were able to' rather than 'could'.. <i>Both sides could usually resolve minor disputes internally. (general past habit)</i><br>✘ <b>could have</b>: implies no agreement was reached, contradicting 'finally'.. <i>A prolonged strike could have delayed deliveries for months. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'After hours of careful negotiation'.. <i>Management and unions can negotiate flexible schedules. (present)</i>"
+      ],
+      [
+        "Even as a child, Mozart ___ compose complex melodies before he knew how to write them down.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for an extraordinary permanent talent in the past ('Even as a child')..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' is standard for a general past ability.. <i>At age eight, he was able to perform for royal courts across Europe. (specific achievement + to)</i><br>✘ <b>could have</b>: implies he didn't compose as a child, contradicting historical fact.. <i>He could have lived much longer with modern medicine. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'Even as a child... knew'.. <i>Prodigies can master instruments at an early age. (present)</i>"
+      ],
+      [
+        "The front door key snapped inside the lock, so we ___ enter the apartment until the locksmith arrived.",
+        "weren't able to",
+        "could",
+        "could have",
+        "aren't able to",
+        "✔ <b>weren't able to</b>: in the negative, 'weren't able to' (like 'couldn't') expresses a single past impossibility..<br>✘ <b>could</b>: affirmative 'could' contradicts 'snapped inside the lock... until the locksmith arrived'.. <i>We were able to enter once the locksmith replaced the cylinder. (affirmative punctual past)</i><br>✘ <b>could have</b>: incomplete without a past participle ('entered').. <i>We couldn't have entered without breaking a window. (couldn't have + V-ed)</i><br>✘ <b>aren't able to</b>: present tense, mismatching 'snapped... arrived'.. <i>We aren't able to open the door right now. (present)</i>"
+      ],
+      [
+        "Since she ___ speak Japanese fluently, she was able to close the partnership deal during her three-day trip to Osaka.",
+        "could",
+        "was able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for her permanent language fluency, paired with punctual 'was able to close' for the specific Osaka deal..<br>✘ <b>was able</b>: missing 'to' ('was able to') and 'could' expresses the general background ability.. <i>She was able to sign the contract on the final day of her trip. (single event + to)</i><br>✘ <b>could have</b>: implies she couldn't speak Japanese, contradicting 'was able to close'.. <i>She could have stayed longer in Osaka if she hadn't had meetings in Seoul. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was able to close'.. <i>Since she can speak Japanese, she leads our Tokyo calls. (present)</i>"
+      ],
+      [
+        "With the help of a neighbor's jump-start cables, I finally ___ get the car started and drive to the exam center.",
+        "was able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>was able to</b>: uses 'was able to' for a single specific past achievement ('j'ai finalement réussi à faire démarrer la voiture')..<br>✘ <b>could</b>: for a single past success ('finally'), English requires 'was able to / managed to' rather than 'could'.. <i>My old car could start even in freezing winter mornings. (general past capability)</i><br>✘ <b>could have</b>: implies the car didn't start, contradicting 'and drive to the exam center'.. <i>I could have missed my exam if my neighbor hadn't been home. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'drive to the exam center' in a past narrative.. <i>Jump-start cables can revive a dead battery quickly. (present)</i>"
+      ],
+      [
+        "Before the automated system was installed, clerks ___ process only about twenty invoices per hour.",
+        "could",
+        "were able",
+        "could have",
+        "can",
+        "✔ <b>could</b>: uses 'could' for a general, habitual past capacity ('Before the automated system was installed')..<br>✘ <b>were able</b>: missing 'to' ('were able to') and 'could' describes general past capacity.. <i>Yesterday the team was able to clear the entire backlog before noon. (single event + to)</i><br>✘ <b>could have</b>: implies they didn't process twenty invoices per hour, contradicting the factual comparison.. <i>They could have processed more if they had had dual monitors. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'Before... was installed'.. <i>The new software can process 500 invoices per hour. (present)</i>"
+      ],
+      [
+        "Even though the auditorium was packed, we ___ find two seats together in the third row.",
+        "were able to",
+        "could",
+        "could have",
+        "can",
+        "✔ <b>were able to</b>: uses 'were able to' for a single specific past success ('nous avons réussi à trouver deux places')..<br>✘ <b>could</b>: for a one-time past achievement, English uses 'were able to / managed to' instead of 'could'.. <i>From the balcony, spectators could see the entire stage clearly. (general past perception)</i><br>✘ <b>could have</b>: implies they didn't find seats, contradicting 'Even though... packed'.. <i>We could have sat in the front row if we had arrived twenty minutes earlier. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was packed'.. <i>Guests can choose any unreserved seat. (present)</i>"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1225 @@
+{
+  "type": "full",
+  "rule": "Present simple and present continuous",
+  "tip": "Present simple: base verb (+ -s/-es for he/she/it); negative with don't/doesn't + base; questions with Do/Does + subject + base. Used for habits, permanent states/general truths, scheduled timetables, time clauses (when/as soon as/until), headlines, and stative verbs (know, understand, realize, agree, like, love, hate, believe, imagine, remember). Present continuous: am/is/are + verb-ing (contractions: I'm, isn't, aren't). Used for actions happening right now, arranged near-future plans, temporary behavior (He is being stupid vs. He is stupid; They are having a walk), and mild annoyance/criticism with always/again (He's smoking again).",
+  "blocks": [
+    "Formation of present simple and present continuous (affirmative, negative, interrogative)",
+    "Core uses: habits & general truths vs. actions in progress now",
+    "Future reference: timetables (present simple) vs. personal plans (present continuous)",
+    "Stative verbs incompatible with -ing & special uses of be/have in continuous",
+    "Time clauses (when, as soon as, before...), headlines/commentary & critical tone (always + -ing)"
+  ],
+  "parts": [
+    "1. Formation of present simple and present continuous (affirmative, negative, interrogative)",
+    "2. Core uses: habits & general truths vs. actions in progress now",
+    "3. Future reference: timetables (present simple) vs. personal plans (present continuous)",
+    "4. Stative verbs incompatible with -ing & special uses of be/have in continuous",
+    "5. Time clauses (when, as soon as, before...), headlines/commentary & critical tone (always + -ing)"
+  ],
+  "map": "000000000000000000000000000000111111111111111111111111111111222222222222222222222222222222333333333333333333333333333333444444444444444444444444444444",
+  "why": [
+    "✔ <b>handles</b>: third-person singular present simple ('handles') agreeing with singular 'coordinator' for a standing responsibility.<br>✘ <b>handle</b>: the base/plural present form, which lacks the required third-person singular '-s'. <i>Our coordinator handle all clearances. (missing '-s' on third-person singular verb)</i><br>✘ <b>is handle</b>: ungrammatical mix of auxiliary 'is' and base verb 'handle' instead of 'is handling'. <i>Our coordinator is handle all clearances. (invalid verb combination)</i><br>✘ <b>handling</b>: a bare '-ing' participle without a finite auxiliary verb ('is'). <i>Our coordinator handling all clearances. (sentence fragment without a finite verb)</i>",
+    "✔ <b>do</b>: the present simple auxiliary required with plural 'representatives' before 'not submit'.<br>✘ <b>does</b>: the third-person singular auxiliary, which disagrees with plural 'representatives'. <i>The representatives does not submit claims. (singular auxiliary with plural subject)</i><br>✘ <b>are</b>: the present form of 'be', which cannot precede the bare infinitive 'submit'. <i>The representatives are not submit claims. (wrong auxiliary; base verbs take 'do', not 'be')</i><br>✘ <b>have</b>: the present perfect auxiliary, which would require a past participle ('submitted'), not bare 'submit'. <i>The representatives have not submit claims. (ungrammatical; 'have' takes 'submitted')</i>",
+    "✔ <b>support</b>: after the third-person auxiliary 'Does', the main verb must return to its bare infinitive 'support'.<br>✘ <b>supports</b>: a classic double third-person '-s' error after 'Does'. <i>Does the module supports multi-currency tax? (double '-s'; use base 'support' after 'Does')</i><br>✘ <b>supporting</b>: the '-ing' participle, which cannot follow 'Does'. <i>Does the module supporting multi-currency tax? (ungrammatical; 'Does' requires a bare infinitive)</i><br>✘ <b>supported</b>: the past form, impossible after present 'Does'. <i>Does the module supported multi-currency tax? (wrong tense after 'Does')</i>",
+    "✔ <b>does</b>: the third-person singular present auxiliary required with singular 'The plant manager' and 'not approve'.<br>✘ <b>do</b>: the plural/first/second-person auxiliary, which disagrees with singular 'manager'. <i>The plant manager do not approve overtime. (plural auxiliary with singular subject)</i><br>✘ <b>is</b>: the present form of 'be', which cannot precede the bare verb 'approve'. <i>The plant manager is not approve overtime. (wrong auxiliary; 'approve' takes 'does', not 'be')</i><br>✘ <b>has</b>: the present perfect auxiliary, which would require 'approved', not bare 'approve'. <i>The plant manager has not approve overtime. (ungrammatical; 'has' takes 'approved')</i>",
+    "✔ <b>are running</b>: present continuous ('are + -ing'), matching plural 'engineers' and the immediate cues 'Listen' and 'right now'.<br>✘ <b>run</b>: present simple, used for routines rather than an action visibly/audibly underway 'right now'. <i>They run pressure tests every Tuesday. (present simple fits habits, not 'right now')</i><br>✘ <b>is running</b>: singular present continuous, which fails to agree with plural 'engineers'. <i>The engineers is running the test. (singular auxiliary with plural subject)</i><br>✘ <b>running</b>: a bare participle missing the required auxiliary 'are'. <i>The engineers running the test right now. (missing auxiliary 'are')</i>",
+    "✔ <b>am</b>: the first-person singular auxiliary ('am') required before the '-ing' participle 'reviewing'.<br>✘ <b>do</b>: the present simple auxiliary, which cannot precede an '-ing' participle. <i>I do reviewing the warranty clauses. (wrong auxiliary; '-ing' forms take 'be', not 'do')</i><br>✘ <b>is</b>: the third-person singular auxiliary, which cannot pair with 'I'. <i>I is reviewing the clauses. (subject-verb mismatch with 'I')</i><br>✘ <b>are</b>: the plural/second-person auxiliary, wrong for 'I'. <i>I are reviewing the clauses. (wrong person for 'I')</i>",
+    "✔ <b>Are</b>: inverted plural present continuous auxiliary ('Are + subject + -ing'), agreeing with plural 'auditors'.<br>✘ <b>Do</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'inspecting'. <i>Do the auditors inspecting the logs? (wrong auxiliary; '-ing' requires 'Are', not 'Do')</i><br>✘ <b>Is</b>: the singular auxiliary, which disagrees with plural 'auditors'. <i>Is the auditors inspecting the logs? (singular auxiliary with plural subject)</i><br>✘ <b>Does</b>: the third-person singular present simple auxiliary, wrong in both number and form. <i>Does the auditors inspecting the logs? (ungrammatical auxiliary before '-ing')</i>",
+    "✔ <b>isn't</b>: contracted third-person singular negative of 'be' ('is not') required before 'working' for a temporary situation ('today').<br>✘ <b>doesn't</b>: the present simple negative auxiliary, which cannot precede the '-ing' participle 'working'. <i>My colleague doesn't working today. (wrong auxiliary; '-ing' takes 'isn't', not 'doesn't')</i><br>✘ <b>aren't</b>: the plural/second-person negative of 'be', which disagrees with singular 'My colleague'. <i>My colleague aren't working today. (plural auxiliary with singular subject)</i><br>✘ <b>not</b>: missing the finite auxiliary 'is' ('isn't working'). <i>My colleague not working today. (incomplete verb phrase without 'is')</i>",
+    "✔ <b>does</b>: third-person singular present simple auxiliary ('does') matching singular 'your team' and frequency cue 'How often'.<br>✘ <b>is</b>: the present form of 'be', which cannot precede the bare verb 'synchronize'. <i>How often is your team synchronize files? (wrong auxiliary; bare verbs take 'does', not 'be')</i><br>✘ <b>do</b>: the plural auxiliary, which clashes with singular 'your team' in standard TOEIC usage. <i>How often do your team synchronize files? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: the present perfect auxiliary, which cannot precede bare 'synchronize'. <i>How often has your team synchronize files? (ungrammatical; 'has' requires a past participle)</i>",
+    "✔ <b>don't</b>: contracted plural present simple negative ('do not') matching plural 'transceivers' and bare 'pass'.<br>✘ <b>doesn't</b>: the singular negative auxiliary, which disagrees with plural 'transceivers'. <i>The transceivers doesn't pass the test. (singular auxiliary with plural subject)</i><br>✘ <b>aren't</b>: the negative of 'be', which cannot precede bare 'pass'. <i>The transceivers aren't pass the test. (wrong auxiliary; base verbs take 'don't', not 'aren't')</i><br>✘ <b>haven't</b>: the negative present perfect auxiliary, which would require 'passed', not bare 'pass'. <i>The transceivers haven't pass the test. (ungrammatical; 'haven't' takes 'passed')</i>",
+    "✔ <b>is</b>: third-person singular present continuous auxiliary ('is') before 'losing', prompted by 'Look' for an event happening now.<br>✘ <b>does</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'losing'. <i>The backup turbine does losing pressure. (wrong auxiliary; '-ing' requires 'be')</i><br>✘ <b>are</b>: the plural present continuous auxiliary, which disagrees with singular 'turbine'. <i>The backup turbine are losing pressure. (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: the present perfect auxiliary, which would require 'lost', not 'losing'. <i>The backup turbine has losing pressure. (ungrammatical; 'has' takes 'lost' or 'been losing')</i>",
+    "✔ <b>aren't</b>: contracted plural/second-person negative of 'be' ('are not') required before 'wearing' with 'you'.<br>✘ <b>don't</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'wearing'. <i>Why don't you wearing safety goggles? (wrong auxiliary; '-ing' takes 'aren't', not 'don't')</i><br>✘ <b>isn't</b>: the third-person singular negative of 'be', which cannot pair with 'you'. <i>Why isn't you wearing safety goggles? (singular auxiliary with 'you')</i><br>✘ <b>haven't</b>: the present perfect negative auxiliary, which cannot precede bare 'wearing' without 'been'. <i>Why haven't you wearing goggles? (missing 'been'; use 'aren't wearing')</i>",
+    "✔ <b>carries</b>: third-person singular present simple ('carries', with -y changing to -ies), agreeing with singular 'Every shipment'.<br>✘ <b>carry</b>: the base/plural form, a trap triggered by thinking of multiple shipments rather than singular 'Every shipment'. <i>Every shipment carry a barcode label. (singular 'Every shipment' requires 'carries')</i><br>✘ <b>carrying</b>: a bare participle without a finite auxiliary verb. <i>Every shipment carrying a barcode label. (sentence fragment without a main verb)</i><br>✘ <b>is carry</b>: ungrammatical combination of 'is' and base 'carry'. <i>Every shipment is carry a label. (invalid verb structure)</i>",
+    "✔ <b>Does</b>: inverted third-person singular present simple auxiliary ('Does') for singular 'the finance department' and habitual 'twice a month'.<br>✘ <b>Is</b>: the present form of 'be', which cannot precede the bare infinitive 'process'. <i>Is the finance department process claims? (wrong auxiliary; bare verbs take 'Does', not 'Is')</i><br>✘ <b>Do</b>: the plural auxiliary, which disagrees with singular 'department'. <i>Do the finance department process claims? (plural auxiliary with singular subject)</i><br>✘ <b>Has</b>: the present perfect auxiliary, which would require 'processed', not bare 'process'. <i>Has the finance department process claims? (ungrammatical; 'Has' takes 'processed')</i>",
+    "✔ <b>are</b>: plural present continuous auxiliary ('are') matching 'We' and 'currently' before 'negotiating'.<br>✘ <b>do</b>: the present simple auxiliary, which cannot precede the '-ing' form 'negotiating'. <i>We do currently negotiating a contract. (wrong auxiliary; '-ing' takes 'are', not 'do')</i><br>✘ <b>is</b>: the singular auxiliary, which disagrees with plural 'We'. <i>We is currently negotiating a contract. (singular auxiliary with plural 'We')</i><br>✘ <b>have</b>: the present perfect auxiliary, which would require 'negotiated' or 'been negotiating'. <i>We have currently negotiating a contract. (ungrammatical; missing 'been')</i>",
+    "✔ <b>sends</b>: third-person singular present simple ('sends') for a regular weekly routine ('every Friday').<br>✘ <b>is sending</b>: present continuous, which describes an action in progress now or a single future arrangement rather than a recurring Friday habit. <i>He is sending his report right now. (continuous fits a current/single action, not 'every Friday')</i><br>✘ <b>send</b>: the base/plural form, missing the third-person singular '-s'. <i>He send his weekly summary every Friday. (missing '-s' for third-person singular)</i><br>✘ <b>sending</b>: a bare participle without a finite auxiliary verb. <i>He sending his summary every Friday. (incomplete clause without a finite verb)</i>",
+    "✔ <b>are</b>: inverted plural present continuous auxiliary ('are') agreeing with plural 'the technicians' and 'right now' before 'calibrating'.<br>✘ <b>do</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'calibrating'. <i>What do the technicians calibrating now? (wrong auxiliary; '-ing' requires 'are', not 'do')</i><br>✘ <b>is</b>: the singular auxiliary, which disagrees with plural 'the technicians'. <i>What is the technicians calibrating now? (singular auxiliary with plural subject)</i><br>✘ <b>does</b>: the third-person singular present simple auxiliary, wrong in both number and form. <i>What does the technicians calibrating? (ungrammatical auxiliary before '-ing')</i>",
+    "✔ <b>doesn't</b>: contracted third-person singular present simple negative ('does not') matching 'She' and bare 'speak'.<br>✘ <b>don't</b>: the plural/first/second-person negative auxiliary, which disagrees with singular 'She'. <i>She don't speak German fluently. (plural auxiliary with singular 'She')</i><br>✘ <b>isn't</b>: the negative of 'be', which cannot precede the bare infinitive 'speak'. <i>She isn't speak German fluently. (wrong auxiliary; base verbs take 'doesn't', not 'isn't')</i><br>✘ <b>hasn't</b>: the negative present perfect auxiliary, which would require 'spoken', not bare 'speak'. <i>She hasn't speak German fluently. (ungrammatical; 'hasn't' takes 'spoken')</i>",
+    "✔ <b>is</b>: third-person singular present continuous auxiliary ('is') before 'consuming' for an ongoing current operational state.<br>✘ <b>does</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'consuming'. <i>The cluster does consuming less power. (wrong auxiliary; '-ing' takes 'is', not 'does')</i><br>✘ <b>are</b>: the plural auxiliary, which disagrees with singular 'The server cluster'. <i>The server cluster are consuming less power. (plural auxiliary with singular subject)</i><br>✘ <b>consume</b>: the plural/base present simple verb, wrong in both number and form. <i>The server cluster consume less power. (missing '-s' and wrong aspect)</i>",
+    "✔ <b>Do</b>: inverted present simple auxiliary ('Do') required with 'you' and the bare verb 'double-check' for a habit ('usually').<br>✘ <b>Are</b>: the present form of 'be', which cannot precede the bare infinitive 'double-check'. <i>Are you usually double-check the quantities? (wrong auxiliary; bare verbs take 'Do', not 'Are')</i><br>✘ <b>Does</b>: the third-person singular auxiliary, which disagrees with 'you'. <i>Does you usually double-check the quantities? (singular auxiliary with 'you')</i><br>✘ <b>Have</b>: the present perfect auxiliary, which would require 'double-checked', not bare 'double-check'. <i>Have you usually double-check the quantities? (ungrammatical; 'Have' takes a past participle)</i>",
+    "✔ <b>are</b>: plural present continuous auxiliary ('are') agreeing with plural 'analysts' and 'right now' before 'compiling'.<br>✘ <b>do</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'compiling'. <i>Our analysts do compiling the figures now. (wrong auxiliary; '-ing' takes 'are', not 'do')</i><br>✘ <b>is</b>: the singular auxiliary, which disagrees with plural 'analysts'. <i>Our analysts is compiling the figures. (singular auxiliary with plural subject)</i><br>✘ <b>compile</b>: present simple, which denotes a routine rather than an action underway 'right now'. <i>Our analysts compile the figures every quarter. (present simple fits habits, not 'right now')</i>",
+    "✔ <b>starts</b>: singular present simple ('starts'), required because 'Neither' is grammatically singular in standard TOEIC grammar.<br>✘ <b>start</b>: the plural present form, a common trap triggered by the nearby plural noun 'generators'. <i>Neither of the generators start automatically. (verb wrongly agrees with 'generators' instead of 'Neither')</i><br>✘ <b>starting</b>: a bare participle without a finite auxiliary verb. <i>Neither generator starting automatically. (incomplete sentence without a finite verb)</i><br>✘ <b>is start</b>: ungrammatical mix of 'is' and base 'start'. <i>Neither generator is start automatically. (invalid verb combination)</i>",
+    "✔ <b>am</b>: first-person singular present continuous auxiliary ('am') before 'not taking' for a temporary current situation ('this week').<br>✘ <b>do</b>: the present simple auxiliary, which cannot precede 'not taking'. <i>I do not taking any new jobs this week. (wrong auxiliary; '-ing' requires 'am', not 'do')</i><br>✘ <b>is</b>: the third-person singular auxiliary, which cannot pair with 'I'. <i>I is not taking any jobs. (subject-verb mismatch with 'I')</i><br>✘ <b>are</b>: the plural/second-person auxiliary, wrong for 'I'. <i>I are not taking any jobs. (wrong person for 'I')</i>",
+    "✔ <b>does</b>: third-person singular present simple auxiliary ('does') matching singular 'the regional procurement team' and bare 'store'.<br>✘ <b>is</b>: the present form of 'be', which cannot precede the bare verb 'store'. <i>Where is the team store the certificates? (wrong auxiliary; bare verbs take 'does', not 'is')</i><br>✘ <b>do</b>: the plural auxiliary, which clashes with singular 'team'. <i>Where do the regional team store them? (plural auxiliary with singular subject)</i><br>✘ <b>are</b>: the plural form of 'be', wrong in both auxiliary choice and number. <i>Where are the team store them? (ungrammatical auxiliary before bare 'store')</i>",
+    "✔ <b>aren't</b>: contracted plural negative of 'be' ('are not') matching plural 'interns' and 'at the moment' before 'attending'.<br>✘ <b>don't</b>: the present simple negative auxiliary, which cannot precede the '-ing' participle 'attending'. <i>The interns don't attending a briefing now. (wrong auxiliary; '-ing' takes 'aren't', not 'don't')</i><br>✘ <b>isn't</b>: the singular negative of 'be', which disagrees with plural 'interns'. <i>The interns isn't attending a briefing. (singular auxiliary with plural subject)</i><br>✘ <b>haven't</b>: the present perfect negative auxiliary, which cannot precede bare 'attending' without 'been'. <i>The interns haven't attending a briefing. (missing 'been'; use 'aren't attending')</i>",
+    "✔ <b>rises</b>: third-person singular present simple ('rises') describing an automatic general rule/habit ('Every time...').<br>✘ <b>is rising</b>: present continuous, which refers to a single ongoing rise rather than an automatic recurring rule. <i>The temperature is rising right now. (continuous fits a current event, not 'Every time')</i><br>✘ <b>rise</b>: the base/plural form, missing the third-person singular '-s' for 'a sensor'. <i>Every time a sensor rise above 85 degrees... (missing '-s' for singular 'a sensor')</i><br>✘ <b>rising</b>: a bare participle without a finite auxiliary verb. <i>Every time a sensor rising above 85 degrees... (incomplete clause without a finite verb)</i>",
+    "✔ <b>Is</b>: inverted third-person singular present continuous auxiliary ('Is') matching 'it' and 'right now' before 'raining'.<br>✘ <b>Does</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'raining'. <i>Does it raining heavily in Vienna now? (wrong auxiliary; '-ing' requires 'Is', not 'Does')</i><br>✘ <b>Are</b>: the plural present continuous auxiliary, which disagrees with singular 'it'. <i>Are it raining heavily right now? (plural auxiliary with singular 'it')</i><br>✘ <b>Has</b>: the present perfect auxiliary, which would require 'rained' or 'been raining'. <i>Has it raining heavily right now? (ungrammatical; missing 'been')</i>",
+    "✔ <b>isn't</b>: contracted third-person singular negative of 'be' ('is not') required before the adjective 'available'.<br>✘ <b>doesn't</b>: the present simple negative auxiliary for main verbs, which cannot precede an adjective ('available'). <i>Our support desk doesn't available on Sundays. (ungrammatical; adjectives take 'be', not 'do')</i><br>✘ <b>aren't</b>: the plural negative of 'be', which disagrees with singular 'support desk'. <i>Our support desk aren't available on Sundays. (plural auxiliary with singular subject)</i><br>✘ <b>hasn't</b>: the present perfect negative auxiliary, which cannot precede an adjective without 'been'. <i>Our support desk hasn't available on Sundays. (missing 'been'; use 'isn't')</i>",
+    "✔ <b>is</b>: third-person singular present simple of 'be' before the adjective 'responsible' for a standing role.<br>✘ <b>does</b>: the present simple auxiliary for action verbs, which cannot precede the adjective 'responsible'. <i>Who does responsible for approving orders? (ungrammatical; adjectives require 'is', not 'does')</i><br>✘ <b>are</b>: the plural present form of 'be', whereas 'Who' defaults to singular agreement for a single role. <i>Who are responsible when the director is away? (plural verb for a single role)</i><br>✘ <b>being</b>: a bare '-ing' participle without a finite auxiliary verb. <i>Who being responsible for approving orders? (incomplete sentence without a finite verb)</i>",
+    "✔ <b>are</b>: plural present continuous auxiliary ('are') agreeing with plural 'machines' before 'running' for an active current state.<br>✘ <b>do</b>: the present simple auxiliary, which cannot precede the '-ing' participle 'running'. <i>The machines do running smoothly again. (wrong auxiliary; '-ing' takes 'are', not 'do')</i><br>✘ <b>is</b>: the singular auxiliary, which disagrees with plural 'machines'. <i>The packaging machines is running smoothly. (singular auxiliary with plural subject)</i><br>✘ <b>run</b>: the base present simple verb, which cannot precede the '-ing' participle 'running'. <i>The packaging machines run running smoothly. (ungrammatical double verb)</i>",
+    "✔ <b>prefer</b>: present simple expresses a general truth or established business practice ('Most European industrial buyers...').<br>✘ <b>are preferring</b>: stative verbs of preference ('prefer') and general truths do not take the present continuous. <i>Most buyers are preferring fixed contracts. (stative verb 'prefer' is not used in '-ing' for general facts)</i><br>✘ <b>prefers</b>: third-person singular form, which disagrees with plural 'buyers'. <i>Most buyers prefers fixed contracts. (singular verb with plural subject)</i><br>✘ <b>is preferring</b>: wrong in both aspect (stative verb) and number (singular auxiliary with plural subject). <i>Most buyers is preferring fixed contracts. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>is recording</b>: present continuous ('is + -ing') describes an action happening at the exact moment of speaking ('Please keep your voice down').<br>✘ <b>records</b>: present simple describes a regular habit rather than something happening right now. <i>The CEO records a podcast every Monday. (present simple fits routines, not an interruption right now)</i><br>✘ <b>record</b>: base/plural form, wrong in both number and aspect. <i>The CEO record a live briefing right now. (missing '-s' and wrong aspect)</i><br>✘ <b>are recording</b>: plural auxiliary, which disagrees with singular 'the CEO'. <i>The CEO are recording a briefing. (plural auxiliary with singular subject)</i>",
+    "✔ <b>boils</b>: present simple is mandatory for universal scientific laws and general truths.<br>✘ <b>is boiling</b>: present continuous would mean a specific pot of water is boiling right now, not a universal law of physics. <i>Look, the water in the kettle is boiling. (continuous fits a specific current event, not a scientific law)</i><br>✘ <b>boil</b>: base/plural form, missing the third-person singular '-s' for uncountable 'Water'. <i>Water boil at 100 degrees Celsius. (missing '-s' for singular subject 'Water')</i><br>✘ <b>are boiling</b>: plural auxiliary and wrong aspect for a scientific truth. <i>Water are boiling at 100 degrees. (wrong number and wrong aspect)</i>",
+    "✔ <b>take</b>: present simple ('take') expresses a regular routine ('usually'), contrasted here with temporary 'am driving' ('today').<br>✘ <b>am taking</b>: present continuous would clash with 'usually' and remove the contrast with 'today I am driving'. <i>Today I am taking the 7:45 train. (continuous fits a one-off exception, not 'usually')</i><br>✘ <b>takes</b>: third-person singular form, which cannot pair with 'I'. <i>I usually takes the 7:45 train. (wrong '-s' ending with 'I')</i><br>✘ <b>is taking</b>: third-person singular continuous, wrong in both person and aspect. <i>I is taking the train usually. (ungrammatical person and aspect)</i>",
+    "✔ <b>am going</b>: present continuous ('am going') describes an action in progress at the moment of speaking ('right now').<br>✘ <b>go</b>: present simple expresses habitual travel rather than what is happening at this exact second. <i>I go through Vienna Airport twice a month. (present simple fits habits, not 'right now')</i><br>✘ <b>goes</b>: third-person singular form, wrong in both person and aspect. <i>I goes through customs right now. (wrong person and aspect)</i><br>✘ <b>is going</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is going through customs. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>conducts</b>: present simple expresses a permanent physical property and general scientific fact.<br>✘ <b>is conducting</b>: present continuous implies a temporary current action rather than a permanent material property. <i>The wire is conducting current during the test. (continuous fits a temporary test, not a permanent property)</i><br>✘ <b>conduct</b>: base/plural form, missing the third-person singular '-s' for uncountable 'Copper'. <i>Copper conduct electricity efficiently. (missing '-s' for singular subject 'Copper')</i><br>✘ <b>are conducting</b>: plural auxiliary and wrong aspect for a general fact. <i>Copper are conducting electricity. (wrong number and aspect)</i>",
+    "✔ <b>is unloading</b>: present continuous ('is + -ing') captures an action visibly unfolding right now ('Look out the window').<br>✘ <b>unloads</b>: present simple indicates a scheduled routine rather than what you are watching happen right now. <i>The courier unloads deliveries every morning at eight. (present simple fits routines, not 'Look out the window')</i><br>✘ <b>unload</b>: base/plural form, wrong in both number and aspect. <i>The courier unload the pallet right now. (missing '-s' and wrong aspect)</i><br>✘ <b>are unloading</b>: plural auxiliary, which disagrees with singular 'the courier'. <i>The courier are unloading the pallet. (plural auxiliary with singular subject)</i>",
+    "✔ <b>processes</b>: present simple describes an established company policy and recurring workflow.<br>✘ <b>is processing</b>: present continuous refers to a single batch being handled right now rather than a general SLA rule. <i>The team is processing your invoice right now. (continuous fits a single current task, not a general SLA)</i><br>✘ <b>process</b>: base/plural form, which disagrees with singular 'Our Munich accounting team'. <i>Our accounting team process all invoices. (plural verb with singular collective subject)</i><br>✘ <b>are processing</b>: plural auxiliary and wrong aspect for a standing policy. <i>Our accounting team are processing all invoices. (wrong number and aspect)</i>",
+    "✔ <b>am finishing</b>: present continuous ('am finishing') explains an activity currently in progress at 8:30 p.m.<br>✘ <b>finish</b>: present simple expresses a daily habit ('I finish work at 6:00 p.m.'), not what is happening tonight. <i>I usually finish work at six o'clock. (present simple fits habits, not an ongoing evening task)</i><br>✘ <b>finishes</b>: third-person singular form, wrong in both person and aspect. <i>I finishes the final slides right now. (wrong person and aspect)</i><br>✘ <b>is finishing</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is finishing the slides. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>revolves</b>: present simple is required for astronomical facts and permanent truths.<br>✘ <b>is revolving</b>: present continuous treats a permanent astronomical law as if it were a temporary event. <i>The Earth is revolving around the Sun. (present continuous is inappropriate for permanent natural laws)</i><br>✘ <b>revolve</b>: base/plural form, missing the third-person singular '-s' for 'The Earth'. <i>The Earth revolve around the Sun. (missing '-s' for singular subject 'The Earth')</i><br>✘ <b>are revolving</b>: plural auxiliary and wrong aspect for a permanent truth. <i>The Earth are revolving around the Sun. (wrong number and aspect)</i>",
+    "✔ <b>is</b>: present continuous ('is someone sitting') asks about a temporary state/action in progress right now.<br>✘ <b>does</b>: present simple ('does someone sit') asks about a habitual seat assignment rather than whether it is occupied at this moment. <i>Does someone usually sit at this desk? (present simple asks about regular habits, not right now)</i><br>✘ <b>are</b>: plural auxiliary, whereas indefinite pronouns like 'someone' take a singular verb ('is'). <i>Are someone sitting in this seat? (plural auxiliary with singular pronoun 'someone')</i><br>✘ <b>do</b>: plural present simple auxiliary, wrong in both number and aspect. <i>Do someone sitting in this seat? (ungrammatical auxiliary before '-ing')</i>",
+    "✔ <b>operates</b>: present simple describes a recurring seasonal pattern ('During the summer months...').<br>✘ <b>is operating</b>: present continuous would refer to this specific week only, whereas 'During the summer months' denotes an annual routine. <i>This week the plant is operating on one shift. (continuous fits a one-off temporary period, not an annual pattern)</i><br>✘ <b>operate</b>: base/plural form, which disagrees with singular 'our Mediterranean plant'. <i>Our plant operate on one shift in summer. (missing '-s' for singular subject)</i><br>✘ <b>are operating</b>: plural auxiliary and wrong aspect for a recurring seasonal schedule. <i>Our plant are operating in summer. (wrong number and aspect)</i>",
+    "✔ <b>is creating</b>: present continuous ('is creating') describes an active process currently underway ('Don't restart... yet').<br>✘ <b>creates</b>: present simple expresses a nightly schedule rather than an active process you must not interrupt right now. <i>The script creates a snapshot every night at midnight. (present simple fits schedules, not 'Don't restart yet')</i><br>✘ <b>create</b>: base/plural form, wrong in both number and aspect. <i>The backup script create a snapshot now. (missing '-s' and wrong aspect)</i><br>✘ <b>are creating</b>: plural auxiliary, which disagrees with singular 'the backup script'. <i>The backup script are creating a snapshot. (plural auxiliary with singular subject)</i>",
+    "✔ <b>close</b>: present simple expresses a regular, established cultural/commercial rule ('In Austria, most retail supermarkets...').<br>✘ <b>are closing</b>: present continuous describes a one-time closure happening right now rather than a standing weekly rule. <i>Hurry up, the supermarket is closing in five minutes! (continuous fits an immediate event, not a general rule)</i><br>✘ <b>closes</b>: third-person singular form, which disagrees with plural 'supermarkets'. <i>Most supermarkets closes early on Saturdays. (singular verb with plural subject)</i><br>✘ <b>is closing</b>: singular auxiliary and wrong aspect for a general rule. <i>Most supermarkets is closing early. (wrong number and aspect)</i>",
+    "✔ <b>drink</b>: present simple ('drink') states a personal habit and standing preference ('normally').<br>✘ <b>am drinking</b>: present continuous means you are sipping a cup right now, not stating your general habit. <i>I am drinking an espresso right now. (continuous fits an action in progress, not 'normally')</i><br>✘ <b>drinks</b>: third-person singular form, which cannot pair with 'I'. <i>I normally drinks black coffee. (wrong '-s' ending with 'I')</i><br>✘ <b>is drinking</b>: third-person singular continuous, wrong in both person and aspect. <i>I is drinking coffee normally. (ungrammatical person and aspect)</i>",
+    "✔ <b>am sending</b>: present continuous ('am sending') matches the explicit ongoing time phrase 'as we speak'.<br>✘ <b>send</b>: present simple describes a routine action rather than something happening 'as we speak'. <i>I send tracking links whenever orders ship. (present simple fits routines, not 'as we speak')</i><br>✘ <b>sends</b>: third-person singular form, wrong in both person and aspect. <i>I sends the tracking link now. (wrong person and aspect)</i><br>✘ <b>is sending</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is sending the link. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>lose</b>: present simple expresses a general technical/scientific fact about how lithium-ion batteries behave.<br>✘ <b>are losing</b>: present continuous implies a specific set of batteries is losing capacity right now rather than stating a general rule. <i>Our test cells are losing capacity rapidly in this oven. (continuous fits a specific ongoing test, not a general fact)</i><br>✘ <b>loses</b>: third-person singular form, which disagrees with plural 'batteries'. <i>Lithium-ion batteries loses capacity in heat. (singular verb with plural subject)</i><br>✘ <b>is losing</b>: singular auxiliary and wrong aspect for a general technical truth. <i>Lithium-ion batteries is losing capacity. (wrong number and aspect)</i>",
+    "✔ <b>is assisting</b>: present continuous ('is assisting') highlights a temporary assignment ('this month') contrasted with her permanent base ('usually works').<br>✘ <b>assists</b>: present simple would treat 'this month' as a permanent routine rather than a temporary secondment. <i>She assists the Lyon team every day. (present simple fits permanent duties, not temporary 'this month')</i><br>✘ <b>assist</b>: base/plural form, wrong in both number and aspect. <i>This month she assist our engineers. (missing '-s' and wrong aspect)</i><br>✘ <b>are assisting</b>: plural auxiliary, which disagrees with singular 'she'. <i>She are assisting our engineers. (plural auxiliary with singular 'she')</i>",
+    "✔ <b>does</b>: present simple auxiliary ('does') in a general technical question about typical daily consumption.<br>✘ <b>is</b>: present continuous auxiliary, which would require 'consuming' and refer to a single machine right now. <i>How much power is the unit consuming right now? (continuous fits an active reading, not 'a typical... per day')</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'a typical heat-pump water heater'. <i>How much electricity do a typical unit consume? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'consume'. <i>How much electricity has a typical unit consume? (ungrammatical; 'has' takes a past participle)</i>",
+    "✔ <b>am getting</b>: present continuous ('am getting cold') expresses a gradual change of physical state happening right now.<br>✘ <b>get</b>: present simple ('I get cold') describes a general tendency ('Whenever I sit under a vent, I get cold'), not what is happening at this moment. <i>Whenever I sit there, I get cold. (present simple fits general habits, not a current request)</i><br>✘ <b>gets</b>: third-person singular form, wrong in both person and aspect. <i>I gets cold sitting here. (wrong person and aspect)</i><br>✘ <b>is getting</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is getting cold. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>fetches</b>: present simple ('fetches') describes a scheduled daily software routine ('every morning at 8:00 a.m.').<br>✘ <b>is fetching</b>: present continuous refers to a single run happening right now rather than a daily 8:00 a.m. schedule. <i>Wait a moment, the script is fetching the latest rates now. (continuous fits an active run, not 'every morning')</i><br>✘ <b>fetch</b>: base/plural form, missing the third-person singular '-s' for 'Our automated web scraper'. <i>Our scraper fetch rates every morning. (missing '-s' for singular subject)</i><br>✘ <b>are fetching</b>: plural auxiliary and wrong aspect for a daily schedule. <i>Our scraper are fetching rates every morning. (wrong number and aspect)</i>",
+    "✔ <b>are leaning</b>: present continuous ('are leaning') describes a physical posture/action happening at the moment of speaking ('Look').<br>✘ <b>lean</b>: present simple denotes a habitual action rather than what you are pointing out right now. <i>They often lean over the table to discuss plans. (present simple fits habits, not 'Look')</i><br>✘ <b>leans</b>: third-person singular form, wrong in both number and aspect. <i>The two leads leans over the blueprint. (singular verb with plural subject)</i><br>✘ <b>is leaning</b>: singular auxiliary, which disagrees with plural 'the two project leads'. <i>The two leads is leaning over it. (singular auxiliary with plural subject)</i>",
+    "✔ <b>include</b>: present simple states a permanent rule/feature of Vienna transit passes.<br>✘ <b>are including</b>: stative 'include' describing permanent features does not take the present continuous. <i>The pass is including unlimited travel. (stative 'include' is not used in '-ing' for standing features)</i><br>✘ <b>includes</b>: third-person singular form, which disagrees with plural 'Public transit passes'. <i>Transit passes includes unlimited travel. (singular verb with plural subject)</i><br>✘ <b>is including</b>: wrong in both aspect and number. <i>Transit passes is including unlimited travel. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>practice</b>: present simple ('practice') expresses a regular recurring study habit ('twice a week').<br>✘ <b>am practicing</b>: present continuous describes what you are doing right now or a brief temporary phase, whereas 'twice a week' signals a regular routine. <i>I am practicing my presentation right now. (continuous fits an action in progress, not 'twice a week')</i><br>✘ <b>practices</b>: third-person singular form, which cannot pair with 'I'. <i>I practices Spanish twice a week. (wrong '-s' ending with 'I')</i><br>✘ <b>is practicing</b>: third-person singular continuous, wrong in both person and aspect. <i>I is practicing Spanish. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>is</b>: present continuous ('is... making') describes an unusual noise happening right now ('today').<br>✘ <b>does</b>: present simple auxiliary, which cannot precede the '-ing' participle 'making'. <i>Why does the fan making that noise? (wrong auxiliary; '-ing' requires 'is', not 'does')</i><br>✘ <b>are</b>: plural auxiliary, which disagrees with singular 'the ventilation fan'. <i>Why are the ventilation fan making noise? (plural auxiliary with singular subject)</i><br>✘ <b>do</b>: plural present simple auxiliary, wrong in both number and form. <i>Why do the fan making that noise? (ungrammatical auxiliary before '-ing')</i>",
+    "✔ <b>travels</b>: present simple is mandatory for universal physical laws and scientific facts.<br>✘ <b>is traveling</b>: present continuous treats a permanent law of acoustics as a temporary action. <i>The pulse is traveling through the sensor tube now. (continuous fits a specific event, not a universal law)</i><br>✘ <b>travel</b>: base/plural form, missing the third-person singular '-s' for uncountable 'Sound'. <i>Sound travel faster in water. (missing '-s' for singular subject 'Sound')</i><br>✘ <b>are traveling</b>: plural auxiliary and wrong aspect for a scientific truth. <i>Sound are traveling faster in water. (wrong number and aspect)</i>",
+    "✔ <b>are testing</b>: present continuous ('are testing') describes a temporary trial underway 'this week'.<br>✘ <b>test</b>: present simple implies a permanent routine rather than a temporary pilot test 'this week'. <i>We test all incoming components before assembly. (present simple fits standing routines, not a one-week trial)</i><br>✘ <b>tests</b>: third-person singular form, wrong in both number and aspect. <i>We tests a new macro this week. (singular verb with plural 'We')</i><br>✘ <b>is testing</b>: singular auxiliary, which disagrees with plural 'We'. <i>We is testing a new macro. (singular auxiliary with plural 'We')</i>",
+    "✔ <b>cleans</b>: present simple ('cleans') describes a daily routine ('Every morning before opening...').<br>✘ <b>is cleaning</b>: present continuous describes an action happening at this moment rather than a daily pre-opening habit. <i>He is cleaning the mirrors right now, so wait five minutes. (continuous fits an immediate action, not 'Every morning')</i><br>✘ <b>clean</b>: base/plural form, missing the third-person singular '-s' for 'the technician'. <i>The technician clean the mirrors every morning. (missing '-s' for singular subject)</i><br>✘ <b>are cleaning</b>: plural auxiliary and wrong aspect for a daily routine. <i>The technician are cleaning the mirrors every morning. (wrong number and aspect)</i>",
+    "✔ <b>is generating</b>: present continuous ('is generating') captures an active chemical reaction occurring 'right now'.<br>✘ <b>generates</b>: present simple states a general chemical property rather than an immediate warning ('Be careful... right now'). <i>This reaction generates heat whenever acid is added. (present simple fits general rules, not 'right now')</i><br>✘ <b>generate</b>: base/plural form, wrong in both number and aspect. <i>The solution generate heat right now. (missing '-s' and wrong aspect)</i><br>✘ <b>are generating</b>: plural auxiliary, which disagrees with singular 'the solution'. <i>The solution are generating heat. (plural auxiliary with singular subject)</i>",
+    "✔ <b>reduces</b>: present simple states a general, ongoing cause-and-effect fact ('Good documentation reduces...').<br>✘ <b>is reducing</b>: present continuous refers to a temporary current trend rather than a general principle. <i>The new guide is reducing support tickets this week. (continuous fits a current trend, not a general principle)</i><br>✘ <b>reduce</b>: base/plural form, missing the third-person singular '-s' for uncountable 'Good documentation'. <i>Good documentation reduce onboarding time. (missing '-s' for singular subject)</i><br>✘ <b>are reducing</b>: plural auxiliary and wrong aspect for a general principle. <i>Good documentation are reducing onboarding time. (wrong number and aspect)</i>",
+    "✔ <b>departs</b>: present simple ('departs') is standard for fixed public timetables, transport schedules, and official programs.<br>✘ <b>is departing</b>: while possible for a personal plan, 'According to the official railway timetable' specifically calls for the timetable present simple. <i>We are departing for Vienna tomorrow evening. (continuous fits personal plans; official timetables prefer present simple)</i><br>✘ <b>depart</b>: base/plural form, missing the third-person singular '-s' for 'the night train'. <i>The night train depart at 8:12 p.m. (missing '-s' for singular subject)</i><br>✘ <b>are departing</b>: plural auxiliary, which disagrees with singular 'the night train'. <i>The night train are departing at 8:12. (plural auxiliary with singular subject)</i>",
+    "✔ <b>are meeting</b>: present continuous ('are meeting') expresses a confirmed personal arrangement with a specific time and place ('at 10:30 a.m. tomorrow').<br>✘ <b>meet</b>: present simple is used for fixed public timetables, not one-off personal appointments. <i>The conference starts at 9:00 a.m. tomorrow. (present simple fits public schedules, not personal meetings)</i><br>✘ <b>meets</b>: third-person singular form, which disagrees with plural 'We'. <i>We meets the coordinator tomorrow. (singular verb with plural 'We')</i><br>✘ <b>is meeting</b>: singular auxiliary, which disagrees with plural 'We'. <i>We is meeting the coordinator tomorrow. (singular auxiliary with plural 'We')</i>",
+    "✔ <b>begin</b>: present simple ('begin') is used for official academic calendars, term dates, and institutional schedules.<br>✘ <b>are beginning</b>: institutional calendar dates ('according to the academic calendar') take present simple rather than personal-arrangement continuous. <i>I am beginning my internship on Monday. (continuous fits personal plans; official calendars use present simple)</i><br>✘ <b>begins</b>: third-person singular form, which disagrees with plural 'lectures'. <i>The autumn lectures begins on October 1. (singular verb with plural subject 'lectures')</i><br>✘ <b>is beginning</b>: singular auxiliary, which disagrees with plural 'lectures'. <i>The autumn lectures is beginning on October 1. (singular auxiliary with plural subject)</i>",
+    "✔ <b>am traveling</b>: present continuous ('am traveling') expresses a booked personal travel arrangement in the near future ('this Friday afternoon').<br>✘ <b>travel</b>: present simple expresses regular routines ('I travel to Lyon every Friday'), not a specific upcoming trip. <i>I travel to Lyon every Friday for work. (present simple fits habits, not a specific upcoming trip)</i><br>✘ <b>travels</b>: third-person singular form, wrong in both person and aspect. <i>I travels to Lyon this Friday. (wrong person and aspect)</i><br>✘ <b>is traveling</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is traveling to Lyon. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>does</b>: present simple auxiliary ('does') is required for questions about official event programs and conference timetables.<br>✘ <b>is</b>: present continuous ('is... starting') is less natural for fixed conference schedules than 'does... start'. <i>When are you starting your new job? (continuous fits personal plans; official schedules use 'does... start')</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'the keynote panel'. <i>What time do the keynote panel start? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'start'. <i>What time has the panel start? (ungrammatical; 'has' takes 'started')</i>",
+    "✔ <b>are getting</b>: present continuous ('are getting married') is the classic form for arranged personal life events in the near future ('next Saturday').<br>✘ <b>get</b>: present simple is used for habits or public timetables, never for a one-time wedding arrangement. <i>They get married next Saturday. (unidiomatic; personal near-future plans require present continuous)</i><br>✘ <b>gets</b>: third-person singular form, wrong in both number and aspect. <i>They gets married next Saturday. (singular verb with plural 'They')</i><br>✘ <b>is getting</b>: singular auxiliary, which disagrees with plural 'They'. <i>They is getting married next Saturday. (singular auxiliary with plural 'They')</i>",
+    "✔ <b>lands</b>: present simple ('lands') expresses scheduled airline arrival times.<br>✘ <b>is landing</b>: scheduled airline timetable times ('at 14:25 local time') take present simple rather than continuous. <i>Look, the plane is landing right now! (continuous fits an action in progress now, not a timetable slot)</i><br>✘ <b>land</b>: base/plural form, missing the third-person singular '-s' for 'Our KLM flight'. <i>Our KLM flight land at 14:25. (missing '-s' for singular subject)</i><br>✘ <b>are landing</b>: plural auxiliary, which disagrees with singular 'Our KLM flight'. <i>Our KLM flight are landing at 14:25. (plural auxiliary with singular subject)</i>",
+    "✔ <b>is having</b>: present continuous ('is having dinner') expresses a confirmed social/business arrangement for tonight.<br>✘ <b>has</b>: present simple ('has dinner') expresses a daily habit ('She has dinner at 7:30 every night'), not a specific plan for tonight. <i>She has dinner at 7:30 every evening. (present simple fits habits, not a specific arrangement tonight)</i><br>✘ <b>have</b>: base/plural form, wrong in both number and aspect. <i>She have dinner with them tonight. (missing '-s' and wrong aspect)</i><br>✘ <b>are having</b>: plural auxiliary, which disagrees with singular 'She'. <i>She are having dinner tonight. (plural auxiliary with singular 'She')</i>",
+    "✔ <b>closes</b>: present simple ('closes') expresses official opening/closing dates of exhibitions, venues, and public programs.<br>✘ <b>is closing</b>: official museum calendar dates use present simple ('closes this Sunday'). <i>We are visiting the museum this Sunday. (personal plans use continuous; public schedules use present simple)</i><br>✘ <b>close</b>: base/plural form, missing the third-person singular '-s' for 'The museum exhibition'. <i>The exhibition close this Sunday. (missing '-s' for singular subject)</i><br>✘ <b>are closing</b>: plural auxiliary, which disagrees with singular 'The museum exhibition'. <i>The exhibition are closing this Sunday. (plural auxiliary with singular subject)</i>",
+    "✔ <b>are taking</b>: present continuous ('are taking') expresses a concrete personal travel arrangement for Tuesday.<br>✘ <b>take</b>: present simple implies a habitual action ('We always take two suitcases'), not Tuesday's specific flight. <i>We always take carry-on bags for short trips. (present simple fits habits, not a specific upcoming trip)</i><br>✘ <b>takes</b>: third-person singular form, which disagrees with plural 'We'. <i>We takes two suitcases on Tuesday. (singular verb with plural 'We')</i><br>✘ <b>is taking</b>: singular auxiliary, which disagrees with plural 'We'. <i>We is taking two suitcases. (singular auxiliary with plural 'We')</i>",
+    "✔ <b>does</b>: present simple auxiliary ('does') is required when asking about scheduled ferry/train/flight departure times.<br>✘ <b>is</b>: present continuous auxiliary, which cannot precede the bare infinitive 'leave'. <i>When is the next ferry leave? (ungrammatical; 'is' cannot precede bare 'leave')</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'the next ferry'. <i>When do the next ferry leave? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'leave'. <i>When has the next ferry leave? (ungrammatical; 'has' takes 'left')</i>",
+    "✔ <b>are holding</b>: present continuous ('are holding') describes a scheduled team session arranged for tomorrow morning.<br>✘ <b>hold</b>: present simple ('hold') expresses a recurring habit ('They hold a workshop every Monday'), not a specific session tomorrow morning. <i>They hold a planning meeting every Monday morning. (present simple fits habits, not 'tomorrow morning')</i><br>✘ <b>holds</b>: third-person singular form, which disagrees with plural 'The engineering leads'. <i>The leads holds a workshop tomorrow. (singular verb with plural subject)</i><br>✘ <b>is holding</b>: singular auxiliary, which disagrees with plural 'The engineering leads'. <i>The leads is holding a workshop. (singular auxiliary with plural subject)</i>",
+    "✔ <b>expires</b>: present simple ('expires') states a fixed administrative deadline on an official calendar.<br>✘ <b>is expiring</b>: official administrative deadlines take present simple rather than personal-arrangement continuous. <i>My passport is expiring next month, so I am renewing it. (personal focus vs. institutional calendar deadline)</i><br>✘ <b>expire</b>: base/plural form, missing the third-person singular '-s' for 'The final registration window'. <i>The registration window expire at midnight. (missing '-s' for singular subject)</i><br>✘ <b>are expiring</b>: plural auxiliary, which disagrees with singular 'window'. <i>The registration window are expiring. (plural auxiliary with singular subject)</i>",
+    "✔ <b>am showing</b>: present continuous ('am showing') expresses a booked personal appointment later today ('at 2:00 p.m. today').<br>✘ <b>show</b>: present simple expresses a routine rather than a specific 2:00 p.m. appointment today. <i>I show my progress every Friday. (present simple fits routines, not a specific appointment today)</i><br>✘ <b>shows</b>: third-person singular form, wrong in both person and aspect. <i>I shows my prototype at 2:00 p.m. (wrong person and aspect)</i><br>✘ <b>is showing</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is showing my prototype. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>does</b>: present simple auxiliary ('does') is standard for theater, cinema, and concert start times.<br>✘ <b>is</b>: cannot precede the bare infinitive 'go' ('is the curtain go up' is ungrammatical). <i>What time is the curtain go up? (ungrammatical; 'is' cannot precede bare 'go')</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'the curtain'. <i>What time do the curtain go up? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'go'. <i>What time has the curtain go up? (ungrammatical; 'has' takes 'gone')</i>",
+    "✔ <b>is shipping</b>: present continuous ('is shipping') expresses a confirmed, arranged delivery action for tomorrow morning.<br>✘ <b>ships</b>: present simple expresses a standing shipping policy rather than a specific arranged dispatch tomorrow. <i>Our supplier ships all orders within 48 hours. (present simple fits general policies, not a specific tomorrow dispatch)</i><br>✘ <b>ship</b>: base/plural form, wrong in both number and aspect. <i>Our supplier ship the motors tomorrow. (missing '-s' and wrong aspect)</i><br>✘ <b>are shipping</b>: plural auxiliary, which disagrees with singular 'Our supplier'. <i>Our supplier are shipping the motors. (plural auxiliary with singular subject)</i>",
+    "✔ <b>arrives</b>: present simple ('arrives') expresses fixed railway timetable arrivals.<br>✘ <b>is arriving</b>: official train timetable slots ('at 18:47') use present simple rather than continuous. <i>Look, the train is arriving on Platform 2 right now! (continuous fits an immediate arrival, not a timetable slot)</i><br>✘ <b>arrive</b>: base/plural form, missing the third-person singular '-s' for 'The high-speed train'. <i>The train arrive at 18:47. (missing '-s' for singular subject)</i><br>✘ <b>are arriving</b>: plural auxiliary, which disagrees with singular 'The high-speed train'. <i>The train are arriving at 18:47. (plural auxiliary with singular subject)</i>",
+    "✔ <b>are</b>: present continuous ('are you staying') asks about temporary accommodation arrangements in the near future.<br>✘ <b>do</b>: present simple ('do you stay') asks about habitual stays whenever you visit Vienna, not this upcoming first week. <i>Where do you usually stay when you visit Vienna? (present simple asks about habits, not a specific upcoming week)</i><br>✘ <b>is</b>: singular auxiliary, which disagrees with 'you'. <i>Where is you staying in Vienna? (singular auxiliary with 'you')</i><br>✘ <b>does</b>: third-person singular present simple auxiliary, wrong in both person and aspect. <i>Where does you staying in Vienna? (ungrammatical auxiliary before '-ing')</i>",
+    "✔ <b>takes</b>: present simple ('takes place') is standard for scheduled corporate calendar events ('next Thursday in the main auditorium').<br>✘ <b>is taking</b>: while possible, scheduled corporate calendar fixtures ('takes place next Thursday') strongly favor present simple. <i>We are taking the client to lunch next Thursday. (personal plans use continuous; official calendar fixtures use present simple)</i><br>✘ <b>take</b>: base/plural form, missing the third-person singular '-s' for 'The quarterly board review'. <i>The board review take place next Thursday. (missing '-s' for singular subject)</i><br>✘ <b>are taking</b>: plural auxiliary, which disagrees with singular 'review'. <i>The board review are taking place. (plural auxiliary with singular subject)</i>",
+    "✔ <b>are viewing</b>: present continuous ('are viewing') describes an arranged personal activity planned for 'this weekend'.<br>✘ <b>view</b>: present simple expresses a routine rather than a specific plan for this weekend. <i>We view new listings every morning online. (present simple fits habits, not a specific weekend plan)</i><br>✘ <b>views</b>: third-person singular form, which disagrees with the plural subject 'My partner and I'. <i>My partner and I views apartments this weekend. (singular verb with compound plural subject)</i><br>✘ <b>is viewing</b>: singular auxiliary, which disagrees with 'My partner and I'. <i>My partner and I is viewing apartments. (singular auxiliary with plural subject)</i>",
+    "✔ <b>does</b>: present simple auxiliary ('does') is required for timetable questions about train departures.<br>✘ <b>is</b>: cannot precede the bare infinitive 'depart' ('is the train depart' is ungrammatical). <i>Which platform is the train depart from? (ungrammatical; 'is' cannot precede bare 'depart')</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'the regional commuter train'. <i>Which platform do the train depart from? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'depart'. <i>Which platform has the train depart from? (ungrammatical; 'has' takes 'departed')</i>",
+    "✔ <b>am seeing</b>: present continuous ('am seeing') is standard for confirmed personal appointments ('at 4:15 p.m. tomorrow').<br>✘ <b>see</b>: present simple expresses a regular checkup habit ('I see the dentist twice a year'), not tomorrow's specific 4:15 appointment. <i>I see the dentist every six months. (present simple fits habits, not tomorrow's appointment)</i><br>✘ <b>sees</b>: third-person singular form, wrong in both person and aspect. <i>I sees the dentist tomorrow. (wrong person and aspect)</i><br>✘ <b>is seeing</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is seeing the dentist. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>starts</b>: present simple ('starts') expresses official event start times on a printed itinerary.<br>✘ <b>is starting</b>: official itinerary times ('promptly at 9:00 a.m.') take present simple rather than continuous. <i>We are starting the audit as soon as everyone arrives. (personal plan vs. fixed itinerary time)</i><br>✘ <b>start</b>: base/plural form, missing the third-person singular '-s' for 'The guided factory tour'. <i>The guided tour start at 9:00 a.m. (missing '-s' for singular subject)</i><br>✘ <b>are starting</b>: plural auxiliary, which disagrees with singular 'tour'. <i>The guided tour are starting at 9:00. (plural auxiliary with singular subject)</i>",
+    "✔ <b>are giving</b>: present continuous ('are giving') describes an arranged presentation planned for 'next Wednesday afternoon'.<br>✘ <b>give</b>: present simple describes a recurring habit ('They give demos every month'), not a specific scheduled appearance next Wednesday. <i>They give product demos every week. (present simple fits habits, not a specific upcoming event)</i><br>✘ <b>gives</b>: third-person singular form, which disagrees with plural 'They'. <i>They gives a demo next Wednesday. (singular verb with plural 'They')</i><br>✘ <b>is giving</b>: singular auxiliary, which disagrees with plural 'They'. <i>They is giving a demo. (singular auxiliary with plural 'They')</i>",
+    "✔ <b>does</b>: present simple auxiliary ('does') is required for questions about official academic calendar dates.<br>✘ <b>is</b>: cannot precede the bare infinitive 'end' ('is the exam session end' is ungrammatical). <i>What day is the exam session end? (ungrammatical; 'is' cannot precede bare 'end')</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'the winter exam session'. <i>What day do the exam session end? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'end'. <i>What day has the session end? (ungrammatical; 'has' takes 'ended')</i>",
+    "✔ <b>are expecting</b>: present continuous ('are expecting') expresses a scheduled arrangement/expectation for tomorrow at noon.<br>✘ <b>expect</b>: present simple expresses a general expectation ('We expect high quality'), rather than an arranged pickup at noon tomorrow. <i>We expect all vendors to meet ISO standards. (present simple fits general expectations, not an arranged pickup)</i><br>✘ <b>expects</b>: third-person singular form, which disagrees with plural 'We'. <i>We expects the courier at noon. (singular verb with plural 'We')</i><br>✘ <b>is expecting</b>: singular auxiliary, which disagrees with plural 'We'. <i>We is expecting the courier. (singular auxiliary with plural 'We')</i>",
+    "✔ <b>leaves</b>: present simple ('leaves') expresses a fixed, repeating public transport timetable.<br>✘ <b>is leaving</b>: present continuous refers to a single departing bus right now rather than a repeating twenty-minute timetable. <i>Hurry, the shuttle bus is leaving right now! (continuous fits an immediate departure, not a fixed timetable)</i><br>✘ <b>leave</b>: base/plural form, missing the third-person singular '-s' for 'The airport shuttle bus'. <i>The shuttle bus leave every twenty minutes. (missing '-s' for singular subject)</i><br>✘ <b>are leaving</b>: plural auxiliary, which disagrees with singular 'bus'. <i>The shuttle bus are leaving every twenty minutes. (plural auxiliary with singular subject)</i>",
+    "✔ <b>is presenting</b>: present continuous ('is presenting') expresses a confirmed personal academic milestone scheduled for Monday morning.<br>✘ <b>presents</b>: present simple implies a habitual duty rather than her upcoming Monday thesis defense. <i>She presents quarterly metrics every three months. (present simple fits routines, not a one-off defense)</i><br>✘ <b>present</b>: base/plural form, wrong in both number and aspect. <i>She present her slides on Monday. (missing '-s' and wrong aspect)</i><br>✘ <b>are presenting</b>: plural auxiliary, which disagrees with singular 'She'. <i>She are presenting her slides. (plural auxiliary with singular 'She')</i>",
+    "✔ <b>Does</b>: present simple auxiliary ('Does') is required for questions about scheduled flight departure times.<br>✘ <b>Is</b>: cannot precede the bare infinitive 'depart' ('Is the flight depart' is ungrammatical). <i>Is the flight still depart at 19:55? (ungrammatical; 'Is' cannot precede bare 'depart')</i><br>✘ <b>Do</b>: plural auxiliary, which disagrees with singular 'the evening flight'. <i>Do the flight still depart at 19:55? (plural auxiliary with singular subject)</i><br>✘ <b>Has</b>: present perfect auxiliary, which cannot precede bare 'depart'. <i>Has the flight still depart at 19:55? (ungrammatical; 'Has' takes 'departed')</i>",
+    "✔ <b>am having</b>: present continuous ('am having lunch') expresses a confirmed personal social arrangement for next Tuesday.<br>✘ <b>have</b>: present simple ('have lunch') expresses a daily meal routine ('I have lunch at noon'), not a specific date next Tuesday. <i>I usually have lunch at 12:30 p.m. (present simple fits daily habits, not 'next Tuesday')</i><br>✘ <b>has</b>: third-person singular form, wrong in both person and aspect. <i>I has lunch with him next Tuesday. (wrong person and aspect)</i><br>✘ <b>is having</b>: third-person singular continuous, which cannot pair with 'I'. <i>I is having lunch with him. (subject-verb mismatch with 'I')</i>",
+    "✔ <b>agree</b>: stative verbs of opinion/mental state like 'agree' are incompatible with 'be + -ing' and take the present simple.<br>✘ <b>am agreeing</b>: a classic stative-verb error; 'agree' does not take the continuous '-ing' form in standard English. <i>I am agreeing with your assessment. (ungrammatical; stative verb 'agree' refuses '-ing')</i><br>✘ <b>agrees</b>: third-person singular form, which cannot pair with 'I'. <i>I agrees with your assessment. (wrong '-s' ending with 'I')</i><br>✘ <b>is agreeing</b>: wrong in both aspect (stative verb) and person. <i>I is agreeing with you. (ungrammatical aspect and person)</i>",
+    "✔ <b>knows</b>: stative verbs of knowledge ('know') are never used in the continuous '-ing' form; singular 'inspector' takes 'knows'.<br>✘ <b>is knowing</b>: stative 'know' is incompatible with 'be + -ing' even when describing a current state. <i>The inspector is knowing everyone on the shift. (ungrammatical; 'know' cannot take '-ing')</i><br>✘ <b>know</b>: base/plural form, missing the third-person singular '-s' for 'The new quality inspector'. <i>The inspector know every technician. (missing '-s' for singular subject)</i><br>✘ <b>are knowing</b>: wrong in both aspect (stative verb) and number. <i>The inspector are knowing everyone. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>understand</b>: after 'Do you', the stative verb 'understand' takes its bare present simple form (never '-ing').<br>✘ <b>understanding</b>: stative 'understand' refuses '-ing' and cannot follow 'Do you'. <i>Are you understanding why it failed? (ungrammatical; stative 'understand' does not take '-ing')</i><br>✘ <b>understands</b>: third-person singular form, ungrammatical after 'Do you'. <i>Do you understands why it failed? (wrong '-s' ending after 'Do you')</i><br>✘ <b>understood</b>: past simple form, impossible after present 'Do you'. <i>Do you understood why it failed? (wrong tense after 'Do you')</i>",
+    "✔ <b>realizes</b>: stative verbs of cognition ('realize') take the present simple ('realizes'), never 'is realizing'.<br>✘ <b>is realizing</b>: stative 'realize' is incompatible with 'be + -ing' for a current awareness/belief. <i>She is realizing that the migration takes two weekends. (unidiomatic; cognitive 'realize' uses present simple)</i><br>✘ <b>realize</b>: base/plural form, missing the third-person singular '-s' for 'She'. <i>She realize that it takes two weekends. (missing '-s' for singular 'She')</i><br>✘ <b>are realizing</b>: wrong in both aspect and number. <i>She are realizing the timeline. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>like</b>: verbs of preference/emotion ('like, love, hate') are stative and incompatible with 'be + -ing'.<br>✘ <b>are liking</b>: stative 'like' does not take the continuous '-ing' form in standard English. <i>Most clients are liking digital invoices. (ungrammatical; stative 'like' refuses '-ing')</i><br>✘ <b>likes</b>: third-person singular form, which disagrees with plural 'Most of our European clients'. <i>Most clients likes digital invoices. (singular verb with plural subject)</i><br>✘ <b>is liking</b>: wrong in both aspect and number. <i>Most clients is liking digital invoices. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>believe</b>: stative verbs of belief/opinion ('believe') take the present simple ('believe'), never 'am believing'.<br>✘ <b>am believing</b>: stative 'believe' is incompatible with 'be + -ing'. <i>I am believing that the layout works. (ungrammatical; stative 'believe' refuses '-ing')</i><br>✘ <b>believes</b>: third-person singular form, which cannot pair with 'I'. <i>I believes that the layout works. (wrong '-s' ending with 'I')</i><br>✘ <b>is believing</b>: wrong in both aspect and person. <i>I is believing the test results. (ungrammatical aspect and person)</i>",
+    "✔ <b>Do</b>: stative verbs of memory ('remember') form questions in the present simple with 'Do/Does', never with 'Are... remembering'.<br>✘ <b>Are</b>: stative 'remember' is incompatible with 'be + -ing' ('Are you remembering' is ungrammatical here). <i>Are you remembering the torque spec? (ungrammatical; stative 'remember' refuses '-ing')</i><br>✘ <b>Does</b>: third-person singular auxiliary, which disagrees with 'you'. <i>Does you remember the torque spec? (singular auxiliary with 'you')</i><br>✘ <b>Have</b>: present perfect auxiliary, which would require 'remembered', not bare 'remember'. <i>Have you remember the torque spec? (ungrammatical; 'Have' takes 'remembered')</i>",
+    "✔ <b>hates</b>: stative verbs of strong emotion ('hate') take the present simple ('hates'), never 'is hating'.<br>✘ <b>is hating</b>: stative 'hate' is incompatible with 'be + -ing' for a standing dislike. <i>He is hating long security queues. (ungrammatical; stative 'hate' refuses '-ing')</i><br>✘ <b>hate</b>: base/plural form, missing the third-person singular '-s' for 'He'. <i>He hate long security queues. (missing '-s' for singular 'He')</i><br>✘ <b>are hating</b>: wrong in both aspect and number. <i>He are hating security queues. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>imagine</b>: after modal 'Can', bare 'imagine' is required (and cognitive 'imagine' is incompatible with '-ing').<br>✘ <b>imagining</b>: cannot follow modal 'Can', and stative 'imagine' avoids '-ing'. <i>Can you imagining how hard that is? (ungrammatical; modals take a bare infinitive)</i><br>✘ <b>imagines</b>: third-person singular form, impossible after 'Can' or with 'you'. <i>Can you imagines how hard that is? (wrong form after 'Can')</i><br>✘ <b>imagined</b>: past form, impossible after 'Can'. <i>Can you imagined how hard that is? (wrong tense after 'Can')</i>",
+    "✔ <b>has</b>: habitual activity ('every day after lunch') takes present simple 'has' (agreeing with singular 'team').<br>✘ <b>is having</b>: present continuous describes a walk happening right now, whereas 'every day after lunch' signals a daily habit. <i>They are having a walk right now. (continuous fits an action in progress now, not 'every day')</i><br>✘ <b>have</b>: plural present form, which disagrees with singular 'Our engineering team'. <i>Our team have a walk every day. (plural verb with singular collective subject)</i><br>✘ <b>is having got</b>: grammatically impossible; 'have got' has no '-ing' form and cannot be used in 'have a walk'. <i>They are having got a walk. (ungrammatical verb form)</i>",
+    "✔ <b>are having</b>: as noted on the grammar sheet, 'have' CAN take '-ing' when expressing an activity in progress right now ('They are having a walk').<br>✘ <b>have</b>: present simple expresses a daily routine rather than explaining why they are unavailable 'right now'. <i>They have a walk every afternoon at two. (present simple fits habits, not 'right now')</i><br>✘ <b>are having got</b>: 'have got' is purely stative and NEVER takes '-ing' ('having got' is ungrammatical). <i>They are having got a walk right now. (ungrammatical; 'have got' has no continuous form)</i><br>✘ <b>is having</b>: singular auxiliary, which disagrees with plural 'they'. <i>They is having a walk. (singular auxiliary with plural 'they')</i>",
+    "✔ <b>is</b>: present continuous of 'be' ('is being + adjective') describes temporary, uncharacteristic behavior ('today' vs. 'usually very reasonable').<br>✘ <b>does</b>: the verb 'be' never uses 'do/does' in standard questions ('Why does Mark being' is ungrammatical). <i>Why does Mark being stubborn? (ungrammatical; 'be' does not take 'does')</i><br>✘ <b>are</b>: plural auxiliary, which disagrees with singular 'Mark'. <i>Why are Mark being stubborn? (plural auxiliary with singular 'Mark')</i><br>✘ <b>has</b>: present perfect auxiliary, which would require 'been', not 'being'. <i>Why has Mark being stubborn? (ungrammatical; 'has' takes 'been')</i>",
+    "✔ <b>is being</b>: present continuous 'is being + adjective' specifically contrasts temporary behavior ('right now') with a permanent trait ('Normally Sarah is...').<br>✘ <b>is</b>: present simple 'she is rude' describes a permanent character trait, contradicting 'Normally Sarah is very polite'. <i>She is a rude person. (present simple describes a permanent trait, not temporary behavior)</i><br>✘ <b>does be</b>: ungrammatical auxiliary combination with 'be'. <i>I don't know why she does be rude. (ungrammatical; 'be' never takes 'do/does')</i><br>✘ <b>are being</b>: plural auxiliary, which disagrees with singular 'she'. <i>She are being rude right now. (plural auxiliary with singular 'she')</i>",
+    "✔ <b>contains</b>: stative verbs of composition/contents ('contain, consist of, include') take the present simple, never '-ing'.<br>✘ <b>is containing</b>: stative 'contain' is incompatible with 'be + -ing'. <i>The box is containing two connectors. (ungrammatical; stative 'contain' refuses '-ing')</i><br>✘ <b>contain</b>: base/plural form, missing the third-person singular '-s' for 'This waterproof aluminum enclosure'. <i>This enclosure contain two connectors. (missing '-s' for singular subject)</i><br>✘ <b>are containing</b>: wrong in both aspect and number. <i>This enclosure are containing two connectors. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>does</b>: stative verbs of measurement ('weigh, cost, measure') take present simple 'does... weigh' for inherent specifications.<br>✘ <b>is</b>: present continuous ('is... weighing') would mean someone is actively putting the kit on a scale right now, not asking its weight. <i>The clerk is weighing the parcel on the scale now. (continuous fits an active measurement, not a product spec)</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'a complete calibrated laser-level kit'. <i>How much do a complete kit weigh? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'weigh'. <i>How much has the kit weigh? (ungrammatical; 'has' takes 'weighed')</i>",
+    "✔ <b>remembers</b>: stative 'remember' takes the present simple ('remembers'), never 'is remembering'.<br>✘ <b>is remembering</b>: stative 'remember' is incompatible with 'be + -ing'. <i>The system is remembering every revision. (ungrammatical; stative 'remember' refuses '-ing')</i><br>✘ <b>remember</b>: base/plural form, missing the third-person singular '-s' for 'Our project management system'. <i>Our system remember every revision. (missing '-s' for singular subject)</i><br>✘ <b>are remembering</b>: wrong in both aspect and number. <i>Our system are remembering revisions. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>have</b>: stative possession ('have' = possess) takes the present simple ('I have'), NEVER 'I am having'.<br>✘ <b>am having</b>: while 'have' takes '-ing' for activities ('having lunch/a walk'), static possession NEVER uses 'am having'. <i>I am having two SD cards in my bag. (ungrammatical; possession uses 'have', not 'am having')</i><br>✘ <b>has</b>: third-person singular form, which cannot pair with 'I'. <i>I has two spare SD cards. (wrong '-s' ending with 'I')</i><br>✘ <b>is having</b>: wrong in both aspect (possession) and person. <i>I is having two SD cards. (ungrammatical aspect and person)</i>",
+    "✔ <b>is having</b>: dynamic idiom 'have a great time' (experiencing/enjoying) CAN take the present continuous ('is having') for an ongoing experience.<br>✘ <b>have</b>: base/plural form, which disagrees with singular 'She'. <i>She have a great time in Vienna. (missing '-s' for singular 'She')</i><br>✘ <b>is having got</b>: 'have got' cannot be used in 'have a great time' and never has an '-ing' form. <i>She is having got a great time. (ungrammatical verb form)</i><br>✘ <b>are having</b>: plural auxiliary, which disagrees with singular 'She'. <i>She are having a great time. (plural auxiliary with singular 'She')</i>",
+    "✔ <b>cost</b>: stative 'cost' expressing price takes the present simple ('cost'), agreeing with plural 'chairs'.<br>✘ <b>are costing</b>: stative 'cost' for a standard catalog price is incompatible with 'be + -ing'. <i>These chairs are costing 400 euros each. (unidiomatic; fixed prices take present simple 'cost')</i><br>✘ <b>costs</b>: third-person singular form, which disagrees with plural 'chairs'. <i>The new chairs costs too much. (singular verb with plural subject)</i><br>✘ <b>is costing</b>: wrong in both aspect and number. <i>The new chairs is costing too much. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>is being</b>: present continuous 'is being + adjective' indicates temporary, out-of-character behavior ('today' vs. 'normally cautious').<br>✘ <b>is</b>: present simple 'he is reckless' states a permanent personality trait, contradicting 'He is normally a very cautious driver'. <i>He is a reckless driver. (present simple states a permanent trait, not temporary behavior)</i><br>✘ <b>does be</b>: ungrammatical auxiliary combination with 'be'. <i>He does be reckless today. (ungrammatical; 'be' never takes 'do/does')</i><br>✘ <b>are being</b>: plural auxiliary, which disagrees with singular 'he'. <i>He are being reckless today. (plural auxiliary with singular 'he')</i>",
+    "✔ <b>does</b>: stative verbs of ownership ('belong to, own, possess') take present simple 'does... belong to', never '-ing'.<br>✘ <b>is</b>: stative 'belong' is incompatible with 'be + -ing' ('is... belonging' is ungrammatical). <i>Who is this wrench belonging to? (ungrammatical; stative 'belong' refuses '-ing')</i><br>✘ <b>do</b>: plural auxiliary, which disagrees with singular 'this calibrated torque wrench'. <i>Who do this wrench belong to? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'belong'. <i>Who has this wrench belong to? (ungrammatical; 'has' takes 'belonged')</i>",
+    "✔ <b>are having</b>: dynamic 'have a luncheon/meal' takes the present continuous ('are having') for an event happening 'right now'.<br>✘ <b>have</b>: present simple denotes a recurring meal habit rather than an event underway 'right now'. <i>We have a team lunch on the last Friday of each month. (present simple fits habits, not 'right now')</i><br>✘ <b>is having</b>: singular auxiliary, which disagrees with plural 'We'. <i>We is having a luncheon right now. (singular auxiliary with plural 'We')</i><br>✘ <b>are having got</b>: grammatically impossible; 'have got' cannot mean 'hold/eat a meal' and has no '-ing' form. <i>We are having got a luncheon. (ungrammatical verb form)</i>",
+    "✔ <b>see</b>: when 'see' means 'understand' (a cognitive stative sense), it takes the present simple ('I see what you mean'), never 'I am seeing'.<br>✘ <b>am seeing</b>: 'I am seeing' means 'I am meeting/dating someone' or 'I am having a consultation', NOT 'I understand'. <i>I am seeing the specialist tomorrow at three. (continuous 'see' means 'meet', not 'understand')</i><br>✘ <b>sees</b>: third-person singular form, which cannot pair with 'I'. <i>I sees what you mean. (wrong '-s' ending with 'I')</i><br>✘ <b>is seeing</b>: wrong in both aspect and person. <i>I is seeing what you mean. (ungrammatical aspect and person)</i>",
+    "✔ <b>consists</b>: stative 'consist of' is never used in the continuous '-ing' form; singular 'audit' takes 'consists'.<br>✘ <b>is consisting</b>: stative 'consist of' is incompatible with 'be + -ing'. <i>The audit is consisting of three inspections. (ungrammatical; 'consist of' refuses '-ing')</i><br>✘ <b>consist</b>: base/plural form, missing the third-person singular '-s' for 'The quarterly compliance audit'. <i>The audit consist of three inspections. (missing '-s' for singular subject)</i><br>✘ <b>are consisting</b>: wrong in both aspect and number. <i>The audit are consisting of three parts. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>is</b>: inverted third-person singular auxiliary ('is') forming 'is... being + adjective' for temporary, uncharacteristic behavior today.<br>✘ <b>does</b>: the verb 'be' never uses 'do/does' in standard English questions. <i>Why does the architect being uncooperative? (ungrammatical; 'be' never takes 'do/does')</i><br>✘ <b>are</b>: plural auxiliary, which disagrees with singular 'the software architect'. <i>Why are the architect being uncooperative? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which would require 'been', not 'being'. <i>Why has the architect being uncooperative? (ungrammatical; 'has' takes 'been')</i>",
+    "✔ <b>knows</b>: stative 'know' takes the present simple ('knows'), agreeing with singular indefinite pronoun 'Everyone'.<br>✘ <b>is knowing</b>: stative 'know' is incompatible with 'be + -ing'. <i>Everyone is knowing that modular code is better. (ungrammatical; stative 'know' refuses '-ing')</i><br>✘ <b>know</b>: base/plural form, which disagrees with singular 'Everyone'. <i>Everyone on the floor know that rule. (plural verb with singular pronoun 'Everyone')</i><br>✘ <b>are knowing</b>: wrong in both aspect (stative verb) and number. <i>Everyone are knowing that rule. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>smells</b>: when 'smell' describes an inherent quality/odor of something (stative sense), it takes the present simple ('smells'), never '-ing'.<br>✘ <b>is smelling</b>: present continuous 'is smelling' means someone is actively sniffing an object, not that a room emits an odor. <i>The quality inspector is smelling the sample to check for contamination. (active sniffing vs. stative odor)</i><br>✘ <b>smell</b>: base/plural form, missing the third-person singular '-s' for 'That newly painted conference room'. <i>That room smell strongly of paint. (missing '-s' for singular subject)</i><br>✘ <b>are smelling</b>: wrong in both aspect and number. <i>That room are smelling of paint. (ungrammatical aspect and agreement)</i>",
+    "✔ <b>are having</b>: dynamic 'have a break' takes the present continuous ('are having') for an activity occurring 'right now'.<br>✘ <b>have</b>: present simple expresses a daily habit rather than an activity underway 'right now'. <i>We have a fifteen-minute break every morning at ten. (present simple fits habits, not 'right now')</i><br>✘ <b>is having</b>: singular auxiliary, which disagrees with plural 'We'. <i>We is having a coffee break now. (singular auxiliary with plural 'We')</i><br>✘ <b>are having got</b>: grammatically impossible; 'have got' cannot be used in 'have a break' and has no '-ing' form. <i>We are having got a break. (ungrammatical verb form)</i>",
+    "✔ <b>realize</b>: stative cognitive verb 'realize' takes the present simple ('I realize'), never 'I am realizing'.<br>✘ <b>am realizing</b>: stative 'realize' is incompatible with 'be + -ing' for a sudden or current realization. <i>I am realizing that I left my drive in the lab. (unidiomatic; cognitive 'realize' takes present simple)</i><br>✘ <b>realizes</b>: third-person singular form, which cannot pair with 'I'. <i>I realizes that I left my drive there. (wrong '-s' ending with 'I')</i><br>✘ <b>is realizing</b>: wrong in both aspect and person. <i>I is realizing my mistake. (ungrammatical aspect and person)</i>",
+    "✔ <b>are being</b>: present continuous 'are being + adjective' describes temporary behavior at this moment ('this afternoon') rather than a permanent trait.<br>✘ <b>are</b>: present simple 'You are impatient' sounds like a permanent character judgment rather than commenting on current behavior. <i>You are generally an impatient person. (present simple states a permanent trait, not temporary behavior)</i><br>✘ <b>do be</b>: ungrammatical auxiliary combination with 'be'. <i>You do be very impatient today. (ungrammatical; 'be' never takes 'do')</i><br>✘ <b>is being</b>: singular auxiliary, which disagrees with 'You'. <i>You is being very impatient. (singular auxiliary with 'You')</i>",
+    "✔ <b>arrive</b>: in future time clauses introduced by 'as soon as', 'when', 'until', or 'before', English uses the PRESENT SIMPLE ('arrive'), never 'will arrive'.<br>✘ <b>will arrive</b>: a classic trap (especially for French speakers using 'quand j'arriverai'); 'will' is forbidden inside subordinate time clauses. <i>I'll text you as soon as I will arrive. (ungrammatical; never use 'will' after 'as soon as')</i><br>✘ <b>am arriving</b>: present continuous is avoided here; completed arrival at a point in time takes present simple 'arrive'. <i>I'll text you as soon as I am arriving. (unidiomatic; point-in-time arrival uses present simple)</i><br>✘ <b>arrives</b>: third-person singular form, which cannot pair with 'I'. <i>As soon as I arrives at the station... (wrong '-s' ending with 'I')</i>",
+    "✔ <b>finishes</b>: after the time conjunction 'until' referring to the future, the present simple ('finishes') is required.<br>✘ <b>will finish</b>: future 'will' is ungrammatical inside a subordinate time clause after 'until'. <i>Wait until the update will finish. (ungrammatical; never use 'will' after 'until')</i><br>✘ <b>is finishing</b>: present simple 'finishes' is standard after 'until' to denote completion of the process. <i>Wait until the update is finishing. (unidiomatic; completion after 'until' uses present simple)</i><br>✘ <b>finish</b>: base/plural form, missing the third-person singular '-s' for 'the firmware update'. <i>Wait until the update finish. (missing '-s' for singular subject)</i>",
+    "✔ <b>is</b>: in future time clauses introduced by 'when', the present simple ('is') is required, NEVER 'will be' (French: 'quand il sera').<br>✘ <b>will be</b>: a classic French interference error ('quand le directeur sera dans la salle'); 'will' cannot follow 'when' in a time clause. <i>We will start when the director will be here. (ungrammatical; never use 'will' after 'when')</i><br>✘ <b>being</b>: a bare participle without a finite verb. <i>We will start when the director being here. (incomplete clause without a finite verb)</i><br>✘ <b>are</b>: plural form of 'be', which disagrees with singular 'the regional director'. <i>When the director are in the room... (plural verb with singular subject)</i>",
+    "✔ <b>smoking</b>: as highlighted on the grammar sheet ('He's smoking again'), present continuous + 'again' expresses disapproval/criticism.<br>✘ <b>smoke</b>: base verb, which cannot follow the contracted auxiliary 'He's' ('He is'). <i>He's smoke again! (ungrammatical; 'He's' requires an '-ing' participle here)</i><br>✘ <b>smokes</b>: finite third-person present simple, which cannot follow 'He's' ('He is'). <i>He's smokes again! (double finite verb error)</i><br>✘ <b>smoked</b>: past participle, which would create a nonsensical passive ('He is smoked'). <i>He's smoked again! (nonsensical passive construction)</i>",
+    "✔ <b>always using</b>: present continuous with 'always' ('is always + -ing') expresses irritation and mild criticism of an annoying habit.<br>✘ <b>always uses</b>: present simple ('always uses') states a neutral habit objectively without conveying annoyance ('driving me crazy'). <i>He always uses a mechanical keyboard at work. (present simple is neutral/factual, not irritated)</i><br>✘ <b>always use</b>: base/plural form, missing both auxiliary 'is' and '-ing'. <i>My neighbor always use his keyboard. (missing '-s' and wrong aspect for annoyance)</i><br>✘ <b>use always</b>: ungrammatical word order and missing finite inflection. <i>My neighbor use always his keyboard. (incorrect adverb placement and verb form)</i>",
+    "✔ <b>leaves</b>: in future time clauses after 'Before', English requires the present simple ('leaves'), never 'will leave'.<br>✘ <b>will leave</b>: future 'will' is forbidden inside subordinate time clauses introduced by 'Before'. <i>Before she will leave for Vienna, she will hand over accounts. (ungrammatical; no 'will' after 'Before')</i><br>✘ <b>is leaving</b>: present simple ('leaves') is the standard grammatical form in 'Before + subject + verb' future time clauses. <i>Before she is leaving for Vienna... (present simple is standard in 'before' time clauses)</i><br>✘ <b>leave</b>: base/plural form, missing the third-person singular '-s' for 'she'. <i>Before she leave for Vienna... (missing '-s' for singular 'she')</i>",
+    "✔ <b>CUTS</b>: journalistic press headlines characteristically use the PRESENT SIMPLE ('CUTS') to report recent events with immediacy.<br>✘ <b>IS CUTTING</b>: press headlines avoid auxiliary 'is' and continuous '-ing' forms, preferring crisp present simple verbs. <i>BANK IS CUTTING RATES (unidiomatic headline style; headlines use present simple 'CUTS')</i><br>✘ <b>CUTTING</b>: a bare participle without a finite verb is not standard headline style for completed announcements. <i>BANK CUTTING RATES (headline convention uses finite present simple 'CUTS')</i><br>✘ <b>WILL CUTS</b>: ungrammatical combination of 'will' and '-s'. <i>BANK WILL CUTS RATES (ungrammatical verb form)</i>",
+    "✔ <b>sprints</b>: live sports commentary uses the PRESENT SIMPLE ('sprints... and shoots') for rapid, successive actions happening before the commentator's eyes.<br>✘ <b>is sprinting</b>: while continuous sets background scene, rapid sequential actions in live sports commentary use present simple ('sprints... and shoots'). <i>He is sprinting and is shooting! (unidiomatic for rapid sequential actions in live commentary)</i><br>✘ <b>sprint</b>: base/plural form, missing the third-person singular '-s' for 'Müller'. <i>Müller sprint past two defenders. (missing '-s' for singular subject)</i><br>✘ <b>are sprinting</b>: plural auxiliary, which disagrees with singular 'Müller'. <i>Müller are sprinting past defenders. (plural auxiliary with singular subject)</i>",
+    "✔ <b>passes</b>: in future time clauses introduced by 'Once', English uses the present simple ('passes'), never 'will pass'.<br>✘ <b>will pass</b>: future 'will' is ungrammatical inside a subordinate time clause after 'Once'. <i>Once the pipeline will pass all tests, it will deploy. (ungrammatical; no 'will' after 'Once')</i><br>✘ <b>is passing</b>: completion of tests in a time clause requires present simple 'passes', not continuous. <i>Once the pipeline is passing all tests... (unidiomatic; completion uses present simple)</i><br>✘ <b>pass</b>: base/plural form, missing the third-person singular '-s' for 'the automated build pipeline'. <i>Once the pipeline pass all tests... (missing '-s' for singular subject)</i>",
+    "✔ <b>constantly leaving</b>: present continuous with 'constantly/always/forever' ('is constantly + -ing') conveys frustration and criticism.<br>✘ <b>constantly leaves</b>: present simple ('constantly leaves') sounds like a neutral, emotionless observation rather than a complaint. <i>The courier leaves parcels at Bay 2 every day. (present simple is neutral, not critical)</i><br>✘ <b>constantly leave</b>: base/plural form, missing auxiliary 'is' and '-ing'. <i>That courier constantly leave parcels there. (missing '-s' and wrong aspect)</i><br>✘ <b>leave constantly</b>: ungrammatical word order and missing inflection. <i>That courier leave constantly parcels there. (incorrect word order and verb form)</i>",
+    "✔ <b>exits</b>: in future time clauses introduced by 'after', English uses the present simple ('exits'), never 'will exit'.<br>✘ <b>will exit</b>: future 'will' is forbidden inside subordinate time clauses after 'after'. <i>We'll lock the door after the technician will exit. (ungrammatical; no 'will' after 'after')</i><br>✘ <b>is exiting</b>: present simple ('exits') is required in 'after' time clauses denoting completed action. <i>We'll lock the door after he is exiting. (unidiomatic; use present simple 'exits')</i><br>✘ <b>exit</b>: base/plural form, missing the third-person singular '-s' for 'the last maintenance technician'. <i>After the technician exit the building... (missing '-s' for singular subject)</i>",
+    "✔ <b>drinks</b>: present simple with 'always' ('He always drinks...') states a routine habit neutrally without emotional judgment.<br>✘ <b>is drinking</b>: present continuous with 'always' ('He's always drinking...') shifts the tone to annoyance/criticism rather than a neutral habit. <i>He's always drinking coffee after lunch! (conveys mild criticism/annoyance, not a neutral habit)</i><br>✘ <b>drink</b>: base/plural form, missing the third-person singular '-s' for 'He'. <i>He always drink coffee after lunch. (missing '-s' for singular 'He')</i><br>✘ <b>drinking</b>: a bare participle without a finite auxiliary verb. <i>He always drinking coffee after lunch. (incomplete sentence without a finite verb)</i>",
+    "✔ <b>read</b>: in future time clauses introduced by 'By the time', English uses the present simple ('read'), never 'will read'.<br>✘ <b>will read</b>: future 'will' is ungrammatical inside a subordinate time clause after 'By the time'. <i>By the time you will read this, we will have landed. (ungrammatical; no 'will' after 'By the time')</i><br>✘ <b>are reading</b>: present simple ('read') is the standard form in 'By the time + subject + verb' clauses. <i>By the time you are reading this... (present simple is standard after 'By the time')</i><br>✘ <b>reads</b>: third-person singular form, which disagrees with 'you'. <i>By the time you reads this email... (wrong '-s' ending with 'you')</i>",
+    "✔ <b>WINS</b>: press headlines use the PRESENT SIMPLE ('WINS') to announce news stories concisely and vividly.<br>✘ <b>IS WINNING</b>: headlines avoid continuous forms for completed announcements. <i>STARTUP IS WINNING CONTRACT (unidiomatic headline style; use present simple 'WINS')</i><br>✘ <b>WIN</b>: singular collective subject 'LOCAL TECH STARTUP' takes singular 'WINS' in standard headline grammar. <i>STARTUP WIN CONTRACT (missing singular '-s' for 'STARTUP')</i><br>✘ <b>HAS WIN</b>: grammatically invalid; 'has' would require 'won', and headlines prefer simple 'WINS'. <i>STARTUP HAS WIN CONTRACT (invalid past participle)</i>",
+    "✔ <b>always changing</b>: present continuous with 'always' ('is... always changing') expresses exasperation with a repeated, troublesome behavior.<br>✘ <b>always changes</b>: present simple ('does that vendor always change') sounds like a neutral inquiry rather than an exasperated complaint. <i>Does that vendor always change dates? (neutral question, whereas 'is... always changing' expresses frustration)</i><br>✘ <b>always change</b>: cannot follow 'is' ('is... always change' is ungrammatical). <i>Why is that vendor always change the date? (ungrammatical; 'is' requires '-ing')</i><br>✘ <b>changed</b>: past participle, which would make the sentence passive ('is changed'). <i>Why is that vendor always changed the date? (nonsensical passive construction)</i>",
+    "✔ <b>drops off</b>: in future time clauses introduced by 'the moment', English requires the present simple ('drops off'), never 'will drop off'.<br>✘ <b>will drop off</b>: future 'will' is ungrammatical inside a subordinate time clause after 'the moment'. <i>Call me the moment the courier will drop off the box. (ungrammatical; no 'will' after 'the moment')</i><br>✘ <b>is dropping off</b>: present simple ('drops off') is required in 'the moment' time clauses. <i>Call me the moment he is dropping off the box. (unidiomatic; use present simple 'drops off')</i><br>✘ <b>drop off</b>: base/plural form, missing the third-person singular '-s' for 'the courier'. <i>The moment the courier drop off the box... (missing '-s' for singular subject)</i>",
+    "✔ <b>fixes</b>: in future time clauses after 'until', English requires the present simple ('fixes'), never 'will fix'.<br>✘ <b>will fix</b>: future 'will' is forbidden inside subordinate time clauses introduced by 'until'. <i>I won't pay until the contractor will fix the defects. (ungrammatical; no 'will' after 'until')</i><br>✘ <b>is fixing</b>: completion of an action after 'until' requires present simple 'fixes', not continuous. <i>I won't pay until he is fixing the defects. (unidiomatic; use present simple 'fixes')</i><br>✘ <b>fix</b>: base/plural form, missing the third-person singular '-s' for 'the contractor'. <i>Until the contractor fix all defects... (missing '-s' for singular subject)</i>",
+    "✔ <b>forever leaving</b>: present continuous with 'forever/always' ('is forever + -ing') is an idiomatic way to complain about an irritating habit.<br>✘ <b>forever leaves</b>: present simple lacks the emotional irritation expressed by 'is forever leaving' ('drives me up the wall'). <i>He leaves his umbrella in the hall every day. (present simple is neutral, not irritated)</i><br>✘ <b>forever leave</b>: base/plural form, missing auxiliary 'is' and '-ing'. <i>My flatmate forever leave his umbrella there. (missing '-s' and wrong aspect)</i><br>✘ <b>leaving forever</b>: placing 'forever' after 'leaving' changes the meaning to 'departing permanently' rather than complaining about a habit. <i>He is leaving forever tomorrow. (means 'departing permanently', not an annoying habit)</i>",
+    "✔ <b>fires</b>: live sports commentary uses the PRESENT SIMPLE ('fires... and forces') for instantaneous sequential actions.<br>✘ <b>is firing</b>: sequential rapid actions in live sports commentary use present simple rather than continuous. <i>He is firing down the line and is forcing an error! (unidiomatic for rapid commentary)</i><br>✘ <b>fire</b>: base/plural form, missing the third-person singular '-s' for 'Alcaraz'. <i>Alcaraz fire down the line. (missing '-s' for singular subject)</i><br>✘ <b>are firing</b>: plural auxiliary, which disagrees with singular 'Alcaraz'. <i>Alcaraz are firing down the line. (plural auxiliary with singular subject)</i>",
+    "✔ <b>climbs</b>: in general-rule time clauses introduced by 'Whenever', the present simple ('climbs') expresses an automatic condition.<br>✘ <b>will climb</b>: future 'will' is ungrammatical in 'Whenever' clauses. <i>Whenever the humidity will climb above 70%... (ungrammatical; no 'will' after 'Whenever')</i><br>✘ <b>is climbing</b>: present continuous refers to a single current event rather than a standing automatic threshold ('Whenever... switches on'). <i>Look, the humidity is climbing right now. (continuous fits a current trend, not 'Whenever')</i><br>✘ <b>climb</b>: base/plural form, missing the third-person singular '-s' for uncountable 'the ambient humidity'. <i>Whenever the humidity climb above 70%... (missing '-s' for singular subject)</i>",
+    "✔ <b>LAUNCH</b>: press headlines use the PRESENT SIMPLE ('LAUNCH') for news announcements, agreeing with plural 'OPERATORS'.<br>✘ <b>ARE LAUNCHING</b>: press headlines omit auxiliary 'are' and '-ing', preferring concise present simple verbs. <i>OPERATORS ARE LAUNCHING NEW ROUTE (unidiomatic headline style; use present simple 'LAUNCH')</i><br>✘ <b>LAUNCHES</b>: third-person singular form, which disagrees with plural 'OPERATORS'. <i>OPERATORS LAUNCHES NEW ROUTE (singular verb with plural subject)</i><br>✘ <b>WILL LAUNCHES</b>: ungrammatical combination of 'will' and '-es'. <i>OPERATORS WILL LAUNCHES ROUTE (ungrammatical verb form)</i>",
+    "✔ <b>is</b>: in future time clauses after 'until', English uses the present simple ('is... restored'), never 'will be'.<br>✘ <b>will be</b>: future 'will be' is ungrammatical inside subordinate time clauses introduced by 'until'. <i>Keep it running until grid power will be restored. (ungrammatical; no 'will' after 'until')</i><br>✘ <b>being</b>: a bare participle without a finite verb. <i>Until grid power being restored... (incomplete clause without a finite verb)</i><br>✘ <b>are</b>: plural form of 'be', which disagrees with uncountable singular 'grid power'. <i>Until grid power are restored... (plural verb with uncountable singular subject)</i>",
+    "✔ <b>always arriving</b>: present continuous with 'always' ('He's always arriving') expresses disapproval and frustration ('our manager is losing patience').<br>✘ <b>always arrives</b>: present simple ('He always arrives') states a fact neutrally rather than conveying criticism/impatience. <i>The train always arrives at 8:05 a.m. (present simple is neutral/factual, not critical)</i><br>✘ <b>always arrive</b>: cannot follow 'He's' ('He is') and lacks '-ing'. <i>He's always arrive late. (ungrammatical; 'He's' requires '-ing')</i><br>✘ <b>arrived</b>: past participle, which cannot follow 'He's' ('He is') with an intransitive verb like 'arrive'. <i>He's always arrived late. (valid only as present perfect 'He has arrived', whereas 'always' here expresses ongoing annoyance)</i>",
+    "✔ <b>gets</b>: in future time clauses introduced by 'once', English uses the present simple ('gets'), never 'will get'; 'everyone' is singular.<br>✘ <b>will get</b>: future 'will' is forbidden inside subordinate time clauses after 'once'. <i>We'll review them once everyone will get back. (ungrammatical; no 'will' after 'once')</i><br>✘ <b>get</b>: base/plural form, which disagrees with singular indefinite pronoun 'everyone'. <i>Once everyone get back from lunch... (plural verb with singular pronoun 'everyone')</i><br>✘ <b>is getting</b>: present simple ('gets') is required in 'once' time clauses denoting completed return. <i>Once everyone is getting back... (unidiomatic; use present simple 'gets')</i>",
+    "✔ <b>disconnect</b>: step-by-step demonstrations and instructions use the PRESENT SIMPLE ('First I disconnect... and then I connect').<br>✘ <b>am disconnecting</b>: while continuous describes a single ongoing action, step-by-step procedural demonstrations use present simple. <i>Look, I am disconnecting the cable right now. (single current action vs. step-by-step demonstration)</i><br>✘ <b>disconnects</b>: third-person singular form, which cannot pair with 'I'. <i>First I disconnects the power supply. (wrong '-s' ending with 'I')</i><br>✘ <b>will disconnects</b>: ungrammatical combination of 'will' and '-s'. <i>First I will disconnects the supply. (ungrammatical verb form)</i>",
+    "✔ <b>install</b>: in future time clauses after 'before', English requires the present simple ('install'), never 'will install'.<br>✘ <b>will install</b>: future 'will' is ungrammatical inside subordinate time clauses introduced by 'before'. <i>Back up your files before you will install the update. (ungrammatical; no 'will' after 'before')</i><br>✘ <b>are installing</b>: present simple ('install') is the standard form in 'before' time clauses. <i>Before you are installing the update... (present simple is standard after 'before')</i><br>✘ <b>installs</b>: third-person singular form, which disagrees with 'you'. <i>Before you installs the update... (wrong '-s' ending with 'you')</i>",
+    "✔ <b>always checking</b>: present continuous with 'always' ('are you always checking') expresses criticism of an impolite habit.<br>✘ <b>always check</b>: cannot follow 'are you' ('are you always check' is ungrammatical). <i>Why are you always check your emails? (ungrammatical; 'are' requires '-ing')</i><br>✘ <b>always checks</b>: third-person singular form, impossible after 'are you'. <i>Why are you always checks your emails? (wrong person and form after 'are you')</i><br>✘ <b>checked</b>: past participle, which would make the sentence passive ('are you checked'). <i>Why are you always checked your emails? (nonsensical passive construction)</i>",
+    "✔ <b>stamps</b>: in future/conditional time clauses after 'As soon as', the present simple ('stamps') is required, never 'will stamp'.<br>✘ <b>will stamp</b>: future 'will' is forbidden inside subordinate time clauses after 'As soon as'. <i>As soon as the inspector will stamp the manifest... (ungrammatical; no 'will' after 'As soon as')</i><br>✘ <b>is stamping</b>: completion of the action after 'As soon as' requires present simple 'stamps', not continuous. <i>As soon as the inspector is stamping the manifest... (unidiomatic; completion uses present simple)</i><br>✘ <b>stamp</b>: base/plural form, missing the third-person singular '-s' for 'the customs inspector'. <i>As soon as the inspector stamp the manifest... (missing '-s' for singular subject)</i>",
+    "✔ <b>ACHIEVE</b>: press headlines use the PRESENT SIMPLE ('ACHIEVE') to report recent discoveries vividly, agreeing with plural 'RESEARCHERS'.<br>✘ <b>ARE ACHIEVING</b>: headlines avoid continuous '-ing' forms for completed milestones. <i>RESEARCHERS ARE ACHIEVING BREAKTHROUGH (unidiomatic headline style; use present simple 'ACHIEVE')</i><br>✘ <b>ACHIEVES</b>: third-person singular form, which disagrees with plural 'RESEARCHERS'. <i>RESEARCHERS ACHIEVES BREAKTHROUGH (singular verb with plural subject)</i><br>✘ <b>ACHIEVING</b>: a bare participle without a finite verb is not standard headline style for completed breakthroughs. <i>RESEARCHERS ACHIEVING BREAKTHROUGH (use finite present simple 'ACHIEVE')</i>",
+    "✔ <b>always complaining</b>: present continuous with 'always' ('She's always complaining') conveys mild criticism/exasperation about a repeated habit.<br>✘ <b>always complains</b>: present simple ('She always complains') states a neutral observation rather than capturing the speaker's exasperation. <i>She always complains about the cold. (present simple is neutral, whereas 'She's always complaining' conveys annoyance)</i><br>✘ <b>always complain</b>: cannot follow 'She's' ('She is') and lacks '-ing'. <i>She's always complain about the AC. (ungrammatical; 'She's' requires '-ing')</i><br>✘ <b>complained</b>: past participle, which cannot follow 'She's' ('She is') with an intransitive verb like 'complain'. <i>She's always complained about it. (present perfect 'She has complained' lacks the immediate critical tone of 'She's always complaining')</i>"
+  ],
+  "full": "<h3>Present Simple and Present Continuous (Le présent simple et le présent continu)</h3><p><b>1. Formation</b></p><ul><li><b>Present Simple:</b> <i>I/you/we/they work</i>, <i>he/she/it works</i>. Negatives: <i>do not (don't) work</i>, <i>does not (doesn't) work</i>. Questions: <i>Do I/you/we/they work? Does he/she/it work?</i></li><li><b>Present Continuous:</b> <i>am/is/are + verb-ing</i> (<i>I am working, he is working, you aren't working, are you working?</i>). Note: <i>be</i> and <i>have</i> can take <i>-ing</i> for temporary behavior or activities (<i>They are having a walk; he is being stupid</i>).</li></ul><p><b>2. Main Uses of the Present Simple</b></p><ul><li><b>Habits &amp; routines:</b> <i>I often go to the swimming pool.</i></li><li><b>General truths &amp; permanent states:</b> <i>Most English people like beer. / The sun sets in the west.</i></li><li><b>Scheduled future events (timetables):</b> <i>The train leaves at twelve o'clock.</i></li><li><b>Subordinate time clauses (referring to the future):</b> <i>I'll give you a ring when I am at the station.</i></li><li><b>Press headlines &amp; live sports commentary.</b></li><li><b>Stative verbs (never used in -ing):</b> <i>know, understand, realize, agree, like, love, hate, believe, imagine, remember</i>.</li></ul><p><b>3. Main Uses of the Present Continuous</b></p><ul><li><b>Actions happening right now:</b> <i>Ken is playing tennis.</i></li><li><b>Arranged near-future plans:</b> <i>They are getting married next week.</i></li><li><b>Temporary, uncharacteristic behavior:</b> <i>He is being stupid</i> (acting foolishly right now) vs. <i>He is stupid</i> (permanent trait).</li><li><b>Critical / disapproving tone (annoyance):</b> <i>He's smoking again</i> (disapproval) vs. <i>He always smokes a cigarette after dinner</i> (neutral statement of habit).</li></ul>",
+  "q": [
+    [
+      "Our senior logistics coordinator ___ all customs clearances for the Vienna warehouse.",
+      "handles",
+      "handle",
+      "is handle",
+      "handling"
+    ],
+    [
+      "The regional sales representatives ___ not submit their mileage claims until Friday.",
+      "do",
+      "does",
+      "are",
+      "have"
+    ],
+    [
+      "Does the automated invoicing module ___ multi-currency tax calculations?",
+      "support",
+      "supports",
+      "supporting",
+      "supported"
+    ],
+    [
+      "The plant manager ___ not approve overtime requests without prior budget sign-off.",
+      "does",
+      "do",
+      "is",
+      "has"
+    ],
+    [
+      "Listen—the quality assurance engineers ___ the final pressure test in Bay 4 right now.",
+      "are running",
+      "run",
+      "is running",
+      "running"
+    ],
+    [
+      "I ___ reviewing the supplier's revised warranty clauses before signing the contract.",
+      "am",
+      "do",
+      "is",
+      "are"
+    ],
+    [
+      "___ the external auditors inspecting the inventory logs in the warehouse this afternoon?",
+      "Are",
+      "Do",
+      "Is",
+      "Does"
+    ],
+    [
+      "My colleague ___ working from the Munich branch today because his office is being painted.",
+      "isn't",
+      "doesn't",
+      "aren't",
+      "not"
+    ],
+    [
+      "How often ___ your team synchronize the local CAD files with the central vault?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "The new optical transceivers ___ pass our thermal stability benchmark without additional cooling.",
+      "don't",
+      "doesn't",
+      "aren't",
+      "haven't"
+    ],
+    [
+      "Look at the telemetry screen—the backup turbine ___ losing pressure rapidly.",
+      "is",
+      "does",
+      "are",
+      "has"
+    ],
+    [
+      "Why ___ you wearing safety goggles inside the active laser testing enclosure?",
+      "aren't",
+      "don't",
+      "isn't",
+      "haven't"
+    ],
+    [
+      "Every shipment that leaves our facility ___ a serialized barcode label.",
+      "carries",
+      "carry",
+      "carrying",
+      "is carry"
+    ],
+    [
+      "___ the finance department process expense reimbursements twice a month?",
+      "Does",
+      "Is",
+      "Do",
+      "Has"
+    ],
+    [
+      "We ___ currently negotiating a three-year maintenance contract with the Austrian vendor.",
+      "are",
+      "do",
+      "is",
+      "have"
+    ],
+    [
+      "He ___ his weekly status summary to the engineering director every Friday at 4:00 p.m.",
+      "sends",
+      "is sending",
+      "send",
+      "sending"
+    ],
+    [
+      "What ___ the technicians calibrating on the main assembly line right now?",
+      "are",
+      "do",
+      "is",
+      "does"
+    ],
+    [
+      "She ___ speak German fluently, so an interpreter joins all of her Vienna client calls.",
+      "doesn't",
+      "don't",
+      "isn't",
+      "hasn't"
+    ],
+    [
+      "The server cluster ___ consuming 30 percent less power since the firmware patch was applied.",
+      "is",
+      "does",
+      "are",
+      "consume"
+    ],
+    [
+      "___ you usually double-check the BOM quantities before sending a purchase requisition?",
+      "Do",
+      "Are",
+      "Does",
+      "Have"
+    ],
+    [
+      "Our junior analysts ___ compiling the quarterly benchmark figures in Room 204 right now.",
+      "are",
+      "do",
+      "is",
+      "compile"
+    ],
+    [
+      "Neither of the backup generators ___ automatically when the main grid voltage drops.",
+      "starts",
+      "start",
+      "starting",
+      "is start"
+    ],
+    [
+      "I ___ not taking any new freelance assembly jobs this week because of final exams.",
+      "am",
+      "do",
+      "is",
+      "are"
+    ],
+    [
+      "Where ___ the regional procurement team store the signed vendor compliance certificates?",
+      "does",
+      "is",
+      "do",
+      "are"
+    ],
+    [
+      "The interns ___ attending a mandatory cybersecurity briefing at the moment.",
+      "aren't",
+      "don't",
+      "isn't",
+      "haven't"
+    ],
+    [
+      "Every time a sensor ___ above 85 degrees Celsius, the controller logs a thermal warning.",
+      "rises",
+      "is rising",
+      "rise",
+      "rising"
+    ],
+    [
+      "___ it raining heavily in Vienna right now, or is the runway clear for landing?",
+      "Is",
+      "Does",
+      "Are",
+      "Has"
+    ],
+    [
+      "Our live telephone support desk ___ available on Sundays except during major outages.",
+      "isn't",
+      "doesn't",
+      "aren't",
+      "hasn't"
+    ],
+    [
+      "Who ___ responsible for approving emergency purchase orders when the director is away?",
+      "is",
+      "does",
+      "are",
+      "being"
+    ],
+    [
+      "The packaging machines ___ running smoothly again after this morning's sensor replacement.",
+      "are",
+      "do",
+      "is",
+      "run"
+    ],
+    [
+      "Most European industrial buyers ___ long-term fixed-price energy contracts to hedge risk.",
+      "prefer",
+      "are preferring",
+      "prefers",
+      "is preferring"
+    ],
+    [
+      "Please keep your voice down—the CEO ___ a live investor briefing in the adjacent studio.",
+      "is recording",
+      "records",
+      "record",
+      "are recording"
+    ],
+    [
+      "Water ___ at 100 degrees Celsius under standard atmospheric pressure at sea level.",
+      "boils",
+      "is boiling",
+      "boil",
+      "are boiling"
+    ],
+    [
+      "I usually ___ the 7:45 a.m. regional express to Marseille, but today I am driving.",
+      "take",
+      "am taking",
+      "takes",
+      "is taking"
+    ],
+    [
+      "Could I call you back in twenty minutes? I ___ through customs at Vienna Airport right now.",
+      "am going",
+      "go",
+      "goes",
+      "is going"
+    ],
+    [
+      "Copper ___ electricity far more efficiently than stainless steel, which is why we use it for busbars.",
+      "conducts",
+      "is conducting",
+      "conduct",
+      "are conducting"
+    ],
+    [
+      "Look out the window—the courier ___ the pallet of optical lenses onto the loading dock.",
+      "is unloading",
+      "unloads",
+      "unload",
+      "are unloading"
+    ],
+    [
+      "Our Munich accounting team ___ all incoming supplier invoices within five business days.",
+      "processes",
+      "is processing",
+      "process",
+      "are processing"
+    ],
+    [
+      "Why are you still at your desk at 8:30 p.m.? — I ___ the final slides for tomorrow's pitch.",
+      "am finishing",
+      "finish",
+      "finishes",
+      "is finishing"
+    ],
+    [
+      "The Earth ___ around the Sun once every 365.25 days.",
+      "revolves",
+      "is revolving",
+      "revolve",
+      "are revolving"
+    ],
+    [
+      "Excuse me, ___ someone sitting in this seat, or may I put my laptop bag here?",
+      "is",
+      "does",
+      "are",
+      "do"
+    ],
+    [
+      "During the summer months, our Mediterranean plant ___ on a reduced single-shift schedule.",
+      "operates",
+      "is operating",
+      "operate",
+      "are operating"
+    ],
+    [
+      "Don't restart the main database server yet—the backup script ___ a full snapshot.",
+      "is creating",
+      "creates",
+      "create",
+      "are creating"
+    ],
+    [
+      "In Austria, most retail supermarkets ___ early on Saturday evenings and stay closed on Sundays.",
+      "close",
+      "are closing",
+      "closes",
+      "is closing"
+    ],
+    [
+      "I normally ___ coffee without sugar, so I'll just take a black espresso, thank you.",
+      "drink",
+      "am drinking",
+      "drinks",
+      "is drinking"
+    ],
+    [
+      "Hold on a second—I ___ the tracking link to your email address as we speak.",
+      "am sending",
+      "send",
+      "sends",
+      "is sending"
+    ],
+    [
+      "Lithium-ion batteries gradually ___ capacity when stored at high ambient temperatures.",
+      "lose",
+      "are losing",
+      "loses",
+      "is losing"
+    ],
+    [
+      "She usually works in Lyon, but this month she ___ our quality engineers in Vienna.",
+      "is assisting",
+      "assists",
+      "assist",
+      "are assisting"
+    ],
+    [
+      "How much electricity ___ a typical heat-pump water heater consume per day?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "Can you turn down the air conditioning? I ___ cold sitting right under the vent.",
+      "am getting",
+      "get",
+      "gets",
+      "is getting"
+    ],
+    [
+      "Our automated web scraper ___ exchange rates from the European Central Bank every morning at 8:00 a.m.",
+      "fetches",
+      "is fetching",
+      "fetch",
+      "are fetching"
+    ],
+    [
+      "Look—the two project leads ___ over the CAD blueprint near the whiteboard.",
+      "are leaning",
+      "lean",
+      "leans",
+      "is leaning"
+    ],
+    [
+      "Public transit passes in Vienna ___ unlimited travel on trams, buses, and the U-Bahn network.",
+      "include",
+      "are including",
+      "includes",
+      "is including"
+    ],
+    [
+      "I ___ Spanish twice a week with a language partner to prepare for my oral presentation.",
+      "practice",
+      "am practicing",
+      "practices",
+      "is practicing"
+    ],
+    [
+      "Why ___ the ventilation fan making that high-pitched rattling noise today?",
+      "is",
+      "does",
+      "are",
+      "do"
+    ],
+    [
+      "Sound ___ roughly four times faster in water than it does in dry air.",
+      "travels",
+      "is traveling",
+      "travel",
+      "are traveling"
+    ],
+    [
+      "We ___ a new inventory tracking macro this week to see if it speeds up monthly reconciliations.",
+      "are testing",
+      "test",
+      "tests",
+      "is testing"
+    ],
+    [
+      "Every morning before opening the shop, the technician ___ the laser cutter's optical mirrors.",
+      "cleans",
+      "is cleaning",
+      "clean",
+      "are cleaning"
+    ],
+    [
+      "Be careful with that beaker—the solution inside ___ exothermic heat right now.",
+      "is generating",
+      "generates",
+      "generate",
+      "are generating"
+    ],
+    [
+      "Good documentation ___ onboarding time for new engineering hires by at least thirty percent.",
+      "reduces",
+      "is reducing",
+      "reduce",
+      "are reducing"
+    ],
+    [
+      "According to the official railway timetable, the night train to Vienna ___ at 8:12 p.m.",
+      "departs",
+      "is departing",
+      "depart",
+      "are departing"
+    ],
+    [
+      "We ___ the Austrian housing coordinator at 10:30 a.m. tomorrow to sign the apartment lease.",
+      "are meeting",
+      "meet",
+      "meets",
+      "is meeting"
+    ],
+    [
+      "The autumn semester lectures at TU Wien ___ on October 1 according to the academic calendar.",
+      "begin",
+      "are beginning",
+      "begins",
+      "is beginning"
+    ],
+    [
+      "I ___ to Lyon by TGV this Friday afternoon to catch my connecting flight.",
+      "am traveling",
+      "travel",
+      "travels",
+      "is traveling"
+    ],
+    [
+      "What time ___ the keynote panel start on the second day of the engineering summit?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "They ___ married in a small civil ceremony next Saturday before moving to Munich.",
+      "are getting",
+      "get",
+      "gets",
+      "is getting"
+    ],
+    [
+      "Our KLM flight from Amsterdam ___ at Vienna International Airport at 14:25 local time.",
+      "lands",
+      "is landing",
+      "land",
+      "are landing"
+    ],
+    [
+      "She ___ dinner with the external architectural consultants tonight at 7:30 p.m.",
+      "is having",
+      "has",
+      "have",
+      "are having"
+    ],
+    [
+      "The museum exhibition on industrial design ___ this Sunday, so we should visit before then.",
+      "closes",
+      "is closing",
+      "close",
+      "are closing"
+    ],
+    [
+      "We ___ two extra checked suitcases with us on Tuesday's flight for the four-month stay.",
+      "are taking",
+      "take",
+      "takes",
+      "is taking"
+    ],
+    [
+      "When ___ the next ferry to Corsica leave from the Marseille harbor terminal?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "The engineering leads ___ a sprint planning workshop tomorrow morning in Room 3B.",
+      "are holding",
+      "hold",
+      "holds",
+      "is holding"
+    ],
+    [
+      "The final registration window for spring exchange students ___ at midnight on November 30.",
+      "expires",
+      "is expiring",
+      "expire",
+      "are expiring"
+    ],
+    [
+      "I ___ my hardware prototype to the industrial design mentor at 2:00 p.m. today.",
+      "am showing",
+      "show",
+      "shows",
+      "is showing"
+    ],
+    [
+      "What time ___ the curtain go up for tonight's performance at the opera house?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "Our supplier ___ the replacement servo motors by air freight tomorrow morning.",
+      "is shipping",
+      "ships",
+      "ship",
+      "are shipping"
+    ],
+    [
+      "The high-speed train from Paris ___ at Marseille Saint-Charles at 18:47.",
+      "arrives",
+      "is arriving",
+      "arrive",
+      "are arriving"
+    ],
+    [
+      "Where ___ you staying during your first week in Vienna before the dorm room opens?",
+      "are",
+      "do",
+      "is",
+      "does"
+    ],
+    [
+      "The quarterly board review ___ place next Thursday in the main executive auditorium.",
+      "takes",
+      "is taking",
+      "take",
+      "are taking"
+    ],
+    [
+      "My partner and I ___ apartment listings near the Gasometer metro station this weekend.",
+      "are viewing",
+      "view",
+      "views",
+      "is viewing"
+    ],
+    [
+      "Which platform ___ the regional commuter train depart from at 6:50 a.m.?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "I ___ the dentist at 4:15 p.m. tomorrow, so I will log off from the server slightly early.",
+      "am seeing",
+      "see",
+      "sees",
+      "is seeing"
+    ],
+    [
+      "The guided factory tour for visiting engineering students ___ promptly at 9:00 a.m.",
+      "starts",
+      "is starting",
+      "start",
+      "are starting"
+    ],
+    [
+      "They ___ a live product demo at the Munich trade fair next Wednesday afternoon.",
+      "are giving",
+      "give",
+      "gives",
+      "is giving"
+    ],
+    [
+      "What day ___ the winter exam session officially end according to the university registrar?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "We ___ the courier to pick up the calibrated oscilloscope at noon tomorrow.",
+      "are expecting",
+      "expect",
+      "expects",
+      "is expecting"
+    ],
+    [
+      "The airport shuttle bus ___ outside Terminal 2 every twenty minutes starting at 5:00 a.m.",
+      "leaves",
+      "is leaving",
+      "leave",
+      "are leaving"
+    ],
+    [
+      "She ___ her thesis defense slides to the committee on Monday morning.",
+      "is presenting",
+      "presents",
+      "present",
+      "are presenting"
+    ],
+    [
+      "___ the evening flight to Frankfurt still depart at 19:55 despite the runway maintenance?",
+      "Does",
+      "Is",
+      "Do",
+      "Has"
+    ],
+    [
+      "I ___ lunch with my former internship supervisor from Eiffage next Tuesday.",
+      "am having",
+      "have",
+      "has",
+      "is having"
+    ],
+    [
+      "I completely ___ with your assessment that the cooling fins need wider spacing.",
+      "agree",
+      "am agreeing",
+      "agrees",
+      "is agreeing"
+    ],
+    [
+      "The new quality inspector ___ every single technician on the night shift by first name.",
+      "knows",
+      "is knowing",
+      "know",
+      "are knowing"
+    ],
+    [
+      "Do you ___ why the secondary firewall rejected the authentication token just now?",
+      "understand",
+      "understanding",
+      "understands",
+      "understood"
+    ],
+    [
+      "She ___ that migrating the legacy database will require at least two weekend maintenance windows.",
+      "realizes",
+      "is realizing",
+      "realize",
+      "are realizing"
+    ],
+    [
+      "Most of our European clients ___ receiving digital PDF invoices rather than paper copies.",
+      "like",
+      "are liking",
+      "likes",
+      "is liking"
+    ],
+    [
+      "I ___ that the revised circuit layout will eliminate the electromagnetic interference completely.",
+      "believe",
+      "am believing",
+      "believes",
+      "is believing"
+    ],
+    [
+      "___ you remember the exact torque specification for the aluminum mounting brackets?",
+      "Do",
+      "Are",
+      "Does",
+      "Have"
+    ],
+    [
+      "He ___ waiting in long airport security queues, which is why he always travels carry-on only.",
+      "hates",
+      "is hating",
+      "hate",
+      "are hating"
+    ],
+    [
+      "Can you ___ how challenging it would be to coordinate three time zones without a shared tracker?",
+      "imagine",
+      "imagining",
+      "imagines",
+      "imagined"
+    ],
+    [
+      "Our engineering team ___ a brisk walk around the campus park every day after lunch.",
+      "has",
+      "is having",
+      "have",
+      "is having got"
+    ],
+    [
+      "Don't bother calling the design studio right now—they ___ a walk along the harbor.",
+      "are having",
+      "have",
+      "are having got",
+      "is having"
+    ],
+    [
+      "Why ___ Mark being so stubborn about testing the backup power supply today? He is usually very reasonable.",
+      "is",
+      "does",
+      "are",
+      "has"
+    ],
+    [
+      "Normally Sarah is very polite to vendors, so I don't know why she ___ so rude right now.",
+      "is being",
+      "is",
+      "does be",
+      "are being"
+    ],
+    [
+      "This waterproof aluminum enclosure ___ two M12 sensor connectors and a pressure-relief valve.",
+      "contains",
+      "is containing",
+      "contain",
+      "are containing"
+    ],
+    [
+      "How much ___ a complete calibrated laser-level kit weigh with the carrying case included?",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "Our project management system ___ every file revision automatically so nothing is ever overwritten.",
+      "remembers",
+      "is remembering",
+      "remember",
+      "are remembering"
+    ],
+    [
+      "I ___ two spare 32 GB SD cards in my camera bag if you need extra storage for the shoot.",
+      "have",
+      "am having",
+      "has",
+      "is having"
+    ],
+    [
+      "She ___ a great time working alongside the civil engineering team in Vienna this semester.",
+      "is having",
+      "have",
+      "is having got",
+      "are having"
+    ],
+    [
+      "The new ergonomic office chairs ___ far more than our original facility budget allows.",
+      "cost",
+      "are costing",
+      "costs",
+      "is costing"
+    ],
+    [
+      "He is normally a very cautious driver, so he ___ unusually reckless on the wet highway today.",
+      "is being",
+      "is",
+      "does be",
+      "are being"
+    ],
+    [
+      "Who ___ this calibrated torque wrench belong to? Someone left it on the workbench.",
+      "does",
+      "is",
+      "do",
+      "has"
+    ],
+    [
+      "We ___ a department luncheon right now to welcome the two new international interns.",
+      "are having",
+      "have",
+      "is having",
+      "are having got"
+    ],
+    [
+      "I ___ what you mean about the latency bottleneck, even though the average throughput looks fine.",
+      "see",
+      "am seeing",
+      "sees",
+      "is seeing"
+    ],
+    [
+      "The quarterly compliance audit ___ of three separate site inspections and a financial review.",
+      "consists",
+      "is consisting",
+      "consist",
+      "are consisting"
+    ],
+    [
+      "Why ___ the software architect being so uncooperative during today's review? Usually he loves brainstorming.",
+      "is",
+      "does",
+      "are",
+      "has"
+    ],
+    [
+      "Everyone on the engineering floor ___ that clean, modular code saves hours of debugging later.",
+      "knows",
+      "is knowing",
+      "know",
+      "are knowing"
+    ],
+    [
+      "That newly painted conference room still ___ strongly of solvent, so let's meet in Room 102 instead.",
+      "smells",
+      "is smelling",
+      "smell",
+      "are smelling"
+    ],
+    [
+      "We ___ a brief coffee break on the terrace right now before tackling the afternoon test logs.",
+      "are having",
+      "have",
+      "is having",
+      "are having got"
+    ],
+    [
+      "I ___ that I left my external Corsair SSD plugged into the workstation in Lab 2.",
+      "realize",
+      "am realizing",
+      "realizes",
+      "is realizing"
+    ],
+    [
+      "You ___ very impatient with the new trainee this afternoon—give him a moment to check the manual.",
+      "are being",
+      "are",
+      "do be",
+      "is being"
+    ],
+    [
+      "I'll send you a quick message as soon as I ___ at the Vienna central train station.",
+      "arrive",
+      "will arrive",
+      "am arriving",
+      "arrives"
+    ],
+    [
+      "Please don't power down the main router until the firmware update ___ completely.",
+      "finishes",
+      "will finish",
+      "is finishing",
+      "finish"
+    ],
+    [
+      "We will start the live product demonstration when the regional director ___ in the room.",
+      "is",
+      "will be",
+      "being",
+      "are"
+    ],
+    [
+      "He's ___ again! That's his fourth cigarette since the morning briefing ended an hour ago.",
+      "smoking",
+      "smoke",
+      "smokes",
+      "smoked"
+    ],
+    [
+      "My office neighbor is ___ his loud mechanical keyboard during quiet focus hours—it's driving me crazy!",
+      "always using",
+      "always uses",
+      "always use",
+      "use always"
+    ],
+    [
+      "Before she ___ for Vienna next month, she will hand over all active client accounts to her deputy.",
+      "leaves",
+      "will leave",
+      "is leaving",
+      "leave"
+    ],
+    [
+      "Newspaper headline: 'EUROPEAN CENTRAL BANK ___ INTEREST RATES BY 25 BASIS POINTS'",
+      "CUTS",
+      "IS CUTTING",
+      "CUTTING",
+      "WILL CUTS"
+    ],
+    [
+      "Live sports commentary: 'Müller ___ past two defenders and shoots into the top corner!'",
+      "sprints",
+      "is sprinting",
+      "sprint",
+      "are sprinting"
+    ],
+    [
+      "Once the automated build pipeline ___ all unit tests, it will deploy the package to staging.",
+      "passes",
+      "will pass",
+      "is passing",
+      "pass"
+    ],
+    [
+      "That courier is ___ our fragile optical parcels at the wrong loading bay—I've complained twice already!",
+      "constantly leaving",
+      "constantly leaves",
+      "constantly leave",
+      "leave constantly"
+    ],
+    [
+      "We'll lock the main server room door after the last maintenance technician ___ the building.",
+      "exits",
+      "will exit",
+      "is exiting",
+      "exit"
+    ],
+    [
+      "Compare the two tones: 'He always ___ a black coffee after lunch' (neutral habit) vs. 'He's drinking coffee again!' (criticism).",
+      "drinks",
+      "is drinking",
+      "drink",
+      "drinking"
+    ],
+    [
+      "By the time you ___ this email tomorrow morning, our flight will already have landed in Austria.",
+      "read",
+      "will read",
+      "are reading",
+      "reads"
+    ],
+    [
+      "Press headline: 'LOCAL TECH STARTUP ___ MAJOR AEROSPACE CONTRACT IN MUNICH'",
+      "WINS",
+      "IS WINNING",
+      "WIN",
+      "HAS WIN"
+    ],
+    [
+      "Why is that vendor ___ the delivery date at the last minute? We can't plan our assembly schedule!",
+      "always changing",
+      "always changes",
+      "always change",
+      "changed"
+    ],
+    [
+      "Give me a ring on my mobile the moment the courier ___ the calibrated sensors at reception.",
+      "drops off",
+      "will drop off",
+      "is dropping off",
+      "drop off"
+    ],
+    [
+      "I won't sign off on the final invoice until the contractor ___ all remaining punch-list defects.",
+      "fixes",
+      "will fix",
+      "is fixing",
+      "fix"
+    ],
+    [
+      "My flatmate is ___ his wet umbrella right on top of my engineering textbooks—it drives me up the wall!",
+      "forever leaving",
+      "forever leaves",
+      "forever leave",
+      "leaving forever"
+    ],
+    [
+      "Live tennis commentary: 'Alcaraz ___ down the line and forces a difficult backhand error!'",
+      "fires",
+      "is firing",
+      "fire",
+      "are firing"
+    ],
+    [
+      "Whenever the ambient humidity ___ above 70 percent, the dehumidifier switches on automatically.",
+      "climbs",
+      "will climb",
+      "is climbing",
+      "climb"
+    ],
+    [
+      "Press headline: 'EUROPEAN RAIL OPERATORS ___ NEW HIGH-SPEED NIGHT ROUTE TO VIENNA'",
+      "LAUNCH",
+      "ARE LAUNCHING",
+      "LAUNCHES",
+      "WILL LAUNCHES"
+    ],
+    [
+      "Please keep the backup generator online until normal grid power ___ fully restored.",
+      "is",
+      "will be",
+      "being",
+      "are"
+    ],
+    [
+      "He's ___ late to the morning stand-up without messaging the team—our manager is losing patience.",
+      "always arriving",
+      "always arrives",
+      "always arrive",
+      "arrived"
+    ],
+    [
+      "We'll review the telemetry graphs together once everyone ___ back from the lunch break.",
+      "gets",
+      "will get",
+      "get",
+      "is getting"
+    ],
+    [
+      "Demonstrating a procedure: 'First I ___ the power supply, and then I connect the oscilloscope probes.'",
+      "disconnect",
+      "am disconnecting",
+      "disconnects",
+      "will disconnects"
+    ],
+    [
+      "Don't forget to back up your local repository before you ___ the system update tonight.",
+      "install",
+      "will install",
+      "are installing",
+      "installs"
+    ],
+    [
+      "Why are you ___ your emails during client dinners? It comes across as really impolite!",
+      "always checking",
+      "always check",
+      "always checks",
+      "checked"
+    ],
+    [
+      "As soon as the customs inspector ___ the shipping manifest, the truck can leave the terminal.",
+      "stamps",
+      "will stamp",
+      "is stamping",
+      "stamp"
+    ],
+    [
+      "Press headline: 'RESEARCHERS ___ BREAKTHROUGH IN FREE-SPACE OPTICAL COMMUNICATION'",
+      "ACHIEVE",
+      "ARE ACHIEVING",
+      "ACHIEVES",
+      "ACHIEVING"
+    ],
+    [
+      "She's ___ about the Vienna office air conditioning—even when the thermostat is set to 22 degrees!",
+      "always complaining",
+      "always complains",
+      "always complain",
+      "complained"
+    ]
+  ]
+}
