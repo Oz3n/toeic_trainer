@@ -127,15 +127,192 @@ h3{margin:1.2em 0 .4em}
    RULES ARE LOADED EXTERNALLY FROM ./data/rules.json
    To add or edit rules, update data/rules.json directly.
    =========================================================== */
+/* ===========================================================
+   RULES ARE LOADED FROM ./data/manifest.json
+   Supports full rule files + multiple batch files per rule
+   (e.g., data/batches/time-markers-001.json, -002.json).
+   =========================================================== */
 let RULES = {};
 let rulesStatus = "loading"; // "loading" | "ready" | "error"
 let rulesErrorMsg = "";
 
+function extractRuleSlugFromPath(filePath) {
+  const filename = (filePath || "").split("/").pop().replace(/\.json$/i, "");
+  return filename.replace(/(?:[-_](?:batch[-_]?)?\d+)$/i, "") || filename;
+}
+
+function normalizeRuleKey(raw) {
+  return String(raw || "")
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function naturalPathCompare(a, b) {
+  return String(a).localeCompare(String(b), undefined, { numeric: true, sensitivity: "base" });
+}
+
+function isBatchEntry(filePath, payload) {
+  if (payload && typeof payload.type === "string") {
+    const t = payload.type.toLowerCase();
+    if (t === "batch") return true;
+    if (t === "full" || t === "rule") return false;
+  }
+  return /(?:^|\/)batches\//i.test(filePath) || /(?:[-_](?:batch[-_]?)?\d+)\.json$/i.test(filePath);
+}
+
+function ensureRuleContainer(ruleName) {
+  if (!RULES[ruleName]) {
+    RULES[ruleName] = {
+      type: "full",
+      rule: ruleName,
+      tip: "",
+      full: "",
+      blocks: [],
+      parts: [],
+      q: [],
+      why: [],
+      map: []
+    };
+  }
+  const rObj = RULES[ruleName];
+  if (!Array.isArray(rObj.q)) rObj.q = [];
+  if (!Array.isArray(rObj.why)) rObj.why = [];
+  if (!Array.isArray(rObj.map)) rObj.map = [];
+  if (!Array.isArray(rObj.blocks)) rObj.blocks = [];
+  if (!Array.isArray(rObj.parts)) rObj.parts = [];
+  return rObj;
+}
+
+function appendBatchToRule(ruleObj, batchData) {
+  if (!batchData || !Array.isArray(batchData.q) || !batchData.q.length) return;
+
+  if (Array.isArray(batchData.blocks) && batchData.blocks.length > ruleObj.blocks.length) {
+    for (let b = ruleObj.blocks.length; b < batchData.blocks.length; b++) {
+      if (batchData.blocks[b]) ruleObj.blocks[b] = batchData.blocks[b];
+    }
+  }
+  if (Array.isArray(batchData.parts) && batchData.parts.length > ruleObj.parts.length) {
+    for (let p = ruleObj.parts.length; p < batchData.parts.length; p++) {
+      if (batchData.parts[p]) ruleObj.parts[p] = batchData.parts[p];
+    }
+  }
+
+  const hasMap = ruleObj.map.length > 0 || Array.isArray(batchData.map);
+  const defaultPart = batchData.part !== undefined ? String(batchData.part) : "0";
+
+  batchData.q.forEach((qItem, idx) => {
+    ruleObj.q.push(qItem);
+
+    const whyVal =
+      (Array.isArray(batchData.why) && batchData.why[idx] !== undefined && batchData.why[idx] !== null)
+        ? batchData.why[idx]
+        : (Array.isArray(qItem) && qItem[5] !== undefined && qItem[5] !== null ? qItem[5] : "");
+    ruleObj.why.push(whyVal);
+
+    if (hasMap) {
+      let mapVal = defaultPart;
+      if (Array.isArray(batchData.map) && batchData.map[idx] !== undefined && batchData.map[idx] !== null) {
+        const rawMap = batchData.map[idx];
+        if (typeof rawMap === "number" || /^\d+$/.test(String(rawMap))) {
+          mapVal = String(rawMap);
+        } else if (Array.isArray(ruleObj.parts)) {
+          const foundPartIdx = ruleObj.parts.findIndex(
+            p => String(p).toLowerCase() === String(rawMap).toLowerCase()
+          );
+          mapVal = String(foundPartIdx >= 0 ? foundPartIdx : 0);
+        } else {
+          mapVal = String(rawMap);
+        }
+      }
+      ruleObj.map.push(mapVal);
+    }
+  });
+}
+
 async function loadRules() {
+  rulesStatus = "loading";
+  rulesErrorMsg = "";
+  renderCurrentScreen();
+
   try {
-    const res = await fetch("./data/rules.json", { cache: "no-cache" });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    RULES = await res.json();
+    const manifestRes = await fetch("./data/manifest.json", { cache: "no-cache" });
+    if (!manifestRes.ok) throw new Error(`Manifest HTTP ${manifestRes.status}`);
+    const manifest = await manifestRes.json();
+    const files = Array.isArray(manifest?.files) ? manifest.files : [];
+    if (!files.length) throw new Error("Manifest has no files");
+
+    const loadedEntries = await Promise.all(
+      files.map(async (filePath) => {
+        const cleanPath = String(filePath).replace(/^\.?\//, "");
+        const res = await fetch(`./${cleanPath}`, { cache: "no-cache" });
+        if (!res.ok) throw new Error(`${cleanPath} (HTTP ${res.status})`);
+        const data = await res.json();
+        return { filePath: cleanPath, data };
+      })
+    );
+
+    const nextRules = {};
+    const slugToRuleName = new Map();
+    const fullEntries = [];
+    const batchEntries = [];
+
+    for (const entry of loadedEntries) {
+      if (isBatchEntry(entry.filePath, entry.data)) {
+        batchEntries.push(entry);
+      } else {
+        fullEntries.push(entry);
+      }
+    }
+
+    fullEntries.sort((a, b) => naturalPathCompare(a.filePath, b.filePath));
+    batchEntries.sort((a, b) => naturalPathCompare(a.filePath, b.filePath));
+
+    for (const { filePath, data } of fullEntries) {
+      const slug = extractRuleSlugFromPath(filePath);
+      const ruleName = (data && typeof data.rule === "string" && data.rule.trim())
+        ? data.rule.trim()
+        : slug;
+
+      nextRules[ruleName] = {
+        ...data,
+        rule: ruleName,
+        q: Array.isArray(data?.q) ? data.q.slice() : [],
+        why: Array.isArray(data?.why) ? data.why.slice() : [],
+        map: Array.isArray(data?.map) ? data.map.slice() : [],
+        blocks: Array.isArray(data?.blocks) ? data.blocks.slice() : [],
+        parts: Array.isArray(data?.parts) ? data.parts.slice() : []
+      };
+
+      slugToRuleName.set(normalizeRuleKey(slug), ruleName);
+      slugToRuleName.set(normalizeRuleKey(ruleName), ruleName);
+    }
+
+    RULES = nextRules;
+
+    for (const { filePath, data } of batchEntries) {
+      const slug = extractRuleSlugFromPath(filePath);
+      const explicitRule = (data && typeof data.rule === "string" && data.rule.trim())
+        ? data.rule.trim()
+        : "";
+      const explicitSlug = (data && typeof data.ruleSlug === "string" && data.ruleSlug.trim())
+        ? data.ruleSlug.trim()
+        : "";
+
+      const matchedName =
+        slugToRuleName.get(normalizeRuleKey(explicitSlug)) ||
+        slugToRuleName.get(normalizeRuleKey(explicitRule)) ||
+        slugToRuleName.get(normalizeRuleKey(slug)) ||
+        explicitRule ||
+        slug;
+
+      const targetRuleObj = ensureRuleContainer(matchedName);
+      slugToRuleName.set(normalizeRuleKey(slug), matchedName);
+      slugToRuleName.set(normalizeRuleKey(matchedName), matchedName);
+      appendBatchToRule(targetRuleObj, data);
+    }
+
     try { localStorage.setItem("toeicRulesCache", JSON.stringify(RULES)); } catch (e) {}
     rulesStatus = "ready";
     rulesErrorMsg = "";
@@ -150,7 +327,7 @@ async function loadRules() {
         return;
       }
     } catch (e) {}
-    console.error("Error loading data/rules.json:", err);
+    console.error("Error loading manifest/rules:", err);
     rulesStatus = "error";
     rulesErrorMsg = err.message || "Unknown error";
   }
