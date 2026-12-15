@@ -1,6 +1,7 @@
 {"files": [
   "data/batches/example.json",
   "data/rules/as-as-if-as-though-like.json",
+  "data/rules/be-and-have-present-and-past.json",
   "data/rules/countable-and-uncountable-nouns.json",
   "data/rules/linking-verbs.json",
   "data/rules/modal-verbs.json",
