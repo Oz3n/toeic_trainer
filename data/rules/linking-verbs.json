@@ -1,0 +1,1149 @@
+{
+  "type": "full",
+  "rule": "Linking verbs",
+  "tip": "Linking verbs (be, seem, appear, become, get, look, feel, remain, prove...) connect the subject to an adjective, not an adverb. Use the adjective after them: The plan seems reasonable. | Some verbs are linking only in one meaning: look at (action) vs look good (linking).",
+  "blocks": [
+    "Core verbs",
+    "Sense verbs",
+    "Change verbs",
+    "Remain verbs",
+    "Adjective, not adverb",
+    "Linking or action?",
+    "TOEIC business traps"
+  ],
+  "parts": [
+    "1. be / seem / appear / become",
+    "2. look / feel / sound / taste / smell",
+    "3. get / grow / turn / go / prove",
+    "4. remain / stay / keep / continue",
+    "5. Adjective, not adverb, after linking verbs",
+    "6. Linking vs action verbs",
+    "7. TOEIC business traps"
+  ],
+  "map": "00000000000000000000111111111111111111112222222222222222222233333333333333333333444444444444444444445555555555555555555566666666666666666666",
+  "why": [
+    "✔ <b>reasonable</b>: an adjective describes the subject after a linking verb.<br>✘ <b>reasonably</b>: an adverb, it cannot describe the subject. <i>The price seems reasonably low.</i><br>✘ <b>reason</b>: a noun, it cannot describe the proposal. <i>It seemed a good reason to wait.</i><br>✘ <b>reasoning</b>: a noun for logic, not a quality. <i>His reasoning seemed sound.</i>",
+    "✔ <b>anxious</b>: an adjective describes the staff after became.<br>✘ <b>anxiously</b>: an adverb of manner, used for actions. <i>She waited anxiously for the result.</i><br>✘ <b>anxiety</b>: a noun for the feeling. <i>Anxiety spread through the office.</i><br>✘ <b>anxiousness</b>: a noun for the state. <i>The anxiousness in the room was obvious.</i>",
+    "✔ <b>correct</b>: an adjective describes the figures after appear.<br>✘ <b>correctly</b>: an adverb, for actions. <i>They calculated the figures correctly.</i><br>✘ <b>correctness</b>: a noun for the quality. <i>The correctness of the figures was confirmed.</i><br>✘ <b>correcting</b>: a participle used as an action. <i>The team is correcting the figures.</i>",
+    "✔ <b>courteous</b>: an adjective describes the assistant after is.<br>✘ <b>courteously</b>: an adverb, for actions. <i>She answered the phone courteously.</i><br>✘ <b>courtesy</b>: a noun for politeness. <i>Courtesy is important in client service.</i><br>✘ <b>courtesies</b>: plural nouns for polite acts. <i>The staff offered courtesies to guests.</i>",
+    "✔ <b>pleased</b>: an adjective describes the director after was.<br>✘ <b>pleasure</b>: a noun for enjoyment. <i>It was a pleasure to meet you.</i><br>✘ <b>pleasantly</b>: an adverb, for manner. <i>The results were pleasantly surprising.</i><br>✘ <b>pleasurably</b>: an adverb, for manner. <i>The meal was eaten pleasurably.</i>",
+    "✔ <b>valid</b>: an adjective describes the contract after remain.<br>✘ <b>validly</b>: an adverb, for how something is done. <i>The form was validly signed.</i><br>✘ <b>validity</b>: a noun for the quality. <i>The validity of the contract is in question.</i><br>✘ <b>validate</b>: a verb for confirming. <i>We need to validate the contract.</i>",
+    "✔ <b>simpler</b>: a comparative adjective after become.<br>✘ <b>simply</b>: an adverb, for manner. <i>It works simply.</i><br>✘ <b>simplicity</b>: a noun for the quality. <i>The simplicity of the design is its strength.</i><br>✘ <b>simplify</b>: a verb for making simpler. <i>We will simplify the forms.</i>",
+    "✔ <b>satisfied</b>: an adjective describes the client's feeling.<br>✘ <b>satisfying</b>: an adjective for a thing that causes satisfaction. <i>The result was a satisfying one.</i><br>✘ <b>satisfactorily</b>: an adverb, for manner. <i>The task was done satisfactorily.</i><br>✘ <b>satisfaction</b>: a noun for the feeling. <i>The client expressed satisfaction.</i>",
+    "✔ <b>tired</b>: an adjective describes Mr. Lee after looked.<br>✘ <b>tiredly</b>: an adverb, for manner. <i>He spoke tiredly at the end of the day.</i><br>✘ <b>tiredness</b>: a noun for the state. <i>Tiredness made him slow.</i><br>✘ <b>tire</b>: a verb or noun, not a description. <i>The long flight will tire you.</i>",
+    "✔ <b>smooth</b>: an adjective describes the packaging after feels.<br>✘ <b>smoothly</b>: an adverb, for how something moves. <i>The drawer slides smoothly.</i><br>✘ <b>smoothness</b>: a noun for the quality. <i>The smoothness of the surface impressed us.</i><br>✘ <b>smoothen</b>: a verb for making smooth. <i>We will smoothen the surface.</i>",
+    "✔ <b>bland</b>: an adjective describes the sauce after tastes.<br>✘ <b>blandly</b>: an adverb, for manner. <i>He smiled blandly at the reporter.</i><br>✘ <b>blandness</b>: a noun for the quality. <i>The blandness of the menu was noted.</i><br>✘ <b>blanding</b>: not a valid word in this sense. <i>The bland flavour was noted.</i>",
+    "✔ <b>quieter</b>: a comparative adjective after become.<br>✘ <b>quietly</b>: an adverb, for how an action is done. <i>She closed the door quietly.</i><br>✘ <b>quietness</b>: a noun for the state. <i>The quietness of the office was welcome.</i><br>✘ <b>quietude</b>: a noun for calm. <i>They enjoyed the quietude of the countryside.</i>",
+    "✔ <b>stable</b>: an adjective describes the prices after remain.<br>✘ <b>stably</b>: an adverb, for manner. <i>The market grew stably.</i><br>✘ <b>stability</b>: a noun for the quality. <i>Stability is our priority.</i><br>✘ <b>stabilize</b>: a verb for making stable. <i>We need to stabilize prices.</i>",
+    "✔ <b>beneficial</b>: an adjective describes the policy after prove.<br>✘ <b>beneficially</b>: an adverb, for manner. <i>The funds were beneficially invested.</i><br>✘ <b>benefit</b>: a noun for the advantage. <i>The benefit of the policy is clear.</i><br>✘ <b>benefited</b>: a past verb, for receiving help. <i>The team benefited from the policy.</i>",
+    "✔ <b>relevant</b>: an adjective describes the application after seems.<br>✘ <b>relevantly</b>: an adverb, for manner. <i>She spoke relevantly to the question.</i><br>✘ <b>relevance</b>: a noun for the quality. <i>The relevance of your experience is clear.</i><br>✘ <b>relate</b>: a verb for connecting. <i>Your skills relate to the role.</i>",
+    "✔ <b>confident</b>: an adjective describes her after grew.<br>✘ <b>confidently</b>: an adverb, for how she acts. <i>She presented confidently to the board.</i><br>✘ <b>confidence</b>: a noun for the feeling. <i>Her confidence grew over time.</i><br>✘ <b>confide</b>: a verb for sharing a secret. <i>She confided her plans to her manager.</i>",
+    "✔ <b>defective</b>: an adjective describes the sample after proved.<br>✘ <b>defectively</b>: an adverb, for how something works. <i>The sensor worked defectively.</i><br>✘ <b>defect</b>: a noun for the fault. <i>The defect was found in testing.</i><br>✘ <b>defecting</b>: a verb for leaving a side. <i>Staff were defecting to a rival firm.</i>",
+    "✔ <b>dominant</b>: an adjective describes the suppliers after remain.<br>✘ <b>dominantly</b>: an adverb, for manner. <i>The brand performed dominantly in sales.</i><br>✘ <b>dominance</b>: a noun for the position. <i>Their dominance in the market is clear.</i><br>✘ <b>dominate</b>: a verb for controlling. <i>The brand will dominate the market.</i>",
+    "✔ <b>promising</b>: an adjective describes the forecast after looks.<br>✘ <b>promisingly</b>: an adverb, for manner. <i>The project started promisingly.</i><br>✘ <b>promise</b>: a noun or verb for a commitment. <i>She made a promise to the client.</i><br>✘ <b>promised</b>: a past participle, for a commitment. <i>We promised a delivery date.</i>",
+    "✔ <b>impatient</b>: an adjective describes the client after became.<br>✘ <b>impatiently</b>: an adverb, for how someone waits. <i>He waited impatiently at the desk.</i><br>✘ <b>impatience</b>: a noun for the feeling. <i>Her impatience was obvious.</i><br>✘ <b>impatiences</b>: a plural noun, rarely used in this sense. <i>The impatiences of the crowd grew.</i>",
+    "✔ <b>appealing</b>: an adjective describes the idea after looks.<br>✘ <b>appealingly</b>: an adverb, for manner. <i>She smiled appealingly at the panel.</i><br>✘ <b>appeal</b>: a noun or verb for attraction. <i>The idea has appeal.</i><br>✘ <b>appealed</b>: a past verb, for requesting a review. <i>They appealed the decision.</i>",
+    "✔ <b>complicated</b>: an adjective describes the product after sounds.<br>✘ <b>complicatedly</b>: not a standard adverb form in this sense. <i>The process worked out complicatedly.</i><br>✘ <b>complication</b>: a noun for a problem. <i>A complication arose during setup.</i><br>✘ <b>complicate</b>: a verb for making harder. <i>New rules complicate the process.</i>",
+    "✔ <b>bitter</b>: an adjective describes the coffee after tastes.<br>✘ <b>bitterly</b>: an adverb, for manner. <i>She complained bitterly about the coffee.</i><br>✘ <b>bitterness</b>: a noun for the quality. <i>The bitterness surprised him.</i><br>✘ <b>embitter</b>: a verb meaning to make resentful. <i>The failure embittered the founder.</i>",
+    "✔ <b>soft</b>: an adjective describes the fabric after feels.<br>✘ <b>softly</b>: an adverb, for how something is done. <i>She spoke softly to the client.</i><br>✘ <b>softness</b>: a noun for the quality. <i>The softness of the fabric sold well.</i><br>✘ <b>soften</b>: a verb for making soft. <i>Fabric softener will soften the towels.</i>",
+    "✔ <b>convincing</b>: an adjective describes the explanation after sounds.<br>✘ <b>convincingly</b>: an adverb, for manner. <i>She argued convincingly for the budget.</i><br>✘ <b>conviction</b>: a noun for a strong belief. <i>He spoke with conviction.</i><br>✘ <b>convince</b>: a verb for persuading. <i>We need to convince the board.</i>",
+    "✔ <b>sharp</b>: an adjective describes the cheese after tastes.<br>✘ <b>sharply</b>: an adverb, for manner or degree. <i>Sales fell sharply last month.</i><br>✘ <b>sharpness</b>: a noun for the quality. <i>The sharpness of the cheese was strong.</i><br>✘ <b>sharpen</b>: a verb for making sharp. <i>Please sharpen the pencils.</i>",
+    "✔ <b>suitable</b>: an adjective describes the candidate after looks.<br>✘ <b>suitably</b>: an adverb, for manner. <i>She was suitably dressed for the interview.</i><br>✘ <b>suitability</b>: a noun for the quality. <i>We assessed his suitability for the role.</i><br>✘ <b>suit</b>: a verb meaning to be convenient, or a noun for clothing. <i>This schedule doesn't suit me.</i>",
+    "✔ <b>harsher</b>: a comparative adjective after sounds.<br>✘ <b>harshly</b>: an adverb, for manner. <i>He was criticised harshly by the board.</i><br>✘ <b>harshness</b>: a noun for the quality. <i>The harshness of the feedback shocked her.</i><br>✘ <b>harshen</b>: not a standard English verb. <i>The tone will harshen over time.</i>",
+    "✔ <b>irritated</b>: an adjective describes her tone after sounded.<br>✘ <b>irritatedly</b>: not a standard adverb form. <i>She spoke irritatedly on the phone.</i><br>✘ <b>irritation</b>: a noun for the feeling. <i>His irritation was obvious.</i><br>✘ <b>irritate</b>: a verb for annoying someone. <i>Delays irritate most clients.</i>",
+    "✔ <b>flat</b>: an adjective describes the soup after tastes.<br>✘ <b>flatly</b>: an adverb, meaning bluntly. <i>He flatly refused the offer.</i><br>✘ <b>flatness</b>: a noun for the quality. <i>The flatness of the dish disappointed the chef.</i><br>✘ <b>flatten</b>: a verb for making flat. <i>The heavy rain will flatten the crops.</i>",
+    "✔ <b>solid</b>: an adjective describes the plan after sounds.<br>✘ <b>solidly</b>: an adverb, for manner. <i>The team performed solidly this quarter.</i><br>✘ <b>solidity</b>: a noun for the quality. <i>The solidity of the plan reassured investors.</i><br>✘ <b>solidify</b>: a verb for making firm. <i>These results will solidify our position.</i>",
+    "✔ <b>modern</b>: an adjective describes the office after looks.<br>✘ <b>modernly</b>: not a standard adverb in this sense. <i>The office was modernly designed.</i><br>✘ <b>modernity</b>: a noun for the quality. <i>The modernity of the design impressed clients.</i><br>✘ <b>modernize</b>: a verb for updating. <i>We plan to modernize the factory.</i>",
+    "✔ <b>firm</b>: an adjective describes the handshake after felt.<br>✘ <b>firmly</b>: an adverb, for manner. <i>She firmly declined the offer.</i><br>✘ <b>firmness</b>: a noun for the quality. <i>The firmness of his grip stood out.</i><br>✘ <b>firm up</b>: a phrasal verb meaning to finalise. <i>Let's firm up the schedule.</i>",
+    "✔ <b>unconvincing</b>: an adjective describes the excuse after sounded.<br>✘ <b>unconvincingly</b>: an adverb, for manner. <i>He apologised unconvincingly.</i><br>✘ <b>conviction</b>: a noun for a strong belief. <i>She lacked conviction in her reply.</i><br>✘ <b>convince</b>: a verb for persuading. <i>The excuse failed to convince anyone.</i>",
+    "✔ <b>sour</b>: an adjective describes the milk after tastes.<br>✘ <b>sourly</b>: an adverb, for manner. <i>He sourly rejected the compromise.</i><br>✘ <b>sourness</b>: a noun for the quality. <i>The sourness was obvious at once.</i><br>✘ <b>souring</b>: a participle describing an ongoing process. <i>The relationship is souring quickly.</i>",
+    "✔ <b>encouraging</b>: an adjective describes the results after look.<br>✘ <b>encouragingly</b>: an adverb, for manner. <i>She smiled encouragingly at the new hire.</i><br>✘ <b>encouragement</b>: a noun for support. <i>The team needed more encouragement.</i><br>✘ <b>encourage</b>: a verb for motivating. <i>Managers should encourage feedback.</i>",
+    "✔ <b>weak</b>: an adjective describes the proposal after sounds.<br>✘ <b>weakly</b>: an adverb, for manner. <i>The company responded weakly to criticism.</i><br>✘ <b>weakness</b>: a noun for the quality. <i>The weakness of the plan was obvious.</i><br>✘ <b>weaken</b>: a verb for making weak. <i>Delays will weaken our position.</i>",
+    "✔ <b>fresh</b>: an adjective describes the bread after smells.<br>✘ <b>freshly</b>: an adverb, meaning recently. <i>The bread was freshly baked.</i><br>✘ <b>freshness</b>: a noun for the quality. <i>The freshness of the bread impressed guests.</i><br>✘ <b>freshen</b>: a verb for making fresh. <i>Open a window to freshen the room.</i>",
+    "✔ <b>tense</b>: an adjective describes the negotiation after felt.<br>✘ <b>tensely</b>: an adverb, for manner. <i>Both sides waited tensely for the reply.</i><br>✘ <b>tension</b>: a noun for the feeling. <i>The tension in the room was obvious.</i><br>✘ <b>intensify</b>: a verb for making stronger. <i>The dispute will intensify next week.</i>",
+    "✔ <b>concerned</b>: an adjective describes the client's voice after sounded.<br>✘ <b>concernedly</b>: not a standard adverb in this sense. <i>He spoke concernedly about the delay.</i><br>✘ <b>concern</b>: a noun for worry. <i>She raised a concern about the budget.</i><br>✘ <b>concerning</b>: a participle meaning worrying. <i>This is a concerning trend.</i>",
+    "✔ <b>weaker</b>: a comparative adjective after got.<br>✘ <b>weakly</b>: an adverb, for manner. <i>The team responded weakly to the news.</i><br>✘ <b>weakness</b>: a noun for the quality. <i>Investors noted the weakness.</i><br>✘ <b>weaken</b>: a verb for making weak. <i>The news will weaken demand.</i>",
+    "✔ <b>stronger</b>: a comparative adjective after grew.<br>✘ <b>strongly</b>: an adverb, for degree. <i>The brand performed strongly overseas.</i><br>✘ <b>strength</b>: a noun for the quality. <i>The strength of the brand helped sales.</i><br>✘ <b>strengthen</b>: a verb for making strong. <i>New hires will strengthen the team.</i>",
+    "✔ <b>cold</b>: an adjective describes the weather after turned.<br>✘ <b>coldly</b>: an adverb, for manner. <i>He responded coldly to the request.</i><br>✘ <b>coldness</b>: a noun for the quality. <i>The coldness surprised everyone.</i><br>✘ <b>chill</b>: a verb or noun, not a description here. <i>The wind will chill the air.</i>",
+    "✔ <b>bad</b>: an adjective describes the milk after went.<br>✘ <b>badly</b>: an adverb, for manner. <i>The meeting went badly.</i><br>✘ <b>badness</b>: a rare noun for the quality. <i>The badness of the milk was obvious.</i><br>✘ <b>worsen</b>: a verb for making worse. <i>The smell will worsen over time.</i>",
+    "✔ <b>arrogant</b>: an adjective describes him after became.<br>✘ <b>arrogantly</b>: an adverb, for manner. <i>He spoke arrogantly to his staff.</i><br>✘ <b>arrogance</b>: a noun for the quality. <i>His arrogance cost him allies.</i><br>✘ <b>arrogate</b>: a rare verb meaning to claim without right. <i>He tried to arrogate more power.</i>",
+    "✔ <b>worse</b>: a comparative adjective after got.<br>✘ <b>worsely</b>: not a standard English word. <i>The team performed worsely this month.</i><br>✘ <b>worsening</b>: a participle describing an ongoing process. <i>The worsening conditions worried staff.</i><br>✘ <b>worsen</b>: a verb for making worse. <i>Delays will worsen the backlog.</i>",
+    "✔ <b>positive</b>: an adjective describes the figures after turned.<br>✘ <b>positively</b>: an adverb, for manner. <i>The board reacted positively to the plan.</i><br>✘ <b>positivity</b>: a noun for the quality. <i>The positivity of the team was clear.</i><br>✘ <b>positivize</b>: not a standard English verb. <i>Managers try to positivize the message.</i>",
+    "✔ <b>popular</b>: an adjective describes the idea after grew.<br>✘ <b>popularly</b>: an adverb, meaning commonly. <i>The method is popularly used.</i><br>✘ <b>popularity</b>: a noun for the quality. <i>The popularity of the idea grew fast.</i><br>✘ <b>popularize</b>: a verb for making popular. <i>The firm aims to popularize remote work.</i>",
+    "✔ <b>nervous</b>: an adjective describes him after got.<br>✘ <b>nervously</b>: an adverb, for manner. <i>She laughed nervously during the call.</i><br>✘ <b>nervousness</b>: a noun for the feeling. <i>His nervousness was visible.</i><br>✘ <b>unnerve</b>: a verb meaning to make nervous. <i>The question seemed to unnerve him.</i>",
+    "✔ <b>heated</b>: an adjective describes the debate after turned.<br>✘ <b>heatedly</b>: an adverb, for manner. <i>They argued heatedly over the budget.</i><br>✘ <b>heat</b>: a noun for warmth or intensity. <i>The heat of the argument surprised them.</i><br>✘ <b>heaten</b>: not a standard English verb. <i>The argument will heaten tomorrow.</i>",
+    "✔ <b>bankrupt</b>: an adjective describes the firm after went.<br>✘ <b>bankruptly</b>: not a standard English word. <i>The firm operated bankruptly for months.</i><br>✘ <b>bankruptcy</b>: a noun for the state. <i>The firm filed for bankruptcy.</i><br>✘ <b>bankrupting</b>: a participle for the process. <i>Bankrupting the firm took years.</i>",
+    "✔ <b>optimistic</b>: an adjective describes her after became.<br>✘ <b>optimistically</b>: an adverb, for manner. <i>She spoke optimistically about the launch.</i><br>✘ <b>optimism</b>: a noun for the attitude. <i>Her optimism inspired the team.</i><br>✘ <b>optimize</b>: a verb for improving efficiency. <i>We need to optimize the workflow.</i>",
+    "✔ <b>rotten</b>: an adjective describes the fruit after has gone.<br>✘ <b>rottenly</b>: not a standard English word. <i>The fruit smelled rottenly in the box.</i><br>✘ <b>rot</b>: a noun or verb for decay. <i>Rot spread through the crate.</i><br>✘ <b>rotting</b>: a participle describing an ongoing process. <i>The rotting fruit attracted flies.</i>",
+    "✔ <b>frustrated</b>: an adjective describes customers after grew.<br>✘ <b>frustratedly</b>: a rare adverb, for manner. <i>He tapped his foot frustratedly.</i><br>✘ <b>frustration</b>: a noun for the feeling. <i>Their frustration was understandable.</i><br>✘ <b>frustrate</b>: a verb for causing frustration. <i>Delays frustrate loyal customers.</i>",
+    "✔ <b>dark</b>: an adjective describes the sky after turned.<br>✘ <b>darkly</b>: an adverb, for manner or tone. <i>He joked darkly about the deadline.</i><br>✘ <b>darkness</b>: a noun for the state. <i>Darkness fell over the city.</i><br>✘ <b>darken</b>: a verb for making dark. <i>Clouds will darken the sky.</i>",
+    "✔ <b>complicated</b>: an adjective describes the finances after got.<br>✘ <b>complicatedly</b>: not a standard adverb in this sense. <i>The deal was structured complicatedly.</i><br>✘ <b>complication</b>: a noun for a problem. <i>A tax complication arose.</i><br>✘ <b>complicate</b>: a verb for making harder. <i>New rules complicate reporting.</i>",
+    "✔ <b>motivated</b>: an adjective describes the team after became.<br>✘ <b>motivatedly</b>: not a standard English word. <i>They worked motivatedly all week.</i><br>✘ <b>motivation</b>: a noun for the drive. <i>Motivation was high after the win.</i><br>✘ <b>motivate</b>: a verb for inspiring action. <i>Good leaders motivate their teams.</i>",
+    "✔ <b>dangerous</b>: an adjective describes the conditions after turned.<br>✘ <b>dangerously</b>: an adverb, for manner or degree. <i>He drove dangerously close to the edge.</i><br>✘ <b>danger</b>: a noun for the risk. <i>The danger was clear to drivers.</i><br>✘ <b>endanger</b>: a verb for putting at risk. <i>Ice can endanger drivers.</i>",
+    "✔ <b>tense</b>: an adjective describes the relations after grew.<br>✘ <b>tensely</b>: an adverb, for manner. <i>Officials waited tensely for the vote.</i><br>✘ <b>tension</b>: a noun for the state. <i>Tension rose after the tariffs.</i><br>✘ <b>tighten</b>: a verb for making stricter. <i>They plan to tighten border controls.</i>",
+    "✔ <b>viral</b>: an adjective describes the product after went.<br>✘ <b>virally</b>: an adverb, meaning in a viral manner. <i>The clip spread virally online.</i><br>✘ <b>virus</b>: a noun for an infectious agent. <i>A computer virus hit the servers.</i><br>✘ <b>virality</b>: an informal noun for the spread pattern. <i>The virality of the post surprised the team.</i>",
+    "✔ <b>undamaged</b>: an adjective describes the building after remained.<br>✘ <b>undamagedly</b>: not a standard English word. <i>It survived undamagedly the storm.</i><br>✘ <b>damage</b>: a noun or verb for harm. <i>The quake caused serious damage.</i><br>✘ <b>damaging</b>: a participle meaning harmful. <i>The quake had a damaging effect.</i>",
+    "✔ <b>calm</b>: an adjective describes you after stay.<br>✘ <b>calmly</b>: an adverb, for manner. <i>She calmly left the building.</i><br>✘ <b>calmness</b>: a noun for the state. <i>Her calmness reassured the staff.</i><br>✘ <b>calming</b>: a participle meaning soothing. <i>Music had a calming effect.</i>",
+    "✔ <b>steady</b>: an adjective describes the prices after have stayed.<br>✘ <b>steadily</b>: an adverb, for manner. <i>Demand grew steadily each year.</i><br>✘ <b>steadiness</b>: a noun for the quality. <i>The steadiness of prices reassured buyers.</i><br>✘ <b>steadied</b>: a past verb, for stabilising something. <i>The bank steadied the exchange rate.</i>",
+    "✔ <b>confidential</b>: an adjective describes the documents after keep.<br>✘ <b>confidentially</b>: an adverb, for manner. <i>Please handle this confidentially.</i><br>✘ <b>confidentiality</b>: a noun for the quality. <i>Confidentiality is required by contract.</i><br>✘ <b>confide</b>: a verb for sharing a secret. <i>She confided in her manager.</i>",
+    "✔ <b>productive</b>: an adjective describes the workforce after remain.<br>✘ <b>productively</b>: an adverb, for manner. <i>The team worked productively all week.</i><br>✘ <b>productivity</b>: a noun for the quality. <i>Productivity rose after training.</i><br>✘ <b>produce</b>: a verb for making goods. <i>The factory will produce more units.</i>",
+    "✔ <b>focused</b>: an adjective describes the team after stayed.<br>✘ <b>focusedly</b>: not a standard English word. <i>They worked focusedly on the fix.</i><br>✘ <b>focus</b>: a noun or verb for attention. <i>Focus is essential during a crisis.</i><br>✘ <b>focusing</b>: a participle for the ongoing action. <i>They are focusing on recovery.</i>",
+    "✔ <b>low</b>: an adjective describes the noise after keep.<br>✘ <b>lowly</b>: an adjective meaning humble, wrong sense here. <i>He held a lowly position at the firm.</i><br>✘ <b>lowness</b>: a rare noun for the state. <i>The lowness of the sound was noted.</i><br>✘ <b>lower</b>: a verb for reducing. <i>Please lower your voice.</i>",
+    "✔ <b>loyal</b>: an adjective describes the company after remained.<br>✘ <b>loyally</b>: an adverb, for manner. <i>Staff served loyally for decades.</i><br>✘ <b>loyalty</b>: a noun for the quality. <i>Customer loyalty grew over time.</i><br>✘ <b>allegiance</b>: a related noun for devotion. <i>They pledged allegiance to the founder's vision.</i>",
+    "✔ <b>consistent</b>: an adjective describes you after stay.<br>✘ <b>consistently</b>: an adverb, for manner. <i>She consistently meets her targets.</i><br>✘ <b>consistency</b>: a noun for the quality. <i>Consistency builds trust with clients.</i><br>✘ <b>consist</b>: a verb meaning to be made up of. <i>The team consists of five members.</i>",
+    "✔ <b>accurate</b>: an adjective describes the data after remain.<br>✘ <b>accurately</b>: an adverb, for manner. <i>Please record the figures accurately.</i><br>✘ <b>accuracy</b>: a noun for the quality. <i>Accuracy matters more than speed.</i><br>✘ <b>accredit</b>: a verb meaning to officially recognise. <i>The lab was accredited last year.</i>",
+    "✔ <b>concise</b>: an adjective describes the presentation after keep.<br>✘ <b>concisely</b>: an adverb, for manner. <i>She explained the plan concisely.</i><br>✘ <b>conciseness</b>: a noun for the quality. <i>Conciseness is valued in reports.</i><br>✘ <b>concision</b>: a formal noun for the same quality. <i>The report was praised for its concision.</i>",
+    "✔ <b>skeptical</b>: an adjective describes the staff after remained.<br>✘ <b>skeptically</b>: an adverb, for manner. <i>They listened skeptically to the plan.</i><br>✘ <b>skepticism</b>: a noun for the attitude. <i>Skepticism spread after the announcement.</i><br>✘ <b>suspect</b>: a verb meaning to doubt, wrong form here. <i>Many staff suspect the figures are wrong.</i>",
+    "✔ <b>stable</b>: an adjective describes the system after stayed.<br>✘ <b>stably</b>: an adverb, for manner. <i>The platform ran stably for hours.</i><br>✘ <b>stability</b>: a noun for the quality. <i>Stability is the main test criterion.</i><br>✘ <b>stabilize</b>: a verb for making stable. <i>Engineers worked to stabilize the server.</i>",
+    "✔ <b>clean</b>: an adjective describes the kitchen after keep.<br>✘ <b>cleanly</b>: an adverb, for manner. <i>The surgeon worked cleanly and quickly.</i><br>✘ <b>cleanliness</b>: a noun for the quality. <i>Cleanliness is a top priority here.</i><br>✘ <b>cleanse</b>: a verb for cleaning thoroughly. <i>Staff cleanse the equipment daily.</i>",
+    "✔ <b>stalled</b>: an adjective describes the negotiations after remained.<br>✘ <b>stall</b>: a verb or noun, for a delay. <i>The talks hit a stall in April.</i><br>✘ <b>stalling</b>: a participle for the ongoing delay. <i>Stalling tactics frustrated both sides.</i><br>✘ <b>stalemate</b>: a noun for a deadlock. <i>The talks reached a stalemate.</i>",
+    "✔ <b>polite</b>: an adjective describes the staff after stayed.<br>✘ <b>politely</b>: an adverb, for manner. <i>They responded politely to every guest.</i><br>✘ <b>politeness</b>: a noun for the quality. <i>Politeness is part of staff training.</i><br>✘ <b>impolite</b>: an antonym adjective, wrong meaning here. <i>An impolite reply would upset guests.</i>",
+    "✔ <b>honest</b>: an adjective describes your answers after keep.<br>✘ <b>honestly</b>: an adverb, for manner. <i>She answered honestly about the gap in her CV.</i><br>✘ <b>honesty</b>: a noun for the quality. <i>Honesty is valued by most employers.</i><br>✘ <b>dishonest</b>: an antonym adjective, wrong meaning here. <i>A dishonest answer could cost you the job.</i>",
+    "✔ <b>unchanged</b>: an adjective describes the budget after remained.<br>✘ <b>unchangingly</b>: not a standard English word. <i>The policy applied unchangingly all year.</i><br>✘ <b>change</b>: a noun or verb for alteration. <i>No change was approved this quarter.</i><br>✘ <b>changing</b>: a participle for an ongoing process. <i>The changing market worried investors.</i>",
+    "✔ <b>professional</b>: an adjective describes you after stay.<br>✘ <b>professionally</b>: an adverb, for manner. <i>She handled the complaint professionally.</i><br>✘ <b>professionalism</b>: a noun for the quality. <i>His professionalism impressed the client.</i><br>✘ <b>professionalize</b>: a verb for making more professional. <i>The firm wants to professionalize its support team.</i>",
+    "✔ <b>constant</b>: an adjective describes the values after have remained.<br>✘ <b>constantly</b>: an adverb, for frequency. <i>The policy is constantly reviewed.</i><br>✘ <b>constancy</b>: a noun for the quality. <i>The constancy of their mission is notable.</i><br>✘ <b>constantness</b>: not a standard English word. <i>The constantness of the brand was praised.</i>",
+    "✔ <b>calm</b>: an adjective describes the manager after appeared.<br>✘ <b>calmly</b>: an adverb, for manner. <i>She calmly explained the changes.</i><br>✘ <b>calmness</b>: a noun for the state. <i>Her calmness reassured the team.</i><br>✘ <b>calm down</b>: a phrasal verb, not a description. <i>Please calm down before the meeting.</i>",
+    "✔ <b>complex</b>: an adjective describes the proposal after seems.<br>✘ <b>complexly</b>: a rare adverb, for manner. <i>The system was built complexly.</i><br>✘ <b>complexity</b>: a noun for the quality. <i>The complexity of the plan worried the board.</i><br>✘ <b>complicate</b>: a verb for making harder. <i>New rules complicate approval.</i>",
+    "✔ <b>crowded</b>: an adjective describes the room after grew.<br>✘ <b>crowdedly</b>: not a standard English word. <i>People moved crowdedly toward the exit.</i><br>✘ <b>crowd</b>: a noun or verb for a group of people. <i>A crowd gathered outside.</i><br>✘ <b>crowding</b>: a participle for the ongoing process. <i>Crowding near the exits is a safety risk.</i>",
+    "✔ <b>uneasy</b>: an adjective describes him after felt.<br>✘ <b>uneasily</b>: an adverb, for manner. <i>He shifted uneasily in his seat.</i><br>✘ <b>uneasiness</b>: a noun for the feeling. <i>His uneasiness was obvious to everyone.</i><br>✘ <b>unease</b>: a related noun for the feeling. <i>A sense of unease filled the room.</i>",
+    "✔ <b>disappointing</b>: an adjective describes the results after proved.<br>✘ <b>disappointingly</b>: an adverb, for manner or degree. <i>Sales were disappointingly low.</i><br>✘ <b>disappointment</b>: a noun for the feeling. <i>The results were a real disappointment.</i><br>✘ <b>disappoint</b>: a verb for failing to satisfy. <i>The results will disappoint investors.</i>",
+    "✔ <b>chilly</b>: an adjective describes the air after turned.<br>✘ <b>chillingly</b>: an adverb, usually meaning frighteningly. <i>He spoke chillingly about the risks.</i><br>✘ <b>chill</b>: a noun or verb for cold. <i>A chill spread through the office.</i><br>✘ <b>chilliness</b>: a noun for the quality. <i>The chilliness of the room surprised guests.</i>",
+    "✔ <b>uncertain</b>: an adjective describes the staff after seemed.<br>✘ <b>uncertainly</b>: an adverb, for manner. <i>She spoke uncertainly about the timeline.</i><br>✘ <b>uncertainty</b>: a noun for the feeling. <i>Uncertainty slowed the rollout.</i><br>✘ <b>certify</b>: a verb meaning to officially confirm. <i>An auditor must certify the accounts.</i>",
+    "✔ <b>credible</b>: an adjective describes the explanation after sounded.<br>✘ <b>credibly</b>: an adverb, for manner. <i>She argued credibly for more funding.</i><br>✘ <b>credibility</b>: a noun for the quality. <i>Her credibility grew after the report.</i><br>✘ <b>discredit</b>: a verb meaning to damage reputation. <i>The leak could discredit the firm.</i>",
+    "✔ <b>fragile</b>: an adjective describes the negotiations after became.<br>✘ <b>fragilely</b>: not a standard English word. <i>The deal was structured fragilely.</i><br>✘ <b>fragility</b>: a noun for the quality. <i>The fragility of the agreement worried both sides.</i><br>✘ <b>fracture</b>: a verb or noun for a break. <i>Disagreements could fracture the alliance.</i>",
+    "✔ <b>overpriced</b>: an adjective describes the product after appears.<br>✘ <b>overpricedly</b>: not a standard English word. <i>The item was marketed overpricedly.</i><br>✘ <b>overpricing</b>: a noun for the practice. <i>Overpricing hurt early sales.</i><br>✘ <b>overprice</b>: a verb meaning to price too high. <i>Retailers sometimes overprice new releases.</i>",
+    "✔ <b>restless</b>: an adjective describes the audience after grew.<br>✘ <b>restlessly</b>: an adverb, for manner. <i>They shifted restlessly in their seats.</i><br>✘ <b>restlessness</b>: a noun for the state. <i>Restlessness spread through the hall.</i><br>✘ <b>rest</b>: a noun or verb meaning to relax. <i>The audience needed a short rest.</i>",
+    "✔ <b>sound</b>: an adjective describes the advice after seemed.<br>✘ <b>soundly</b>: an adverb, for manner. <i>The team slept soundly before the launch.</i><br>✘ <b>soundness</b>: a noun for the quality. <i>The soundness of the plan reassured investors.</i><br>✘ <b>resound</b>: a verb meaning to echo loudly. <i>The news will resound across the industry.</i>",
+    "✔ <b>gloomy</b>: an adjective describes the forecast after turned.<br>✘ <b>gloomily</b>: an adverb, for manner. <i>He stared gloomily at the figures.</i><br>✘ <b>gloom</b>: a noun for the mood. <i>Gloom settled over the trading floor.</i><br>✘ <b>darken</b>: a verb for making dark, used loosely here. <i>Clouds will darken the sky.</i>",
+    "✔ <b>alert</b>: an adjective describes the patient after appeared.<br>✘ <b>alertly</b>: an adverb, for manner. <i>The guard reacted alertly to the alarm.</i><br>✘ <b>alertness</b>: a noun for the quality. <i>The nurse checked his alertness.</i><br>✘ <b>alarm</b>: a noun or verb for a warning signal. <i>The sudden alarm startled everyone.</i>",
+    "✔ <b>unfair</b>: an adjective describes the feedback after felt.<br>✘ <b>unfairly</b>: an adverb, for manner. <i>They were treated unfairly by the client.</i><br>✘ <b>unfairness</b>: a noun for the quality. <i>The unfairness of the review upset the team.</i><br>✘ <b>fairness</b>: an antonym noun, wrong meaning here. <i>Fairness is a core company value.</i>",
+    "✔ <b>profitable</b>: an adjective describes the merger after proved.<br>✘ <b>profitably</b>: an adverb, for manner. <i>The division was run profitably last year.</i><br>✘ <b>profitability</b>: a noun for the quality. <i>Profitability improved after the merger.</i><br>✘ <b>profiteer</b>: a verb or noun for exploiting a situation unfairly. <i>Critics accused the firm of trying to profiteer.</i>",
+    "✔ <b>conclusive</b>: an adjective describes the evidence after seems.<br>✘ <b>conclusively</b>: an adverb, for manner. <i>The report conclusively proved the claim.</i><br>✘ <b>conclusion</b>: a noun for the final decision. <i>The committee reached a conclusion.</i><br>✘ <b>conclude</b>: a verb for finishing or deciding. <i>We will conclude the review tomorrow.</i>",
+    "✔ <b>furious</b>: an adjective describes the client after grew.<br>✘ <b>furiously</b>: an adverb, for manner. <i>He typed furiously after reading the e-mail.</i><br>✘ <b>fury</b>: a noun for the feeling. <i>His fury was obvious in the meeting.</i><br>✘ <b>enrage</b>: a verb meaning to make furious. <i>The delay would enrage any client.</i>",
+    "✔ <b>exaggerated</b>: an adjective describes the claim after appeared.<br>✘ <b>exaggeratedly</b>: an adverb, for manner. <i>He gestured exaggeratedly during the pitch.</i><br>✘ <b>exaggeration</b>: a noun for the overstatement. <i>The figure was clearly an exaggeration.</i><br>✘ <b>exaggerate</b>: a verb for overstating. <i>Please don't exaggerate the results.</i>",
+    "✔ <b>predictable</b>: an adjective describes the outcome after seemed.<br>✘ <b>predictably</b>: an adverb, for manner. <i>Predictably, the stock fell after the news.</i><br>✘ <b>predictability</b>: a noun for the quality. <i>The predictability of the market helped planning.</i><br>✘ <b>predict</b>: a verb for forecasting. <i>Analysts predict a slow recovery.</i>",
+    "✔ <b>surprised</b>: a linking use of look + adjective, describing her reaction.<br>✘ <b>surprisedly</b>: not a standard English word. <i>She reacted surprisedly to the news.</i><br>✘ <b>surprisingly</b>: an adverb that would modify a whole statement, not fit here. <i>Surprisingly, she stayed calm.</i><br>✘ <b>surprise</b>: a noun or verb for the event itself. <i>The announcement was a complete surprise.</i>",
+    "✔ <b>carefully</b>: an adverb, describing the action of looking (at something).<br>✘ <b>careful</b>: an adjective, correct only for a linking use like he looked careful, not here. <i>He looked careful before the meeting.</i><br>✘ <b>care</b>: a noun or verb for attention. <i>He took great care with the contract.</i><br>✘ <b>carefulness</b>: a rare noun for the quality. <i>His carefulness impressed the lawyer.</i>",
+    "✔ <b>serious</b>: a linking use of sound + adjective, describing her tone.<br>✘ <b>seriously</b>: an adverb that would modify an action verb, not fit here. <i>She seriously considered resigning.</i><br>✘ <b>seriousness</b>: a noun for the quality. <i>The seriousness of her tone worried the team.</i><br>✘ <b>serialize</b>: a verb meaning to publish in instalments. <i>The magazine will serialize the story.</i>",
+    "✔ <b>loudly</b>: an adverb, describing how the alarm's sound travelled (an action use).<br>✘ <b>loud</b>: an adjective, correct only for a linking use like the alarm sounded loud. <i>The alarm sounded loud in the hallway.</i><br>✘ <b>loudness</b>: a noun for the quality. <i>The loudness of the alarm hurt his ears.</i><br>✘ <b>aloud</b>: an adverb meaning audibly, used mainly with speaking or reading. <i>She read the announcement aloud.</i>",
+    "✔ <b>perfect</b>: a linking use of taste + adjective, describing the chef's judgement.<br>✘ <b>perfectly</b>: an adverb that would modify an action verb, not fit here. <i>She seasoned the soup perfectly.</i><br>✘ <b>perfection</b>: a noun for the ideal state. <i>The chef aimed for perfection.</i><br>✘ <b>perfecting</b>: a participle for an ongoing process. <i>He is still perfecting the recipe.</i>",
+    "✔ <b>carefully</b>: an adverb, describing the action of tasting.<br>✘ <b>careful</b>: an adjective, correct only for a linking use like the dish tasted careful, which makes no sense. <i>careful is not possible with taste used this way.</i><br>✘ <b>care</b>: a noun or verb for attention. <i>He took care with the seasoning.</i><br>✘ <b>cared</b>: a past verb, for feeling concern. <i>He cared about every detail.</i>",
+    "✔ <b>odd</b>: a linking use of smell + adjective, describing the soup's quality.<br>✘ <b>oddly</b>: an adverb that would modify an action verb, not fit here. <i>He oddly refused to taste it.</i><br>✘ <b>oddity</b>: a noun for an unusual thing. <i>The smell was quite an oddity.</i><br>✘ <b>odden</b>: not a standard English word. <i>The soup had odden by the morning.</i>",
+    "✔ <b>cautiously</b>: an adverb, describing the action of the dog smelling (sniffing) its way around.<br>✘ <b>cautious</b>: an adjective, correct only for a linking use like the dog seemed cautious. <i>The dog seemed cautious near the gate.</i><br>✘ <b>caution</b>: a noun for care, or a verb for warning. <i>Caution is advised near the gate.</i><br>✘ <b>cautioned</b>: a past verb, for warning someone. <i>The trainer cautioned the visitors.</i>",
+    "✔ <b>urgent</b>: a linking use of grow + adjective, describing the announcement's tone.<br>✘ <b>urgently</b>: an adverb that would modify an action verb, not fit here. <i>They urgently requested a reply.</i><br>✘ <b>urgency</b>: a noun for the quality. <i>The urgency of the message was clear.</i><br>✘ <b>urge</b>: a verb for strongly encouraging. <i>Managers urge staff to respond quickly.</i>",
+    "✔ <b>rapidly</b>: an adverb, describing the action of physical growth.<br>✘ <b>rapid</b>: an adjective, correct only for a linking use like growth was rapid. <i>Growth was rapid that year.</i><br>✘ <b>rapidity</b>: a noun for the speed. <i>The rapidity of the growth surprised the gardener.</i><br>✘ <b>rapidize</b>: not a standard English word. <i>They tried to rapidize the process.</i>",
+    "✔ <b>nervous</b>: a linking use of appear + adjective, describing the CEO's state.<br>✘ <b>nervously</b>: an adverb that would modify an action verb, not fit here. <i>She paced nervously backstage.</i><br>✘ <b>nervousness</b>: a noun for the feeling. <i>Her nervousness was visible to reporters.</i><br>✘ <b>unnerve</b>: a verb meaning to make nervous. <i>The question seemed to unnerve her.</i>",
+    "✔ <b>suddenly</b>: an adverb, describing the manner of the ghost's appearance (an action use).<br>✘ <b>sudden</b>: an adjective, correct only for a linking use like the appearance was sudden. <i>The appearance was sudden and brief.</i><br>✘ <b>suddenness</b>: a noun for the quality. <i>The suddenness of it startled the reader.</i><br>✘ <b>suddenize</b>: not a standard English word. <i>The writer tried to suddenize the ending.</i>",
+    "✔ <b>pale</b>: a linking use of turn + adjective, describing a change in his appearance.<br>✘ <b>palely</b>: a rare adverb, not idiomatic here. <i>The light shone palely through the blinds.</i><br>✘ <b>paleness</b>: a noun for the quality. <i>His paleness worried his assistant.</i><br>✘ <b>pallor</b>: a formal noun for pale skin. <i>A sudden pallor crossed his face.</i>",
+    "✔ <b>slowly</b>: an adverb, describing the manner of her turning (an action use).<br>✘ <b>slow</b>: an adjective, correct only for a linking use like the pace turned slow. <i>The pace turned slow by midday.</i><br>✘ <b>slowness</b>: a noun for the quality. <i>The slowness of the process frustrated staff.</i><br>✘ <b>slowed</b>: a past verb, for reducing speed. <i>The project slowed after the holiday.</i>",
+    "✔ <b>effective</b>: a linking use of prove + adjective, describing the strategy's result.<br>✘ <b>effectively</b>: an adverb that would modify an action verb, not fit here. <i>They implemented the plan effectively.</i><br>✘ <b>effectiveness</b>: a noun for the quality. <i>The effectiveness of the plan was clear.</i><br>✘ <b>effect</b>: a noun or verb for a result. <i>The new rule took effect in March.</i>",
+    "✔ <b>conclusively</b>: an adverb, describing how the proving was done (an action use).<br>✘ <b>conclusive</b>: an adjective, correct only for a linking use like the result was conclusive. <i>The result was conclusive after testing.</i><br>✘ <b>conclusion</b>: a noun for the final decision. <i>The team reached a conclusion.</i><br>✘ <b>concludingly</b>: not a standard English word. <i>The report ended concludingly.</i>",
+    "✔ <b>silent</b>: a linking use of go + adjective, meaning it became silent (stalled with no updates).<br>✘ <b>silently</b>: an adverb that would modify an action verb, not fit here. <i>The team worked silently on the fix.</i><br>✘ <b>silence</b>: a noun for the absence of sound. <i>Silence followed the announcement.</i><br>✘ <b>silenced</b>: a past verb, for stopping noise or dissent. <i>Critics were silenced by the results.</i>",
+    "✔ <b>quickly</b>: an adverb, describing the manner of the crowd's movement (an action use).<br>✘ <b>quick</b>: an adjective, correct only for a linking use like the exit was quick. <i>The exit was quick and orderly.</i><br>✘ <b>quickness</b>: a noun for the speed. <i>The quickness of the response was praised.</i><br>✘ <b>quickened</b>: a past verb, meaning sped up. <i>Her pace quickened near the door.</i>",
+    "✔ <b>calm</b>: a linking use of stay + adjective, describing her state.<br>✘ <b>calmly</b>: an adverb that would modify an action verb, not fit here. <i>She calmly answered every question.</i><br>✘ <b>calmness</b>: a noun for the state. <i>Her calmness reassured the team.</i><br>✘ <b>becalm</b>: a rare verb meaning to make still, mainly used for ships. <i>The ship was becalmed for hours.</i>",
+    "✔ <b>impossible</b>: a linking use of seem + adjective, describing the deadline.<br>✘ <b>impossibly</b>: an adverb, for degree, not fit after seemed here. <i>The schedule was impossibly tight.</i><br>✘ <b>impossibility</b>: a noun for the quality. <i>The impossibility of the task was obvious.</i><br>✘ <b>possibilize</b>: not a standard English word. <i>They tried to possibilize the plan.</i>",
+    "✔ <b>alarming</b>: an adjective describes the results after proved.<br>✘ <b>alarmingly</b>: an adverb, for degree. <i>Costs rose alarmingly last quarter.</i><br>✘ <b>alarm</b>: a noun or verb for a warning. <i>The report caused alarm among directors.</i><br>✘ <b>alarmed</b>: a past participle, describing people's reaction, not the results. <i>Directors were alarmed by the report.</i>",
+    "✔ <b>resolute</b>: an adjective describes the CFO after remained.<br>✘ <b>resolutely</b>: an adverb, for manner. <i>She resolutely defended the budget.</i><br>✘ <b>resolution</b>: a noun for a firm decision. <i>The board passed a resolution.</i><br>✘ <b>resolve</b>: a verb or noun for determination. <i>Her resolve impressed the board.</i>",
+    "✔ <b>disappointing</b>: an adjective describes the earnings after appeared.<br>✘ <b>disappointingly</b>: an adverb, for degree. <i>Revenue grew disappointingly slowly.</i><br>✘ <b>disappointment</b>: a noun for the feeling. <i>The results were a disappointment.</i><br>✘ <b>disappoint</b>: a verb for failing to satisfy. <i>Weak sales will disappoint shareholders.</i>",
+    "✔ <b>united</b>: an adjective describes the team after stayed.<br>✘ <b>unitedly</b>: a rare adverb, for manner. <i>They acted unitedly on the proposal.</i><br>✘ <b>unity</b>: a noun for the state. <i>Unity helped them reach a deal.</i><br>✘ <b>unite</b>: a verb meaning to join together. <i>The two departments will unite next year.</i>",
+    "✔ <b>strategic</b>: an adjective describes the acquisition after proved.<br>✘ <b>strategically</b>: an adverb, for manner. <i>The firm expanded strategically into Asia.</i><br>✘ <b>strategy</b>: a noun for the plan. <i>Growth is central to their strategy.</i><br>✘ <b>strategize</b>: a verb for planning. <i>Leaders met to strategize for next year.</i>",
+    "✔ <b>impatient</b>: an adjective describes the board after grew.<br>✘ <b>impatiently</b>: an adverb, for manner. <i>They waited impatiently for the figures.</i><br>✘ <b>impatience</b>: a noun for the feeling. <i>Impatience grew among shareholders.</i><br>✘ <b>impatienting</b>: not a standard English word. <i>The delay kept impatienting the board.</i>",
+    "✔ <b>burdensome</b>: an adjective describes the regulation after seems.<br>✘ <b>burdensomely</b>: a rare adverb, not idiomatic here. <i>The rule was applied burdensomely.</i><br>✘ <b>burden</b>: a noun or verb for a heavy responsibility. <i>The rule is a burden on small firms.</i><br>✘ <b>burdened</b>: a past participle, describing people or firms affected, not the regulation itself. <i>Small firms feel burdened by the rule.</i>",
+    "✔ <b>supportive</b>: an adjective describes the feedback after sounded.<br>✘ <b>supportively</b>: an adverb, for manner. <i>She responded supportively to the setback.</i><br>✘ <b>support</b>: a noun or verb for backing. <i>The client offered continued support.</i><br>✘ <b>supported</b>: a past participle, describing an action, not the feedback's tone. <i>The decision was supported by the board.</i>",
+    "✔ <b>sensitive</b>: an adjective describes the talks after became.<br>✘ <b>sensitively</b>: an adverb, for manner. <i>The leak was handled sensitively.</i><br>✘ <b>sensitivity</b>: a noun for the quality. <i>The sensitivity of the topic was clear.</i><br>✘ <b>sensitize</b>: a verb meaning to make more aware. <i>Training can sensitize staff to the issue.</i>",
+    "✔ <b>bullish</b>: an adjective describes the forecast after appears.<br>✘ <b>bullishly</b>: a rare adverb, not idiomatic here. <i>Investors reacted bullishly to the news.</i><br>✘ <b>bullishness</b>: a rare noun for the attitude. <i>The bullishness of the market surprised analysts.</i><br>✘ <b>bull</b>: a noun for an optimistic investor, or an animal. <i>A market bull would welcome this news.</i>",
+    "✔ <b>divided</b>: an adjective describes the committee after remained.<br>✘ <b>dividedly</b>: not a standard English word. <i>They voted dividedly on the issue.</i><br>✘ <b>division</b>: a noun for the split. <i>Division within the committee delayed the vote.</i><br>✘ <b>divide</b>: a verb for splitting into parts. <i>The topic will divide the board again.</i>",
+    "✔ <b>vague</b>: an adjective describes the press release after sounded.<br>✘ <b>vaguely</b>: an adverb, for degree. <i>The statement was vaguely worded.</i><br>✘ <b>vagueness</b>: a noun for the quality. <i>The vagueness of the statement drew criticism.</i><br>✘ <b>vagueize</b>: not a standard English word. <i>They tried to vagueize the numbers.</i>",
+    "✔ <b>impressive</b>: an adjective describes the growth after proved.<br>✘ <b>impressively</b>: an adverb, for manner. <i>The team performed impressively this year.</i><br>✘ <b>impression</b>: a noun for a feeling or belief. <i>The pitch made a strong impression.</i><br>✘ <b>impress</b>: a verb meaning to make a good impression. <i>The results will impress the board.</i>",
+    "✔ <b>defensive</b>: an adjective describes the CEO after appeared.<br>✘ <b>defensively</b>: an adverb, for manner. <i>She responded defensively to the question.</i><br>✘ <b>defense</b>: a noun for a justification. <i>Her defense of the decision was weak.</i><br>✘ <b>defend</b>: a verb for justifying something. <i>She tried to defend the layoffs.</i>",
+    "✔ <b>favorable</b>: an adjective describes the numbers after turned.<br>✘ <b>favorably</b>: an adverb, for manner. <i>Analysts reacted favorably to the cuts.</i><br>✘ <b>favor</b>: a noun or verb for approval. <i>The plan gained favor with investors.</i><br>✘ <b>favored</b>: a past participle, describing something preferred, not the numbers' trend. <i>The cost-cutting plan was favored by the board.</i>",
+    "✔ <b>efficient</b>: an adjective describes the department after stayed.<br>✘ <b>efficiently</b>: an adverb, for manner. <i>They allocated resources efficiently.</i><br>✘ <b>efficiency</b>: a noun for the quality. <i>Efficiency improved despite the freeze.</i><br>✘ <b>efficientize</b>: not a standard English word. <i>They tried to efficientize the process.</i>",
+    "✔ <b>suspicious</b>: an adjective describes the shareholders after grew.<br>✘ <b>suspiciously</b>: an adverb, for manner. <i>The numbers looked suspiciously similar.</i><br>✘ <b>suspicion</b>: a noun for the feeling. <i>Suspicion grew after the second delay.</i><br>✘ <b>suspect</b>: a verb meaning to doubt or believe. <i>Many shareholders suspect the figures are inflated.</i>",
+    "✔ <b>questionable</b>: an adjective describes the proposal after seemed.<br>✘ <b>questionably</b>: an adverb, for manner. <i>The deal was structured questionably.</i><br>✘ <b>question</b>: a noun or verb for doubt or an inquiry. <i>The proposal raised a serious question.</i><br>✘ <b>questioned</b>: a past participle, describing an action, not the proposal's quality. <i>The figures were questioned by the auditor.</i>",
+    "✔ <b>resilient</b>: an adjective describes the outlook after remained.<br>✘ <b>resiliently</b>: an adverb, for manner. <i>The sector performed resiliently in the downturn.</i><br>✘ <b>resilience</b>: a noun for the quality. <i>The resilience of the sector impressed economists.</i><br>✘ <b>resilientize</b>: not a standard English word. <i>They aimed to resilientize the supply chain.</i>",
+    "✔ <b>damaging</b>: an adjective describes the announcement after proved.<br>✘ <b>damagingly</b>: a rare adverb, not idiomatic here. <i>The leak affected morale damagingly.</i><br>✘ <b>damage</b>: a noun or verb for harm. <i>The announcement caused real damage.</i><br>✘ <b>damaged</b>: a past participle, describing morale itself, not the announcement. <i>Morale was badly damaged by the news.</i>"
+  ],
+  "full": "<h3>Linking verbs: the full rule</h3>\n<p>A linking verb connects the subject to a description. After it, use an <b>adjective</b> (not an adverb) to describe the subject.</p>\n<p><b>1. be / seem / appear / become</b></p>\n<ul><li><i>The proposal seemed reasonable.</i> (not reasonably)</li><li><i>The staff became anxious about their future.</i></li></ul>\n<p><b>2. look / feel / sound / taste / smell</b></p>\n<ul><li><i>The packaging feels smooth.</i> (not smoothly)</li><li>Trap: \"look at\" and \"feel the table\" are action verbs, so use an adverb: <i>She looked carefully at the chart.</i></li></ul>\n<p><b>3. get / grow / turn / go / prove</b></p>\n<ul><li><i>She grew confident within months.</i> <i>The sample proved defective.</i></li></ul>\n<p><b>4. remain / stay / keep / continue</b></p>\n<ul><li><i>Our prices remain stable.</i> <i>Please keep the room quiet.</i></li></ul>\n<p><b>5. Adjective, not adverb</b></p>\n<ul><li>Wrong: <i>The client seemed satisfactorily.</i> Right: <i>The client seemed satisfied.</i></li></ul>\n<p><b>6. Linking or action?</b></p>\n<ul><li>Linking: <i>The forecast looks promising.</i> Action: <i>He looked at the forecast carefully.</i></li></ul>\n<p><b>7. TOEIC business traps</b></p>\n<ul><li><i>The new policy will prove beneficial for the team.</i></li><li><i>Your application seems relevant to the job requirements.</i></li></ul>",
+  "q": [
+    [
+      "The proposal seemed ___ to everyone in the room.",
+      "reasonable",
+      "reasonably",
+      "reason",
+      "reasoning"
+    ],
+    [
+      "After the merger, the staff became ___ about their future.",
+      "anxious",
+      "anxiously",
+      "anxiety",
+      "anxiousness"
+    ],
+    [
+      "The figures appear ___ after the audit.",
+      "correct",
+      "correctly",
+      "correctness",
+      "correcting"
+    ],
+    [
+      "Our new assistant is ___ when answering client calls.",
+      "courteous",
+      "courteously",
+      "courtesy",
+      "courtesies"
+    ],
+    [
+      "The director was ___ by the quarterly results.",
+      "pleased",
+      "pleasure",
+      "pleasantly",
+      "pleasurably"
+    ],
+    [
+      "The contract will remain ___ until both parties sign it.",
+      "valid",
+      "validly",
+      "validity",
+      "validate"
+    ],
+    [
+      "Thanks to the new system, the process has become ___ and faster.",
+      "simpler",
+      "simply",
+      "simplicity",
+      "simplify"
+    ],
+    [
+      "The client seemed ___ with the proposal.",
+      "satisfied",
+      "satisfying",
+      "satisfactorily",
+      "satisfaction"
+    ],
+    [
+      "Mr. Lee looked ___ after the long flight.",
+      "tired",
+      "tiredly",
+      "tiredness",
+      "tire"
+    ],
+    [
+      "The new packaging feels ___ to the touch.",
+      "smooth",
+      "smoothly",
+      "smoothness",
+      "smoothen"
+    ],
+    [
+      "This sauce tastes ___; please add more salt.",
+      "bland",
+      "blandly",
+      "blandness",
+      "blanding"
+    ],
+    [
+      "The office has become ___ since the renovation.",
+      "quieter",
+      "quietly",
+      "quietness",
+      "quietude"
+    ],
+    [
+      "Our prices remain ___ compared with last year.",
+      "stable",
+      "stably",
+      "stability",
+      "stabilize"
+    ],
+    [
+      "The new policy will prove ___ for the whole team.",
+      "beneficial",
+      "beneficially",
+      "benefit",
+      "benefited"
+    ],
+    [
+      "Your application seems ___ to the job requirements.",
+      "relevant",
+      "relevantly",
+      "relevance",
+      "relate"
+    ],
+    [
+      "She grew ___ with the new team within months.",
+      "confident",
+      "confidently",
+      "confidence",
+      "confide"
+    ],
+    [
+      "The sample proved ___ after testing.",
+      "defective",
+      "defectively",
+      "defect",
+      "defecting"
+    ],
+    [
+      "Our suppliers remain ___ in the Asian market.",
+      "dominant",
+      "dominantly",
+      "dominance",
+      "dominate"
+    ],
+    [
+      "The forecast looks ___ for next quarter.",
+      "promising",
+      "promisingly",
+      "promise",
+      "promised"
+    ],
+    [
+      "The client became ___ with the delays.",
+      "impatient",
+      "impatiently",
+      "impatience",
+      "impatiences"
+    ],
+    [
+      "The idea looks ___ on paper, but it might not be practical.",
+      "appealing",
+      "appealingly",
+      "appeal",
+      "appealed"
+    ],
+    [
+      "The product sounds ___ for first-time buyers.",
+      "complicated",
+      "complicatedly",
+      "complication",
+      "complicate"
+    ],
+    [
+      "The coffee tastes ___ this morning.",
+      "bitter",
+      "bitterly",
+      "bitterness",
+      "embitter"
+    ],
+    [
+      "The fabric feels ___ against the skin.",
+      "soft",
+      "softly",
+      "softness",
+      "soften"
+    ],
+    [
+      "The explanation sounds ___ to most clients.",
+      "convincing",
+      "convincingly",
+      "conviction",
+      "convince"
+    ],
+    [
+      "This cheese tastes ___ after being stored for weeks.",
+      "sharp",
+      "sharply",
+      "sharpness",
+      "sharpen"
+    ],
+    [
+      "The new candidate looks ___ for the position.",
+      "suitable",
+      "suitably",
+      "suitability",
+      "suit"
+    ],
+    [
+      "The feedback sounds ___ than expected.",
+      "harsher",
+      "harshly",
+      "harshness",
+      "harshen"
+    ],
+    [
+      "Her tone sounded ___ during the call.",
+      "irritated",
+      "irritatedly",
+      "irritation",
+      "irritate"
+    ],
+    [
+      "The soup tastes ___ without more seasoning.",
+      "flat",
+      "flatly",
+      "flatness",
+      "flatten"
+    ],
+    [
+      "The plan sounds ___ enough to present to the board.",
+      "solid",
+      "solidly",
+      "solidity",
+      "solidify"
+    ],
+    [
+      "The new office looks ___ compared to the old one.",
+      "modern",
+      "modernly",
+      "modernity",
+      "modernize"
+    ],
+    [
+      "The handshake felt ___ and professional.",
+      "firm",
+      "firmly",
+      "firmness",
+      "firm up"
+    ],
+    [
+      "The excuse sounded ___ to the manager.",
+      "unconvincing",
+      "unconvincingly",
+      "conviction",
+      "convince"
+    ],
+    [
+      "The milk tastes ___; it may have gone bad.",
+      "sour",
+      "sourly",
+      "sourness",
+      "souring"
+    ],
+    [
+      "The results look ___ so far this quarter.",
+      "encouraging",
+      "encouragingly",
+      "encouragement",
+      "encourage"
+    ],
+    [
+      "Their proposal sounds ___ compared to ours.",
+      "weak",
+      "weakly",
+      "weakness",
+      "weaken"
+    ],
+    [
+      "The bread smells ___ fresh from the oven.",
+      "fresh",
+      "freshly",
+      "freshness",
+      "freshen"
+    ],
+    [
+      "The negotiation felt ___ from the very start.",
+      "tense",
+      "tensely",
+      "tension",
+      "intensify"
+    ],
+    [
+      "The client's voice sounded ___ on the phone.",
+      "concerned",
+      "concernedly",
+      "concern",
+      "concerning"
+    ],
+    [
+      "The market got ___ after the announcement.",
+      "weaker",
+      "weakly",
+      "weakness",
+      "weaken"
+    ],
+    [
+      "Profits grew ___ in the second half.",
+      "stronger",
+      "strongly",
+      "strength",
+      "strengthen"
+    ],
+    [
+      "The weather turned ___ overnight.",
+      "cold",
+      "coldly",
+      "coldness",
+      "chill"
+    ],
+    [
+      "The milk went ___ after being left out.",
+      "bad",
+      "badly",
+      "badness",
+      "worsen"
+    ],
+    [
+      "He became ___ after the promotion.",
+      "arrogant",
+      "arrogantly",
+      "arrogance",
+      "arrogate"
+    ],
+    [
+      "The situation got ___ before it improved.",
+      "worse",
+      "worsely",
+      "worsening",
+      "worsen"
+    ],
+    [
+      "Sales figures turned ___ in December.",
+      "positive",
+      "positively",
+      "positivity",
+      "positivize"
+    ],
+    [
+      "The idea grew ___ among younger employees.",
+      "popular",
+      "popularly",
+      "popularity",
+      "popularize"
+    ],
+    [
+      "He got ___ when he heard the news.",
+      "nervous",
+      "nervously",
+      "nervousness",
+      "unnerve"
+    ],
+    [
+      "The debate turned ___ quickly.",
+      "heated",
+      "heatedly",
+      "heat",
+      "heaten"
+    ],
+    [
+      "The firm went ___ during the crisis.",
+      "bankrupt",
+      "bankruptly",
+      "bankruptcy",
+      "bankrupting"
+    ],
+    [
+      "She became ___ about the project's future.",
+      "optimistic",
+      "optimistically",
+      "optimism",
+      "optimize"
+    ],
+    [
+      "The fruit has gone ___ in the heat.",
+      "rotten",
+      "rottenly",
+      "rot",
+      "rotting"
+    ],
+    [
+      "Customers grew ___ with the slow service.",
+      "frustrated",
+      "frustratedly",
+      "frustration",
+      "frustrate"
+    ],
+    [
+      "The sky turned ___ before the storm.",
+      "dark",
+      "darkly",
+      "darkness",
+      "darken"
+    ],
+    [
+      "The company's finances got ___ after the merger.",
+      "complicated",
+      "complicatedly",
+      "complication",
+      "complicate"
+    ],
+    [
+      "The team became ___ after the win.",
+      "motivated",
+      "motivatedly",
+      "motivation",
+      "motivate"
+    ],
+    [
+      "The road conditions turned ___ after the snow.",
+      "dangerous",
+      "dangerously",
+      "danger",
+      "endanger"
+    ],
+    [
+      "Trade relations grew ___ between the two countries.",
+      "tense",
+      "tensely",
+      "tension",
+      "tighten"
+    ],
+    [
+      "The product went ___ shortly after launch.",
+      "viral",
+      "virally",
+      "virus",
+      "virality"
+    ],
+    [
+      "The building remained ___ despite the earthquake.",
+      "undamaged",
+      "undamagedly",
+      "damage",
+      "damaging"
+    ],
+    [
+      "Stay ___ during the safety drill.",
+      "calm",
+      "calmly",
+      "calmness",
+      "calming"
+    ],
+    [
+      "The prices have stayed ___ for three years.",
+      "steady",
+      "steadily",
+      "steadiness",
+      "steadied"
+    ],
+    [
+      "Keep the documents ___ at all times.",
+      "confidential",
+      "confidentially",
+      "confidentiality",
+      "confide"
+    ],
+    [
+      "The workforce must remain ___ to meet the deadline.",
+      "productive",
+      "productively",
+      "productivity",
+      "produce"
+    ],
+    [
+      "The team stayed ___ despite the setback.",
+      "focused",
+      "focusedly",
+      "focus",
+      "focusing"
+    ],
+    [
+      "Please keep the noise ___ during the exam.",
+      "low",
+      "lowly",
+      "lowness",
+      "lower"
+    ],
+    [
+      "The company has remained ___ to its original mission.",
+      "loyal",
+      "loyally",
+      "loyalty",
+      "allegiance"
+    ],
+    [
+      "Stay ___ with the schedule even under pressure.",
+      "consistent",
+      "consistently",
+      "consistency",
+      "consist"
+    ],
+    [
+      "The data must remain ___ throughout the project.",
+      "accurate",
+      "accurately",
+      "accuracy",
+      "accredit"
+    ],
+    [
+      "Keep your presentation ___ and to the point.",
+      "concise",
+      "concisely",
+      "conciseness",
+      "concision"
+    ],
+    [
+      "The staff remained ___ about the merger announcement.",
+      "skeptical",
+      "skeptically",
+      "skepticism",
+      "suspect"
+    ],
+    [
+      "The system stayed ___ throughout the test.",
+      "stable",
+      "stably",
+      "stability",
+      "stabilize"
+    ],
+    [
+      "Keep the kitchen ___ after each shift.",
+      "clean",
+      "cleanly",
+      "cleanliness",
+      "cleanse"
+    ],
+    [
+      "The negotiations remained ___ for several weeks.",
+      "stalled",
+      "stall",
+      "stalling",
+      "stalemate"
+    ],
+    [
+      "The hotel staff stayed ___ despite the complaints.",
+      "polite",
+      "politely",
+      "politeness",
+      "impolite"
+    ],
+    [
+      "Keep your answers ___ during the interview.",
+      "honest",
+      "honestly",
+      "honesty",
+      "dishonest"
+    ],
+    [
+      "The budget has remained ___ since January.",
+      "unchanged",
+      "unchangingly",
+      "change",
+      "changing"
+    ],
+    [
+      "Stay ___ when speaking with upset clients.",
+      "professional",
+      "professionally",
+      "professionalism",
+      "professionalize"
+    ],
+    [
+      "The company's values have remained ___ for decades.",
+      "constant",
+      "constantly",
+      "constancy",
+      "constantness"
+    ],
+    [
+      "The manager appeared ___ during the announcement.",
+      "calm",
+      "calmly",
+      "calmness",
+      "calm down"
+    ],
+    [
+      "The proposal seems ___ at first glance.",
+      "complex",
+      "complexly",
+      "complexity",
+      "complicate"
+    ],
+    [
+      "The room grew ___ as more people arrived.",
+      "crowded",
+      "crowdedly",
+      "crowd",
+      "crowding"
+    ],
+    [
+      "He felt ___ about the decision.",
+      "uneasy",
+      "uneasily",
+      "uneasiness",
+      "unease"
+    ],
+    [
+      "The results proved ___ for the research team.",
+      "disappointing",
+      "disappointingly",
+      "disappointment",
+      "disappoint"
+    ],
+    [
+      "The air turned ___ as winter approached.",
+      "chilly",
+      "chillingly",
+      "chill",
+      "chilliness"
+    ],
+    [
+      "The staff seemed ___ about the new system.",
+      "uncertain",
+      "uncertainly",
+      "uncertainty",
+      "certify"
+    ],
+    [
+      "Her explanation sounded ___ to the committee.",
+      "credible",
+      "credibly",
+      "credibility",
+      "discredit"
+    ],
+    [
+      "The negotiations became ___ after months of talks.",
+      "fragile",
+      "fragilely",
+      "fragility",
+      "fracture"
+    ],
+    [
+      "The product appears ___ compared to competitors.",
+      "overpriced",
+      "overpricedly",
+      "overpricing",
+      "overprice"
+    ],
+    [
+      "The audience grew ___ during the long speech.",
+      "restless",
+      "restlessly",
+      "restlessness",
+      "rest"
+    ],
+    [
+      "The advice seemed ___ given the circumstances.",
+      "sound",
+      "soundly",
+      "soundness",
+      "resound"
+    ],
+    [
+      "The forecast turned ___ by midweek.",
+      "gloomy",
+      "gloomily",
+      "gloom",
+      "darken"
+    ],
+    [
+      "The patient appeared ___ after the treatment.",
+      "alert",
+      "alertly",
+      "alertness",
+      "alarm"
+    ],
+    [
+      "The feedback felt ___ to the whole team.",
+      "unfair",
+      "unfairly",
+      "unfairness",
+      "fairness"
+    ],
+    [
+      "The merger proved ___ for both companies.",
+      "profitable",
+      "profitably",
+      "profitability",
+      "profiteer"
+    ],
+    [
+      "The evidence seems ___ enough to proceed.",
+      "conclusive",
+      "conclusively",
+      "conclusion",
+      "conclude"
+    ],
+    [
+      "The client grew ___ after the third delay.",
+      "furious",
+      "furiously",
+      "fury",
+      "enrage"
+    ],
+    [
+      "The claim appeared ___ under scrutiny.",
+      "exaggerated",
+      "exaggeratedly",
+      "exaggeration",
+      "exaggerate"
+    ],
+    [
+      "The outcome seemed ___ to all observers.",
+      "predictable",
+      "predictably",
+      "predictability",
+      "predict"
+    ],
+    [
+      "She looked ___ when she heard the results.",
+      "surprised",
+      "surprisedly",
+      "surprisingly",
+      "surprise"
+    ],
+    [
+      "He looked ___ at the documents before signing.",
+      "carefully",
+      "careful",
+      "care",
+      "carefulness"
+    ],
+    [
+      "The manager sounded ___ when she called the meeting.",
+      "serious",
+      "seriously",
+      "seriousness",
+      "serialize"
+    ],
+    [
+      "The alarm sounded ___ through the building.",
+      "loudly",
+      "loud",
+      "loudness",
+      "aloud"
+    ],
+    [
+      "The soup tasted ___ to the chef.",
+      "perfect",
+      "perfectly",
+      "perfection",
+      "perfecting"
+    ],
+    [
+      "He tasted the dish ___ before serving it.",
+      "carefully",
+      "careful",
+      "care",
+      "cared"
+    ],
+    [
+      "The soup smelled ___ after being left out overnight.",
+      "odd",
+      "oddly",
+      "oddity",
+      "odden"
+    ],
+    [
+      "The dog smelled ___ around the yard before coming inside.",
+      "cautiously",
+      "cautious",
+      "caution",
+      "cautioned"
+    ],
+    [
+      "The announcement grew ___ as the deadline approached.",
+      "urgent",
+      "urgently",
+      "urgency",
+      "urge"
+    ],
+    [
+      "The plant grew ___ throughout the summer.",
+      "rapidly",
+      "rapid",
+      "rapidity",
+      "rapidize"
+    ],
+    [
+      "The CEO appeared ___ before the press conference.",
+      "nervous",
+      "nervously",
+      "nervousness",
+      "unnerve"
+    ],
+    [
+      "The ghost appeared ___ in the old story.",
+      "suddenly",
+      "sudden",
+      "suddenness",
+      "suddenize"
+    ],
+    [
+      "The manager turned ___ when he heard the complaint.",
+      "pale",
+      "palely",
+      "paleness",
+      "pallor"
+    ],
+    [
+      "She turned ___ to face the new hires.",
+      "slowly",
+      "slow",
+      "slowness",
+      "slowed"
+    ],
+    [
+      "The strategy proved ___ in the first quarter.",
+      "effective",
+      "effectively",
+      "effectiveness",
+      "effect"
+    ],
+    [
+      "The scientist proved the theory ___ through repeated testing.",
+      "conclusively",
+      "conclusive",
+      "conclusion",
+      "concludingly"
+    ],
+    [
+      "The project went ___ after months of delay.",
+      "silent",
+      "silently",
+      "silence",
+      "silenced"
+    ],
+    [
+      "The crowd went ___ through the exits after the alarm.",
+      "quickly",
+      "quick",
+      "quickness",
+      "quickened"
+    ],
+    [
+      "The assistant stayed ___ under pressure during the crisis.",
+      "calm",
+      "calmly",
+      "calmness",
+      "becalm"
+    ],
+    [
+      "The deadline seemed ___ to everyone on the team.",
+      "impossible",
+      "impossibly",
+      "impossibility",
+      "possibilize"
+    ],
+    [
+      "The audit results proved ___ for senior management.",
+      "alarming",
+      "alarmingly",
+      "alarm",
+      "alarmed"
+    ],
+    [
+      "The CFO remained ___ despite shareholder pressure.",
+      "resolute",
+      "resolutely",
+      "resolution",
+      "resolve"
+    ],
+    [
+      "Quarterly earnings appeared ___ to analysts.",
+      "disappointing",
+      "disappointingly",
+      "disappointment",
+      "disappoint"
+    ],
+    [
+      "The negotiation team stayed ___ throughout the talks.",
+      "united",
+      "unitedly",
+      "unity",
+      "unite"
+    ],
+    [
+      "The acquisition proved ___ for long-term growth.",
+      "strategic",
+      "strategically",
+      "strategy",
+      "strategize"
+    ],
+    [
+      "The board grew ___ over the delayed report.",
+      "impatient",
+      "impatiently",
+      "impatience",
+      "impatienting"
+    ],
+    [
+      "The new regulation seems ___ to small businesses.",
+      "burdensome",
+      "burdensomely",
+      "burden",
+      "burdened"
+    ],
+    [
+      "The client's feedback sounded ___ despite the delay.",
+      "supportive",
+      "supportively",
+      "support",
+      "supported"
+    ],
+    [
+      "The merger talks became ___ after the leak to the press.",
+      "sensitive",
+      "sensitively",
+      "sensitivity",
+      "sensitize"
+    ],
+    [
+      "The forecast appears ___ given current market trends.",
+      "bullish",
+      "bullishly",
+      "bullishness",
+      "bull"
+    ],
+    [
+      "The committee remained ___ on the budget cuts.",
+      "divided",
+      "dividedly",
+      "division",
+      "divide"
+    ],
+    [
+      "The press release sounded ___ to industry experts.",
+      "vague",
+      "vaguely",
+      "vagueness",
+      "vagueize"
+    ],
+    [
+      "The startup's growth proved ___ to investors.",
+      "impressive",
+      "impressively",
+      "impression",
+      "impress"
+    ],
+    [
+      "The CEO appeared ___ when questioned about the layoffs.",
+      "defensive",
+      "defensively",
+      "defense",
+      "defend"
+    ],
+    [
+      "The quarterly numbers turned ___ after cost cuts.",
+      "favorable",
+      "favorably",
+      "favor",
+      "favored"
+    ],
+    [
+      "The department stayed ___ despite the budget freeze.",
+      "efficient",
+      "efficiently",
+      "efficiency",
+      "efficientize"
+    ],
+    [
+      "The shareholders grew ___ about the lack of transparency.",
+      "suspicious",
+      "suspiciously",
+      "suspicion",
+      "suspect"
+    ],
+    [
+      "The proposal seemed ___ to the compliance team.",
+      "questionable",
+      "questionably",
+      "question",
+      "questioned"
+    ],
+    [
+      "The outlook remained ___ despite the economic slowdown.",
+      "resilient",
+      "resiliently",
+      "resilience",
+      "resilientize"
+    ],
+    [
+      "The announcement proved ___ for employee morale.",
+      "damaging",
+      "damagingly",
+      "damage",
+      "damaged"
+    ]
+  ]
+}

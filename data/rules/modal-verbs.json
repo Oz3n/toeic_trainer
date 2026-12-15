@@ -1,0 +1,1149 @@
+{
+  "type": "full",
+  "rule": "Modal verbs",
+  "tip": "Modal verbs (must, have to, should, can, could, may, might) express obligation, prohibition, permission, ability, advice, and deduction. They never add -s, never take to directly after them (ought to and have to are exceptions), and need have + past participle to refer back to the past: He must have left. | must not = prohibition, don't have to = no obligation (not the same meaning).",
+  "blocks": [
+    "Obligation: must / have to",
+    "Prohibition: mustn't / may not",
+    "No obligation: don't have to / needn't",
+    "Permission & ability: can / could / may / be allowed to",
+    "Advice: should / ought to / had better",
+    "Deduction, present: must / can't / might / could / may",
+    "Past modals: must have / should have / needn't have / can't have"
+  ],
+  "parts": [
+    "1. Obligation: must / have to",
+    "2. Prohibition: mustn't / may not",
+    "3. No obligation: don't have to / needn't",
+    "4. Permission & ability: can / could / may / be allowed to",
+    "5. Advice: should / ought to / had better",
+    "6. Deduction, present: must / can't / might / could / may",
+    "7. Past modals: must have / should have / needn't have / can't have"
+  ],
+  "map": "00000000000000000000111111111111111111112222222222222222222233333333333333333333444444444444444444445555555555555555555566666666666666666666",
+  "why": [
+    "✔ <b>must</b>: expresses an obligation; must never takes -s or to.<br>✘ <b>musts</b>: not a valid form of must. <i>The policy musts apply to everyone.</i><br>✘ <b>having to</b>: not a finite verb form; cannot stand alone as the main verb. <i>Staff having to show ID is confusing.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>You must to arrive early.</i>",
+    "✔ <b>had to</b>: the past tense of have to, used because must has no past form.<br>✘ <b>must</b>: has no past tense; it cannot refer to yesterday. <i>Yesterday, everyone must attend. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>He musted finish early.</i><br>✘ <b>has to</b>: wrong tense; needed is the past form, not the present. <i>She has to finish it now, not yesterday.</i>",
+    "✔ <b>will have to</b>: expresses future obligation; must cannot combine with will.<br>✘ <b>must</b>: cannot follow will, since must has no future form. <i>Every branch will must submit figures. (invalid)</i><br>✘ <b>musting</b>: not a valid form of must. <i>The branch is musting to submit figures.</i><br>✘ <b>have</b>: incomplete without will or to. <i>Every branch have submit figures. (invalid)</i>",
+    "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>Managers will must report to two directors. (invalid)</i><br>✘ <b>having to</b>: not a finite verb form here. <i>Managers having to report causes confusion.</i><br>✘ <b>has to</b>: singular form; doesn't match the plural subject managers. <i>Managers has to report. (subject-verb mismatch)</i>",
+    "✔ <b>must</b>: expresses an obligation created by the regulation.<br>✘ <b>musting</b>: not a valid form of must. <i>Suppliers are musting to comply.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Every supplier must to submit reports.</i><br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The rule musts apply here.</i>",
+    "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to a past situation. <i>In the past, interns must work unpaid. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>They musted accept the terms.</i><br>✘ <b>have to</b>: wrong tense; the sentence is clearly about the past. <i>Interns have to work unpaid now, not in the past.</i>",
+    "✔ <b>must</b>: expresses a safety obligation.<br>✘ <b>musting</b>: not a valid form of must. <i>Workers are musting wear hats.</i><br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The rule musts apply to visitors too.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>You must to wear a hard hat.</i>",
+    "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to last month's situation. <i>Last month, the team must work overtime. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>The team musted finish by Monday.</i><br>✘ <b>having to</b>: not a finite verb; cannot stand alone as the main verb. <i>The team having to work overtime was unexpected.</i>",
+    "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>We will must find a new supplier. (invalid)</i><br>✘ <b>having to</b>: not a finite verb form here. <i>We are having to find a new supplier already.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>We must to find a new supplier.</i>",
+    "✔ <b>must</b>: expresses a company obligation.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>Policy musts be followed.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Every hire must to attend.</i><br>✘ <b>musting</b>: not a valid form of must. <i>HR is musting that everyone attend.</i>",
+    "✔ <b>has to</b>: the third-person singular present form of have to.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>She musts fix the sheet.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>She must to fix the sheet.</i><br>✘ <b>musting</b>: not a valid form of must. <i>She is musting to fix it.</i>",
+    "✔ <b>has to</b>: the third-person singular present form of have to.<br>✘ <b>must to</b>: modals are never followed by to. <i>Every applicant must to submit letters.</i><br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The rule musts apply to all.</i><br>✘ <b>having to</b>: not a finite verb form here. <i>Having to submit letters is normal.</i>",
+    "✔ <b>must</b>: expresses a safety obligation stated in the manual.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The manual musts be followed.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Operators must to wear goggles.</i><br>✘ <b>musting</b>: not a valid form of must. <i>Operators are musting comply.</i>",
+    "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to last night's event. <i>Last night, the IT team must rebuild it. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>The team musted work until midnight.</i><br>✘ <b>has to</b>: wrong tense; the sentence describes a completed past event. <i>The IT team has to rebuild it now, not last night.</i>",
+    "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>The factory will must hire more staff. (invalid)</i><br>✘ <b>having to</b>: not a finite verb form here. <i>The factory having to hire more staff worries managers.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>The factory must to hire more staff.</i>",
+    "✔ <b>must</b>: expresses a legal obligation.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The law musts be followed.</i><br>✘ <b>musting</b>: not a valid form of must. <i>Drivers are musting comply.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Drivers must to carry proof.</i>",
+    "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to the completed past event. <i>She must reschedule it yesterday. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>She musted call everyone.</i><br>✘ <b>have to</b>: wrong tense; the sentence is clearly about a past event. <i>She has to reschedule it tomorrow, not yesterday.</i>",
+    "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>Employees will must log in that way. (invalid)</i><br>✘ <b>musting</b>: not a valid form of must. <i>Employees are musting to log in.</i><br>✘ <b>has to</b>: wrong number and tense for this future, plural context. <i>Employees has to log in. (subject-verb mismatch)</i>",
+    "✔ <b>must</b>: expresses an obligation set out in the manual.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The manual musts be followed.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>The machine must to be serviced.</i><br>✘ <b>musting</b>: not a valid form of must. <i>The machine is musting be serviced.</i>",
+    "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to last year's event. <i>Last year, the company must relocate. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>The company musted sign a new lease.</i><br>✘ <b>has to</b>: wrong tense; the sentence describes a completed past event. <i>The company has to relocate again now, not last year.</i>",
+    "✔ <b>must not</b>: expresses a strong prohibition.<br>✘ <b>don't have to</b>: expresses an absence of obligation, not a prohibition; the opposite meaning here. <i>You don't have to smoke, but you may if you wish.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>You mustn't to smoke here.</i><br>✘ <b>musting not</b>: not a valid form of must. <i>You are musting not smoke.</i>",
+    "✔ <b>must not</b>: expresses a strict rule against entry.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Visitors don't have to show ID if they are staff.</i><br>✘ <b>may not have to</b>: mixes two different modal meanings incorrectly. <i>Visitors may not have to sign in. (different meaning)</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Visitors mustn't to enter.</i>",
+    "✔ <b>must not</b>: expresses a strict company rule.<br>✘ <b>don't need to</b>: expresses an absence of obligation, not a prohibition. <i>Staff don't need to share data unless asked.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Staff mustn't to share data.</i><br>✘ <b>not must</b>: incorrect word order; the negative goes with must, not before it. <i>Staff not must share data.</i>",
+    "✔ <b>may not</b>: expresses a formal, polite prohibition.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>You don't have to take photos, but you can.</i><br>✘ <b>mayn't to</b>: mayn't is rare and never followed by to. <i>You mayn't to take photos.</i><br>✘ <b>may to not</b>: incorrect word order; to never follows a modal. <i>You may to not take photos.</i>",
+    "✔ <b>must not</b>: expresses a safety rule that must be obeyed.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Passengers don't have to use phones, but they are allowed to.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Passengers mustn't to use phones.</i><br>✘ <b>not have to</b>: incomplete and ungrammatical as written. <i>Passengers not have to turn off phones.</i>",
+    "✔ <b>must not</b>: expresses a strict rule about reserved parking.<br>✘ <b>don't have to</b>: expresses an absence of obligation, not a prohibition. <i>You don't have to park there if you have another space.</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>You haven't to park there.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>You mustn't to park there.</i>",
+    "✔ <b>must not</b>: expresses a strict company rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Employees don't have to bring their own equipment.</i><br>✘ <b>hasn't to</b>: not a standard English modal form. <i>He hasn't to remove the equipment.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Employees mustn't to remove equipment.</i>",
+    "✔ <b>may not</b>: expresses a formal prohibition set by the new rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Contractors don't have to use their own tools.</i><br>✘ <b>mayn't to</b>: mayn't is rare and never followed by to. <i>Contractors mayn't to subcontract.</i><br>✘ <b>not may</b>: incorrect word order; the negative goes after may, not before it. <i>Contractors not may subcontract.</i>",
+    "✔ <b>must not</b>: expresses a strict instruction about confidentiality.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>They don't have to discuss it if they don't want to.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>They mustn't to discuss the merger.</i><br>✘ <b>doesn't have to</b>: wrong subject-verb agreement, and the wrong meaning here. <i>She doesn't have to discuss it with them.</i>",
+    "✔ <b>must not</b>: expresses a strict safety rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, not a prohibition. <i>Children don't have to swim if they don't want to.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Children mustn't to enter alone.</i><br>✘ <b>not must</b>: incorrect word order; the negative goes with must, not before it. <i>Children not must enter alone.</i>",
+    "✔ <b>must not</b>: expresses a strict safety rule about the fire exit.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Staff don't have to use this exit normally.</i><br>✘ <b>cannot to</b>: modals are never followed by to. <i>This door cannot to be blocked.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>This door mustn't to be blocked.</i>",
+    "✔ <b>must not</b>: expresses a strict workplace rule.<br>✘ <b>don't need to</b>: expresses an absence of obligation, not a prohibition. <i>Staff don't need to use the service elevator at all.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Staff mustn't to use it.</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>Staff haven't to use it.</i>",
+    "✔ <b>may not</b>: expresses a formal contractual prohibition.<br>✘ <b>doesn't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>The supplier doesn't have to change the price at all.</i><br>✘ <b>mayn't to</b>: mayn't is rare and never followed by to. <i>The supplier mayn't to change the price.</i><br>✘ <b>not may</b>: incorrect word order; the negative goes after may, not before it. <i>The supplier not may change the price.</i>",
+    "✔ <b>must not</b>: expresses a strict exam rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>You don't have to leave early if you finish on time.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>You mustn't to leave the room.</i><br>✘ <b>not have to</b>: incomplete and ungrammatical as written. <i>You not have to leave the room.</i>",
+    "✔ <b>must not</b>: expresses a strict security rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>We don't have to bring bags if we prefer not to.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>We mustn't to bring bags.</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>We haven't to bring bags.</i>",
+    "✔ <b>must not</b>: expresses a strict dress code rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Employees don't have to wear suits every day.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Employees mustn't to wear sandals.</i><br>✘ <b>hasn't to</b>: not a standard English modal form. <i>He hasn't to wear sandals.</i>",
+    "✔ <b>must not</b>: expresses a strict posted rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Customers don't have to buy snacks at the cinema.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Customers mustn't to bring food.</i><br>✘ <b>not must</b>: incorrect word order; the negative goes with must, not before it. <i>Customers not must bring food.</i>",
+    "✔ <b>may not</b>: expresses a formal contractual prohibition.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Consultants don't have to sign a new clause each year.</i><br>✘ <b>mayn't to</b>: mayn't is rare and never followed by to. <i>Consultants mayn't to reveal it.</i><br>✘ <b>not may</b>: incorrect word order; the negative goes after may, not before it. <i>Consultants not may reveal it.</i>",
+    "✔ <b>must not</b>: expresses a strict safety rule.<br>✘ <b>don't have to</b>: expresses an absence of obligation, not a prohibition. <i>Drivers don't have to use the loading zone at all.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Drivers mustn't to exceed the limit.</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>Drivers haven't to exceed the limit.</i>",
+    "✔ <b>must not</b>: expresses a strict company policy.<br>✘ <b>don't have to</b>: expresses an absence of obligation, the wrong meaning here. <i>Interns don't have to access those files at all.</i><br>✘ <b>mustn't to</b>: modals are never followed by to. <i>Interns mustn't to access the files.</i><br>✘ <b>not must</b>: incorrect word order; the negative goes with must, not before it. <i>Interns not must access the files.</i>",
+    "✔ <b>don't have to</b>: expresses that attending is optional, with no obligation.<br>✘ <b>must not</b>: expresses a prohibition, the opposite meaning here. <i>You must not attend if you're on leave. (different meaning)</i><br>✘ <b>don't has to</b>: wrong subject-verb agreement; have does not take -s with a plural or with you. <i>You don't has to attend.</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>You haven't to attend.</i>",
+    "✔ <b>don't have to</b>: expresses that working is optional on holidays.<br>✘ <b>must not</b>: expresses a prohibition, the opposite meaning here. <i>Employees must not work without approval. (different meaning)</i><br>✘ <b>doesn't have to</b>: wrong subject-verb agreement with the plural subject employees. <i>Employee doesn't have to work. (singular form, wrong subject)</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>Employees haven't to work.</i>",
+    "✔ <b>don't need to</b>: expresses that finishing today is no longer necessary.<br>✘ <b>must not</b>: expresses a prohibition, the wrong meaning here. <i>We must not finish it today. (different meaning)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>We needn't to finish it today.</i><br>✘ <b>doesn't need to</b>: wrong subject-verb agreement with the plural subject we. <i>We doesn't need to finish it.</i>",
+    "✔ <b>don't need to</b>: expresses that bringing a laptop is unnecessary.<br>✘ <b>must not</b>: expresses a prohibition, the wrong meaning here. <i>You must not bring a laptop. (different meaning)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>You needn't to bring one.</i><br>✘ <b>not need to</b>: incorrect word order; the negative goes with the auxiliary do. <i>You not need to bring one.</i>",
+    "✔ <b>doesn't need to</b>: the correct third-person singular form, meaning it's unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>He mustn't submit it again. (different meaning)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>He needn't to submit it again.</i><br>✘ <b>don't need to</b>: wrong subject-verb agreement with the singular subject he. <i>He don't need to submit it.</i>",
+    "✔ <b>don't have to</b>: expresses that paying extra is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>Members mustn't pay extra. (different meaning, as if forbidden)</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>Members haven't to pay extra.</i><br>✘ <b>don't has to</b>: wrong subject-verb agreement; have does not take -s with a plural subject. <i>Members don't has to pay.</i>",
+    "✔ <b>worry</b>: needn't is followed directly by the base form of the verb.<br>✘ <b>worrying</b>: a modal is followed by the base form, not the -ing form. <i>You needn't worrying about it.</i><br>✘ <b>to worry</b>: a modal is never followed by to plus the verb. <i>You needn't to worry about it.</i><br>✘ <b>worried</b>: a modal is followed by the base form, not the past participle. <i>You needn't worried about it.</i>",
+    "✔ <b>don't need to</b>: expresses that manual installation is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>Technicians mustn't install patches manually. (different meaning)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>Technicians needn't to install patches.</i><br>✘ <b>doesn't need to</b>: wrong subject-verb agreement with the plural subject technicians. <i>Technician doesn't need to install patches. (singular, wrong subject)</i>",
+    "✔ <b>don't have to</b>: expresses that an early check-out is unnecessary.<br>✘ <b>must not</b>: expresses a prohibition, the wrong meaning here. <i>Guests must not check out before noon. (different meaning)</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>Guests haven't to check out early.</i><br>✘ <b>don't has to</b>: wrong subject-verb agreement; have does not take -s with a plural subject. <i>Guests don't has to check out.</i>",
+    "✔ <b>doesn't have to</b>: the correct third-person singular form, meaning permission is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>She mustn't ask permission. (different meaning)</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>She haven't to ask permission.</i><br>✘ <b>don't have to</b>: wrong subject-verb agreement with the singular subject she. <i>She don't have to ask.</i>",
+    "✔ <b>don't need to</b>: expresses that bringing a calculator is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>Candidates mustn't bring a calculator. (different meaning, as if forbidden)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>Candidates needn't to bring one.</i><br>✘ <b>not need</b>: incorrect word order; the negative goes with the auxiliary do. <i>Candidates not need bring one.</i>",
+    "✔ <b>wait</b>: needn't is followed directly by the base form of the verb.<br>✘ <b>waiting</b>: a modal is followed by the base form, not the -ing form. <i>You needn't waiting for the results.</i><br>✘ <b>to wait</b>: a modal is never followed by to plus the verb. <i>You needn't to wait for the results.</i><br>✘ <b>waited</b>: a modal is followed by the base form, not the past participle. <i>You needn't waited for the results.</i>",
+    "✔ <b>don't need to</b>: expresses that renewing now is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>We mustn't renew the license this year. (different meaning)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>We needn't to renew it.</i><br>✘ <b>doesn't need to</b>: wrong subject-verb agreement with the plural subject we. <i>We doesn't need to renew it.</i>",
+    "✔ <b>don't have to</b>: expresses that paying the fee is unnecessary for loyalty members.<br>✘ <b>must not</b>: expresses a prohibition, the wrong meaning here. <i>You must not pay the booking fee. (different meaning, as if forbidden)</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>You haven't to pay the fee.</i><br>✘ <b>don't has to</b>: wrong subject-verb agreement; have does not take -s after don't. <i>You don't has to pay.</i>",
+    "✔ <b>doesn't need to</b>: the correct third-person singular form, meaning attending both is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>He mustn't attend both sessions. (different meaning, as if forbidden)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>He needn't to attend both.</i><br>✘ <b>don't need to</b>: wrong subject-verb agreement with the singular subject he. <i>He don't need to attend.</i>",
+    "✔ <b>don't need to</b>: expresses that repeating the whole thing is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>You mustn't repeat the presentation. (different meaning)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>You needn't to repeat it.</i><br>✘ <b>doesn't need to</b>: wrong subject-verb agreement with the subject you. <i>You doesn't need to repeat it.</i>",
+    "✔ <b>doesn't need to</b>: the correct third-person singular form, meaning a reminder is unnecessary.<br>✘ <b>mustn't</b>: expresses a prohibition, the wrong meaning here. <i>The client mustn't send a reminder. (different meaning, as if forbidden)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>The client needn't to send one.</i><br>✘ <b>don't need to</b>: wrong subject-verb agreement with the singular subject client. <i>The client don't need to send one.</i>",
+    "✔ <b>show</b>: needn't is followed directly by the base form of the verb.<br>✘ <b>showing</b>: a modal is followed by the base form, not the -ing form. <i>You needn't showing your badge inside.</i><br>✘ <b>to show</b>: a modal is never followed by to plus the verb. <i>You needn't to show your badge.</i><br>✘ <b>shown</b>: a modal is followed by the base form, not the past participle. <i>You needn't shown your badge.</i>",
+    "✔ <b>don't have to</b>: expresses that completing the module is optional.<br>✘ <b>must not</b>: expresses a prohibition, the wrong meaning here. <i>Interns must not complete the advanced module. (different meaning)</i><br>✘ <b>haven't to</b>: not a standard English modal form. <i>Interns haven't to complete it.</i><br>✘ <b>don't has to</b>: wrong subject-verb agreement; have does not take -s with a plural subject. <i>Interns don't has to complete it.</i>",
+    "✔ <b>don't need to</b>: expresses that reserving ahead is unnecessary.<br>✘ <b>must not</b>: expresses a prohibition, the wrong meaning here. <i>We must not reserve a table. (different meaning)</i><br>✘ <b>needn't to</b>: needn't is a modal and is never followed by to. <i>We needn't to reserve a table.</i><br>✘ <b>doesn't need to</b>: wrong subject-verb agreement with the plural subject we. <i>We doesn't need to reserve a table.</i>",
+    "✔ <b>May</b>: a polite way to ask for permission.<br>✘ <b>Must</b>: asks about obligation, not permission, and sounds unnatural as a request. <i>Must I use your phone? (asks if it's obligatory)</i><br>✘ <b>Should</b>: asks for advice, not permission. <i>Should I use your phone? (asks for advice, not permission)</i><br>✘ <b>Would</b>: does not request permission in this form. <i>Would I use your phone? (not a natural permission request)</i>",
+    "✔ <b>may</b>: grants permission to leave early under a condition.<br>✘ <b>must</b>: expresses an obligation, the opposite idea here. <i>Employees must leave early on Fridays. (an obligation, not an option)</i><br>✘ <b>should</b>: gives advice, not a stated company permission. <i>Employees should leave early on Fridays. (advice, different meaning)</i><br>✘ <b>ought</b>: needs to be followed by to, and still means advice, not permission. <i>Employees ought to leave early. (advice, different meaning)</i>",
+    "✔ <b>could</b>: expresses past ability.<br>✘ <b>can</b>: expresses present ability, the wrong tense here. <i>She can speak three languages now. (present, wrong tense)</i><br>✘ <b>may</b>: expresses permission or possibility, not ability. <i>She may speak three languages. (possibility, not ability)</i><br>✘ <b>might</b>: expresses a weaker possibility, not ability. <i>She might speak three languages. (possibility, not ability)</i>",
+    "✔ <b>Could</b>: a polite way to make a request.<br>✘ <b>Must</b>: asks about obligation, which sounds too strong for a simple request. <i>Must you pass the salt? (sounds like a complaint, not a request)</i><br>✘ <b>Shall</b>: usually used for offers or suggestions, not this kind of request. <i>Shall you pass the salt? (unnatural here)</i><br>✘ <b>Ought</b>: needs to be followed by to and doesn't fit a direct request like this. <i>Ought you pass the salt? (ungrammatical/unnatural)</i>",
+    "✔ <b>are allowed to</b>: expresses that staff have permission.<br>✘ <b>must</b>: expresses an obligation, not permission. <i>Staff must access the terrace. (an obligation, different meaning)</i><br>✘ <b>should</b>: gives advice, not a stated permission. <i>Staff should access the terrace. (advice, different meaning)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Staff can to access the terrace.</i>",
+    "✔ <b>will be allowed to</b>: expresses a future permission.<br>✘ <b>may</b>: cannot naturally combine with a future time marker like by next year in this way. <i>By next year, interns may apply. (less precise for a planned future change)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Interns can to apply next year.</i><br>✘ <b>allowing to</b>: not a finite verb form; cannot stand alone as the main verb. <i>Interns allowing to apply next year. (ungrammatical)</i>",
+    "✔ <b>could</b>: expresses past ability, before the injury.<br>✘ <b>can</b>: expresses present ability, the wrong tense here. <i>He can lift fifty kilos now. (present, wrong tense)</i><br>✘ <b>may</b>: expresses permission, not physical ability. <i>He may lift fifty kilos. (permission, not ability)</i><br>✘ <b>might</b>: expresses possibility, not ability. <i>He might lift fifty kilos. (possibility, not ability)</i>",
+    "✔ <b>May</b>: a polite way to ask for permission.<br>✘ <b>Must</b>: asks about obligation, which sounds too strong here. <i>Must I ask you a question? (sounds like a complaint)</i><br>✘ <b>Should</b>: asks for advice, not permission. <i>Should I ask you a question? (advice, different meaning)</i><br>✘ <b>Ought</b>: needs to be followed by to and doesn't request permission. <i>Ought I ask you a question? (unnatural)</i>",
+    "✔ <b>are allowed to</b>: expresses that guests have permission to do this.<br>✘ <b>must</b>: expresses an obligation, not permission. <i>Guests must bring one additional person. (an obligation, different meaning)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Guests can to bring a guest.</i><br>✘ <b>allow to</b>: allow needs an object before to, such as are allowed to. <i>Guests allow to bring a guest. (ungrammatical)</i>",
+    "✔ <b>could</b>: expresses a past permission or ability.<br>✘ <b>can</b>: expresses a present permission, the wrong tense here. <i>Only managers can approve refunds now. (present, wrong tense)</i><br>✘ <b>may</b>: expresses present permission, not past. <i>Only managers may approve refunds. (present, wrong tense)</i><br>✘ <b>might</b>: expresses possibility, not a past permission. <i>Only managers might approve refunds. (possibility, different meaning)</i>",
+    "✔ <b>Could</b>: a polite way to ask for permission.<br>✘ <b>Must</b>: asks about obligation, which sounds too strong for this request. <i>Must we use the conference room? (sounds like a complaint)</i><br>✘ <b>Should</b>: asks for advice, not permission. <i>Should we use the conference room? (advice, different meaning)</i><br>✘ <b>Ought</b>: needs to be followed by to and doesn't fit this kind of request. <i>Ought we use the conference room? (unnatural)</i>",
+    "✔ <b>are allowed to</b>: expresses the new permission granted by the badge.<br>✘ <b>must</b>: expresses an obligation, not permission. <i>Contractors must enter after 6 p.m. (an obligation, different meaning)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Contractors can to enter after 6.</i><br>✘ <b>allow to</b>: allow needs an object before to, such as are allowed to. <i>Contractors allow to enter after 6. (ungrammatical)</i>",
+    "✔ <b>can</b>: expresses her present ability, as a result of the two years abroad.<br>✘ <b>could</b>: expresses past ability, the wrong tense for a current result. <i>She could speak Mandarin before she went abroad. (past, wrong tense)</i><br>✘ <b>may</b>: expresses permission, not ability. <i>She may speak Mandarin. (permission, not ability)</i><br>✘ <b>might</b>: expresses possibility, not a proven ability. <i>She might speak Mandarin. (possibility, not a stated fact)</i>",
+    "✔ <b>May</b>: a polite way to ask for permission.<br>✘ <b>Must</b>: asks about obligation, which sounds unnatural as a request. <i>Must I take tomorrow off? (sounds like a complaint)</i><br>✘ <b>Should</b>: asks for advice, not permission. <i>Should I take tomorrow off? (advice, different meaning)</i><br>✘ <b>Ought</b>: needs to be followed by to and doesn't request permission here. <i>Ought I take tomorrow off? (unnatural)</i>",
+    "✔ <b>could</b>: expresses a past permission that has since changed.<br>✘ <b>can</b>: expresses a present permission, the wrong tense here. <i>Employees can work from home one day now. (present, wrong tense)</i><br>✘ <b>may</b>: expresses present permission, not past. <i>Employees may work from home one day. (present, wrong tense)</i><br>✘ <b>might</b>: expresses possibility, not a past permission. <i>Employees might work from home one day. (possibility, different meaning)</i>",
+    "✔ <b>will be allowed to</b>: expresses a future permission once a condition is met.<br>✘ <b>may</b>: doesn't combine as naturally with once certified to express a future change. <i>Once certified, technicians may operate it. (less precise for a planned future change)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Technicians can to operate the equipment.</i><br>✘ <b>allowing to</b>: not a finite verb form; cannot stand alone as the main verb. <i>Technicians allowing to operate it. (ungrammatical)</i>",
+    "✔ <b>Could</b>: a polite way to make a request for help.<br>✘ <b>Must</b>: asks about obligation, which sounds too strong for a simple request. <i>Must you give me a hand? (sounds like a complaint)</i><br>✘ <b>Should</b>: asks for advice, not a request for help. <i>Should you give me a hand? (advice, different meaning)</i><br>✘ <b>Ought</b>: needs to be followed by to and doesn't fit this kind of request. <i>Ought you give me a hand? (unnatural)</i>",
+    "✔ <b>may</b>: grants permission to use the facilities at no cost.<br>✘ <b>must</b>: expresses an obligation, the wrong meaning here. <i>Members must use the gym facilities. (an obligation, different meaning)</i><br>✘ <b>should</b>: gives advice, not a stated permission. <i>Members should use the gym facilities. (advice, different meaning)</i><br>✘ <b>ought</b>: needs to be followed by to and still means advice, not permission. <i>Members ought to use the gym facilities. (advice, different meaning)</i>",
+    "✔ <b>could</b>: expresses a past ability he had as a child.<br>✘ <b>can</b>: expresses a present ability, the wrong tense here. <i>He can already read now. (present, wrong tense)</i><br>✘ <b>may</b>: expresses permission, not ability. <i>He may already read. (permission, not ability)</i><br>✘ <b>might</b>: expresses possibility, not a proven past ability. <i>He might already read. (possibility, different meaning)</i>",
+    "✔ <b>are allowed to</b>: expresses the special permission senior staff have.<br>✘ <b>must</b>: expresses an obligation, not permission. <i>Senior staff must approve those expenses. (an obligation, different meaning)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Senior staff can to approve expenses.</i><br>✘ <b>allow to</b>: allow needs an object before to, such as are allowed to. <i>Senior staff allow to approve expenses. (ungrammatical)</i>",
+    "✔ <b>should</b>: gives advice about a sensible precaution.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to back up your files.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds recommend backups.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to back up your files.</i>",
+    "✔ <b>had better</b>: gives strong, urgent advice about today specifically.<br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to send it today.</i><br>✘ <b>better had</b>: incorrect word order; it must be had better, not better had. <i>You better had send it today.</i><br>✘ <b>should to</b>: modals are never followed by to. <i>You should to send it today.</i>",
+    "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to; only ought is. <i>Applicants should to proofread it. (invalid)</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Applicants had better to proofread it.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Applicants oughts proofread it.</i>",
+    "✔ <b>had better</b>: gives strong, practical advice for this specific situation.<br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to arrive early.</i><br>✘ <b>should to</b>: modals are never followed by to. <i>You should to arrive early.</i><br>✘ <b>better</b>: incomplete without had; better alone is not the modal form. <i>You better arrive early. (informal, incomplete as written)</i>",
+    "✔ <b>should</b>: gives advice about the right course of action.<br>✘ <b>should to</b>: modals are never followed by to. <i>We should to inform the client.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>We had better to inform the client.</i>",
+    "✔ <b>had better</b>: gives strong advice, with not placed after better in the negative.<br>✘ <b>should better</b>: not a standard English combination. <i>You should better not ignore it.</i><br>✘ <b>ought better</b>: not a standard English combination. <i>You ought better not ignore it.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to not ignore it.</i>",
+    "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Employees should to report issues. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Employees oughts report issues.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Employees had better to report issues.</i>",
+    "✔ <b>should</b>: gives sensible advice for the situation.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to call IT support.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this step.</i><br>✘ <b>had ought</b>: not a standard English combination; it is either had better or ought to. <i>You had ought call IT support.</i>",
+    "✔ <b>should</b>: gives advice about a careful business practice.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to double-check the figures.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had ought</b>: not a standard English combination. <i>You had ought check the figures.</i>",
+    "✔ <b>had better</b>: gives strong, urgent advice given the storm warning.<br>✘ <b>had better to</b>: had better is never followed by to. <i>We had better to leave early.</i><br>✘ <b>should better</b>: not a standard English combination. <i>We should better leave early.</i><br>✘ <b>better had</b>: incorrect word order; it must be had better. <i>We better had leave early.</i>",
+    "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Visitors should to follow the instructions. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Visitors oughts follow the rules.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Visitors had better to follow the rules.</i>",
+    "✔ <b>should</b>: gives general advice about sound business practice.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to not rely on them.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds warn against this.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>You oughts not rely on them.</i>",
+    "✔ <b>should</b>: gives advice about the right first step.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to apologize first.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Guidelines shoulds require this.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to apologize first.</i>",
+    "✔ <b>had better</b>: gives strong advice, with a clear negative consequence stated.<br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to finish this today.</i><br>✘ <b>should better</b>: not a standard English combination. <i>You should better finish this today.</i><br>✘ <b>better</b>: incomplete without had; better alone is not the full modal form. <i>You better finish this today. (informal, incomplete as written)</i>",
+    "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Staff should to wear their badges. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Staff oughts wear their badges.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Staff had better to wear their badges.</i>",
+    "✔ <b>should</b>: gives advice as a precaution against future delays.<br>✘ <b>should to</b>: modals are never followed by to. <i>We should to consider a backup.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had ought</b>: not a standard English combination. <i>We had ought consider a backup.</i>",
+    "✔ <b>should</b>: gives advice as a precaution against a suspicious file.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to not open it.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>IT shoulds warn staff about this.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>You oughts not open it.</i>",
+    "✔ <b>had better</b>: gives strong, urgent advice given the tight budget.<br>✘ <b>had better to</b>: had better is never followed by to. <i>We had better to cut expenses now.</i><br>✘ <b>should better</b>: not a standard English combination. <i>We should better cut expenses now.</i><br>✘ <b>better had</b>: incorrect word order; it must be had better. <i>We better had cut expenses now.</i>",
+    "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Managers should to review each report. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Managers oughts review each report.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Managers had better to review each report.</i>",
+    "✔ <b>should</b>: gives advice about sound record-keeping.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to keep a copy.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to keep a copy.</i>",
+    "✔ <b>must</b>: expresses a confident, logical conclusion from the evidence.<br>✘ <b>can't</b>: expresses the opposite conclusion, that something is impossible. <i>She can't be busy; she replied instantly. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>She mustn't be busy. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>She must to be busy.</i>",
+    "✔ <b>must</b>: expresses a confident guess based on the evidence.<br>✘ <b>can't</b>: expresses the opposite conclusion, that it's impossible. <i>He can't be a sales rep; he never travels. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>He mustn't be a sales rep. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>He must to be a sales rep.</i>",
+    "✔ <b>must</b>: expresses a confident conclusion from the evidence.<br>✘ <b>can't</b>: expresses the opposite conclusion, that it's impossible. <i>The office can't be closed; I just saw someone inside. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>The office mustn't be closed. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>The office must to be closed.</i>",
+    "✔ <b>must</b>: expresses a confident guess, since the person is unfamiliar.<br>✘ <b>can't</b>: expresses the opposite conclusion, that it's impossible. <i>That can't be the intern; he already left. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>He mustn't be the intern. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>That must to be the intern.</i>",
+    "✔ <b>must</b>: expresses a confident conclusion based on the evidence.<br>✘ <b>can't</b>: expresses the opposite conclusion, that it's impossible. <i>It can't be a mistake; the amount was checked twice. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>It mustn't be a mistake. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>It must to be a mistake.</i>",
+    "✔ <b>must</b>: expresses a confident conclusion from the evidence.<br>✘ <b>can't</b>: expresses the opposite conclusion, that it's impossible. <i>She can't be on a call; her phone is off. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>She mustn't be on a call. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>She must to be on a call.</i>",
+    "✔ <b>must</b>: expresses a confident conclusion based on his usual behaviour.<br>✘ <b>can't</b>: expresses the opposite conclusion, the wrong meaning here. <i>This delay can't be unusual for him; he's always late. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>This delay mustn't be unusual. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>This delay must to be unusual.</i>",
+    "✔ <b>can't</b>: expresses a confident conclusion that something is impossible.<br>✘ <b>must</b>: expresses the opposite conclusion, the wrong meaning here. <i>That must be right; I checked it twice. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>That mustn't be right. (a rule, not a conclusion)</i><br>✘ <b>can't to</b>: modals are never followed by to. <i>That can't to be right.</i>",
+    "✔ <b>can't</b>: expresses a confident conclusion that it's impossible so soon.<br>✘ <b>must</b>: expresses the opposite conclusion, the wrong meaning here. <i>She must know all the clients already. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>She mustn't know the clients. (a rule, not a conclusion)</i><br>✘ <b>can't to</b>: modals are never followed by to. <i>She can't to know all the clients.</i>",
+    "✔ <b>can't</b>: expresses a confident conclusion that it's unlikely given his age.<br>✘ <b>must</b>: expresses the opposite conclusion, the wrong meaning here. <i>He must have that much experience already. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>He mustn't have that much experience. (a rule, not a conclusion)</i><br>✘ <b>can't to</b>: modals are never followed by to. <i>He can't to have that experience.</i>",
+    "✔ <b>can't</b>: expresses a confident conclusion that it's unlikely to be correct.<br>✘ <b>must</b>: expresses the opposite conclusion, the wrong meaning here. <i>This price must be correct; I checked the catalogue. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>This price mustn't be correct. (a rule, not a conclusion)</i><br>✘ <b>can't to</b>: modals are never followed by to. <i>This price can't to be correct.</i>",
+    "✔ <b>might</b>: expresses a reasonable but uncertain possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>Someone must to still be in the building.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>Someone cans still be in the building.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>Someone is mighting be in the building.</i>",
+    "✔ <b>could</b>: expresses a reasonable but uncertain possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>The shipment must to arrive today.</i><br>✘ <b>coulding</b>: not a valid form of could. <i>The shipment is coulding arrive.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>The shipment cans arrive today.</i>",
+    "✔ <b>might</b>: expresses an uncertain future possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>It must to rain later.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>It is mighting rain later.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>It cans rain later.</i>",
+    "✔ <b>could</b>: expresses an uncertain possibility worth checking.<br>✘ <b>must to</b>: modals are never followed by to. <i>The figures must to be wrong.</i><br>✘ <b>coulding</b>: not a valid form of could. <i>The figures are coulding be wrong.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>The figures cans be wrong.</i>",
+    "✔ <b>might</b>: expresses an uncertain, tentative possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>She must to be in a meeting.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>She is mighting be in a meeting.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>She cans be in a meeting.</i>",
+    "✔ <b>may</b>: expresses a reasonable possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>The client must to already know.</i><br>✘ <b>mays</b>: not a valid form; may never takes -s. <i>The client mays already know.</i><br>✘ <b>maying</b>: not a valid form of may. <i>The client is maying already know.</i>",
+    "✔ <b>might</b>: expresses a tentative possibility worth checking.<br>✘ <b>must to</b>: modals are never followed by to. <i>This must to be the wrong file.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>This is mighting be the wrong file.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>This cans be the wrong file.</i>",
+    "✔ <b>must</b>: expresses a confident conclusion based on multiple reports.<br>✘ <b>can't</b>: expresses the opposite conclusion, the wrong meaning here. <i>The server can't be down; I just used it. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>The server mustn't be down. (a rule, not a conclusion)</i><br>✘ <b>must to</b>: modals are never followed by to. <i>The server must to be down.</i>",
+    "✔ <b>can't</b>: expresses a confident conclusion that it's unlikely to be true.<br>✘ <b>must</b>: expresses the opposite conclusion, the wrong meaning here. <i>That explanation must be true; it matches the report. (opposite meaning)</i><br>✘ <b>mustn't</b>: expresses prohibition, not deduction. <i>That explanation mustn't be true. (a rule, not a conclusion)</i><br>✘ <b>can't to</b>: modals are never followed by to. <i>That explanation can't to be true.</i>",
+    "✔ <b>must have</b>: expresses a confident conclusion about a past situation.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past; must alone cannot. <i>Everyone must gone home. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>Everyone musted have gone home.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>Everyone must has gone home.</i>",
+    "✔ <b>should have</b>: expresses criticism about a past action that didn't happen.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>You should tell me earlier. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>You should has told me.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>You shoulded have told me.</i>",
+    "✔ <b>needn't have</b>: expresses that the action happened but was unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct form is simply didn't need to, without have. <i>She didn't need to have bought it. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>She needn't has bought it.</i><br>✘ <b>need not have to</b>: not a standard English combination; have to shouldn't follow needn't have. <i>She need not have to bought it.</i>",
+    "✔ <b>must have</b>: expresses a confident conclusion about a past event.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past. <i>He must seen the message. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>He musted have seen it.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>He must has seen it.</i>",
+    "✔ <b>can't have</b>: expresses a confident conclusion that something didn't happen.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>I can't left the stove on. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>I couldn't has left it on.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>I can't has left it on.</i>",
+    "✔ <b>should have</b>: expresses criticism about a missed past opportunity.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>We should book the flights earlier. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>We should has booked them.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>We shoulded have booked them.</i>",
+    "✔ <b>needn't have</b>: expresses that hiring happened but turned out to be unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>They didn't need to have hired extra staff. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>They needn't has hired extra staff.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>They need not have to hired extra staff.</i>",
+    "✔ <b>can't have</b>: expresses a confident conclusion that something was impossible.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>That can't been her. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>That couldn't has been her.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>That can't has been her.</i>",
+    "✔ <b>can't have</b>: expresses a confident conclusion that forgetting is unlikely.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>He can't forgotten the password. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>He couldn't has forgotten it.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>He can't has forgotten it.</i>",
+    "✔ <b>should have</b>: expresses criticism about a missed past step.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>You should check the figures first. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>You should has checked them.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>You shoulded have checked them.</i>",
+    "✔ <b>must have</b>: expresses a confident conclusion about a past event.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past. <i>She must taken the earlier train. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>She musted have taken it.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>She must has taken it.</i>",
+    "✔ <b>needn't have</b>: expresses that printing happened but was unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>We didn't need to have printed so many. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>We needn't has printed so many.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>We need not have to printed so many.</i>",
+    "✔ <b>can't have</b>: expresses a confident conclusion that catching the train was impossible.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>He can't caught the last train. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>He couldn't has caught it.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>He can't has caught it.</i>",
+    "✔ <b>should have</b>: expresses regret about a missed past action.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>I should ask for help sooner. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>I should has asked sooner.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>I shoulded have asked sooner.</i>",
+    "✔ <b>can't have</b>: expresses a confident conclusion that leaving already is unlikely, given the evidence.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>They can't left already. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>They couldn't has left already.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>They can't has left already.</i>",
+    "✔ <b>needn't have</b>: expresses that worrying happened but turned out to be unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>She didn't need to have worried. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>She needn't has worried.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>She need not have to worried.</i>",
+    "✔ <b>needn't have</b>: expresses that working all weekend was unnecessary, in hindsight.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>The team didn't need to have worked all weekend. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>The team needn't has worked all weekend.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>The team need not have to worked all weekend.</i>",
+    "✔ <b>must have</b>: expresses a confident conclusion about a past situation.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past. <i>He must known about the merger. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>He musted have known about it.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>He must has known about it.</i>",
+    "✔ <b>should have</b>: expresses that waiting was unnecessary, with hindsight.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>You should wait for me. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>You should has waited for me.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>You shoulded have waited for me.</i>",
+    "✔ <b>can't have</b>: expresses a confident conclusion that coincidence is very unlikely.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>It can't been a coincidence. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>It couldn't has been a coincidence.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>It can't has been a coincidence.</i>"
+  ],
+  "full": "<h3>Modal verbs: the full rule</h3>\n<p>Modals (must, have to, should, can, could, may, might) never take -s, and except for ought to and have to, they are never followed by to. To refer to the past, use have + past participle.</p>\n<p><b>1. Obligation: must / have to</b></p>\n<ul><li><i>You must sign in.</i> (a rule) <i>She has to sign in.</i> (an external requirement)</li><li>must has no past or future form: use <i>had to</i> and <i>will have to</i>.</li></ul>\n<p><b>2. Prohibition: mustn't / may not</b></p>\n<ul><li><i>You must not smoke here.</i> A strict rule.</li><li>Trap: <i>don't have to</i> means no obligation, the opposite of a prohibition.</li></ul>\n<p><b>3. No obligation: don't have to / needn't</b></p>\n<ul><li><i>You don't need to come.</i> <i>You needn't worry.</i> (needn't is followed by the base verb, no to)</li></ul>\n<p><b>4. Permission & ability: can / could / may / be allowed to</b></p>\n<ul><li><i>May I leave early?</i> (polite permission) <i>She could swim at five.</i> (past ability)</li></ul>\n<p><b>5. Advice: should / ought to / had better</b></p>\n<ul><li><i>You should check this.</i> <i>You ought to check this.</i> <i>You had better check this.</i> (had better: urgent, with a clear consequence)</li></ul>\n<p><b>6. Deduction, present: must / can't / might / could / may</b></p>\n<ul><li><i>She must be busy.</i> (confident) <i>That can't be true.</i> (confident, impossible) <i>He might be in a meeting.</i> (uncertain)</li></ul>\n<p><b>7. Past modals: must have / should have / needn't have / can't have</b></p>\n<ul><li><i>He must have left.</i> (deduction) <i>You should have told me.</i> (criticism) <i>She needn't have worried.</i> (unnecessary action that happened)</li></ul>",
+  "q": [
+    [
+      "All candidates ___ provide a government-issued ID before the test begins.",
+      "must",
+      "musts",
+      "having to",
+      "must to"
+    ],
+    [
+      "Yesterday, every employee ___ complete an extra training session.",
+      "had to",
+      "must",
+      "musted",
+      "has to"
+    ],
+    [
+      "Next quarter, every branch ___ submit its figures earlier.",
+      "will have to",
+      "must",
+      "musting",
+      "have"
+    ],
+    [
+      "After the merger, managers ___ report to two directors instead of one.",
+      "will have to",
+      "must",
+      "having to",
+      "has to"
+    ],
+    [
+      "The new regulation means every supplier ___ submit quarterly reports.",
+      "must",
+      "musting",
+      "must to",
+      "musts"
+    ],
+    [
+      "In the past, interns ___ work without pay, but that rule has changed.",
+      "had to",
+      "must",
+      "musted",
+      "have to"
+    ],
+    [
+      "You ___ wear a hard hat whenever you are on the construction site.",
+      "must",
+      "musting",
+      "musts",
+      "must to"
+    ],
+    [
+      "Because of the strict deadline last month, the whole team ___ work through the weekend.",
+      "had to",
+      "must",
+      "musted",
+      "having to"
+    ],
+    [
+      "If the shipment is delayed again, we ___ find a new supplier.",
+      "will have to",
+      "must",
+      "having to",
+      "must to"
+    ],
+    [
+      "Every new hire ___ attend the orientation session on their first day.",
+      "must",
+      "musts",
+      "must to",
+      "musting"
+    ],
+    [
+      "She ___ redo the entire spreadsheet because of a formatting error.",
+      "has to",
+      "musts",
+      "must to",
+      "musting"
+    ],
+    [
+      "Every applicant ___ submit two reference letters.",
+      "has to",
+      "must to",
+      "musts",
+      "having to"
+    ],
+    [
+      "The manual states that operators ___ wear protective goggles at all times.",
+      "must",
+      "musts",
+      "must to",
+      "musting"
+    ],
+    [
+      "Because the server crashed, the IT team ___ rebuild the database from scratch last night.",
+      "had to",
+      "must",
+      "musted",
+      "has to"
+    ],
+    [
+      "If demand keeps rising, the factory ___ hire more staff next year.",
+      "will have to",
+      "must",
+      "having to",
+      "must to"
+    ],
+    [
+      "All drivers ___ carry proof of insurance in their vehicle.",
+      "must",
+      "musts",
+      "musting",
+      "must to"
+    ],
+    [
+      "She ___ reschedule the meeting because two directors were unavailable.",
+      "had to",
+      "must",
+      "musted",
+      "have to"
+    ],
+    [
+      "Once the new system goes live, employees ___ log in using two-factor authentication.",
+      "will have to",
+      "must",
+      "musting",
+      "has to"
+    ],
+    [
+      "This machine ___ be serviced every six months according to the manual.",
+      "must",
+      "musts",
+      "must to",
+      "musting"
+    ],
+    [
+      "Last year, the company ___ relocate its warehouse due to rising rent.",
+      "had to",
+      "must",
+      "musted",
+      "has to"
+    ],
+    [
+      "You ___ smoke anywhere inside the building; it is strictly forbidden.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "musting not"
+    ],
+    [
+      "Visitors ___ enter the laboratory without proper authorization.",
+      "must not",
+      "don't have to",
+      "may not have to",
+      "mustn't to"
+    ],
+    [
+      "According to company policy, staff ___ share client data with third parties.",
+      "must not",
+      "don't need to",
+      "mustn't to",
+      "not must"
+    ],
+    [
+      "I'm afraid you ___ take photographs inside the museum.",
+      "may not",
+      "don't have to",
+      "mayn't to",
+      "may to not"
+    ],
+    [
+      "Passengers ___ use mobile phones during takeoff and landing.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "not have to"
+    ],
+    [
+      "You ___ park in the reserved spaces without a permit.",
+      "must not",
+      "don't have to",
+      "haven't to",
+      "mustn't to"
+    ],
+    [
+      "Employees ___ remove company equipment from the premises.",
+      "must not",
+      "don't have to",
+      "hasn't to",
+      "mustn't to"
+    ],
+    [
+      "Under the new rule, contractors ___ subcontract any part of this project.",
+      "may not",
+      "don't have to",
+      "mayn't to",
+      "not may"
+    ],
+    [
+      "She told her team they ___ discuss the merger with anyone outside the company.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "doesn't have to"
+    ],
+    [
+      "Children under twelve ___ enter the pool area without an adult.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "not must"
+    ],
+    [
+      "This door ___ be blocked at any time; it is a fire exit.",
+      "must not",
+      "don't have to",
+      "cannot to",
+      "mustn't to"
+    ],
+    [
+      "Staff ___ use the service elevator for personal deliveries.",
+      "must not",
+      "don't need to",
+      "mustn't to",
+      "haven't to"
+    ],
+    [
+      "According to the contract, the supplier ___ change the agreed price without written consent.",
+      "may not",
+      "doesn't have to",
+      "mayn't to",
+      "not may"
+    ],
+    [
+      "You ___ leave the test room once the exam has started.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "not have to"
+    ],
+    [
+      "The guard reminded us that we ___ bring bags into the exhibition hall.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "haven't to"
+    ],
+    [
+      "Under the dress code, employees ___ wear sandals in the office.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "hasn't to"
+    ],
+    [
+      "The sign clearly states that customers ___ bring outside food into the cinema.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "not must"
+    ],
+    [
+      "Given the confidentiality clause, consultants ___ reveal the client's identity.",
+      "may not",
+      "don't have to",
+      "mayn't to",
+      "not may"
+    ],
+    [
+      "Drivers ___ exceed the speed limit in the loading zone.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "haven't to"
+    ],
+    [
+      "The policy states that interns ___ access confidential files without supervision.",
+      "must not",
+      "don't have to",
+      "mustn't to",
+      "not must"
+    ],
+    [
+      "You ___ attend the meeting if you're busy; it's optional.",
+      "don't have to",
+      "must not",
+      "don't has to",
+      "haven't to"
+    ],
+    [
+      "Employees ___ work on public holidays unless they choose to.",
+      "don't have to",
+      "must not",
+      "doesn't have to",
+      "haven't to"
+    ],
+    [
+      "Since the deadline was extended, we ___ finish the report today.",
+      "don't need to",
+      "must not",
+      "needn't to",
+      "doesn't need to"
+    ],
+    [
+      "You ___ bring your own laptop; we provide one for every participant.",
+      "don't need to",
+      "must not",
+      "needn't to",
+      "not need to"
+    ],
+    [
+      "He ___ submit the form again since it was already approved last week.",
+      "doesn't need to",
+      "mustn't",
+      "needn't to",
+      "don't need to"
+    ],
+    [
+      "Members ___ pay extra for parking; it is included in the fee.",
+      "don't have to",
+      "mustn't",
+      "haven't to",
+      "don't has to"
+    ],
+    [
+      "You needn't ___ about the delay; it has already been resolved.",
+      "worry",
+      "worrying",
+      "to worry",
+      "worried"
+    ],
+    [
+      "Since the system updates automatically, technicians ___ install patches manually.",
+      "don't need to",
+      "mustn't",
+      "needn't to",
+      "doesn't need to"
+    ],
+    [
+      "Guests ___ check out before noon; late check-out is free this weekend.",
+      "don't have to",
+      "must not",
+      "haven't to",
+      "don't has to"
+    ],
+    [
+      "She ___ ask permission to leave early; she's the manager.",
+      "doesn't have to",
+      "mustn't",
+      "haven't to",
+      "don't have to"
+    ],
+    [
+      "Candidates ___ bring a calculator; the test center provides one.",
+      "don't need to",
+      "mustn't",
+      "needn't to",
+      "not need"
+    ],
+    [
+      "You needn't ___ for the results; they will be e-mailed automatically.",
+      "wait",
+      "waiting",
+      "to wait",
+      "waited"
+    ],
+    [
+      "We ___ renew the license this year because it's still valid until next spring.",
+      "don't need to",
+      "mustn't",
+      "needn't to",
+      "doesn't need to"
+    ],
+    [
+      "As a loyalty member, you ___ pay the booking fee.",
+      "don't have to",
+      "must not",
+      "haven't to",
+      "don't has to"
+    ],
+    [
+      "He ___ attend both sessions; one is enough to get the certificate.",
+      "doesn't need to",
+      "mustn't",
+      "needn't to",
+      "don't need to"
+    ],
+    [
+      "You ___ repeat the whole presentation; just update the last two slides.",
+      "don't need to",
+      "mustn't",
+      "needn't to",
+      "doesn't need to"
+    ],
+    [
+      "Since the invoice was paid in advance, the client ___ send a reminder.",
+      "doesn't need to",
+      "mustn't",
+      "needn't to",
+      "don't need to"
+    ],
+    [
+      "You needn't ___ your badge once you are inside the building.",
+      "show",
+      "showing",
+      "to show",
+      "shown"
+    ],
+    [
+      "Interns ___ complete the advanced module; it is optional for their level.",
+      "don't have to",
+      "must not",
+      "haven't to",
+      "don't has to"
+    ],
+    [
+      "We ___ reserve a table in advance; walk-ins are always welcome here.",
+      "don't need to",
+      "must not",
+      "needn't to",
+      "doesn't need to"
+    ],
+    [
+      "___ I use your phone? Mine just died.",
+      "May",
+      "Must",
+      "Should",
+      "Would"
+    ],
+    [
+      "Employees ___ leave early on Fridays if their work is complete.",
+      "may",
+      "must",
+      "should",
+      "ought"
+    ],
+    [
+      "When she was younger, she ___ speak three languages fluently.",
+      "could",
+      "can",
+      "may",
+      "might"
+    ],
+    [
+      "___ you pass the salt, please?",
+      "Could",
+      "Must",
+      "Shall",
+      "Ought"
+    ],
+    [
+      "Staff ___ access the rooftop terrace during lunch hours.",
+      "are allowed to",
+      "must",
+      "should",
+      "can to"
+    ],
+    [
+      "By next year, interns ___ apply for permanent positions.",
+      "will be allowed to",
+      "may",
+      "can to",
+      "allowing to"
+    ],
+    [
+      "He ___ lift over fifty kilos before his injury.",
+      "could",
+      "can",
+      "may",
+      "might"
+    ],
+    [
+      "___ I ask you a quick question before the call starts?",
+      "May",
+      "Must",
+      "Should",
+      "Ought"
+    ],
+    [
+      "Guests ___ bring one additional person to the event.",
+      "are allowed to",
+      "must",
+      "can to",
+      "allow to"
+    ],
+    [
+      "In the past, only managers ___ approve refunds over $500.",
+      "could",
+      "can",
+      "may",
+      "might"
+    ],
+    [
+      "___ we use the conference room this afternoon?",
+      "Could",
+      "Must",
+      "Should",
+      "Ought"
+    ],
+    [
+      "With the new badge, contractors ___ enter after 6 p.m.",
+      "are allowed to",
+      "must",
+      "can to",
+      "allow to"
+    ],
+    [
+      "She ___ speak fluent Mandarin after two years abroad.",
+      "can",
+      "could",
+      "may",
+      "might"
+    ],
+    [
+      "___ I take tomorrow off? I have a doctor's appointment.",
+      "May",
+      "Must",
+      "Should",
+      "Ought"
+    ],
+    [
+      "Before the policy changed, employees ___ work from home only one day a week.",
+      "could",
+      "can",
+      "may",
+      "might"
+    ],
+    [
+      "Once certified, technicians ___ operate the new equipment unsupervised.",
+      "will be allowed to",
+      "may",
+      "can to",
+      "allowing to"
+    ],
+    [
+      "___ you give me a hand with these boxes?",
+      "Could",
+      "Must",
+      "Should",
+      "Ought"
+    ],
+    [
+      "Members of the club ___ use the gym facilities free of charge.",
+      "may",
+      "must",
+      "should",
+      "ought"
+    ],
+    [
+      "As a child, he ___ already read at the age of four.",
+      "could",
+      "can",
+      "may",
+      "might"
+    ],
+    [
+      "Senior staff ___ approve expenses over the usual limit.",
+      "are allowed to",
+      "must",
+      "can to",
+      "allow to"
+    ],
+    [
+      "You ___ back up your files before updating the software.",
+      "should",
+      "should to",
+      "shoulds",
+      "had better to"
+    ],
+    [
+      "If you want the contract approved quickly, you ___ send it today.",
+      "had better",
+      "had better to",
+      "better had",
+      "should to"
+    ],
+    [
+      "Applicants ___ to proofread their résumé carefully before submitting it.",
+      "ought",
+      "should to",
+      "had better to",
+      "oughts"
+    ],
+    [
+      "You ___ arrive early; the parking lot fills up fast.",
+      "had better",
+      "had better to",
+      "should to",
+      "better"
+    ],
+    [
+      "We ___ inform the client about the delay as soon as possible.",
+      "should",
+      "should to",
+      "shoulds",
+      "had better to"
+    ],
+    [
+      "You ___ not ignore this warning; it could void the warranty.",
+      "had better",
+      "should better",
+      "ought better",
+      "had better to"
+    ],
+    [
+      "Employees ___ to report any safety issues immediately.",
+      "ought",
+      "should to",
+      "oughts",
+      "had better to"
+    ],
+    [
+      "If the printer keeps jamming, you ___ call IT support.",
+      "should",
+      "should to",
+      "shoulds",
+      "had ought"
+    ],
+    [
+      "You ___ double-check the figures before sending the invoice.",
+      "should",
+      "should to",
+      "shoulds",
+      "had ought"
+    ],
+    [
+      "Given the storm warning, we ___ leave the office early today.",
+      "had better",
+      "had better to",
+      "should better",
+      "better had"
+    ],
+    [
+      "Visitors ___ to follow the safety instructions posted at the entrance.",
+      "ought",
+      "should to",
+      "oughts",
+      "had better to"
+    ],
+    [
+      "You ___ not rely only on verbal agreements in business.",
+      "should",
+      "should to",
+      "shoulds",
+      "oughts"
+    ],
+    [
+      "If the client calls again, you ___ apologize for the delay first.",
+      "should",
+      "should to",
+      "shoulds",
+      "had better to"
+    ],
+    [
+      "You ___ finish this today, or you'll fall behind schedule.",
+      "had better",
+      "had better to",
+      "should better",
+      "better"
+    ],
+    [
+      "Staff ___ to wear their badges at all times on site.",
+      "ought",
+      "should to",
+      "oughts",
+      "had better to"
+    ],
+    [
+      "We ___ consider a backup supplier in case of delays.",
+      "should",
+      "should to",
+      "shoulds",
+      "had ought"
+    ],
+    [
+      "You ___ not open that attachment; it looks suspicious.",
+      "should",
+      "should to",
+      "shoulds",
+      "oughts"
+    ],
+    [
+      "Given how tight the budget is, we ___ cut unnecessary expenses now.",
+      "had better",
+      "had better to",
+      "should better",
+      "better had"
+    ],
+    [
+      "Managers ___ to review each report before it is sent out.",
+      "ought",
+      "should to",
+      "oughts",
+      "had better to"
+    ],
+    [
+      "You ___ keep a copy of every signed contract.",
+      "should",
+      "should to",
+      "shoulds",
+      "had better to"
+    ],
+    [
+      "She hasn't answered any calls all day; she ___ be very busy.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "He's wearing a suit and carrying a briefcase; he ___ be a sales rep.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "The lights are off and no one is answering; the office ___ be closed already.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "That ___ be the new intern; I don't recognize him.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "It ___ be a mistake; the invoice amount looks far too high.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "The line has been busy for an hour; she ___ be on a call.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "He never misses a deadline, so this delay ___ be unusual for him.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "That ___ be right; the total doesn't add up at all.",
+      "can't",
+      "must",
+      "mustn't",
+      "can't to"
+    ],
+    [
+      "She's barely been here a week; she ___ know all the clients yet.",
+      "can't",
+      "must",
+      "mustn't",
+      "can't to"
+    ],
+    [
+      "He's only twenty; he ___ have that much experience already.",
+      "can't",
+      "must",
+      "mustn't",
+      "can't to"
+    ],
+    [
+      "This price ___ be correct; it's far below the market rate.",
+      "can't",
+      "must",
+      "mustn't",
+      "can't to"
+    ],
+    [
+      "There's a light on upstairs; someone ___ still be in the building.",
+      "might",
+      "must to",
+      "cans",
+      "mighting"
+    ],
+    [
+      "The shipment ___ arrive today, but I'm not completely sure.",
+      "could",
+      "must to",
+      "coulding",
+      "cans"
+    ],
+    [
+      "It ___ rain later, so bring an umbrella just in case.",
+      "might",
+      "must to",
+      "mighting",
+      "cans"
+    ],
+    [
+      "The figures ___ be wrong; I'd recommend double-checking them.",
+      "could",
+      "must to",
+      "coulding",
+      "cans"
+    ],
+    [
+      "She ___ be in a meeting, but let's try calling again.",
+      "might",
+      "must to",
+      "mighting",
+      "cans"
+    ],
+    [
+      "The client ___ already know about the delay; someone may have told them.",
+      "may",
+      "must to",
+      "mays",
+      "maying"
+    ],
+    [
+      "This ___ be the wrong file; let me check the name again.",
+      "might",
+      "must to",
+      "mighting",
+      "cans"
+    ],
+    [
+      "The server ___ be down; several people have reported the same issue.",
+      "must",
+      "can't",
+      "mustn't",
+      "must to"
+    ],
+    [
+      "That explanation ___ be true; it contradicts everything we were told.",
+      "can't",
+      "must",
+      "mustn't",
+      "can't to"
+    ],
+    [
+      "The lights were off and the door was locked; everyone ___ already gone home.",
+      "must have",
+      "must",
+      "musted have",
+      "must has"
+    ],
+    [
+      "You ___ told me earlier; I could have helped you prepare.",
+      "should have",
+      "should",
+      "should has",
+      "shoulded have"
+    ],
+    [
+      "She bought a new printer, but she ___; the old one still worked fine.",
+      "needn't have",
+      "didn't need to have",
+      "needn't has",
+      "need not have to"
+    ],
+    [
+      "He ___ seen the message; he replied within a minute of it being sent.",
+      "must have",
+      "must",
+      "musted have",
+      "must has"
+    ],
+    [
+      "I ___ left the stove on; the house would have burned down.",
+      "can't have",
+      "can't",
+      "couldn't has",
+      "can't has"
+    ],
+    [
+      "We ___ booked the flights earlier; the prices have doubled since then.",
+      "should have",
+      "should",
+      "should has",
+      "shoulded have"
+    ],
+    [
+      "They ___ hired extra staff for the busy season, but sales were lower than expected.",
+      "needn't have",
+      "didn't need to have",
+      "needn't has",
+      "need not have to"
+    ],
+    [
+      "That ___ been her on the call; she was in Tokyo at the time.",
+      "can't have",
+      "can't",
+      "couldn't has",
+      "can't has"
+    ],
+    [
+      "He ___ forgotten the password; he's used it every day for years.",
+      "can't have",
+      "can't",
+      "couldn't has",
+      "can't has"
+    ],
+    [
+      "You ___ checked the figures before sending the report; now we have to redo it.",
+      "should have",
+      "should",
+      "should has",
+      "shoulded have"
+    ],
+    [
+      "She ___ taken the earlier train; she arrived two hours before the meeting.",
+      "must have",
+      "must",
+      "musted have",
+      "must has"
+    ],
+    [
+      "We ___ printed so many copies; most of them were never used.",
+      "needn't have",
+      "didn't need to have",
+      "needn't has",
+      "need not have to"
+    ],
+    [
+      "He ___ caught the last train; it had already left by the time he reached the station.",
+      "can't have",
+      "can't",
+      "couldn't has",
+      "can't has"
+    ],
+    [
+      "I ___ asked for help sooner; the project is now badly behind schedule.",
+      "should have",
+      "should",
+      "should has",
+      "shoulded have"
+    ],
+    [
+      "They ___ left already; their coats are still on the chairs.",
+      "can't have",
+      "can't",
+      "couldn't has",
+      "can't has"
+    ],
+    [
+      "She ___ worried about the test; she passed with the highest score in her group.",
+      "needn't have",
+      "didn't need to have",
+      "needn't has",
+      "need not have to"
+    ],
+    [
+      "The team ___ worked all weekend; the client moved the deadline back.",
+      "needn't have",
+      "didn't need to have",
+      "needn't has",
+      "need not have to"
+    ],
+    [
+      "He ___ known about the merger before it was announced; his resignation was too well timed.",
+      "must have",
+      "must",
+      "musted have",
+      "must has"
+    ],
+    [
+      "You ___ waited for me; I could have told you the meeting was cancelled.",
+      "should have",
+      "should",
+      "should has",
+      "shoulded have"
+    ],
+    [
+      "It ___ been a coincidence; the numbers match exactly.",
+      "can't have",
+      "can't",
+      "couldn't has",
+      "can't has"
+    ]
+  ]
+}
