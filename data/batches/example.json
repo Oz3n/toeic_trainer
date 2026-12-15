@@ -1,0 +1,9 @@
+{
+  "type": "delta",
+  "rule": "Time markers",
+  "partLabel": "7. Advanced linking adverbs",
+  "q": [
+    ["By the time she arrives, we ___ left.", "will have", "have", "had", "will", "✔ <b>will have</b>: future perfect..."],
+    ["...", "...", "...", "...", "...", "..."]
+  ]
+}
