@@ -1,0 +1,13 @@
+name: Rebuild manifest
+on:
+  push:
+    paths: ["data/rules/**", "data/batches/**"]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          files=$(ls data/rules/*.json data/batches/*.json 2>/dev/null | jq -R . | jq -s .)
+          echo "{\"files\": $files}" > data/manifest.json
+      - uses: stefanzweifel/git-auto-commit-action@v5
