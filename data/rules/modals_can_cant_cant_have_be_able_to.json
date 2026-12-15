@@ -24,7 +24,7 @@
         "cans speak",
         "can to speak",
         "does can speak",
-        "✔ <b>can speak</b>: modals never take -s in the third person singular and are followed by a bare infinitive..<br>✘ <b>cans speak</b>: ungrammatical because modal verbs never take a third-person -s ending.. <i>She can speak German fluently. (no -s on can)</i><br>✘ <b>can to speak</b>: ungrammatical because 'can' is followed by an infinitive without 'to'.. <i>He can analyze complex datasets. (bare infinitive)</i><br>✘ <b>does can speak</b>: ungrammatical because modals never use the auxiliary 'do/does'.. <i>Can he code in Python? (subject-modal inversion)</i>"
+        "✔ <b>can speak</b>: modals never take -s in the third person singular and are followed by a bare infinitive.<br>✘ <b>cans speak</b>: ungrammatical because modal verbs never take a third-person -s ending. <i>She can speak German fluently. (no -s on can)</i><br>✘ <b>can to speak</b>: ungrammatical because 'can' is followed by an infinitive without 'to'. <i>He can analyze complex datasets. (bare infinitive)</i><br>✘ <b>does can speak</b>: ungrammatical because modals never use the auxiliary 'do/does'. <i>Can he code in Python? (subject-modal inversion)</i>"
       ],
       [
         "___ you send me the updated quarterly budget before noon?",
@@ -32,7 +32,7 @@
         "Do can",
         "Are can",
         "Can to",
-        "✔ <b>Can</b>: questions with modals invert the subject and the modal directly without 'do'..<br>✘ <b>Do can</b>: ungrammatical because modals never combine with the auxiliary 'do'.. <i>Can you forward the invoice? (no auxiliary do)</i><br>✘ <b>Are can</b>: ungrammatical because 'be' cannot precede the modal 'can'.. <i>Are you able to send it today? (using be able to)</i><br>✘ <b>Can to</b>: ungrammatical because 'can' is never followed by 'to'.. <i>Can she attend the briefing? (bare infinitive)</i>"
+        "✔ <b>Can</b>: questions with modals invert the subject and the modal directly without 'do'.<br>✘ <b>Do can</b>: ungrammatical because modals never combine with the auxiliary 'do'. <i>Can you forward the invoice? (no auxiliary do)</i><br>✘ <b>Are can</b>: ungrammatical because 'be' cannot precede the modal 'can'. <i>Are you able to send it today? (using be able to)</i><br>✘ <b>Can to</b>: ungrammatical because 'can' is never followed by 'to'. <i>Can she attend the briefing? (bare infinitive)</i>"
       ],
       [
         "The technician ___ the server issue before the morning shift started.",
@@ -40,7 +40,7 @@
         "could had resolved",
         "could resolved",
         "could to resolve",
-        "✔ <b>could have resolved</b>: past modal constructions use 'modal + have + past participle'..<br>✘ <b>could had resolved</b>: ungrammatical because modals are followed by bare infinitive 'have', never 'had'.. <i>She could have finished earlier. (modal + have + V-ed)</i><br>✘ <b>could resolved</b>: ungrammatical because a modal cannot be followed directly by a past participle.. <i>They could resolve the issue quickly. (modal + bare infinitive)</i><br>✘ <b>could to resolve</b>: ungrammatical because 'could' cannot be followed by 'to'.. <i>He could help us tomorrow. (bare infinitive)</i>"
+        "✔ <b>could have resolved</b>: past modal constructions use 'modal + have + past participle'.<br>✘ <b>could had resolved</b>: ungrammatical because modals are followed by bare infinitive 'have', never 'had'. <i>She could have finished earlier. (modal + have + V-ed)</i><br>✘ <b>could resolved</b>: ungrammatical because a modal cannot be followed directly by a past participle. <i>They could resolve the issue quickly. (modal + bare infinitive)</i><br>✘ <b>could to resolve</b>: ungrammatical because 'could' cannot be followed by 'to'. <i>He could help us tomorrow. (bare infinitive)</i>"
       ],
       [
         "She ___ attend the board meeting in Frankfurt next week due to a scheduling conflict.",
@@ -48,7 +48,7 @@
         "doesn't can",
         "can't to",
         "not can",
-        "✔ <b>cannot</b>: negative modals attach 'not' directly to the modal without using 'do'..<br>✘ <b>doesn't can</b>: ungrammatical because modals never take the auxiliary 'doesn't'.. <i>She cannot join the call today. (no auxiliary does)</i><br>✘ <b>can't to</b>: ungrammatical because 'can't' is followed by a bare infinitive without 'to'.. <i>We can't approve the expense yet. (bare infinitive)</i><br>✘ <b>not can</b>: ungrammatical word order in English.. <i>They cannot submit late applications. (modal + not)</i>"
+        "✔ <b>cannot</b>: negative modals attach 'not' directly to the modal without using 'do'.<br>✘ <b>doesn't can</b>: ungrammatical because modals never take the auxiliary 'doesn't'. <i>She cannot join the call today. (no auxiliary does)</i><br>✘ <b>can't to</b>: ungrammatical because 'can't' is followed by a bare infinitive without 'to'. <i>We can't approve the expense yet. (bare infinitive)</i><br>✘ <b>not can</b>: ungrammatical word order in English. <i>They cannot submit late applications. (modal + not)</i>"
       ],
       [
         "All employees ___ the updated safety guidelines on the company intranet.",
@@ -56,7 +56,7 @@
         "can accessing",
         "can to access",
         "can accessed",
-        "✔ <b>can access</b>: modals are followed directly by the base form (bare infinitive) of the main verb..<br>✘ <b>can accessing</b>: ungrammatical because a modal cannot be followed directly by an -ing form without 'be'.. <i>Employees can be accessing the portal remotely. (requires 'be')</i><br>✘ <b>can to access</b>: ungrammatical because 'can' never takes 'to' before the verb.. <i>Staff can download the manual anytime. (bare infinitive)</i><br>✘ <b>can accessed</b>: ungrammatical because a modal cannot be followed directly by a past participle without 'have' or 'be'.. <i>The files can be accessed online. (passive requires 'be')</i>"
+        "✔ <b>can access</b>: modals are followed directly by the base form (bare infinitive) of the main verb.<br>✘ <b>can accessing</b>: ungrammatical because a modal cannot be followed directly by an -ing form without 'be'. <i>Employees can be accessing the portal remotely. (requires 'be')</i><br>✘ <b>can to access</b>: ungrammatical because 'can' never takes 'to' before the verb. <i>Staff can download the manual anytime. (bare infinitive)</i><br>✘ <b>can accessed</b>: ungrammatical because a modal cannot be followed directly by a past participle without 'have' or 'be'. <i>The files can be accessed online. (passive requires 'be')</i>"
       ],
       [
         "___ the regional director approve travel expenses over €1,000?",
@@ -64,7 +64,7 @@
         "Does",
         "Is",
         "Has",
-        "✔ <b>Can</b>: questions about permission or authority with 'can' place the modal before the subject..<br>✘ <b>Does</b>: incomplete without a main verb and wrong auxiliary when asking about modal permission with 'can'.. <i>Does she have authority to approve it? (uses main verb 'have')</i><br>✘ <b>Is</b>: ungrammatical before a subject + bare infinitive ('approve').. <i>Is she able to approve expenses? (requires 'able to')</i><br>✘ <b>Has</b>: ungrammatical with a bare infinitive ('approve').. <i>Has she approved the budget? (requires past participle)</i>"
+        "✔ <b>Can</b>: questions about permission or authority with 'can' place the modal before the subject.<br>✘ <b>Does</b>: incomplete without a main verb and wrong auxiliary when asking about modal permission with 'can'. <i>Does she have authority to approve it? (uses main verb 'have')</i><br>✘ <b>Is</b>: ungrammatical before a subject + bare infinitive ('approve'). <i>Is she able to approve expenses? (requires 'able to')</i><br>✘ <b>Has</b>: ungrammatical with a bare infinitive ('approve'). <i>Has she approved the budget? (requires past participle)</i>"
       ],
       [
         "Mr. Weber ___ the contract yesterday if he had checked his inbox.",
@@ -72,7 +72,7 @@
         "could sign to",
         "cans have signed",
         "did can sign",
-        "✔ <b>could have signed</b>: follows the exact pattern 'modal + have + past participle' for an unrealized past possibility..<br>✘ <b>could sign to</b>: ungrammatical placement of 'to' after a bare infinitive.. <i>He could sign the contract today. (bare infinitive)</i><br>✘ <b>cans have signed</b>: ungrammatical because modals never add -s.. <i>She could have sent the draft earlier. (no -s on modal)</i><br>✘ <b>did can sign</b>: ungrammatical use of 'did' with a modal.. <i>Could he sign the document yesterday? (no auxiliary did)</i>"
+        "✔ <b>could have signed</b>: follows the exact pattern 'modal + have + past participle' for an unrealized past possibility.<br>✘ <b>could sign to</b>: ungrammatical placement of 'to' after a bare infinitive. <i>He could sign the contract today. (bare infinitive)</i><br>✘ <b>cans have signed</b>: ungrammatical because modals never add -s. <i>She could have sent the draft earlier. (no -s on modal)</i><br>✘ <b>did can sign</b>: ungrammatical use of 'did' with a modal. <i>Could he sign the document yesterday? (no auxiliary did)</i>"
       ],
       [
         "Why ___ the accounting team open the encrypted spreadsheet?",
@@ -80,7 +80,7 @@
         "doesn't can",
         "isn't can",
         "can't to",
-        "✔ <b>can't</b>: wh-questions with negative modals place 'can't' directly before the subject..<br>✘ <b>doesn't can</b>: ungrammatical because modals never combine with 'doesn't'.. <i>Why can't they open the attachment? (no auxiliary does)</i><br>✘ <b>isn't can</b>: ungrammatical combination of 'be' and 'can'.. <i>Why aren't they able to open it? (uses 'able to')</i><br>✘ <b>can't to</b>: ungrammatical because 'to' never follows 'can't'.. <i>Why can't we export the report? (bare infinitive)</i>"
+        "✔ <b>can't</b>: wh-questions with negative modals place 'can't' directly before the subject.<br>✘ <b>doesn't can</b>: ungrammatical because modals never combine with 'doesn't'. <i>Why can't they open the attachment? (no auxiliary does)</i><br>✘ <b>isn't can</b>: ungrammatical combination of 'be' and 'can'. <i>Why aren't they able to open it? (uses 'able to')</i><br>✘ <b>can't to</b>: ungrammatical because 'to' never follows 'can't'. <i>Why can't we export the report? (bare infinitive)</i>"
       ],
       [
         "The new automated scanner ___ up to 120 pages per minute.",
@@ -88,7 +88,7 @@
         "cans process",
         "can processes",
         "can to process",
-        "✔ <b>can process</b>: third-person singular subjects take 'can + bare infinitive' with no -s on either word..<br>✘ <b>cans process</b>: ungrammatical -s ending on the modal 'can'.. <i>The printer can handle heavy cardstock. (no -s)</i><br>✘ <b>can processes</b>: ungrammatical -s ending on the main verb after a modal.. <i>The system can detect errors automatically. (bare infinitive)</i><br>✘ <b>can to process</b>: ungrammatical insertion of 'to' after a modal.. <i>The device can scan double-sided sheets. (no 'to')</i>"
+        "✔ <b>can process</b>: third-person singular subjects take 'can + bare infinitive' with no -s on either word.<br>✘ <b>cans process</b>: ungrammatical -s ending on the modal 'can'. <i>The printer can handle heavy cardstock. (no -s)</i><br>✘ <b>can processes</b>: ungrammatical -s ending on the main verb after a modal. <i>The system can detect errors automatically. (bare infinitive)</i><br>✘ <b>can to process</b>: ungrammatical insertion of 'to' after a modal. <i>The device can scan double-sided sheets. (no 'to')</i>"
       ],
       [
         "You ___ a copy of the receipt before submitting the reimbursement form.",
@@ -96,7 +96,7 @@
         "should had kept",
         "should kept",
         "should to keep",
-        "✔ <b>should have kept</b>: modals in the past follow the rule 'modal + have + past participle'..<br>✘ <b>should had kept</b>: ungrammatical use of 'had' instead of bare infinitive 'have' after a modal.. <i>You should have checked the total. (have + past participle)</i><br>✘ <b>should kept</b>: ungrammatical omission of 'have' before a past participle.. <i>You should keep all travel receipts. (bare infinitive for present/future)</i><br>✘ <b>should to keep</b>: ungrammatical insertion of 'to' after 'should'.. <i>You should submit the claim by Friday. (bare infinitive)</i>"
+        "✔ <b>should have kept</b>: modals in the past follow the rule 'modal + have + past participle'.<br>✘ <b>should had kept</b>: ungrammatical use of 'had' instead of bare infinitive 'have' after a modal. <i>You should have checked the total. (have + past participle)</i><br>✘ <b>should kept</b>: ungrammatical omission of 'have' before a past participle. <i>You should keep all travel receipts. (bare infinitive for present/future)</i><br>✘ <b>should to keep</b>: ungrammatical insertion of 'to' after 'should'. <i>You should submit the claim by Friday. (bare infinitive)</i>"
       ],
       [
         "___ we use the main conference room for the client workshop this afternoon?",
@@ -104,7 +104,7 @@
         "Do can",
         "Are can",
         "Can to",
-        "✔ <b>Can</b>: polite permission requests invert 'Can' and the subject 'we'..<br>✘ <b>Do can</b>: ungrammatical use of 'do' before a modal.. <i>Can we schedule the call for 3 PM? (no 'do')</i><br>✘ <b>Are can</b>: ungrammatical combination of 'are' and 'can'.. <i>Are we allowed to use the room? (passive alternative)</i><br>✘ <b>Can to</b>: ungrammatical insertion of 'to' after 'can'.. <i>Can we reserve two projectors? (bare infinitive)</i>"
+        "✔ <b>Can</b>: polite permission requests invert 'Can' and the subject 'we'.<br>✘ <b>Do can</b>: ungrammatical use of 'do' before a modal. <i>Can we schedule the call for 3 PM? (no 'do')</i><br>✘ <b>Are can</b>: ungrammatical combination of 'are' and 'can'. <i>Are we allowed to use the room? (passive alternative)</i><br>✘ <b>Can to</b>: ungrammatical insertion of 'to' after 'can'. <i>Can we reserve two projectors? (bare infinitive)</i>"
       ],
       [
         "The logistics coordinator ___ the shipment delayed by customs.",
@@ -112,7 +112,7 @@
         "could prevented",
         "could to prevent",
         "could has prevented",
-        "✔ <b>could have prevented</b>: uses 'modal + have + past participle' correctly..<br>✘ <b>could prevented</b>: ungrammatical because a past participle cannot immediately follow a modal without 'have'.. <i>They could prevent future delays with better labeling. (bare infinitive)</i><br>✘ <b>could to prevent</b>: ungrammatical because 'could' never takes 'to'.. <i>We could avoid extra fees next time. (bare infinitive)</i><br>✘ <b>could has prevented</b>: ungrammatical conjugation of 'have' as 'has' after a modal.. <i>She could have notified us sooner. (bare infinitive 'have')</i>"
+        "✔ <b>could have prevented</b>: uses 'modal + have + past participle' correctly.<br>✘ <b>could prevented</b>: ungrammatical because a past participle cannot immediately follow a modal without 'have'. <i>They could prevent future delays with better labeling. (bare infinitive)</i><br>✘ <b>could to prevent</b>: ungrammatical because 'could' never takes 'to'. <i>We could avoid extra fees next time. (bare infinitive)</i><br>✘ <b>could has prevented</b>: ungrammatical conjugation of 'have' as 'has' after a modal. <i>She could have notified us sooner. (bare infinitive 'have')</i>"
       ],
       [
         "A junior intern ___ confidential payroll records without manager authorization.",
@@ -120,7 +120,7 @@
         "cannot views",
         "doesn't can view",
         "cannot to view",
-        "✔ <b>cannot view</b>: uses 'cannot + bare infinitive' without -s or 'do'..<br>✘ <b>cannot views</b>: ungrammatical -s ending on the main verb after a modal.. <i>An intern cannot approve invoices. (bare infinitive)</i><br>✘ <b>doesn't can view</b>: ungrammatical use of 'doesn't' with a modal.. <i>Interns cannot access the server room. (no 'do')</i><br>✘ <b>cannot to view</b>: ungrammatical insertion of 'to' after 'cannot'.. <i>Visitors cannot enter without a badge. (no 'to')</i>"
+        "✔ <b>cannot view</b>: uses 'cannot + bare infinitive' without -s or 'do'.<br>✘ <b>cannot views</b>: ungrammatical -s ending on the main verb after a modal. <i>An intern cannot approve invoices. (bare infinitive)</i><br>✘ <b>doesn't can view</b>: ungrammatical use of 'doesn't' with a modal. <i>Interns cannot access the server room. (no 'do')</i><br>✘ <b>cannot to view</b>: ungrammatical insertion of 'to' after 'cannot'. <i>Visitors cannot enter without a badge. (no 'to')</i>"
       ],
       [
         "How many languages ___ your new sales representative speak?",
@@ -128,7 +128,7 @@
         "does can",
         "cans",
         "is can",
-        "✔ <b>can</b>: questions with modals place 'can' directly before the subject without 'does' or -s..<br>✘ <b>does can</b>: ungrammatical combination of 'does' and 'can'.. <i>How fast can the machine print? (no 'does')</i><br>✘ <b>cans</b>: ungrammatical -s inflection on a modal verb.. <i>How well can she negotiate in Spanish? (no -s)</i><br>✘ <b>is can</b>: ungrammatical combination of 'is' and 'can'.. <i>How soon can he start? (no 'is')</i>"
+        "✔ <b>can</b>: questions with modals place 'can' directly before the subject without 'does' or -s.<br>✘ <b>does can</b>: ungrammatical combination of 'does' and 'can'. <i>How fast can the machine print? (no 'does')</i><br>✘ <b>cans</b>: ungrammatical -s inflection on a modal verb. <i>How well can she negotiate in Spanish? (no -s)</i><br>✘ <b>is can</b>: ungrammatical combination of 'is' and 'can'. <i>How soon can he start? (no 'is')</i>"
       ],
       [
         "They ___ the merger agreement yesterday, but they requested one final clause.",
@@ -136,7 +136,7 @@
         "could had finalized",
         "could to finalize",
         "could finalizing",
-        "✔ <b>could have finalized</b>: follows 'modal + have + past participle' for a past possibility..<br>✘ <b>could had finalized</b>: ungrammatical use of 'had' after a modal.. <i>They could have signed it last week. (have + V-ed)</i><br>✘ <b>could to finalize</b>: ungrammatical insertion of 'to' after 'could'.. <i>They could finalize the deal tomorrow. (bare infinitive)</i><br>✘ <b>could finalizing</b>: ungrammatical -ing form directly after a modal.. <i>They could be finalizing the terms now. (requires 'be')</i>"
+        "✔ <b>could have finalized</b>: follows 'modal + have + past participle' for a past possibility.<br>✘ <b>could had finalized</b>: ungrammatical use of 'had' after a modal. <i>They could have signed it last week. (have + V-ed)</i><br>✘ <b>could to finalize</b>: ungrammatical insertion of 'to' after 'could'. <i>They could finalize the deal tomorrow. (bare infinitive)</i><br>✘ <b>could finalizing</b>: ungrammatical -ing form directly after a modal. <i>They could be finalizing the terms now. (requires 'be')</i>"
       ],
       [
         "No external contractor ___ the production floor without safety goggles.",
@@ -144,7 +144,7 @@
         "cans enter",
         "can enters",
         "can to enter",
-        "✔ <b>can enter</b>: third-person singular subject takes 'can + bare infinitive' without any -s endings..<br>✘ <b>cans enter</b>: ungrammatical -s ending on the modal 'can'.. <i>No visitor can enter unescorted. (no -s on can)</i><br>✘ <b>can enters</b>: ungrammatical -s ending on the verb 'enter' after a modal.. <i>No employee can bypass security checks. (bare infinitive)</i><br>✘ <b>can to enter</b>: ungrammatical 'to' after a modal.. <i>No one can smoke inside the warehouse. (no 'to')</i>"
+        "✔ <b>can enter</b>: third-person singular subject takes 'can + bare infinitive' without any -s endings.<br>✘ <b>cans enter</b>: ungrammatical -s ending on the modal 'can'. <i>No visitor can enter unescorted. (no -s on can)</i><br>✘ <b>can enters</b>: ungrammatical -s ending on the verb 'enter' after a modal. <i>No employee can bypass security checks. (bare infinitive)</i><br>✘ <b>can to enter</b>: ungrammatical 'to' after a modal. <i>No one can smoke inside the warehouse. (no 'to')</i>"
       ],
       [
         "If you have any trouble logging in, you ___ the IT helpdesk directly.",
@@ -152,7 +152,7 @@
         "can to contact",
         "do can contact",
         "can contacting",
-        "✔ <b>can contact</b>: uses 'can + bare infinitive' correctly..<br>✘ <b>can to contact</b>: ungrammatical insertion of 'to' after 'can'.. <i>You can call extension 404 for support. (bare infinitive)</i><br>✘ <b>do can contact</b>: ungrammatical use of 'do' before 'can'.. <i>You can reset your password online. (no 'do')</i><br>✘ <b>can contacting</b>: ungrammatical -ing form directly after 'can'.. <i>You can reach us by email anytime. (bare infinitive)</i>"
+        "✔ <b>can contact</b>: uses 'can + bare infinitive' correctly.<br>✘ <b>can to contact</b>: ungrammatical insertion of 'to' after 'can'. <i>You can call extension 404 for support. (bare infinitive)</i><br>✘ <b>do can contact</b>: ungrammatical use of 'do' before 'can'. <i>You can reset your password online. (no 'do')</i><br>✘ <b>can contacting</b>: ungrammatical -ing form directly after 'can'. <i>You can reach us by email anytime. (bare infinitive)</i>"
       ],
       [
         "She ___ her train if she hadn't been stuck in traffic on the ring road.",
@@ -160,7 +160,7 @@
         "could caught",
         "could to catch",
         "could has caught",
-        "✔ <b>could have caught</b>: uses 'modal + have + past participle' for an unrealized past event..<br>✘ <b>could caught</b>: ungrammatical omission of 'have' before the past participle 'caught'.. <i>She could catch the 8:15 train tomorrow. (bare infinitive)</i><br>✘ <b>could to catch</b>: ungrammatical insertion of 'to' after 'could'.. <i>He could catch an earlier flight. (bare infinitive)</i><br>✘ <b>could has caught</b>: ungrammatical use of 'has' instead of bare infinitive 'have' after a modal.. <i>They could have arrived on time. (have + V-ed)</i>"
+        "✔ <b>could have caught</b>: uses 'modal + have + past participle' for an unrealized past event.<br>✘ <b>could caught</b>: ungrammatical omission of 'have' before the past participle 'caught'. <i>She could catch the 8:15 train tomorrow. (bare infinitive)</i><br>✘ <b>could to catch</b>: ungrammatical insertion of 'to' after 'could'. <i>He could catch an earlier flight. (bare infinitive)</i><br>✘ <b>could has caught</b>: ungrammatical use of 'has' instead of bare infinitive 'have' after a modal. <i>They could have arrived on time. (have + V-ed)</i>"
       ],
       [
         "___ your team deliver the prototype before the trade fair in Munich?",
@@ -168,7 +168,7 @@
         "Does can",
         "Is can",
         "Cans",
-        "✔ <b>Can</b>: inverts 'Can' and the subject 'your team' without 'does' or -s..<br>✘ <b>Does can</b>: ungrammatical use of 'does' with a modal.. <i>Can your supplier meet this deadline? (no 'does')</i><br>✘ <b>Is can</b>: ungrammatical combination of 'is' and 'can'.. <i>Is your team able to deliver it? (uses 'able to')</i><br>✘ <b>Cans</b>: ungrammatical -s ending on 'can'.. <i>Can the factory produce 5,000 units? (no -s)</i>"
+        "✔ <b>Can</b>: inverts 'Can' and the subject 'your team' without 'does' or -s.<br>✘ <b>Does can</b>: ungrammatical use of 'does' with a modal. <i>Can your supplier meet this deadline? (no 'does')</i><br>✘ <b>Is can</b>: ungrammatical combination of 'is' and 'can'. <i>Is your team able to deliver it? (uses 'able to')</i><br>✘ <b>Cans</b>: ungrammatical -s ending on 'can'. <i>Can the factory produce 5,000 units? (no -s)</i>"
       ],
       [
         "Our legal counsel ___ the revised terms before tomorrow's press release.",
@@ -176,7 +176,7 @@
         "musts review",
         "must to review",
         "does must review",
-        "✔ <b>must review</b>: modals like 'must' take no -s, no 'do', and a bare infinitive..<br>✘ <b>musts review</b>: ungrammatical -s ending on a modal verb.. <i>She must approve the final text. (no -s)</i><br>✘ <b>must to review</b>: ungrammatical 'to' after a modal.. <i>We must verify all figures first. (bare infinitive)</i><br>✘ <b>does must review</b>: ungrammatical use of 'does' with a modal.. <i>Must he sign every page? (subject-modal inversion)</i>"
+        "✔ <b>must review</b>: modals like 'must' take no -s, no 'do', and a bare infinitive.<br>✘ <b>musts review</b>: ungrammatical -s ending on a modal verb. <i>She must approve the final text. (no -s)</i><br>✘ <b>must to review</b>: ungrammatical 'to' after a modal. <i>We must verify all figures first. (bare infinitive)</i><br>✘ <b>does must review</b>: ungrammatical use of 'does' with a modal. <i>Must he sign every page? (subject-modal inversion)</i>"
       ],
       [
         "We ___ the client's questions more clearly if we had prepared visual slides.",
@@ -184,7 +184,7 @@
         "could had answered",
         "could answered",
         "could to answer",
-        "✔ <b>could have answered</b>: follows 'modal + have + past participle' for a hypothetical past situation..<br>✘ <b>could had answered</b>: ungrammatical use of 'had' instead of 'have' after 'could'.. <i>We could have explained it better. (have + V-ed)</i><br>✘ <b>could answered</b>: ungrammatical omission of 'have' before a past participle.. <i>We could answer those questions now. (bare infinitive)</i><br>✘ <b>could to answer</b>: ungrammatical 'to' after 'could'.. <i>She could answer every question easily. (bare infinitive)</i>"
+        "✔ <b>could have answered</b>: follows 'modal + have + past participle' for a hypothetical past situation.<br>✘ <b>could had answered</b>: ungrammatical use of 'had' instead of 'have' after 'could'. <i>We could have explained it better. (have + V-ed)</i><br>✘ <b>could answered</b>: ungrammatical omission of 'have' before a past participle. <i>We could answer those questions now. (bare infinitive)</i><br>✘ <b>could to answer</b>: ungrammatical 'to' after 'could'. <i>She could answer every question easily. (bare infinitive)</i>"
       ],
       [
         "Passengers ___ more than two pieces of hand luggage into the cabin.",
@@ -192,7 +192,7 @@
         "don't can bring",
         "cannot to bring",
         "cannot brings",
-        "✔ <b>cannot bring</b>: uses 'cannot + bare infinitive' without 'don't', 'to', or -s..<br>✘ <b>don't can bring</b>: ungrammatical use of 'don't' with a modal.. <i>Passengers cannot carry liquids over 100 ml. (no 'don't')</i><br>✘ <b>cannot to bring</b>: ungrammatical 'to' after 'cannot'.. <i>Guests cannot park in reserved spaces. (bare infinitive)</i><br>✘ <b>cannot brings</b>: ungrammatical -s ending on the main verb after a modal.. <i>Travelers cannot board without valid ID. (bare infinitive)</i>"
+        "✔ <b>cannot bring</b>: uses 'cannot + bare infinitive' without 'don't', 'to', or -s.<br>✘ <b>don't can bring</b>: ungrammatical use of 'don't' with a modal. <i>Passengers cannot carry liquids over 100 ml. (no 'don't')</i><br>✘ <b>cannot to bring</b>: ungrammatical 'to' after 'cannot'. <i>Guests cannot park in reserved spaces. (bare infinitive)</i><br>✘ <b>cannot brings</b>: ungrammatical -s ending on the main verb after a modal. <i>Travelers cannot board without valid ID. (bare infinitive)</i>"
       ],
       [
         "What ___ we do to reduce packaging waste in our distribution center?",
@@ -200,7 +200,7 @@
         "do can",
         "are can",
         "can to",
-        "✔ <b>can</b>: places 'can' directly after 'What' and before the subject 'we' without 'do'..<br>✘ <b>do can</b>: ungrammatical use of 'do' before a modal.. <i>What can the management team offer? (no 'do')</i><br>✘ <b>are can</b>: ungrammatical combination of 'are' and 'can'.. <i>What are we able to improve? (uses 'able to')</i><br>✘ <b>can to</b>: ungrammatical insertion of 'to' after 'can'.. <i>How can we optimize delivery routes? (bare infinitive)</i>"
+        "✔ <b>can</b>: places 'can' directly after 'What' and before the subject 'we' without 'do'.<br>✘ <b>do can</b>: ungrammatical use of 'do' before a modal. <i>What can the management team offer? (no 'do')</i><br>✘ <b>are can</b>: ungrammatical combination of 'are' and 'can'. <i>What are we able to improve? (uses 'able to')</i><br>✘ <b>can to</b>: ungrammatical insertion of 'to' after 'can'. <i>How can we optimize delivery routes? (bare infinitive)</i>"
       ],
       [
         "The financial auditor ___ a discrepancy in the Q3 expense reports.",
@@ -208,7 +208,7 @@
         "may had found",
         "mays have found",
         "may to find",
-        "✔ <b>may have found</b>: uses 'modal + have + past participle' without -s or 'to'..<br>✘ <b>may had found</b>: ungrammatical use of 'had' after a modal.. <i>She may have noticed the error already. (have + V-ed)</i><br>✘ <b>mays have found</b>: ungrammatical -s ending on 'may'.. <i>He may find additional receipts tomorrow. (no -s)</i><br>✘ <b>may to find</b>: ungrammatical 'to' after a modal.. <i>They may request further documentation. (bare infinitive)</i>"
+        "✔ <b>may have found</b>: uses 'modal + have + past participle' without -s or 'to'.<br>✘ <b>may had found</b>: ungrammatical use of 'had' after a modal. <i>She may have noticed the error already. (have + V-ed)</i><br>✘ <b>mays have found</b>: ungrammatical -s ending on 'may'. <i>He may find additional receipts tomorrow. (no -s)</i><br>✘ <b>may to find</b>: ungrammatical 'to' after a modal. <i>They may request further documentation. (bare infinitive)</i>"
       ],
       [
         "He ___ the heavy equipment on his own; it requires two certified operators.",
@@ -216,7 +216,7 @@
         "doesn't can operate",
         "cannot operates",
         "cannot to operate",
-        "✔ <b>cannot operate</b>: uses 'cannot + bare infinitive' with no auxiliary 'does', no -s, and no 'to'..<br>✘ <b>doesn't can operate</b>: ungrammatical use of 'doesn't' with a modal.. <i>She cannot lift that crate alone. (no 'doesn't')</i><br>✘ <b>cannot operates</b>: ungrammatical -s ending on 'operate' after a modal.. <i>He cannot drive a forklift without a license. (bare infinitive)</i><br>✘ <b>cannot to operate</b>: ungrammatical 'to' after 'cannot'.. <i>Staff cannot use the crane unsupervised. (no 'to')</i>"
+        "✔ <b>cannot operate</b>: uses 'cannot + bare infinitive' with no auxiliary 'does', no -s, and no 'to'.<br>✘ <b>doesn't can operate</b>: ungrammatical use of 'doesn't' with a modal. <i>She cannot lift that crate alone. (no 'doesn't')</i><br>✘ <b>cannot operates</b>: ungrammatical -s ending on 'operate' after a modal. <i>He cannot drive a forklift without a license. (bare infinitive)</i><br>✘ <b>cannot to operate</b>: ungrammatical 'to' after 'cannot'. <i>Staff cannot use the crane unsupervised. (no 'to')</i>"
       ],
       [
         "___ I borrow your charger for twenty minutes while my laptop updates?",
@@ -224,7 +224,7 @@
         "Do can",
         "Am can",
         "Can to",
-        "✔ <b>Can</b>: uses direct modal inversion 'Can I + bare infinitive' to ask permission..<br>✘ <b>Do can</b>: ungrammatical use of 'do' with a modal.. <i>Can I check the figures on your screen? (no 'do')</i><br>✘ <b>Am can</b>: ungrammatical combination of 'am' and 'can'.. <i>Am I allowed to use this workstation? (passive alternative)</i><br>✘ <b>Can to</b>: ungrammatical 'to' after 'can'.. <i>Can I leave my bag here briefly? (bare infinitive)</i>"
+        "✔ <b>Can</b>: uses direct modal inversion 'Can I + bare infinitive' to ask permission.<br>✘ <b>Do can</b>: ungrammatical use of 'do' with a modal. <i>Can I check the figures on your screen? (no 'do')</i><br>✘ <b>Am can</b>: ungrammatical combination of 'am' and 'can'. <i>Am I allowed to use this workstation? (passive alternative)</i><br>✘ <b>Can to</b>: ungrammatical 'to' after 'can'. <i>Can I leave my bag here briefly? (bare infinitive)</i>"
       ],
       [
         "The warehouse manager ___ the order earlier, but the supplier ran out of stock.",
@@ -232,7 +232,7 @@
         "could placed",
         "could to place",
         "could has placed",
-        "✔ <b>could have placed</b>: uses 'modal + have + past participle' correctly..<br>✘ <b>could placed</b>: ungrammatical omission of 'have' before past participle 'placed'.. <i>We could place the order next Monday. (bare infinitive)</i><br>✘ <b>could to place</b>: ungrammatical 'to' after 'could'.. <i>She could place a bulk order tomorrow. (bare infinitive)</i><br>✘ <b>could has placed</b>: ungrammatical 'has' instead of bare infinitive 'have' after a modal.. <i>They could have shipped it on Friday. (have + V-ed)</i>"
+        "✔ <b>could have placed</b>: uses 'modal + have + past participle' correctly.<br>✘ <b>could placed</b>: ungrammatical omission of 'have' before past participle 'placed'. <i>We could place the order next Monday. (bare infinitive)</i><br>✘ <b>could to place</b>: ungrammatical 'to' after 'could'. <i>She could place a bulk order tomorrow. (bare infinitive)</i><br>✘ <b>could has placed</b>: ungrammatical 'has' instead of bare infinitive 'have' after a modal. <i>They could have shipped it on Friday. (have + V-ed)</i>"
       ],
       [
         "This compact printer ___ easily on a standard office desk.",
@@ -240,7 +240,7 @@
         "cans fit",
         "can fits",
         "can to fit",
-        "✔ <b>can fit</b>: takes 'can + bare infinitive' with no -s on either the modal or the main verb..<br>✘ <b>cans fit</b>: ungrammatical -s on 'can'.. <i>The monitor can rotate vertically. (no -s)</i><br>✘ <b>can fits</b>: ungrammatical -s on 'fit' after a modal.. <i>The router can support fifty connections. (bare infinitive)</i><br>✘ <b>can to fit</b>: ungrammatical 'to' after 'can'.. <i>This cable can transmit 4K video. (no 'to')</i>"
+        "✔ <b>can fit</b>: takes 'can + bare infinitive' with no -s on either the modal or the main verb.<br>✘ <b>cans fit</b>: ungrammatical -s on 'can'. <i>The monitor can rotate vertically. (no -s)</i><br>✘ <b>can fits</b>: ungrammatical -s on 'fit' after a modal. <i>The router can support fifty connections. (bare infinitive)</i><br>✘ <b>can to fit</b>: ungrammatical 'to' after 'can'. <i>This cable can transmit 4K video. (no 'to')</i>"
       ],
       [
         "Why ___ the marketing department launch the campaign before testing the landing page?",
@@ -248,7 +248,7 @@
         "does should",
         "shoulds",
         "should to",
-        "✔ <b>should</b>: inverts 'should' and the subject directly without 'does', -s, or 'to'..<br>✘ <b>does should</b>: ungrammatical use of 'does' with a modal.. <i>Why should we approve this budget? (no 'does')</i><br>✘ <b>shoulds</b>: ungrammatical -s ending on a modal.. <i>When should he submit the report? (no -s)</i><br>✘ <b>should to</b>: ungrammatical 'to' after 'should'.. <i>Where should they store the samples? (bare infinitive)</i>"
+        "✔ <b>should</b>: inverts 'should' and the subject directly without 'does', -s, or 'to'.<br>✘ <b>does should</b>: ungrammatical use of 'does' with a modal. <i>Why should we approve this budget? (no 'does')</i><br>✘ <b>shoulds</b>: ungrammatical -s ending on a modal. <i>When should he submit the report? (no -s)</i><br>✘ <b>should to</b>: ungrammatical 'to' after 'should'. <i>Where should they store the samples? (bare infinitive)</i>"
       ],
       [
         "You ___ your boarding pass at the self-service kiosk or on the mobile app.",
@@ -256,7 +256,7 @@
         "can to print",
         "do can print",
         "can printed",
-        "✔ <b>can print</b>: uses 'can + bare infinitive' correctly..<br>✘ <b>can to print</b>: ungrammatical 'to' after 'can'.. <i>You can download your ticket anytime. (bare infinitive)</i><br>✘ <b>do can print</b>: ungrammatical 'do' before 'can'.. <i>You can select your seat online. (no 'do')</i><br>✘ <b>can printed</b>: ungrammatical past participle directly after 'can'.. <i>Boarding passes can be printed at home. (passive requires 'be')</i>"
+        "✔ <b>can print</b>: uses 'can + bare infinitive' correctly.<br>✘ <b>can to print</b>: ungrammatical 'to' after 'can'. <i>You can download your ticket anytime. (bare infinitive)</i><br>✘ <b>do can print</b>: ungrammatical 'do' before 'can'. <i>You can select your seat online. (no 'do')</i><br>✘ <b>can printed</b>: ungrammatical past participle directly after 'can'. <i>Boarding passes can be printed at home. (passive requires 'be')</i>"
       ],
       [
         "I'm afraid you ___ park in front of the loading bay; that space is reserved for delivery trucks.",
@@ -264,7 +264,7 @@
         "can",
         "could have",
         "are able",
-        "✔ <b>can't</b>: expresses prohibition ('il est interdit de...') in the present..<br>✘ <b>can</b>: expresses permission or ability, the exact opposite of the warning.. <i>You can park in the visitor lot across the street. (permission)</i><br>✘ <b>could have</b>: refers to a past unrealized possibility, not a current parking rule.. <i>You could have parked there yesterday when the bay was closed. (past)</i><br>✘ <b>are able</b>: incomplete without 'to' and expresses ability rather than prohibition.. <i>You are unable to park here. (requires 'unable to')</i>"
+        "✔ <b>can't</b>: expresses prohibition ('il est interdit de...') in the present.<br>✘ <b>can</b>: expresses permission or ability, the exact opposite of the warning. <i>You can park in the visitor lot across the street. (permission)</i><br>✘ <b>could have</b>: refers to a past unrealized possibility, not a current parking rule. <i>You could have parked there yesterday when the bay was closed. (past)</i><br>✘ <b>are able</b>: incomplete without 'to' and expresses ability rather than prohibition. <i>You are unable to park here. (requires 'unable to')</i>"
       ],
       [
         "He ___ speak both German and English, which makes him ideal for our Vienna branch.",
@@ -272,7 +272,7 @@
         "can't",
         "couldn't have",
         "is unable",
-        "✔ <b>can</b>: expresses intellectual ability or skill in the present..<br>✘ <b>can't</b>: expresses inability, which contradicts 'makes him ideal'.. <i>He can't speak German yet, so he is taking classes. (inability)</i><br>✘ <b>couldn't have</b>: expresses past impossibility/disbelief, unrelated to current language skills.. <i>He couldn't have written the report in German without help. (past deduction)</i><br>✘ <b>is unable</b>: means 'not able to', contradicting his suitability for the Vienna branch.. <i>He is unable to attend the Vienna interview. (inability)</i>"
+        "✔ <b>can</b>: expresses intellectual ability or skill in the present.<br>✘ <b>can't</b>: expresses inability, which contradicts 'makes him ideal'. <i>He can't speak German yet, so he is taking classes. (inability)</i><br>✘ <b>couldn't have</b>: expresses past impossibility/disbelief, unrelated to current language skills. <i>He couldn't have written the report in German without help. (past deduction)</i><br>✘ <b>is unable</b>: means 'not able to', contradicting his suitability for the Vienna branch. <i>He is unable to attend the Vienna interview. (inability)</i>"
       ],
       [
         "___ I use the company car tomorrow morning to pick up the clients from the airport?",
@@ -280,7 +280,7 @@
         "Mustn't",
         "Can't have",
         "Unable",
-        "✔ <b>Can</b>: used to ask for permission in a polite, direct way..<br>✘ <b>Mustn't</b>: expresses prohibition rather than a request for permission.. <i>You mustn't drive the company car without insurance. (prohibition)</i><br>✘ <b>Can't have</b>: expresses past disbelief, not a request for future permission.. <i>He can't have taken the company car; the keys are here. (past deduction)</i><br>✘ <b>Unable</b>: adjective that cannot begin a question without 'Am I... to'.. <i>Am I able to use the car tomorrow? (requires 'Am I... to')</i>"
+        "✔ <b>Can</b>: used to ask for permission in a polite, direct way.<br>✘ <b>Mustn't</b>: expresses prohibition rather than a request for permission. <i>You mustn't drive the company car without insurance. (prohibition)</i><br>✘ <b>Can't have</b>: expresses past disbelief, not a request for future permission. <i>He can't have taken the company car; the keys are here. (past deduction)</i><br>✘ <b>Unable</b>: adjective that cannot begin a question without 'Am I... to'. <i>Am I able to use the car tomorrow? (requires 'Am I... to')</i>"
       ],
       [
         "Because of his ankle injury, David ___ walk properly and won't be able to attend the site visit.",
@@ -288,7 +288,7 @@
         "can",
         "can't have",
         "may",
-        "✔ <b>can't</b>: expresses physical inability in the present ('je ne peux pas marcher')..<br>✘ <b>can</b>: expresses physical ability, contradicting 'Because of his ankle injury'.. <i>David can walk fine now that his ankle has healed. (ability)</i><br>✘ <b>can't have</b>: refers to a past event rather than his current physical state.. <i>David can't have walked all the way here with a sprained ankle. (past deduction)</i><br>✘ <b>may</b>: expresses possibility or permission rather than physical inability.. <i>David may join us next week if he recovers. (possibility)</i>"
+        "✔ <b>can't</b>: expresses physical inability in the present ('je ne peux pas marcher').<br>✘ <b>can</b>: expresses physical ability, contradicting 'Because of his ankle injury'. <i>David can walk fine now that his ankle has healed. (ability)</i><br>✘ <b>can't have</b>: refers to a past event rather than his current physical state. <i>David can't have walked all the way here with a sprained ankle. (past deduction)</i><br>✘ <b>may</b>: expresses possibility or permission rather than physical inability. <i>David may join us next week if he recovers. (possibility)</i>"
       ],
       [
         "Visitors ___ take photographs inside the R&D laboratory due to strict intellectual property rules.",
@@ -296,7 +296,7 @@
         "can",
         "are able to",
         "could have",
-        "✔ <b>cannot</b>: expresses formal prohibition ('interdiction')..<br>✘ <b>can</b>: grants permission, which contradicts 'due to strict intellectual property rules'.. <i>Visitors can take photos in the main lobby. (permission)</i><br>✘ <b>are able to</b>: expresses ability or opportunity, contradicting the restriction.. <i>Authorized staff are able to document prototypes. (ability)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a general rule.. <i>They could have taken photos before the restriction took effect. (past)</i>"
+        "✔ <b>cannot</b>: expresses formal prohibition ('interdiction').<br>✘ <b>can</b>: grants permission, which contradicts 'due to strict intellectual property rules'. <i>Visitors can take photos in the main lobby. (permission)</i><br>✘ <b>are able to</b>: expresses ability or opportunity, contradicting the restriction. <i>Authorized staff are able to document prototypes. (ability)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a general rule. <i>They could have taken photos before the restriction took effect. (past)</i>"
       ],
       [
         "Yes, you ___ leave early today since you have already finished all your tasks.",
@@ -304,7 +304,7 @@
         "can't",
         "couldn't",
         "are unable to",
-        "✔ <b>can</b>: grants permission ('tu as la permission de partir tôt')..<br>✘ <b>can't</b>: refuses permission, contradicting 'Yes... since you have already finished'.. <i>No, you can't leave until the handover is complete. (refusal)</i><br>✘ <b>couldn't</b>: past/conditional negative form, inconsistent with 'Yes... today'.. <i>She couldn't leave early yesterday because of a late meeting. (past)</i><br>✘ <b>are unable to</b>: means 'not able to', contradicting 'Yes'.. <i>We are unable to release staff before 5:00 PM. (inability)</i>"
+        "✔ <b>can</b>: grants permission ('tu as la permission de partir tôt').<br>✘ <b>can't</b>: refuses permission, contradicting 'Yes... since you have already finished'. <i>No, you can't leave until the handover is complete. (refusal)</i><br>✘ <b>couldn't</b>: past/conditional negative form, inconsistent with 'Yes... today'. <i>She couldn't leave early yesterday because of a late meeting. (past)</i><br>✘ <b>are unable to</b>: means 'not able to', contradicting 'Yes'. <i>We are unable to release staff before 5:00 PM. (inability)</i>"
       ],
       [
         "Our new CAD software ___ render 3D architectural models in less than thirty seconds.",
@@ -312,7 +312,7 @@
         "can't",
         "can't have",
         "mustn't",
-        "✔ <b>can</b>: expresses technical capability or material possibility..<br>✘ <b>can't</b>: expresses inability, which would be odd without a negative context.. <i>Our old computer can't run the new 3D software. (inability)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a product capability.. <i>The old version can't have rendered that image so fast. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition, which does not apply to software performance.. <i>Users mustn't share their software license keys. (prohibition)</i>"
+        "✔ <b>can</b>: expresses technical capability or material possibility.<br>✘ <b>can't</b>: expresses inability, which would be odd without a negative context. <i>Our old computer can't run the new 3D software. (inability)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a product capability. <i>The old version can't have rendered that image so fast. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition, which does not apply to software performance. <i>Users mustn't share their software license keys. (prohibition)</i>"
       ],
       [
         "I ___ open this PDF attachment; the file seems to be corrupted.",
@@ -320,7 +320,7 @@
         "can",
         "may",
         "can't have",
-        "✔ <b>can't</b>: expresses material impossibility or inability in the present..<br>✘ <b>can</b>: expresses ability, contradicting 'the file seems to be corrupted'.. <i>I can open the file now that you re-sent it. (ability)</i><br>✘ <b>may</b>: expresses possibility or permission, which does not fit a corrupted file.. <i>You may open the envelope now. (permission)</i><br>✘ <b>can't have</b>: refers to a past deduction rather than trying to open the file right now.. <i>She can't have opened the file if she didn't have the password. (past deduction)</i>"
+        "✔ <b>can't</b>: expresses material impossibility or inability in the present.<br>✘ <b>can</b>: expresses ability, contradicting 'the file seems to be corrupted'. <i>I can open the file now that you re-sent it. (ability)</i><br>✘ <b>may</b>: expresses possibility or permission, which does not fit a corrupted file. <i>You may open the envelope now. (permission)</i><br>✘ <b>can't have</b>: refers to a past deduction rather than trying to open the file right now. <i>She can't have opened the file if she didn't have the password. (past deduction)</i>"
       ],
       [
         "___ we bring guests to the annual company summer reception?",
@@ -328,7 +328,7 @@
         "Can't have",
         "Mustn't",
         "Able to",
-        "✔ <b>Can</b>: asks whether bringing guests is permitted..<br>✘ <b>Can't have</b>: expresses past impossibility, not a question about event rules.. <i>They can't have brought guests without registering them. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition rather than asking for permission.. <i>Guests mustn't enter restricted areas. (prohibition)</i><br>✘ <b>Able to</b>: missing auxiliary 'Are we' before 'able to'.. <i>Are we able to bring guests to the reception? (requires 'Are we')</i>"
+        "✔ <b>Can</b>: asks whether bringing guests is permitted.<br>✘ <b>Can't have</b>: expresses past impossibility, not a question about event rules. <i>They can't have brought guests without registering them. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition rather than asking for permission. <i>Guests mustn't enter restricted areas. (prohibition)</i><br>✘ <b>Able to</b>: missing auxiliary 'Are we' before 'able to'. <i>Are we able to bring guests to the reception? (requires 'Are we')</i>"
       ],
       [
         "She ___ come to the evening seminar tonight because her afternoon meeting ended early.",
@@ -336,7 +336,7 @@
         "can't",
         "couldn't have",
         "is unable to",
-        "✔ <b>can</b>: expresses material possibility in the present/near future ('elle peut venir ce soir')..<br>✘ <b>can't</b>: expresses impossibility, contradicting 'because her afternoon meeting ended early'.. <i>She can't come tonight because her flight was delayed. (impossibility)</i><br>✘ <b>couldn't have</b>: expresses past disbelief rather than tonight's availability.. <i>She couldn't have attended yesterday's seminar; she was in Paris. (past deduction)</i><br>✘ <b>is unable to</b>: means 'not able to', contradicting her early finish.. <i>She is unable to attend tonight's session. (inability)</i>"
+        "✔ <b>can</b>: expresses material possibility in the present/near future ('elle peut venir ce soir').<br>✘ <b>can't</b>: expresses impossibility, contradicting 'because her afternoon meeting ended early'. <i>She can't come tonight because her flight was delayed. (impossibility)</i><br>✘ <b>couldn't have</b>: expresses past disbelief rather than tonight's availability. <i>She couldn't have attended yesterday's seminar; she was in Paris. (past deduction)</i><br>✘ <b>is unable to</b>: means 'not able to', contradicting her early finish. <i>She is unable to attend tonight's session. (inability)</i>"
       ],
       [
         "Sorry, you ___ enter the server room unless you are accompanied by an IT administrator.",
@@ -344,7 +344,7 @@
         "can",
         "could have",
         "may",
-        "✔ <b>can't</b>: states a rule of prohibition ('interdiction')..<br>✘ <b>can</b>: grants unconditional permission, contradicting 'unless you are accompanied'.. <i>You can enter once the administrator unlocks the door. (permission)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a current access rule.. <i>You could have entered earlier while maintenance was inside. (past)</i><br>✘ <b>may</b>: grants permission, which contradicts 'Sorry... unless'.. <i>Only authorized engineers may enter this zone. (permission)</i>"
+        "✔ <b>can't</b>: states a rule of prohibition ('interdiction').<br>✘ <b>can</b>: grants unconditional permission, contradicting 'unless you are accompanied'. <i>You can enter once the administrator unlocks the door. (permission)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a current access rule. <i>You could have entered earlier while maintenance was inside. (past)</i><br>✘ <b>may</b>: grants permission, which contradicts 'Sorry... unless'. <i>Only authorized engineers may enter this zone. (permission)</i>"
       ],
       [
         "Even with a basic calculator, any student ___ solve that equation in two minutes.",
@@ -352,7 +352,7 @@
         "can't",
         "can't have",
         "mustn't",
-        "✔ <b>can</b>: expresses intellectual ability / feasibility..<br>✘ <b>can't</b>: expresses inability, contradicting 'Even with a basic calculator... in two minutes'.. <i>Students can't use graphing calculators during the exam. (prohibition)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than general capability.. <i>He can't have solved it without a calculator. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition rather than capability.. <i>You mustn't write on the exam booklet. (prohibition)</i>"
+        "✔ <b>can</b>: expresses intellectual ability / feasibility.<br>✘ <b>can't</b>: expresses inability, contradicting 'Even with a basic calculator... in two minutes'. <i>Students can't use graphing calculators during the exam. (prohibition)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than general capability. <i>He can't have solved it without a calculator. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition rather than capability. <i>You mustn't write on the exam booklet. (prohibition)</i>"
       ],
       [
         "I ___ hear what the speaker is saying because the air conditioning is too loud.",
@@ -360,7 +360,7 @@
         "can",
         "can't have",
         "must",
-        "✔ <b>can't</b>: expresses physical inability to perceive sound at the moment of speaking..<br>✘ <b>can</b>: expresses ability, contradicting 'because the air conditioning is too loud'.. <i>I can hear the speaker clearly from the front row. (ability)</i><br>✘ <b>can't have</b>: refers to a past event rather than the current situation ('is saying').. <i>She can't have heard the announcement over the noise. (past deduction)</i><br>✘ <b>must</b>: expresses obligation or strong certainty, neither of which fits.. <i>We must turn down the air conditioning. (obligation)</i>"
+        "✔ <b>can't</b>: expresses physical inability to perceive sound at the moment of speaking.<br>✘ <b>can</b>: expresses ability, contradicting 'because the air conditioning is too loud'. <i>I can hear the speaker clearly from the front row. (ability)</i><br>✘ <b>can't have</b>: refers to a past event rather than the current situation ('is saying'). <i>She can't have heard the announcement over the noise. (past deduction)</i><br>✘ <b>must</b>: expresses obligation or strong certainty, neither of which fits. <i>We must turn down the air conditioning. (obligation)</i>"
       ],
       [
         "Employees ___ choose between working from home on Mondays or Fridays.",
@@ -368,7 +368,7 @@
         "can't",
         "couldn't have",
         "are unable",
-        "✔ <b>can</b>: expresses permission / option granted by company policy..<br>✘ <b>can't</b>: expresses prohibition, which conflicts with the choice structure 'between... or...'.. <i>Employees can't work remotely during the onboarding week. (prohibition)</i><br>✘ <b>couldn't have</b>: expresses past disbelief rather than a current HR policy.. <i>They couldn't have chosen remote work under the old policy. (past deduction)</i><br>✘ <b>are unable</b>: incomplete without 'to' and conveys inability rather than policy permission.. <i>Staff are unable to access the VPN from abroad. (inability)</i>"
+        "✔ <b>can</b>: expresses permission / option granted by company policy.<br>✘ <b>can't</b>: expresses prohibition, which conflicts with the choice structure 'between... or...'. <i>Employees can't work remotely during the onboarding week. (prohibition)</i><br>✘ <b>couldn't have</b>: expresses past disbelief rather than a current HR policy. <i>They couldn't have chosen remote work under the old policy. (past deduction)</i><br>✘ <b>are unable</b>: incomplete without 'to' and conveys inability rather than policy permission. <i>Staff are unable to access the VPN from abroad. (inability)</i>"
       ],
       [
         "You ___ smoke anywhere inside the building, including the stairwells and balconies.",
@@ -376,7 +376,7 @@
         "can",
         "are able to",
         "could",
-        "✔ <b>cannot</b>: expresses strict prohibition..<br>✘ <b>can</b>: grants permission, contradicting typical building safety rules and 'including the stairwells'.. <i>You can smoke in the designated outdoor area. (permission)</i><br>✘ <b>are able to</b>: expresses ability rather than prohibition.. <i>Guests are able to use the courtyard outside. (ability)</i><br>✘ <b>could</b>: expresses past ability or polite suggestion, not a strict prohibition.. <i>Could you please step outside? (polite request)</i>"
+        "✔ <b>cannot</b>: expresses strict prohibition.<br>✘ <b>can</b>: grants permission, contradicting typical building safety rules and 'including the stairwells'. <i>You can smoke in the designated outdoor area. (permission)</i><br>✘ <b>are able to</b>: expresses ability rather than prohibition. <i>Guests are able to use the courtyard outside. (ability)</i><br>✘ <b>could</b>: expresses past ability or polite suggestion, not a strict prohibition. <i>Could you please step outside? (polite request)</i>"
       ],
       [
         "___ you read the fine print on this contract? The font size is extremely small.",
@@ -384,7 +384,7 @@
         "Can't have",
         "Mustn't",
         "Able",
-        "✔ <b>Can</b>: asks about physical ability to read small text..<br>✘ <b>Can't have</b>: expresses past disbelief, not a present question.. <i>He can't have read the fine print before signing. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition, which makes no sense here.. <i>You mustn't sign without reading the terms. (prohibition)</i><br>✘ <b>Able</b>: incomplete without 'Are you... to'.. <i>Are you able to read this clearly? (requires 'Are you... to')</i>"
+        "✔ <b>Can</b>: asks about physical ability to read small text.<br>✘ <b>Can't have</b>: expresses past disbelief, not a present question. <i>He can't have read the fine print before signing. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition, which makes no sense here. <i>You mustn't sign without reading the terms. (prohibition)</i><br>✘ <b>Able</b>: incomplete without 'Are you... to'. <i>Are you able to read this clearly? (requires 'Are you... to')</i>"
       ],
       [
         "Our delivery vans ___ reach any address in the metropolitan area within two hours.",
@@ -392,7 +392,7 @@
         "can't",
         "can't have",
         "mustn't",
-        "✔ <b>can</b>: expresses material possibility / operational capability..<br>✘ <b>can't</b>: expresses inability, which would require a limiting reason.. <i>Large trucks can't enter the narrow pedestrian streets. (inability)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a service capability.. <i>The courier can't have reached Marseille in one hour from Paris. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition rather than service capability.. <i>Drivers mustn't exceed the city speed limit. (prohibition)</i>"
+        "✔ <b>can</b>: expresses material possibility / operational capability.<br>✘ <b>can't</b>: expresses inability, which would require a limiting reason. <i>Large trucks can't enter the narrow pedestrian streets. (inability)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a service capability. <i>The courier can't have reached Marseille in one hour from Paris. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition rather than service capability. <i>Drivers mustn't exceed the city speed limit. (prohibition)</i>"
       ],
       [
         "I'm sorry, I ___ take your call right now because I am about to walk into a client presentation.",
@@ -400,7 +400,7 @@
         "can",
         "can't have",
         "may",
-        "✔ <b>can't</b>: expresses immediate inability / unavailability ('je ne peux pas prendre votre appel')..<br>✘ <b>can</b>: expresses availability, contradicting 'I'm sorry... I am about to walk into a client presentation'.. <i>I can take your call now; my meeting just ended. (availability)</i><br>✘ <b>can't have</b>: refers to a past event rather than 'right now'.. <i>She can't have taken the call while she was on the plane. (past deduction)</i><br>✘ <b>may</b>: expresses permission or possibility, contradicting 'I'm sorry'.. <i>I may call you back around 4:00 PM. (possibility)</i>"
+        "✔ <b>can't</b>: expresses immediate inability / unavailability ('je ne peux pas prendre votre appel').<br>✘ <b>can</b>: expresses availability, contradicting 'I'm sorry... I am about to walk into a client presentation'. <i>I can take your call now; my meeting just ended. (availability)</i><br>✘ <b>can't have</b>: refers to a past event rather than 'right now'. <i>She can't have taken the call while she was on the plane. (past deduction)</i><br>✘ <b>may</b>: expresses permission or possibility, contradicting 'I'm sorry'. <i>I may call you back around 4:00 PM. (possibility)</i>"
       ],
       [
         "With a valid student ID, you ___ get a 20% discount at the museum ticket counter.",
@@ -408,7 +408,7 @@
         "can't",
         "couldn't have",
         "are unable to",
-        "✔ <b>can</b>: expresses material possibility / entitlement..<br>✘ <b>can't</b>: expresses impossibility, contradicting 'With a valid student ID'.. <i>You can't get the discount without showing your ID. (impossibility)</i><br>✘ <b>couldn't have</b>: refers to a past deduction rather than a general museum policy.. <i>He couldn't have gotten the student rate without an ID. (past deduction)</i><br>✘ <b>are unable to</b>: means 'not able to', contradicting the benefit of having a valid ID.. <i>Non-residents are unable to claim this pass. (inability)</i>"
+        "✔ <b>can</b>: expresses material possibility / entitlement.<br>✘ <b>can't</b>: expresses impossibility, contradicting 'With a valid student ID'. <i>You can't get the discount without showing your ID. (impossibility)</i><br>✘ <b>couldn't have</b>: refers to a past deduction rather than a general museum policy. <i>He couldn't have gotten the student rate without an ID. (past deduction)</i><br>✘ <b>are unable to</b>: means 'not able to', contradicting the benefit of having a valid ID. <i>Non-residents are unable to claim this pass. (inability)</i>"
       ],
       [
         "Confidential client files ___ be left unattended on desks overnight.",
@@ -416,7 +416,7 @@
         "can",
         "are able to",
         "could have",
-        "✔ <b>cannot</b>: expresses prohibition in a passive policy statement ('ne peuvent / doivent pas être laissés')..<br>✘ <b>can</b>: permits leaving confidential files unattended, violating security policy.. <i>Files can be stored in the locked cabinets overnight. (permission)</i><br>✘ <b>are able to</b>: expresses ability rather than a security prohibition.. <i>Staff are able to lock their drawers at night. (ability)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a standing rule.. <i>The files could have been stolen if left out. (past possibility)</i>"
+        "✔ <b>cannot</b>: expresses prohibition in a passive policy statement ('ne peuvent / doivent pas être laissés').<br>✘ <b>can</b>: permits leaving confidential files unattended, violating security policy. <i>Files can be stored in the locked cabinets overnight. (permission)</i><br>✘ <b>are able to</b>: expresses ability rather than a security prohibition. <i>Staff are able to lock their drawers at night. (ability)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a standing rule. <i>The files could have been stolen if left out. (past possibility)</i>"
       ],
       [
         "___ I ask a quick question before we move on to the next item on the agenda?",
@@ -424,7 +424,7 @@
         "Can't have",
         "Mustn't",
         "Be able to",
-        "✔ <b>Can</b>: polite request for permission during a meeting..<br>✘ <b>Can't have</b>: expresses past disbelief, not a present request.. <i>She can't have asked that question seriously. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition rather than asking permission.. <i>We mustn't interrupt the presenter. (prohibition)</i><br>✘ <b>Be able to</b>: infinitive phrase that cannot start a direct question.. <i>May I ask a quick question? (formal modal alternative)</i>"
+        "✔ <b>Can</b>: polite request for permission during a meeting.<br>✘ <b>Can't have</b>: expresses past disbelief, not a present request. <i>She can't have asked that question seriously. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition rather than asking permission. <i>We mustn't interrupt the presenter. (prohibition)</i><br>✘ <b>Be able to</b>: infinitive phrase that cannot start a direct question. <i>May I ask a quick question? (formal modal alternative)</i>"
       ],
       [
         "Without the administrator password, you ___ install new software on company laptops.",
@@ -432,7 +432,7 @@
         "can",
         "may",
         "can't have",
-        "✔ <b>can't</b>: expresses technical impossibility / lack of permission..<br>✘ <b>can</b>: expresses ability, contradicting 'Without the administrator password'.. <i>With admin rights, you can install approved applications. (ability)</i><br>✘ <b>may</b>: grants permission, contradicting the restriction.. <i>IT staff may install updates remotely. (permission)</i><br>✘ <b>can't have</b>: refers to a past event rather than a general system rule.. <i>He can't have installed the program without the password. (past deduction)</i>"
+        "✔ <b>can't</b>: expresses technical impossibility / lack of permission.<br>✘ <b>can</b>: expresses ability, contradicting 'Without the administrator password'. <i>With admin rights, you can install approved applications. (ability)</i><br>✘ <b>may</b>: grants permission, contradicting the restriction. <i>IT staff may install updates remotely. (permission)</i><br>✘ <b>can't have</b>: refers to a past event rather than a general system rule. <i>He can't have installed the program without the password. (past deduction)</i>"
       ],
       [
         "Sarah ___ type over 85 words per minute without making a single error.",
@@ -440,7 +440,7 @@
         "can't",
         "couldn't have",
         "is unable to",
-        "✔ <b>can</b>: expresses physical/intellectual skill..<br>✘ <b>can't</b>: expresses inability, which conflicts with the impressive metric 'over 85 words per minute'.. <i>He can't type very fast on a smartphone keyboard. (inability)</i><br>✘ <b>couldn't have</b>: refers to a past deduction rather than a current skill.. <i>She couldn't have typed ten pages in five minutes. (past deduction)</i><br>✘ <b>is unable to</b>: means 'not able to', contradicting her high typing speed.. <i>He is unable to type due to a wrist injury. (inability)</i>"
+        "✔ <b>can</b>: expresses physical/intellectual skill.<br>✘ <b>can't</b>: expresses inability, which conflicts with the impressive metric 'over 85 words per minute'. <i>He can't type very fast on a smartphone keyboard. (inability)</i><br>✘ <b>couldn't have</b>: refers to a past deduction rather than a current skill. <i>She couldn't have typed ten pages in five minutes. (past deduction)</i><br>✘ <b>is unable to</b>: means 'not able to', contradicting her high typing speed. <i>He is unable to type due to a wrist injury. (inability)</i>"
       ],
       [
         "You ___ use the express checkout lane if you have more than ten items in your basket.",
@@ -448,7 +448,7 @@
         "can",
         "are able to",
         "could have",
-        "✔ <b>can't</b>: expresses prohibition based on store rules..<br>✘ <b>can</b>: grants permission, contradicting 'if you have more than ten items'.. <i>You can use the express lane if you have ten items or fewer. (permission)</i><br>✘ <b>are able to</b>: expresses ability rather than store rules.. <i>Shoppers are able to scan their own items at self-checkout. (ability)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a store rule.. <i>You could have used the express lane earlier when it was empty. (past)</i>"
+        "✔ <b>can't</b>: expresses prohibition based on store rules.<br>✘ <b>can</b>: grants permission, contradicting 'if you have more than ten items'. <i>You can use the express lane if you have ten items or fewer. (permission)</i><br>✘ <b>are able to</b>: expresses ability rather than store rules. <i>Shoppers are able to scan their own items at self-checkout. (ability)</i><br>✘ <b>could have</b>: refers to a past possibility rather than a store rule. <i>You could have used the express lane earlier when it was empty. (past)</i>"
       ],
       [
         "If the weather stays clear, we ___ hold the team-building lunch on the rooftop terrace.",
@@ -456,7 +456,7 @@
         "can't",
         "can't have",
         "mustn't",
-        "✔ <b>can</b>: expresses material possibility depending on the weather..<br>✘ <b>can't</b>: expresses impossibility, contradicting 'If the weather stays clear'.. <i>We can't use the terrace if it rains. (impossibility)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a future possibility.. <i>They can't have eaten outside during yesterday's storm. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition rather than possibility.. <i>Guests mustn't lean over the terrace railing. (prohibition)</i>"
+        "✔ <b>can</b>: expresses material possibility depending on the weather.<br>✘ <b>can't</b>: expresses impossibility, contradicting 'If the weather stays clear'. <i>We can't use the terrace if it rains. (impossibility)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a future possibility. <i>They can't have eaten outside during yesterday's storm. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition rather than possibility. <i>Guests mustn't lean over the terrace railing. (prohibition)</i>"
       ],
       [
         "I ___ afford to buy a new workstation right now, so I will upgrade the RAM instead.",
@@ -464,7 +464,7 @@
         "can",
         "may",
         "can't have",
-        "✔ <b>can't</b>: expresses financial impossibility in the present..<br>✘ <b>can</b>: expresses financial ability, contradicting 'so I will upgrade the RAM instead'.. <i>We can afford the upgrade within this quarter's budget. (ability)</i><br>✘ <b>may</b>: expresses permission or uncertainty rather than financial inability.. <i>We may purchase new laptops next year. (possibility)</i><br>✘ <b>can't have</b>: refers to a past deduction rather than 'right now'.. <i>He can't have bought that workstation on an intern's salary. (past deduction)</i>"
+        "✔ <b>can't</b>: expresses financial impossibility in the present.<br>✘ <b>can</b>: expresses financial ability, contradicting 'so I will upgrade the RAM instead'. <i>We can afford the upgrade within this quarter's budget. (ability)</i><br>✘ <b>may</b>: expresses permission or uncertainty rather than financial inability. <i>We may purchase new laptops next year. (possibility)</i><br>✘ <b>can't have</b>: refers to a past deduction rather than 'right now'. <i>He can't have bought that workstation on an intern's salary. (past deduction)</i>"
       ],
       [
         "___ your colleague join us for dinner after the conference wraps up?",
@@ -472,7 +472,7 @@
         "Can't have",
         "Mustn't",
         "Unable to",
-        "✔ <b>Can</b>: asks about availability / possibility in the near future..<br>✘ <b>Can't have</b>: expresses past disbelief, not an invitation question.. <i>She can't have left the conference already. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition rather than asking availability.. <i>We mustn't be late for the reservation. (prohibition)</i><br>✘ <b>Unable to</b>: missing auxiliary 'Is' before 'your colleague unable to'.. <i>Is your colleague able to join us tonight? (requires 'Is... able to')</i>"
+        "✔ <b>Can</b>: asks about availability / possibility in the near future.<br>✘ <b>Can't have</b>: expresses past disbelief, not an invitation question. <i>She can't have left the conference already. (past deduction)</i><br>✘ <b>Mustn't</b>: expresses prohibition rather than asking availability. <i>We mustn't be late for the reservation. (prohibition)</i><br>✘ <b>Unable to</b>: missing auxiliary 'Is' before 'your colleague unable to'. <i>Is your colleague able to join us tonight? (requires 'Is... able to')</i>"
       ],
       [
         "Customers ___ return unworn items within 30 days for a full refund.",
@@ -480,7 +480,7 @@
         "can't",
         "couldn't have",
         "are unable to",
-        "✔ <b>can</b>: expresses permission / customer entitlement under store policy..<br>✘ <b>can't</b>: expresses prohibition, contradicting 'for a full refund'.. <i>Customers can't return clearance items after 30 days. (prohibition)</i><br>✘ <b>couldn't have</b>: refers to a past deduction rather than a store policy.. <i>She couldn't have returned the item without a receipt. (past deduction)</i><br>✘ <b>are unable to</b>: means 'not able to', contradicting the 30-day return policy.. <i>Shoppers are unable to exchange gift cards for cash. (inability)</i>"
+        "✔ <b>can</b>: expresses permission / customer entitlement under store policy.<br>✘ <b>can't</b>: expresses prohibition, contradicting 'for a full refund'. <i>Customers can't return clearance items after 30 days. (prohibition)</i><br>✘ <b>couldn't have</b>: refers to a past deduction rather than a store policy. <i>She couldn't have returned the item without a receipt. (past deduction)</i><br>✘ <b>are unable to</b>: means 'not able to', contradicting the 30-day return policy. <i>Shoppers are unable to exchange gift cards for cash. (inability)</i>"
       ],
       [
         "We ___ see the harbor from our new office window on the twelfth floor.",
@@ -488,7 +488,7 @@
         "can't",
         "can't have",
         "mustn't",
-        "✔ <b>can</b>: expresses physical perception / possibility ('on peut voir le port')..<br>✘ <b>can't</b>: expresses inability to see, which would need a reason like fog or an obstruction.. <i>We can't see the harbor today because of the thick fog. (inability)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a current view.. <i>You can't have seen the harbor from the basement. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition, which makes no sense with seeing a view.. <i>You mustn't open the high-rise windows. (prohibition)</i>"
+        "✔ <b>can</b>: expresses physical perception / possibility ('on peut voir le port').<br>✘ <b>can't</b>: expresses inability to see, which would need a reason like fog or an obstruction. <i>We can't see the harbor today because of the thick fog. (inability)</i><br>✘ <b>can't have</b>: expresses past disbelief rather than a current view. <i>You can't have seen the harbor from the basement. (past deduction)</i><br>✘ <b>mustn't</b>: expresses prohibition, which makes no sense with seeing a view. <i>You mustn't open the high-rise windows. (prohibition)</i>"
       ],
       [
         "No one ___ leave the examination hall during the first thirty minutes of the test.",
@@ -496,7 +496,7 @@
         "can't",
         "couldn't",
         "is unable",
-        "✔ <b>can</b>: with 'No one', positive 'can' expresses general prohibition ('personne ne peut sortir')..<br>✘ <b>can't</b>: double negative ('No one can't') would mean everyone must leave.. <i>Students can't leave during the first thirty minutes. (without 'No one')</i><br>✘ <b>couldn't</b>: past tense, whereas the exam rule is stated as a general present rule.. <i>No one could leave until the proctor collected all papers. (past rule)</i><br>✘ <b>is unable</b>: incomplete without 'to' and awkward with 'No one'.. <i>Students are unable to leave early. (with 'are unable to')</i>"
+        "✔ <b>can</b>: with 'No one', positive 'can' expresses general prohibition ('personne ne peut sortir').<br>✘ <b>can't</b>: double negative ('No one can't') would mean everyone must leave. <i>Students can't leave during the first thirty minutes. (without 'No one')</i><br>✘ <b>couldn't</b>: past tense, whereas the exam rule is stated as a general present rule. <i>No one could leave until the proctor collected all papers. (past rule)</i><br>✘ <b>is unable</b>: incomplete without 'to' and awkward with 'No one'. <i>Students are unable to leave early. (with 'are unable to')</i>"
       ],
       [
         "You ___ serious! They really decided to cancel the entire project after six months of work?",
@@ -504,7 +504,7 @@
         "can't have been",
         "can be",
         "mustn't be",
-        "✔ <b>can't be</b>: expresses disbelief / low probability about a present situation ('Tu n'es pas sérieux !')..<br>✘ <b>can't have been</b>: refers to a past state rather than reacting to what the person is saying right now.. <i>He can't have been serious when he made that offer yesterday. (past state)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief.. <i>It can be difficult to cancel a project mid-way. (occasional truth)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief.. <i>You mustn't be late for the announcement. (prohibition)</i>"
+        "✔ <b>can't be</b>: expresses disbelief / low probability about a present situation ('Tu n'es pas sérieux !').<br>✘ <b>can't have been</b>: refers to a past state rather than reacting to what the person is saying right now. <i>He can't have been serious when he made that offer yesterday. (past state)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief. <i>It can be difficult to cancel a project mid-way. (occasional truth)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief. <i>You mustn't be late for the announcement. (prohibition)</i>"
       ],
       [
         "He ___ the company laptop; he wasn't even in the building yesterday.",
@@ -512,7 +512,7 @@
         "can't steal",
         "can't be stealing",
         "mustn't have stolen",
-        "✔ <b>can't have stolen</b>: expresses impossibility / disbelief about a past action ('can't have + past participle')..<br>✘ <b>can't steal</b>: refers to general present inability rather than deducing what happened yesterday.. <i>He can't steal the password because the system is encrypted. (present)</i><br>✘ <b>can't be stealing</b>: refers to an action in progress right now, contradicting 'yesterday'.. <i>He can't be working right now; his office is dark. (present continuous)</i><br>✘ <b>mustn't have stolen</b>: standard English uses 'can't have' or 'couldn't have' (not 'mustn't have') for negative past deduction.. <i>He couldn't have stolen the laptop; he was abroad. (couldn't have)</i>"
+        "✔ <b>can't have stolen</b>: expresses impossibility / disbelief about a past action ('can't have + past participle').<br>✘ <b>can't steal</b>: refers to general present inability rather than deducing what happened yesterday. <i>He can't steal the password because the system is encrypted. (present)</i><br>✘ <b>can't be stealing</b>: refers to an action in progress right now, contradicting 'yesterday'. <i>He can't be working right now; his office is dark. (present continuous)</i><br>✘ <b>mustn't have stolen</b>: standard English uses 'can't have' or 'couldn't have' (not 'mustn't have') for negative past deduction. <i>He couldn't have stolen the laptop; he was abroad. (couldn't have)</i>"
       ],
       [
         "Look at the empty parking lot—the staff ___ right now; it's a public holiday.",
@@ -520,7 +520,7 @@
         "can't have worked",
         "can't work",
         "can be working",
-        "✔ <b>can't be working</b>: expresses disbelief about an action in progress at the moment of speaking ('can't be + V-ing')..<br>✘ <b>can't have worked</b>: refers to a completed past action rather than 'right now'.. <i>They can't have worked yesterday; the building was locked. (past)</i><br>✘ <b>can't work</b>: expresses general inability rather than a deduction about what is happening right now.. <i>They can't work without electricity. (general inability)</i><br>✘ <b>can be working</b>: expresses possibility rather than strong disbelief.. <i>Some engineers can be working remotely on weekends. (possibility)</i>"
+        "✔ <b>can't be working</b>: expresses disbelief about an action in progress at the moment of speaking ('can't be + V-ing').<br>✘ <b>can't have worked</b>: refers to a completed past action rather than 'right now'. <i>They can't have worked yesterday; the building was locked. (past)</i><br>✘ <b>can't work</b>: expresses general inability rather than a deduction about what is happening right now. <i>They can't work without electricity. (general inability)</i><br>✘ <b>can be working</b>: expresses possibility rather than strong disbelief. <i>Some engineers can be working remotely on weekends. (possibility)</i>"
       ],
       [
         "She ___ my email yet, otherwise she would have called me back immediately.",
@@ -528,7 +528,7 @@
         "can't read",
         "can't be reading",
         "mustn't read",
-        "✔ <b>can't have read</b>: expresses past deduction up to now ('elle n'a pas pu lire mon email')..<br>✘ <b>can't read</b>: would mean she lacks the ability to read, rather than not having read the email yet.. <i>She can't read Japanese characters. (inability)</i><br>✘ <b>can't be reading</b>: refers to an ongoing action right now rather than having already read it.. <i>She can't be reading it now; she is in surgery. (ongoing now)</i><br>✘ <b>mustn't read</b>: expresses prohibition rather than a logical deduction.. <i>You mustn't read confidential emails in public. (prohibition)</i>"
+        "✔ <b>can't have read</b>: expresses past deduction up to now ('elle n'a pas pu lire mon email').<br>✘ <b>can't read</b>: would mean she lacks the ability to read, rather than not having read the email yet. <i>She can't read Japanese characters. (inability)</i><br>✘ <b>can't be reading</b>: refers to an ongoing action right now rather than having already read it. <i>She can't be reading it now; she is in surgery. (ongoing now)</i><br>✘ <b>mustn't read</b>: expresses prohibition rather than a logical deduction. <i>You mustn't read confidential emails in public. (prohibition)</i>"
       ],
       [
         "That invoice ___ €15,000 for just two days of consulting—there must be a typing error!",
@@ -536,7 +536,7 @@
         "can't have been",
         "can be",
         "couldn't have",
-        "✔ <b>can't be</b>: expresses disbelief about a current figure on an invoice ('can't be + amount')..<br>✘ <b>can't have been</b>: refers to a past situation rather than the invoice currently being examined.. <i>The repair can't have been that expensive last year. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief.. <i>Consulting fees can be high for urgent projects. (general truth)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('been').. <i>It couldn't have been €15,000; the rate is €500 a day. (with 'been')</i>"
+        "✔ <b>can't be</b>: expresses disbelief about a current figure on an invoice ('can't be + amount').<br>✘ <b>can't have been</b>: refers to a past situation rather than the invoice currently being examined. <i>The repair can't have been that expensive last year. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief. <i>Consulting fees can be high for urgent projects. (general truth)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('been'). <i>It couldn't have been €15,000; the rate is €500 a day. (with 'been')</i>"
       ],
       [
         "They ___ at the Vienna airport yet; their flight from Amsterdam only took off twenty minutes ago.",
@@ -544,7 +544,7 @@
         "can't land",
         "can't be landing",
         "mustn't have landed",
-        "✔ <b>can't have landed</b>: expresses impossibility that a past/completed action has occurred yet ('can't have + past participle')..<br>✘ <b>can't land</b>: refers to general inability of an aircraft rather than flight duration.. <i>A wide-body jet can't land on such a short runway. (general inability)</i><br>✘ <b>can't be landing</b>: refers to the exact moment of touchdown rather than having already arrived ('yet').. <i>They can't be landing already; it's a two-hour flight. (ongoing action)</i><br>✘ <b>mustn't have landed</b>: non-standard for negative deduction; English uses 'can't have' or 'couldn't have'.. <i>They couldn't have arrived yet. (couldn't have)</i>"
+        "✔ <b>can't have landed</b>: expresses impossibility that a past/completed action has occurred yet ('can't have + past participle').<br>✘ <b>can't land</b>: refers to general inability of an aircraft rather than flight duration. <i>A wide-body jet can't land on such a short runway. (general inability)</i><br>✘ <b>can't be landing</b>: refers to the exact moment of touchdown rather than having already arrived ('yet'). <i>They can't be landing already; it's a two-hour flight. (ongoing action)</i><br>✘ <b>mustn't have landed</b>: non-standard for negative deduction; English uses 'can't have' or 'couldn't have'. <i>They couldn't have arrived yet. (couldn't have)</i>"
       ],
       [
         "David ___ in his office at the moment; I just saw him walking toward the cafeteria.",
@@ -552,7 +552,7 @@
         "can't have been",
         "can be",
         "mustn't be",
-        "✔ <b>can't be</b>: expresses logical impossibility in the present ('at the moment')..<br>✘ <b>can't have been</b>: refers to a past time rather than 'at the moment'.. <i>He can't have been in his office at 2:00 PM; he was with me. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than logical impossibility.. <i>He can be in his office early on Mondays. (occasional possibility)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than logical deduction.. <i>Visitors mustn't be in the lab unescorted. (prohibition)</i>"
+        "✔ <b>can't be</b>: expresses logical impossibility in the present ('at the moment').<br>✘ <b>can't have been</b>: refers to a past time rather than 'at the moment'. <i>He can't have been in his office at 2:00 PM; he was with me. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than logical impossibility. <i>He can be in his office early on Mondays. (occasional possibility)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than logical deduction. <i>Visitors mustn't be in the lab unescorted. (prohibition)</i>"
       ],
       [
         "You ___ all the quarterly reports in ten minutes; there are over two hundred pages!",
@@ -560,7 +560,7 @@
         "can't review",
         "can't be reviewing",
         "can have reviewed",
-        "✔ <b>can't have reviewed</b>: expresses disbelief that someone completed a huge task in the past ('can't have + V-ed')..<br>✘ <b>can't review</b>: refers to general ability rather than reacting to someone claiming they just finished.. <i>One person can't review 200 pages in ten minutes. (general truth)</i><br>✘ <b>can't be reviewing</b>: refers to an action happening now rather than an already claimed completion.. <i>You can't be reviewing the final version; it hasn't been sent yet. (now)</i><br>✘ <b>can have reviewed</b>: affirmative 'can have' is not used in standard deductions like this (use 'must have' or 'could have').. <i>You must have skimmed the executive summary. (affirmative deduction)</i>"
+        "✔ <b>can't have reviewed</b>: expresses disbelief that someone completed a huge task in the past ('can't have + V-ed').<br>✘ <b>can't review</b>: refers to general ability rather than reacting to someone claiming they just finished. <i>One person can't review 200 pages in ten minutes. (general truth)</i><br>✘ <b>can't be reviewing</b>: refers to an action happening now rather than an already claimed completion. <i>You can't be reviewing the final version; it hasn't been sent yet. (now)</i><br>✘ <b>can have reviewed</b>: affirmative 'can have' is not used in standard deductions like this (use 'must have' or 'could have'). <i>You must have skimmed the executive summary. (affirmative deduction)</i>"
       ],
       [
         "The lights are off and the blinds are drawn—they ___ a meeting inside.",
@@ -568,7 +568,7 @@
         "can't have held",
         "can't hold",
         "mustn't hold",
-        "✔ <b>can't be holding</b>: expresses logical impossibility about an ongoing event right now ('can't be + V-ing')..<br>✘ <b>can't have held</b>: refers to a past event rather than what is happening behind the closed door right now.. <i>They can't have held the meeting yesterday; the room was flooded. (past)</i><br>✘ <b>can't hold</b>: refers to general capacity rather than current activity.. <i>This small room can't hold more than six people. (capacity)</i><br>✘ <b>mustn't hold</b>: expresses prohibition rather than deduction.. <i>They mustn't hold unscheduled meetings in the boardroom. (prohibition)</i>"
+        "✔ <b>can't be holding</b>: expresses logical impossibility about an ongoing event right now ('can't be + V-ing').<br>✘ <b>can't have held</b>: refers to a past event rather than what is happening behind the closed door right now. <i>They can't have held the meeting yesterday; the room was flooded. (past)</i><br>✘ <b>can't hold</b>: refers to general capacity rather than current activity. <i>This small room can't hold more than six people. (capacity)</i><br>✘ <b>mustn't hold</b>: expresses prohibition rather than deduction. <i>They mustn't hold unscheduled meetings in the boardroom. (prohibition)</i>"
       ],
       [
         "Mark ___ the alarm system when he left, because the security log shows no deactivation code.",
@@ -576,7 +576,7 @@
         "can't trigger",
         "can't be triggering",
         "mustn't have triggered",
-        "✔ <b>can't have triggered</b>: deduces past impossibility from evidence ('when he left... security log shows')..<br>✘ <b>can't trigger</b>: refers to present inability rather than deducing what happened when Mark left.. <i>A small pet can't trigger the motion sensors. (general truth)</i><br>✘ <b>can't be triggering</b>: refers to an action happening right now rather than 'when he left'.. <i>He can't be triggering the alarm now; he is on vacation. (now)</i><br>✘ <b>mustn't have triggered</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'.. <i>He couldn't have triggered it; he didn't have the badge. (couldn't have)</i>"
+        "✔ <b>can't have triggered</b>: deduces past impossibility from evidence ('when he left... security log shows').<br>✘ <b>can't trigger</b>: refers to present inability rather than deducing what happened when Mark left. <i>A small pet can't trigger the motion sensors. (general truth)</i><br>✘ <b>can't be triggering</b>: refers to an action happening right now rather than 'when he left'. <i>He can't be triggering the alarm now; he is on vacation. (now)</i><br>✘ <b>mustn't have triggered</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'. <i>He couldn't have triggered it; he didn't have the badge. (couldn't have)</i>"
       ],
       [
         "This ___ the right key; it doesn't even fit into the lock.",
@@ -584,7 +584,7 @@
         "can't have been",
         "can be",
         "couldn't have",
-        "✔ <b>can't be</b>: expresses immediate logical certainty in the negative ('Ce n'est pas possible que ce soit la bonne clé')..<br>✘ <b>can't have been</b>: refers to a past situation rather than the key being tested right now.. <i>That can't have been the right key you tried yesterday. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting 'it doesn't even fit'.. <i>This could be the spare key for the back door. (possibility)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('been').. <i>It couldn't have been the master key. (with 'been')</i>"
+        "✔ <b>can't be</b>: expresses immediate logical certainty in the negative ('Ce n'est pas possible que ce soit la bonne clé').<br>✘ <b>can't have been</b>: refers to a past situation rather than the key being tested right now. <i>That can't have been the right key you tried yesterday. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting 'it doesn't even fit'. <i>This could be the spare key for the back door. (possibility)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('been'). <i>It couldn't have been the master key. (with 'been')</i>"
       ],
       [
         "She ___ about the policy change; I personally handed her the memo this morning.",
@@ -592,7 +592,7 @@
         "can't forget",
         "can't be forgetting",
         "can have forgotten",
-        "✔ <b>can't have forgotten</b>: expresses disbelief about a past lapse ('can't have + past participle')..<br>✘ <b>can't forget</b>: refers to general ability/impossibility rather than a specific past memo.. <i>She never forgets a deadline. (present simple)</i><br>✘ <b>can't be forgetting</b>: stative verbs like 'forget' are rarely used in continuous deduction here.. <i>She can't be serious about forgetting the meeting. (adjective)</i><br>✘ <b>can have forgotten</b>: affirmative 'can have' is not used for logical deduction (use 'must have').. <i>She must have misplaced the memo. (affirmative deduction)</i>"
+        "✔ <b>can't have forgotten</b>: expresses disbelief about a past lapse ('can't have + past participle').<br>✘ <b>can't forget</b>: refers to general ability/impossibility rather than a specific past memo. <i>She never forgets a deadline. (present simple)</i><br>✘ <b>can't be forgetting</b>: stative verbs like 'forget' are rarely used in continuous deduction here. <i>She can't be serious about forgetting the meeting. (adjective)</i><br>✘ <b>can have forgotten</b>: affirmative 'can have' is not used for logical deduction (use 'must have'). <i>She must have misplaced the memo. (affirmative deduction)</i>"
       ],
       [
         "The shipment ___ from Rotterdam yet; the tracking status still says 'Awaiting Pickup'.",
@@ -600,7 +600,7 @@
         "can't depart",
         "can't be departing",
         "mustn't depart",
-        "✔ <b>can't have departed</b>: deduces that a past departure has not happened yet ('can't have + V-ed')..<br>✘ <b>can't depart</b>: refers to general inability or prohibition rather than tracking deduction.. <i>Ships can't depart during a severe gale. (general impossibility)</i><br>✘ <b>can't be departing</b>: refers to an action happening at this exact second rather than 'yet'.. <i>The ferry can't be departing now; the ramp is still down. (now)</i><br>✘ <b>mustn't depart</b>: expresses prohibition rather than deduction.. <i>The truck mustn't depart without the customs manifest. (prohibition)</i>"
+        "✔ <b>can't have departed</b>: deduces that a past departure has not happened yet ('can't have + V-ed').<br>✘ <b>can't depart</b>: refers to general inability or prohibition rather than tracking deduction. <i>Ships can't depart during a severe gale. (general impossibility)</i><br>✘ <b>can't be departing</b>: refers to an action happening at this exact second rather than 'yet'. <i>The ferry can't be departing now; the ramp is still down. (now)</i><br>✘ <b>mustn't depart</b>: expresses prohibition rather than deduction. <i>The truck mustn't depart without the customs manifest. (prohibition)</i>"
       ],
       [
         "You ___ hungry already! We finished a huge lunch less than an hour ago.",
@@ -608,7 +608,7 @@
         "can't have been",
         "can be",
         "mustn't be",
-        "✔ <b>can't be</b>: expresses disbelief about a present state ('already!')..<br>✘ <b>can't have been</b>: refers to a past state rather than 'already'.. <i>You can't have been hungry right after that banquet. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief.. <i>Working outdoors can be exhausting. (general truth)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief.. <i>You mustn't skip breakfast before a long shift. (prohibition)</i>"
+        "✔ <b>can't be</b>: expresses disbelief about a present state ('already!').<br>✘ <b>can't have been</b>: refers to a past state rather than 'already'. <i>You can't have been hungry right after that banquet. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief. <i>Working outdoors can be exhausting. (general truth)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief. <i>You mustn't skip breakfast before a long shift. (prohibition)</i>"
       ],
       [
         "He ___ the contract yesterday because our legal team didn't send the final draft until this morning.",
@@ -616,7 +616,7 @@
         "can't sign",
         "can't be signing",
         "couldn't sign to",
-        "✔ <b>can't have signed</b>: expresses logical impossibility in the past ('yesterday... didn't send until this morning')..<br>✘ <b>can't sign</b>: refers to present inability rather than deducing what happened yesterday.. <i>He can't sign contracts without board approval. (present rule)</i><br>✘ <b>can't be signing</b>: refers to an ongoing action right now rather than 'yesterday'.. <i>He can't be signing it now; he is in a flight. (now)</i><br>✘ <b>couldn't sign to</b>: ungrammatical insertion of 'to' after a bare infinitive.. <i>He couldn't sign it yesterday because it wasn't ready. (past inability)</i>"
+        "✔ <b>can't have signed</b>: expresses logical impossibility in the past ('yesterday... didn't send until this morning').<br>✘ <b>can't sign</b>: refers to present inability rather than deducing what happened yesterday. <i>He can't sign contracts without board approval. (present rule)</i><br>✘ <b>can't be signing</b>: refers to an ongoing action right now rather than 'yesterday'. <i>He can't be signing it now; he is in a flight. (now)</i><br>✘ <b>couldn't sign to</b>: ungrammatical insertion of 'to' after a bare infinitive. <i>He couldn't sign it yesterday because it wasn't ready. (past inability)</i>"
       ],
       [
         "They ___ on the motorway right now; the highway was completely closed an hour ago due to snow.",
@@ -624,7 +624,7 @@
         "can't have driven",
         "can't drive",
         "can be driving",
-        "✔ <b>can't be driving</b>: expresses logical impossibility about an action in progress 'right now'..<br>✘ <b>can't have driven</b>: refers to a completed past trip rather than 'right now'.. <i>They can't have driven through the pass last night; it was blocked. (past)</i><br>✘ <b>can't drive</b>: refers to general driving inability rather than current location.. <i>They can't drive in Austria without a motorway vignette. (rule)</i><br>✘ <b>can be driving</b>: expresses possibility rather than impossibility.. <i>They may be driving on the secondary road instead. (possibility)</i>"
+        "✔ <b>can't be driving</b>: expresses logical impossibility about an action in progress 'right now'.<br>✘ <b>can't have driven</b>: refers to a completed past trip rather than 'right now'. <i>They can't have driven through the pass last night; it was blocked. (past)</i><br>✘ <b>can't drive</b>: refers to general driving inability rather than current location. <i>They can't drive in Austria without a motorway vignette. (rule)</i><br>✘ <b>can be driving</b>: expresses possibility rather than impossibility. <i>They may be driving on the secondary road instead. (possibility)</i>"
       ],
       [
         "Clara ___ the mistake in the spreadsheet; she is the most meticulous accountant on our team.",
@@ -632,7 +632,7 @@
         "can't make",
         "can't be making",
         "mustn't have made",
-        "✔ <b>can't have made</b>: expresses disbelief about a past action ('can't have + V-ed')..<br>✘ <b>can't make</b>: refers to general inability rather than a specific past error.. <i>Nobody can work without ever making a mistake. (general truth)</i><br>✘ <b>can't be making</b>: refers to an ongoing action now rather than an existing mistake in the spreadsheet.. <i>She can't be working on that file; it's locked. (now)</i><br>✘ <b>mustn't have made</b>: non-standard for negative deduction; English uses 'can't have' or 'couldn't have'.. <i>She couldn't have made such an obvious error. (couldn't have)</i>"
+        "✔ <b>can't have made</b>: expresses disbelief about a past action ('can't have + V-ed').<br>✘ <b>can't make</b>: refers to general inability rather than a specific past error. <i>Nobody can work without ever making a mistake. (general truth)</i><br>✘ <b>can't be making</b>: refers to an ongoing action now rather than an existing mistake in the spreadsheet. <i>She can't be working on that file; it's locked. (now)</i><br>✘ <b>mustn't have made</b>: non-standard for negative deduction; English uses 'can't have' or 'couldn't have'. <i>She couldn't have made such an obvious error. (couldn't have)</i>"
       ],
       [
         "That ___ Mr. Tanaka at the reception desk; he is currently attending a summit in Tokyo.",
@@ -640,7 +640,7 @@
         "can't have been",
         "can be",
         "couldn't have",
-        "✔ <b>can't be</b>: expresses immediate disbelief about someone's identity right now ('currently')..<br>✘ <b>can't have been</b>: refers to a past sighting rather than someone currently at reception.. <i>That can't have been Mr. Tanaka you saw yesterday; he was in Tokyo. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting his presence in Tokyo.. <i>It could be his assistant waiting at reception. (possibility)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('been').. <i>It couldn't have been him. (with 'been')</i>"
+        "✔ <b>can't be</b>: expresses immediate disbelief about someone's identity right now ('currently').<br>✘ <b>can't have been</b>: refers to a past sighting rather than someone currently at reception. <i>That can't have been Mr. Tanaka you saw yesterday; he was in Tokyo. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting his presence in Tokyo. <i>It could be his assistant waiting at reception. (possibility)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('been'). <i>It couldn't have been him. (with 'been')</i>"
       ],
       [
         "We ___ our monthly sales target already—it's only the fifth day of the month!",
@@ -648,7 +648,7 @@
         "can't reach",
         "can't be reaching",
         "can have reached",
-        "✔ <b>can't have reached</b>: expresses disbelief that a goal has already been achieved ('already')..<br>✘ <b>can't reach</b>: refers to general inability rather than reacting to current figures.. <i>We can't reach that target without hiring more reps. (present/future)</i><br>✘ <b>can't be reaching</b>: stative/achievement verb 'reach' is not used in continuous deduction here.. <i>We can't be serious about doubling sales in five days. (adjective)</i><br>✘ <b>can have reached</b>: affirmative 'can have' is unidiomatic for deduction (use 'must have').. <i>We must have received a massive bulk order! (affirmative deduction)</i>"
+        "✔ <b>can't have reached</b>: expresses disbelief that a goal has already been achieved ('already').<br>✘ <b>can't reach</b>: refers to general inability rather than reacting to current figures. <i>We can't reach that target without hiring more reps. (present/future)</i><br>✘ <b>can't be reaching</b>: stative/achievement verb 'reach' is not used in continuous deduction here. <i>We can't be serious about doubling sales in five days. (adjective)</i><br>✘ <b>can have reached</b>: affirmative 'can have' is unidiomatic for deduction (use 'must have'). <i>We must have received a massive bulk order! (affirmative deduction)</i>"
       ],
       [
         "You ___ tired; you slept for ten hours last night and haven't done any heavy work today!",
@@ -656,7 +656,7 @@
         "can't have been",
         "can be",
         "mustn't be",
-        "✔ <b>can't be</b>: expresses playful disbelief about a present state..<br>✘ <b>can't have been</b>: refers to a past state rather than how the person feels right now.. <i>You can't have been tired after a full weekend off. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief.. <i>Long commutes can be very tiring. (general truth)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief.. <i>You mustn't drive when you are tired. (prohibition)</i>"
+        "✔ <b>can't be</b>: expresses playful disbelief about a present state.<br>✘ <b>can't have been</b>: refers to a past state rather than how the person feels right now. <i>You can't have been tired after a full weekend off. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief. <i>Long commutes can be very tiring. (general truth)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief. <i>You mustn't drive when you are tired. (prohibition)</i>"
       ],
       [
         "The server ___ down because of a power surge; our backup battery system kicked in immediately.",
@@ -664,7 +664,7 @@
         "can't go",
         "can't be going",
         "mustn't have gone",
-        "✔ <b>can't have gone</b>: deduces past impossibility ('can't have + past participle')..<br>✘ <b>can't go</b>: refers to general inability rather than explaining a past event.. <i>The server can't run without cooling. (general truth)</i><br>✘ <b>can't be going</b>: refers to an action happening right now rather than explaining why it went down.. <i>The server can't be rebooting now; no updates are scheduled. (now)</i><br>✘ <b>mustn't have gone</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'.. <i>It couldn't have crashed from a power surge. (couldn't have)</i>"
+        "✔ <b>can't have gone</b>: deduces past impossibility ('can't have + past participle').<br>✘ <b>can't go</b>: refers to general inability rather than explaining a past event. <i>The server can't run without cooling. (general truth)</i><br>✘ <b>can't be going</b>: refers to an action happening right now rather than explaining why it went down. <i>The server can't be rebooting now; no updates are scheduled. (now)</i><br>✘ <b>mustn't have gone</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'. <i>It couldn't have crashed from a power surge. (couldn't have)</i>"
       ],
       [
         "He ___ to the client on the phone right now; the main switchboard is completely dead.",
@@ -672,7 +672,7 @@
         "can't have talked",
         "can't talk",
         "can be talking",
-        "✔ <b>can't be talking</b>: expresses logical impossibility about an ongoing action ('right now')..<br>✘ <b>can't have talked</b>: refers to a completed past call rather than 'right now'.. <i>He can't have talked to her yesterday; her phone was off. (past)</i><br>✘ <b>can't talk</b>: refers to general speech ability rather than current phone activity.. <i>He can't talk right now because he has laryngitis. (inability)</i><br>✘ <b>can be talking</b>: expresses possibility, contradicting 'the main switchboard is completely dead'.. <i>He may be calling from his personal mobile. (possibility)</i>"
+        "✔ <b>can't be talking</b>: expresses logical impossibility about an ongoing action ('right now').<br>✘ <b>can't have talked</b>: refers to a completed past call rather than 'right now'. <i>He can't have talked to her yesterday; her phone was off. (past)</i><br>✘ <b>can't talk</b>: refers to general speech ability rather than current phone activity. <i>He can't talk right now because he has laryngitis. (inability)</i><br>✘ <b>can be talking</b>: expresses possibility, contradicting 'the main switchboard is completely dead'. <i>He may be calling from his personal mobile. (possibility)</i>"
       ],
       [
         "They ___ the prototype in just forty-eight hours; machining those titanium parts alone takes a week.",
@@ -680,7 +680,7 @@
         "can't build",
         "can't be building",
         "can have built",
-        "✔ <b>can't have built</b>: expresses disbelief about a past accomplishment ('can't have + V-ed')..<br>✘ <b>can't build</b>: refers to general inability rather than reacting to a claimed completion.. <i>Our small workshop can't build titanium turbines. (general inability)</i><br>✘ <b>can't be building</b>: refers to an ongoing action now rather than a completed 48-hour build.. <i>They can't be building it now; the CNC machine is dismantled. (now)</i><br>✘ <b>can have built</b>: affirmative 'can have' is not used for deduction (use 'must have').. <i>They must have used 3D-printed resin instead of titanium. (affirmative deduction)</i>"
+        "✔ <b>can't have built</b>: expresses disbelief about a past accomplishment ('can't have + V-ed').<br>✘ <b>can't build</b>: refers to general inability rather than reacting to a claimed completion. <i>Our small workshop can't build titanium turbines. (general inability)</i><br>✘ <b>can't be building</b>: refers to an ongoing action now rather than a completed 48-hour build. <i>They can't be building it now; the CNC machine is dismantled. (now)</i><br>✘ <b>can have built</b>: affirmative 'can have' is not used for deduction (use 'must have'). <i>They must have used 3D-printed resin instead of titanium. (affirmative deduction)</i>"
       ],
       [
         "It ___ midnight already! We only started reviewing the presentation slides twenty minutes ago.",
@@ -688,7 +688,7 @@
         "can't have been",
         "can be",
         "couldn't have",
-        "✔ <b>can't be</b>: expresses disbelief about the current time ('already!')..<br>✘ <b>can't have been</b>: refers to a past time rather than 'already'.. <i>It can't have been midnight when you left; the metro was still running. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief.. <i>Late-night meetings can be exhausting. (general truth)</i><br>✘ <b>couldn't have</b>: incomplete without 'been'.. <i>It couldn't have been that late. (with 'been')</i>"
+        "✔ <b>can't be</b>: expresses disbelief about the current time ('already!').<br>✘ <b>can't have been</b>: refers to a past time rather than 'already'. <i>It can't have been midnight when you left; the metro was still running. (past)</i><br>✘ <b>can be</b>: expresses possibility rather than disbelief. <i>Late-night meetings can be exhausting. (general truth)</i><br>✘ <b>couldn't have</b>: incomplete without 'been'. <i>It couldn't have been that late. (with 'been')</i>"
       ],
       [
         "She ___ the promotion announcement yet; HR only sent out the internal memo two minutes ago.",
@@ -696,7 +696,7 @@
         "can't see",
         "can't be seeing",
         "mustn't see",
-        "✔ <b>can't have seen</b>: deduces that a past/recent action hasn't happened yet ('can't have + V-ed')..<br>✘ <b>can't see</b>: refers to physical eyesight rather than reading an announcement.. <i>She can't see the screen without her glasses. (eyesight)</i><br>✘ <b>can't be seeing</b>: stative verb 'see' is not used in continuous deduction here.. <i>She can't be reading it now; she is offline. (active verb)</i><br>✘ <b>mustn't see</b>: expresses prohibition rather than deduction.. <i>Staff mustn't share confidential memos externally. (prohibition)</i>"
+        "✔ <b>can't have seen</b>: deduces that a past/recent action hasn't happened yet ('can't have + V-ed').<br>✘ <b>can't see</b>: refers to physical eyesight rather than reading an announcement. <i>She can't see the screen without her glasses. (eyesight)</i><br>✘ <b>can't be seeing</b>: stative verb 'see' is not used in continuous deduction here. <i>She can't be reading it now; she is offline. (active verb)</i><br>✘ <b>mustn't see</b>: expresses prohibition rather than deduction. <i>Staff mustn't share confidential memos externally. (prohibition)</i>"
       ],
       [
         "The courier ___ at our office at 3:00 PM; I was sitting right next to the front door all afternoon.",
@@ -704,7 +704,7 @@
         "can't arrive",
         "can't be arriving",
         "mustn't have arrived",
-        "✔ <b>can't have arrived</b>: expresses logical impossibility in the past ('at 3:00 PM... all afternoon')..<br>✘ <b>can't arrive</b>: refers to present/future impossibility rather than 3:00 PM earlier.. <i>The courier can't arrive before noon due to traffic. (present/future)</i><br>✘ <b>can't be arriving</b>: refers to an arrival happening right now rather than at 3:00 PM.. <i>The courier can't be arriving now; the gates are locked. (now)</i><br>✘ <b>mustn't have arrived</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'.. <i>He couldn't have arrived without ringing the bell. (couldn't have)</i>"
+        "✔ <b>can't have arrived</b>: expresses logical impossibility in the past ('at 3:00 PM... all afternoon').<br>✘ <b>can't arrive</b>: refers to present/future impossibility rather than 3:00 PM earlier. <i>The courier can't arrive before noon due to traffic. (present/future)</i><br>✘ <b>can't be arriving</b>: refers to an arrival happening right now rather than at 3:00 PM. <i>The courier can't be arriving now; the gates are locked. (now)</i><br>✘ <b>mustn't have arrived</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'. <i>He couldn't have arrived without ringing the bell. (couldn't have)</i>"
       ],
       [
         "You ___ a coat today—it's twenty-eight degrees outside!",
@@ -712,7 +712,7 @@
         "can't have needed",
         "can't be needing",
         "mustn't need",
-        "✔ <b>can't need</b>: expresses disbelief about a present necessity ('can't + bare infinitive')..<br>✘ <b>can't have needed</b>: refers to a past necessity rather than 'today'.. <i>You can't have needed a winter coat in July! (past)</i><br>✘ <b>can't be needing</b>: stative verb 'need' is normally used in simple form rather than continuous.. <i>You can't be serious about wearing a coat today. (adjective)</i><br>✘ <b>mustn't need</b>: expresses prohibition rather than disbelief.. <i>You mustn't forget your sunscreen. (prohibition)</i>"
+        "✔ <b>can't need</b>: expresses disbelief about a present necessity ('can't + bare infinitive').<br>✘ <b>can't have needed</b>: refers to a past necessity rather than 'today'. <i>You can't have needed a winter coat in July! (past)</i><br>✘ <b>can't be needing</b>: stative verb 'need' is normally used in simple form rather than continuous. <i>You can't be serious about wearing a coat today. (adjective)</i><br>✘ <b>mustn't need</b>: expresses prohibition rather than disbelief. <i>You mustn't forget your sunscreen. (prohibition)</i>"
       ],
       [
         "He ___ all the cash in the register; the security camera footage shows him at the loading dock the whole time.",
@@ -720,7 +720,7 @@
         "can't take",
         "can't be taking",
         "can have taken",
-        "✔ <b>can't have taken</b>: expresses logical impossibility in the past based on camera evidence..<br>✘ <b>can't take</b>: refers to general inability rather than a specific past theft.. <i>Cashiers can't open the safe without a manager's key. (rule)</i><br>✘ <b>can't be taking</b>: refers to an action happening now rather than recorded past footage.. <i>He can't be taking the register now; the store is closed. (now)</i><br>✘ <b>can have taken</b>: affirmative 'can have' is not used for deduction (use 'must have').. <i>Someone else must have taken the cash. (affirmative deduction)</i>"
+        "✔ <b>can't have taken</b>: expresses logical impossibility in the past based on camera evidence.<br>✘ <b>can't take</b>: refers to general inability rather than a specific past theft. <i>Cashiers can't open the safe without a manager's key. (rule)</i><br>✘ <b>can't be taking</b>: refers to an action happening now rather than recorded past footage. <i>He can't be taking the register now; the store is closed. (now)</i><br>✘ <b>can have taken</b>: affirmative 'can have' is not used for deduction (use 'must have'). <i>Someone else must have taken the cash. (affirmative deduction)</i>"
       ],
       [
         "They ___ for the train right now; the last departure for Vienna left thirty minutes ago.",
@@ -728,7 +728,7 @@
         "can't have waited",
         "can't wait",
         "can be waiting",
-        "✔ <b>can't be waiting</b>: expresses logical impossibility about an ongoing action ('right now')..<br>✘ <b>can't have waited</b>: refers to a completed past wait rather than 'right now'.. <i>They can't have waited for two hours; the station closes at midnight. (past)</i><br>✘ <b>can't wait</b>: refers to impatience ('can't wait to see you') or general inability, not waiting on a platform.. <i>I can't wait to start my semester in Vienna! (idiom)</i><br>✘ <b>can be waiting</b>: expresses possibility, contradicting that the last train already left.. <i>They may be waiting for a taxi outside instead. (possibility)</i>"
+        "✔ <b>can't be waiting</b>: expresses logical impossibility about an ongoing action ('right now').<br>✘ <b>can't have waited</b>: refers to a completed past wait rather than 'right now'. <i>They can't have waited for two hours; the station closes at midnight. (past)</i><br>✘ <b>can't wait</b>: refers to impatience ('can't wait to see you') or general inability, not waiting on a platform. <i>I can't wait to start my semester in Vienna! (idiom)</i><br>✘ <b>can be waiting</b>: expresses possibility, contradicting that the last train already left. <i>They may be waiting for a taxi outside instead. (possibility)</i>"
       ],
       [
         "That ___ the final version of the architectural blueprint; the structural engineer hasn't signed off on it yet.",
@@ -736,7 +736,7 @@
         "can't have been",
         "can be",
         "couldn't have",
-        "✔ <b>can't be</b>: expresses logical impossibility in the present ('That can't be...')..<br>✘ <b>can't have been</b>: refers to a past document rather than the blueprint currently being inspected.. <i>That can't have been the approved blueprint they used last month. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting 'hasn't signed off on it yet'.. <i>It could be a preliminary draft for review. (possibility)</i><br>✘ <b>couldn't have</b>: incomplete without 'been'.. <i>It couldn't have been approved without his signature. (with 'been')</i>"
+        "✔ <b>can't be</b>: expresses logical impossibility in the present ('That can't be...').<br>✘ <b>can't have been</b>: refers to a past document rather than the blueprint currently being inspected. <i>That can't have been the approved blueprint they used last month. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting 'hasn't signed off on it yet'. <i>It could be a preliminary draft for review. (possibility)</i><br>✘ <b>couldn't have</b>: incomplete without 'been'. <i>It couldn't have been approved without his signature. (with 'been')</i>"
       ],
       [
         "I'm sorry, I ___ take you to the train station tonight because I have to work late.",
@@ -744,7 +744,7 @@
         "won't can",
         "can't will",
         "haven't been able",
-        "✔ <b>won't be able to</b>: uses the substitute 'be able to' in the future ('won't be able to') since 'can' has no future form..<br>✘ <b>won't can</b>: ungrammatical because modals like 'can' cannot follow 'will' ('will can' is impossible).. <i>I won't be able to attend tomorrow's briefing. (future substitute)</i><br>✘ <b>can't will</b>: ungrammatical combination of two modals ('can't' + 'will').. <i>I can't take you tonight. (present modal without 'will')</i><br>✘ <b>haven't been able</b>: present perfect form missing 'to' and mismatched with future 'tonight'.. <i>I haven't been able to reach him yet. (present perfect + to)</i>"
+        "✔ <b>won't be able to</b>: uses the substitute 'be able to' in the future ('won't be able to') since 'can' has no future form.<br>✘ <b>won't can</b>: ungrammatical because modals like 'can' cannot follow 'will' ('will can' is impossible). <i>I won't be able to attend tomorrow's briefing. (future substitute)</i><br>✘ <b>can't will</b>: ungrammatical combination of two modals ('can't' + 'will'). <i>I can't take you tonight. (present modal without 'will')</i><br>✘ <b>haven't been able</b>: present perfect form missing 'to' and mismatched with future 'tonight'. <i>I haven't been able to reach him yet. (present perfect + to)</i>"
       ],
       [
         "We ___ talk to the regional director yet; she has been in back-to-back meetings all day.",
@@ -752,7 +752,7 @@
         "haven't can",
         "didn't can",
         "won't be able",
-        "✔ <b>haven't been able to</b>: uses 'be able to' in the Present Perfect ('haven't been able to') to pair with 'yet' and 'all day'..<br>✘ <b>haven't can</b>: ungrammatical because 'can' has no past participle and cannot follow 'have'.. <i>We haven't been able to finalize the schedule yet. (present perfect)</i><br>✘ <b>didn't can</b>: ungrammatical because modals never use the auxiliary 'did'.. <i>We couldn't talk to her yesterday. (past simple)</i><br>✘ <b>won't be able</b>: future tense missing 'to', which contradicts 'yet' and 'all day'.. <i>We won't be able to speak with her until tomorrow. (future + to)</i>"
+        "✔ <b>haven't been able to</b>: uses 'be able to' in the Present Perfect ('haven't been able to') to pair with 'yet' and 'all day'.<br>✘ <b>haven't can</b>: ungrammatical because 'can' has no past participle and cannot follow 'have'. <i>We haven't been able to finalize the schedule yet. (present perfect)</i><br>✘ <b>didn't can</b>: ungrammatical because modals never use the auxiliary 'did'. <i>We couldn't talk to her yesterday. (past simple)</i><br>✘ <b>won't be able</b>: future tense missing 'to', which contradicts 'yet' and 'all day'. <i>We won't be able to speak with her until tomorrow. (future + to)</i>"
       ],
       [
         "Once the new fiber-optic line is installed, employees ___ upload large CAD files in seconds.",
@@ -760,7 +760,7 @@
         "will can",
         "can will",
         "have been able",
-        "✔ <b>will be able to</b>: uses 'will be able to' to express future ability/possibility..<br>✘ <b>will can</b>: ungrammatical because 'can' has no future form ('will can' does not exist).. <i>Staff will be able to access the server remotely. (will be able to)</i><br>✘ <b>can will</b>: ungrammatical double modal.. <i>Employees can upload files faster now. (present)</i><br>✘ <b>have been able</b>: present perfect missing 'to', contradicting the future time clause 'Once... is installed'.. <i>We have been able to speed up uploads since last month. (present perfect)</i>"
+        "✔ <b>will be able to</b>: uses 'will be able to' to express future ability/possibility.<br>✘ <b>will can</b>: ungrammatical because 'can' has no future form ('will can' does not exist). <i>Staff will be able to access the server remotely. (will be able to)</i><br>✘ <b>can will</b>: ungrammatical double modal. <i>Employees can upload files faster now. (present)</i><br>✘ <b>have been able</b>: present perfect missing 'to', contradicting the future time clause 'Once... is installed'. <i>We have been able to speed up uploads since last month. (present perfect)</i>"
       ],
       [
         "Due to a sudden system outage, our customer support team ___ process online refunds at the moment.",
@@ -768,7 +768,7 @@
         "isn't can",
         "can't to",
         "hasn't able to",
-        "✔ <b>is unable to</b>: uses the negative substitute 'be unable to' ('is unable to') cleanly and formally..<br>✘ <b>isn't can</b>: ungrammatical combination of 'be' and 'can'.. <i>The team is unable to access the database right now. (be unable to)</i><br>✘ <b>can't to</b>: ungrammatical insertion of 'to' after 'can't'.. <i>We can't process refunds until the server reboots. (bare infinitive)</i><br>✘ <b>hasn't able to</b>: missing 'been' in the present perfect ('hasn't been able to').. <i>We haven't been able to issue refunds all morning. (with 'been')</i>"
+        "✔ <b>is unable to</b>: uses the negative substitute 'be unable to' ('is unable to') cleanly and formally.<br>✘ <b>isn't can</b>: ungrammatical combination of 'be' and 'can'. <i>The team is unable to access the database right now. (be unable to)</i><br>✘ <b>can't to</b>: ungrammatical insertion of 'to' after 'can't'. <i>We can't process refunds until the server reboots. (bare infinitive)</i><br>✘ <b>hasn't able to</b>: missing 'been' in the present perfect ('hasn't been able to'). <i>We haven't been able to issue refunds all morning. (with 'been')</i>"
       ],
       [
         "If we had received the components on time, we ___ assemble the entire batch before Friday.",
@@ -776,7 +776,7 @@
         "would have could",
         "could have able to",
         "will be able to",
-        "✔ <b>would have been able to</b>: uses 'would have been able to' for the past conditional, since 'can' has no conditional perfect form..<br>✘ <b>would have could</b>: ungrammatical because 'can' has no past participle ('could' cannot follow 'would have').. <i>They would have been able to finish earlier. (past conditional)</i><br>✘ <b>could have able to</b>: ungrammatical mix of modal 'could' and adjective 'able'.. <i>We could have assembled the batch on time. (could have + V-ed)</i><br>✘ <b>will be able to</b>: future tense does not match the third-conditional clause 'If we had received...'.. <i>We will be able to assemble it next week. (first conditional)</i>"
+        "✔ <b>would have been able to</b>: uses 'would have been able to' for the past conditional, since 'can' has no conditional perfect form.<br>✘ <b>would have could</b>: ungrammatical because 'can' has no past participle ('could' cannot follow 'would have'). <i>They would have been able to finish earlier. (past conditional)</i><br>✘ <b>could have able to</b>: ungrammatical mix of modal 'could' and adjective 'able'. <i>We could have assembled the batch on time. (could have + V-ed)</i><br>✘ <b>will be able to</b>: future tense does not match the third-conditional clause 'If we had received...'. <i>We will be able to assemble it next week. (first conditional)</i>"
       ],
       [
         "She hopes ___ negotiate a flexible hybrid schedule during her annual performance review.",
@@ -784,7 +784,7 @@
         "to can",
         "can",
         "being able",
-        "✔ <b>to be able to</b>: uses the infinitive 'to be able to' after 'hopes', since 'can' has no infinitive form..<br>✘ <b>to can</b>: ungrammatical because 'can' cannot follow 'to'.. <i>He wants to be able to work remotely twice a week. (infinitive substitute)</i><br>✘ <b>can</b>: ungrammatical finite modal after 'hopes'.. <i>She hopes she can negotiate a better rate. (requires subject 'she')</i><br>✘ <b>being able</b>: gerund form missing 'to', whereas 'hope' takes 'to + infinitive'.. <i>She enjoys being able to set her own hours. (gerund after 'enjoy')</i>"
+        "✔ <b>to be able to</b>: uses the infinitive 'to be able to' after 'hopes', since 'can' has no infinitive form.<br>✘ <b>to can</b>: ungrammatical because 'can' cannot follow 'to'. <i>He wants to be able to work remotely twice a week. (infinitive substitute)</i><br>✘ <b>can</b>: ungrammatical finite modal after 'hopes'. <i>She hopes she can negotiate a better rate. (requires subject 'she')</i><br>✘ <b>being able</b>: gerund form missing 'to', whereas 'hope' takes 'to + infinitive'. <i>She enjoys being able to set her own hours. (gerund after 'enjoy')</i>"
       ],
       [
         "Since upgrading our cloud servers, we ___ handle twice as much website traffic without slowdowns.",
@@ -792,7 +792,7 @@
         "have could",
         "can have",
         "were able",
-        "✔ <b>have been able to</b>: Present Perfect 'have been able to' matches 'Since upgrading...'..<br>✘ <b>have could</b>: ungrammatical because 'can' has no past participle ('have could' is impossible).. <i>They have been able to reduce costs by 15%. (present perfect)</i><br>✘ <b>can have</b>: does not express ongoing capability since the upgrade.. <i>We can handle more traffic now. (present simple)</i><br>✘ <b>were able</b>: past simple missing 'to' and mismatched with 'Since upgrading'.. <i>We were able to fix the bug yesterday. (past simple + to)</i>"
+        "✔ <b>have been able to</b>: Present Perfect 'have been able to' matches 'Since upgrading...'.<br>✘ <b>have could</b>: ungrammatical because 'can' has no past participle ('have could' is impossible). <i>They have been able to reduce costs by 15%. (present perfect)</i><br>✘ <b>can have</b>: does not express ongoing capability since the upgrade. <i>We can handle more traffic now. (present simple)</i><br>✘ <b>were able</b>: past simple missing 'to' and mismatched with 'Since upgrading'. <i>We were able to fix the bug yesterday. (past simple + to)</i>"
       ],
       [
         "I'd really like ___ speak German fluently before my exchange semester at TU Wien begins.",
@@ -800,7 +800,7 @@
         "to can",
         "can",
         "able to",
-        "✔ <b>to be able to</b>: uses infinitive 'to be able to' after 'I'd like', since 'can' has no infinitive..<br>✘ <b>to can</b>: ungrammatical because 'can' never follows 'to'.. <i>I would like to be able to read technical papers in German. (to be able to)</i><br>✘ <b>can</b>: ungrammatical bare modal after 'I'd like'.. <i>I can speak basic German already. (finite clause)</i><br>✘ <b>able to</b>: missing 'to be' after 'I'd like'.. <i>She is able to communicate well in German. (finite 'is')</i>"
+        "✔ <b>to be able to</b>: uses infinitive 'to be able to' after 'I'd like', since 'can' has no infinitive.<br>✘ <b>to can</b>: ungrammatical because 'can' never follows 'to'. <i>I would like to be able to read technical papers in German. (to be able to)</i><br>✘ <b>can</b>: ungrammatical bare modal after 'I'd like'. <i>I can speak basic German already. (finite clause)</i><br>✘ <b>able to</b>: missing 'to be' after 'I'd like'. <i>She is able to communicate well in German. (finite 'is')</i>"
       ],
       [
         "Unfortunately, the courier ___ deliver the parcel yesterday because nobody was at the reception desk.",
@@ -808,7 +808,7 @@
         "didn't can",
         "wasn't can",
         "won't be able to",
-        "✔ <b>was unable to</b>: uses past simple 'was unable to' for a specific failed past attempt ('yesterday')..<br>✘ <b>didn't can</b>: ungrammatical because modals never use 'didn't'.. <i>The driver couldn't find the entrance yesterday. (couldn't)</i><br>✘ <b>wasn't can</b>: ungrammatical combination of 'wasn't' and 'can'.. <i>He wasn't able to reach anyone by phone. (wasn't able to)</i><br>✘ <b>won't be able to</b>: future tense contradicts 'yesterday'.. <i>He won't be able to deliver it tomorrow either. (future)</i>"
+        "✔ <b>was unable to</b>: uses past simple 'was unable to' for a specific failed past attempt ('yesterday').<br>✘ <b>didn't can</b>: ungrammatical because modals never use 'didn't'. <i>The driver couldn't find the entrance yesterday. (couldn't)</i><br>✘ <b>wasn't can</b>: ungrammatical combination of 'wasn't' and 'can'. <i>He wasn't able to reach anyone by phone. (wasn't able to)</i><br>✘ <b>won't be able to</b>: future tense contradicts 'yesterday'. <i>He won't be able to deliver it tomorrow either. (future)</i>"
       ],
       [
         "If the budget is approved tomorrow, the R&D team ___ purchase the new testing equipment immediately.",
@@ -816,7 +816,7 @@
         "will can",
         "can to",
         "has been able to",
-        "✔ <b>will be able to</b>: uses 'will be able to' in the main clause of a first conditional ('If... is approved tomorrow')..<br>✘ <b>will can</b>: ungrammatical because 'will can' does not exist in English.. <i>We will be able to hire two more engineers next quarter. (will be able to)</i><br>✘ <b>can to</b>: ungrammatical insertion of 'to' after 'can'.. <i>We can buy the equipment once funds arrive. (bare infinitive)</i><br>✘ <b>has been able to</b>: present perfect contradicts the future condition 'tomorrow'.. <i>The team has been able to test the prototype all week. (present perfect)</i>"
+        "✔ <b>will be able to</b>: uses 'will be able to' in the main clause of a first conditional ('If... is approved tomorrow').<br>✘ <b>will can</b>: ungrammatical because 'will can' does not exist in English. <i>We will be able to hire two more engineers next quarter. (will be able to)</i><br>✘ <b>can to</b>: ungrammatical insertion of 'to' after 'can'. <i>We can buy the equipment once funds arrive. (bare infinitive)</i><br>✘ <b>has been able to</b>: present perfect contradicts the future condition 'tomorrow'. <i>The team has been able to test the prototype all week. (present perfect)</i>"
       ],
       [
         "Despite the heavy snowstorm, all keynote speakers ___ reach the conference hotel on time.",
@@ -824,7 +824,7 @@
         "could have",
         "can",
         "will be able to",
-        "✔ <b>were able to</b>: uses 'were able to' for a specific past achievement ('managed to reach')..<br>✘ <b>could have</b>: incomplete without a past participle ('reached') and means they didn't reach it.. <i>They could have arrived earlier if they had taken the train. (unrealized past)</i><br>✘ <b>can</b>: present tense does not match the past narrative context.. <i>Speakers can easily reach the hotel by metro. (general present)</i><br>✘ <b>will be able to</b>: future tense does not match the past event.. <i>They will be able to arrive tomorrow morning. (future)</i>"
+        "✔ <b>were able to</b>: uses 'were able to' for a specific past achievement ('managed to reach').<br>✘ <b>could have</b>: incomplete without a past participle ('reached') and means they didn't reach it. <i>They could have arrived earlier if they had taken the train. (unrealized past)</i><br>✘ <b>can</b>: present tense does not match the past narrative context. <i>Speakers can easily reach the hotel by metro. (general present)</i><br>✘ <b>will be able to</b>: future tense does not match the past event. <i>They will be able to arrive tomorrow morning. (future)</i>"
       ],
       [
         "We regret to inform you that we ___ offer refunds on customized 3D-printed items.",
@@ -832,7 +832,7 @@
         "aren't can",
         "can't to",
         "unable to",
-        "✔ <b>are unable to</b>: uses formal business register 'are unable to'..<br>✘ <b>aren't can</b>: ungrammatical combination of 'aren't' and 'can'.. <i>We are unable to process international checks. (are unable to)</i><br>✘ <b>can't to</b>: ungrammatical 'to' after 'can't'.. <i>We can't accept returns after 30 days. (bare infinitive)</i><br>✘ <b>unable to</b>: missing finite verb 'are' after the subject 'we'.. <i>We are unable to confirm delivery dates yet. (requires 'are')</i>"
+        "✔ <b>are unable to</b>: uses formal business register 'are unable to'.<br>✘ <b>aren't can</b>: ungrammatical combination of 'aren't' and 'can'. <i>We are unable to process international checks. (are unable to)</i><br>✘ <b>can't to</b>: ungrammatical 'to' after 'can't'. <i>We can't accept returns after 30 days. (bare infinitive)</i><br>✘ <b>unable to</b>: missing finite verb 'are' after the subject 'we'. <i>We are unable to confirm delivery dates yet. (requires 'are')</i>"
       ],
       [
         "He ___ sleep well lately because he has been stressing about his final engineering exams.",
@@ -840,7 +840,7 @@
         "hasn't could",
         "didn't can",
         "won't be able to",
-        "✔ <b>hasn't been able to</b>: Present Perfect 'hasn't been able to' matches 'lately' and 'has been stressing'..<br>✘ <b>hasn't could</b>: ungrammatical because 'can' has no past participle.. <i>She hasn't been able to focus all week. (present perfect)</i><br>✘ <b>didn't can</b>: ungrammatical use of 'didn't' with 'can'.. <i>He couldn't sleep last night. (past simple)</i><br>✘ <b>won't be able to</b>: future tense does not match 'lately'.. <i>He won't be able to rest until exams are over. (future)</i>"
+        "✔ <b>hasn't been able to</b>: Present Perfect 'hasn't been able to' matches 'lately' and 'has been stressing'.<br>✘ <b>hasn't could</b>: ungrammatical because 'can' has no past participle. <i>She hasn't been able to focus all week. (present perfect)</i><br>✘ <b>didn't can</b>: ungrammatical use of 'didn't' with 'can'. <i>He couldn't sleep last night. (past simple)</i><br>✘ <b>won't be able to</b>: future tense does not match 'lately'. <i>He won't be able to rest until exams are over. (future)</i>"
       ],
       [
         "___ you be able to attend the rescheduled project kickoff on Thursday morning?",
@@ -848,7 +848,7 @@
         "Can",
         "Do",
         "Have",
-        "✔ <b>Will</b>: forms the future question 'Will you be able to...'..<br>✘ <b>Can</b>: ungrammatical because 'can' cannot combine with 'be able to'.. <i>Can you attend the meeting on Thursday? (without 'be able to')</i><br>✘ <b>Do</b>: ungrammatical auxiliary with 'be able to' (requires 'Are' or 'Will').. <i>Are you able to join the call on Thursday? (present 'Are')</i><br>✘ <b>Have</b>: ungrammatical without 'been' ('Have you been able to...').. <i>Have you been able to review the agenda? (present perfect)</i>"
+        "✔ <b>Will</b>: forms the future question 'Will you be able to...'.<br>✘ <b>Can</b>: ungrammatical because 'can' cannot combine with 'be able to'. <i>Can you attend the meeting on Thursday? (without 'be able to')</i><br>✘ <b>Do</b>: ungrammatical auxiliary with 'be able to' (requires 'Are' or 'Will'). <i>Are you able to join the call on Thursday? (present 'Are')</i><br>✘ <b>Have</b>: ungrammatical without 'been' ('Have you been able to...'). <i>Have you been able to review the agenda? (present perfect)</i>"
       ],
       [
         "Being ___ access real-time inventory data has drastically reduced shipping delays.",
@@ -856,7 +856,7 @@
         "can",
         "could",
         "can to",
-        "✔ <b>able to</b>: uses the gerund phrase 'Being able to' as the subject of the sentence..<br>✘ <b>can</b>: ungrammatical because a modal cannot follow 'Being'.. <i>Being able to work from anywhere is a major perk. (Being able to)</i><br>✘ <b>could</b>: ungrammatical past modal after 'Being'.. <i>Being unable to log in delayed the whole team. (Being unable to)</i><br>✘ <b>can to</b>: ungrammatical combination of 'can' and 'to'.. <i>Accessing real-time data is essential. (gerund)</i>"
+        "✔ <b>able to</b>: uses the gerund phrase 'Being able to' as the subject of the sentence.<br>✘ <b>can</b>: ungrammatical because a modal cannot follow 'Being'. <i>Being able to work from anywhere is a major perk. (Being able to)</i><br>✘ <b>could</b>: ungrammatical past modal after 'Being'. <i>Being unable to log in delayed the whole team. (Being unable to)</i><br>✘ <b>can to</b>: ungrammatical combination of 'can' and 'to'. <i>Accessing real-time data is essential. (gerund)</i>"
       ],
       [
         "If we had booked the KLM flights a month earlier, we ___ get much cheaper fares.",
@@ -864,7 +864,7 @@
         "would can",
         "would have could",
         "will be able to",
-        "✔ <b>would have been able to</b>: uses past conditional 'would have been able to' after 'If we had booked...'..<br>✘ <b>would can</b>: ungrammatical combination of 'would' and 'can'.. <i>We would be able to fly direct if we left on Tuesday. (present conditional)</i><br>✘ <b>would have could</b>: ungrammatical past participle form after 'would have'.. <i>We could have gotten cheaper fares earlier. (could have + V-ed)</i><br>✘ <b>will be able to</b>: future tense conflicts with the past hypothetical 'If we had booked'.. <i>We will be able to check prices tomorrow. (future)</i>"
+        "✔ <b>would have been able to</b>: uses past conditional 'would have been able to' after 'If we had booked...'.<br>✘ <b>would can</b>: ungrammatical combination of 'would' and 'can'. <i>We would be able to fly direct if we left on Tuesday. (present conditional)</i><br>✘ <b>would have could</b>: ungrammatical past participle form after 'would have'. <i>We could have gotten cheaper fares earlier. (could have + V-ed)</i><br>✘ <b>will be able to</b>: future tense conflicts with the past hypothetical 'If we had booked'. <i>We will be able to check prices tomorrow. (future)</i>"
       ],
       [
         "The maintenance crew worked through the night and ___ restore power before 6:00 AM.",
@@ -872,7 +872,7 @@
         "could have",
         "can",
         "will be able to",
-        "✔ <b>was able to</b>: uses 'was able to' for a specific successful action in the past..<br>✘ <b>could have</b>: incomplete without a past participle and implies they didn't restore power.. <i>They could have restored it faster with spare parts. (unrealized past)</i><br>✘ <b>can</b>: present tense conflicts with 'worked through the night'.. <i>The crew can fix most electrical faults quickly. (general present)</i><br>✘ <b>will be able to</b>: future tense conflicts with 'worked through the night'.. <i>They will be able to finish repairs tomorrow. (future)</i>"
+        "✔ <b>was able to</b>: uses 'was able to' for a specific successful action in the past.<br>✘ <b>could have</b>: incomplete without a past participle and implies they didn't restore power. <i>They could have restored it faster with spare parts. (unrealized past)</i><br>✘ <b>can</b>: present tense conflicts with 'worked through the night'. <i>The crew can fix most electrical faults quickly. (general present)</i><br>✘ <b>will be able to</b>: future tense conflicts with 'worked through the night'. <i>They will be able to finish repairs tomorrow. (future)</i>"
       ],
       [
         "Applicants must ___ demonstrate at least two years of experience in civil engineering.",
@@ -880,7 +880,7 @@
         "can",
         "could",
         "able to",
-        "✔ <b>be able to</b>: uses 'be able to' after the modal 'must' ('must be able to'), since two modals cannot be adjacent..<br>✘ <b>can</b>: ungrammatical because two modals ('must' + 'can') cannot follow each other.. <i>Candidates must be able to read technical blueprints. (must be able to)</i><br>✘ <b>could</b>: ungrammatical double modal ('must' + 'could').. <i>Applicants must have strong analytical skills. (must + bare infinitive)</i><br>✘ <b>able to</b>: missing the bare infinitive 'be' after 'must'.. <i>Applicants must be ready to travel occasionally. (requires 'be')</i>"
+        "✔ <b>be able to</b>: uses 'be able to' after the modal 'must' ('must be able to'), since two modals cannot be adjacent.<br>✘ <b>can</b>: ungrammatical because two modals ('must' + 'can') cannot follow each other. <i>Candidates must be able to read technical blueprints. (must be able to)</i><br>✘ <b>could</b>: ungrammatical double modal ('must' + 'could'). <i>Applicants must have strong analytical skills. (must + bare infinitive)</i><br>✘ <b>able to</b>: missing the bare infinitive 'be' after 'must'. <i>Applicants must be ready to travel occasionally. (requires 'be')</i>"
       ],
       [
         "I'm afraid I ___ join the video conference tomorrow because I will be on a flight to Vienna.",
@@ -888,7 +888,7 @@
         "won't can",
         "haven't been able to",
         "didn't able to",
-        "✔ <b>won't be able to</b>: uses future 'won't be able to' matching 'tomorrow' and 'will be'..<br>✘ <b>won't can</b>: ungrammatical because 'will can' does not exist.. <i>I won't be able to check emails during the flight. (won't be able to)</i><br>✘ <b>haven't been able to</b>: present perfect contradicts 'tomorrow'.. <i>I haven't been able to connect to Wi-Fi today. (present perfect)</i><br>✘ <b>didn't able to</b>: ungrammatical auxiliary 'didn't' with 'able to'.. <i>I wasn't able to join yesterday's call. (past simple)</i>"
+        "✔ <b>won't be able to</b>: uses future 'won't be able to' matching 'tomorrow' and 'will be'.<br>✘ <b>won't can</b>: ungrammatical because 'will can' does not exist. <i>I won't be able to check emails during the flight. (won't be able to)</i><br>✘ <b>haven't been able to</b>: present perfect contradicts 'tomorrow'. <i>I haven't been able to connect to Wi-Fi today. (present perfect)</i><br>✘ <b>didn't able to</b>: ungrammatical auxiliary 'didn't' with 'able to'. <i>I wasn't able to join yesterday's call. (past simple)</i>"
       ],
       [
         "So far this quarter, our sales team ___ exceed its revenue targets in every region.",
@@ -896,7 +896,7 @@
         "has could",
         "can",
         "will be able to",
-        "✔ <b>has been able to</b>: Present Perfect 'has been able to' matches 'So far this quarter'..<br>✘ <b>has could</b>: ungrammatical because 'can' has no past participle.. <i>The division has been able to cut overhead costs. (present perfect)</i><br>✘ <b>can</b>: present simple does not convey the ongoing accomplishment expressed by 'So far'.. <i>Our team can meet ambitious targets. (general ability)</i><br>✘ <b>will be able to</b>: future tense contradicts 'So far this quarter'.. <i>We will be able to expand next year. (future)</i>"
+        "✔ <b>has been able to</b>: Present Perfect 'has been able to' matches 'So far this quarter'.<br>✘ <b>has could</b>: ungrammatical because 'can' has no past participle. <i>The division has been able to cut overhead costs. (present perfect)</i><br>✘ <b>can</b>: present simple does not convey the ongoing accomplishment expressed by 'So far'. <i>Our team can meet ambitious targets. (general ability)</i><br>✘ <b>will be able to</b>: future tense contradicts 'So far this quarter'. <i>We will be able to expand next year. (future)</i>"
       ],
       [
         "Without a valid visa, foreign nationals ___ remain in the country beyond ninety days.",
@@ -904,7 +904,7 @@
         "aren't can",
         "can't to",
         "won't can",
-        "✔ <b>are unable to</b>: uses 'are unable to' to state an official restriction/impossibility..<br>✘ <b>aren't can</b>: ungrammatical combination of 'be' and 'can'.. <i>Tourists are unable to work without a permit. (are unable to)</i><br>✘ <b>can't to</b>: ungrammatical 'to' after 'can't'.. <i>Visitors can't extend their stay without applying. (bare infinitive)</i><br>✘ <b>won't can</b>: ungrammatical double modal ('won't' + 'can').. <i>They won't be able to re-enter without documentation. (won't be able to)</i>"
+        "✔ <b>are unable to</b>: uses 'are unable to' to state an official restriction/impossibility.<br>✘ <b>aren't can</b>: ungrammatical combination of 'be' and 'can'. <i>Tourists are unable to work without a permit. (are unable to)</i><br>✘ <b>can't to</b>: ungrammatical 'to' after 'can't'. <i>Visitors can't extend their stay without applying. (bare infinitive)</i><br>✘ <b>won't can</b>: ungrammatical double modal ('won't' + 'can'). <i>They won't be able to re-enter without documentation. (won't be able to)</i>"
       ],
       [
         "She was relieved ___ solve the coding bug before the client demo started.",
@@ -912,7 +912,7 @@
         "to can",
         "can",
         "being able",
-        "✔ <b>to be able to</b>: uses infinitive 'to be able to' after the adjective 'relieved'..<br>✘ <b>to can</b>: ungrammatical because 'can' cannot follow 'to'.. <i>He was happy to be able to help the team. (adjective + to be able to)</i><br>✘ <b>can</b>: ungrammatical bare modal after 'relieved'.. <i>She could solve the bug in time. (finite verb)</i><br>✘ <b>being able</b>: gerund form instead of 'to + infinitive' after 'relieved'.. <i>Being able to solve bugs quickly is valuable. (subject gerund)</i>"
+        "✔ <b>to be able to</b>: uses infinitive 'to be able to' after the adjective 'relieved'.<br>✘ <b>to can</b>: ungrammatical because 'can' cannot follow 'to'. <i>He was happy to be able to help the team. (adjective + to be able to)</i><br>✘ <b>can</b>: ungrammatical bare modal after 'relieved'. <i>She could solve the bug in time. (finite verb)</i><br>✘ <b>being able</b>: gerund form instead of 'to + infinitive' after 'relieved'. <i>Being able to solve bugs quickly is valuable. (subject gerund)</i>"
       ],
       [
         "If we had a larger warehouse, we ___ store twice as much seasonal inventory.",
@@ -920,7 +920,7 @@
         "would can",
         "can",
         "have been able to",
-        "✔ <b>would be able to</b>: uses present conditional 'would be able to' in a second conditional sentence ('If we had...')..<br>✘ <b>would can</b>: ungrammatical because 'can' cannot follow 'would'.. <i>We would be able to ship faster from a central hub. (would be able to)</i><br>✘ <b>can</b>: indicative present does not match the hypothetical past subjunctive 'If we had'.. <i>If we get a larger warehouse, we can store more. (first conditional)</i><br>✘ <b>have been able to</b>: present perfect contradicts the hypothetical 'If we had'.. <i>We have been able to rent extra space recently. (present perfect)</i>"
+        "✔ <b>would be able to</b>: uses present conditional 'would be able to' in a second conditional sentence ('If we had...').<br>✘ <b>would can</b>: ungrammatical because 'can' cannot follow 'would'. <i>We would be able to ship faster from a central hub. (would be able to)</i><br>✘ <b>can</b>: indicative present does not match the hypothetical past subjunctive 'If we had'. <i>If we get a larger warehouse, we can store more. (first conditional)</i><br>✘ <b>have been able to</b>: present perfect contradicts the hypothetical 'If we had'. <i>We have been able to rent extra space recently. (present perfect)</i>"
       ],
       [
         "Why ___ you been able to download the training materials from the portal?",
@@ -928,7 +928,7 @@
         "can't",
         "don't",
         "aren't",
-        "✔ <b>haven't</b>: forms the negative Present Perfect question 'Why haven't you been able to...'..<br>✘ <b>can't</b>: ungrammatical combination of 'can't' and 'been able to'.. <i>Why can't you download the files? (without 'been able to')</i><br>✘ <b>don't</b>: ungrammatical auxiliary with 'been able to'.. <i>Why don't you try a different browser? (present simple)</i><br>✘ <b>aren't</b>: ungrammatical with past participle 'been'.. <i>Why aren't you able to log in? (present without 'been')</i>"
+        "✔ <b>haven't</b>: forms the negative Present Perfect question 'Why haven't you been able to...'.<br>✘ <b>can't</b>: ungrammatical combination of 'can't' and 'been able to'. <i>Why can't you download the files? (without 'been able to')</i><br>✘ <b>don't</b>: ungrammatical auxiliary with 'been able to'. <i>Why don't you try a different browser? (present simple)</i><br>✘ <b>aren't</b>: ungrammatical with past participle 'been'. <i>Why aren't you able to log in? (present without 'been')</i>"
       ],
       [
         "By next summer, after completing his intensive course, Enzo ___ speak German comfortably.",
@@ -936,7 +936,7 @@
         "will can",
         "has been able to",
         "could have",
-        "✔ <b>will be able to</b>: uses 'will be able to' for future ability ('By next summer')..<br>✘ <b>will can</b>: ungrammatical because 'will can' does not exist.. <i>She will be able to lead meetings in German next year. (will be able to)</i><br>✘ <b>has been able to</b>: present perfect contradicts the future time marker 'By next summer'.. <i>He has been able to practice German with classmates. (present perfect)</i><br>✘ <b>could have</b>: refers to an unrealized past rather than a future goal.. <i>He could have taken German in high school. (past)</i>"
+        "✔ <b>will be able to</b>: uses 'will be able to' for future ability ('By next summer').<br>✘ <b>will can</b>: ungrammatical because 'will can' does not exist. <i>She will be able to lead meetings in German next year. (will be able to)</i><br>✘ <b>has been able to</b>: present perfect contradicts the future time marker 'By next summer'. <i>He has been able to practice German with classmates. (present perfect)</i><br>✘ <b>could have</b>: refers to an unrealized past rather than a future goal. <i>He could have taken German in high school. (past)</i>"
       ],
       [
         "We apologize for the inconvenience, as we ___ confirm your reservation until payment clears.",
@@ -944,7 +944,7 @@
         "aren't can",
         "can't to",
         "not able to",
-        "✔ <b>are unable to</b>: uses formal 'are unable to' properly conjugated with 'we'..<br>✘ <b>aren't can</b>: ungrammatical combination of 'aren't' and 'can'.. <i>We are unable to hold seats without a deposit. (are unable to)</i><br>✘ <b>can't to</b>: ungrammatical 'to' after 'can't'.. <i>We can't confirm bookings over the phone. (bare infinitive)</i><br>✘ <b>not able to</b>: missing finite verb 'are'.. <i>We are not able to process your card right now. (requires 'are')</i>"
+        "✔ <b>are unable to</b>: uses formal 'are unable to' properly conjugated with 'we'.<br>✘ <b>aren't can</b>: ungrammatical combination of 'aren't' and 'can'. <i>We are unable to hold seats without a deposit. (are unable to)</i><br>✘ <b>can't to</b>: ungrammatical 'to' after 'can't'. <i>We can't confirm bookings over the phone. (bare infinitive)</i><br>✘ <b>not able to</b>: missing finite verb 'are'. <i>We are not able to process your card right now. (requires 'are')</i>"
       ],
       [
         "After three hours of troubleshooting, the engineers finally ___ pinpoint the network fault.",
@@ -952,7 +952,7 @@
         "could have",
         "can",
         "will be able to",
-        "✔ <b>were able to</b>: uses 'were able to' for a single successful achievement in the past ('finally')..<br>✘ <b>could have</b>: incomplete without a past participle and implies failure rather than success.. <i>They could have fixed it sooner if they had the logs. (unrealized past)</i><br>✘ <b>can</b>: present tense conflicts with the past context.. <i>Our engineers can diagnose faults remotely. (general ability)</i><br>✘ <b>will be able to</b>: future tense conflicts with the past context.. <i>They will be able to test the fix tomorrow. (future)</i>"
+        "✔ <b>were able to</b>: uses 'were able to' for a single successful achievement in the past ('finally').<br>✘ <b>could have</b>: incomplete without a past participle and implies failure rather than success. <i>They could have fixed it sooner if they had the logs. (unrealized past)</i><br>✘ <b>can</b>: present tense conflicts with the past context. <i>Our engineers can diagnose faults remotely. (general ability)</i><br>✘ <b>will be able to</b>: future tense conflicts with the past context. <i>They will be able to test the fix tomorrow. (future)</i>"
       ],
       [
         "You should ___ access your payslips online once HR activates your account.",
@@ -960,7 +960,7 @@
         "can",
         "could",
         "able to",
-        "✔ <b>be able to</b>: uses 'be able to' after the modal 'should' ('should be able to')..<br>✘ <b>can</b>: ungrammatical double modal ('should' + 'can').. <i>You should be able to log in by tomorrow morning. (should be able to)</i><br>✘ <b>could</b>: ungrammatical double modal ('should' + 'could').. <i>You could access them via the HR portal. (single modal)</i><br>✘ <b>able to</b>: missing bare infinitive 'be' after 'should'.. <i>You should be ready for the onboarding session. (requires 'be')</i>"
+        "✔ <b>be able to</b>: uses 'be able to' after the modal 'should' ('should be able to').<br>✘ <b>can</b>: ungrammatical double modal ('should' + 'can'). <i>You should be able to log in by tomorrow morning. (should be able to)</i><br>✘ <b>could</b>: ungrammatical double modal ('should' + 'could'). <i>You could access them via the HR portal. (single modal)</i><br>✘ <b>able to</b>: missing bare infinitive 'be' after 'should'. <i>You should be ready for the onboarding session. (requires 'be')</i>"
       ],
       [
         "I ___ get through to customer service all morning; the line has been constantly busy.",
@@ -968,7 +968,7 @@
         "haven't can",
         "won't be able to",
         "didn't can",
-        "✔ <b>haven't been able to</b>: Present Perfect 'haven't been able to' matches 'all morning; the line has been...'..<br>✘ <b>haven't can</b>: ungrammatical because 'can' has no past participle.. <i>I haven't been able to reach the supplier yet. (present perfect)</i><br>✘ <b>won't be able to</b>: future tense contradicts 'all morning'.. <i>I won't be able to call them this afternoon. (future)</i><br>✘ <b>didn't can</b>: ungrammatical use of 'didn't' with 'can'.. <i>I couldn't reach them yesterday either. (past simple)</i>"
+        "✔ <b>haven't been able to</b>: Present Perfect 'haven't been able to' matches 'all morning; the line has been...'.<br>✘ <b>haven't can</b>: ungrammatical because 'can' has no past participle. <i>I haven't been able to reach the supplier yet. (present perfect)</i><br>✘ <b>won't be able to</b>: future tense contradicts 'all morning'. <i>I won't be able to call them this afternoon. (future)</i><br>✘ <b>didn't can</b>: ungrammatical use of 'didn't' with 'can'. <i>I couldn't reach them yesterday either. (past simple)</i>"
       ],
       [
         "Nobody likes being ___ complete a task because of missing documentation.",
@@ -976,7 +976,7 @@
         "can't",
         "couldn't",
         "not can",
-        "✔ <b>unable to</b>: uses 'unable to' after 'being' to express inability in a gerund clause..<br>✘ <b>can't</b>: ungrammatical because a finite modal cannot follow 'being'.. <i>Nobody likes being unable to access their own files. (being unable to)</i><br>✘ <b>couldn't</b>: ungrammatical past modal after 'being'.. <i>Employees hate not being able to work efficiently. (not being able to)</i><br>✘ <b>not can</b>: ungrammatical structure.. <i>Staff cannot complete forms without client IDs. (finite clause)</i>"
+        "✔ <b>unable to</b>: uses 'unable to' after 'being' to express inability in a gerund clause.<br>✘ <b>can't</b>: ungrammatical because a finite modal cannot follow 'being'. <i>Nobody likes being unable to access their own files. (being unable to)</i><br>✘ <b>couldn't</b>: ungrammatical past modal after 'being'. <i>Employees hate not being able to work efficiently. (not being able to)</i><br>✘ <b>not can</b>: ungrammatical structure. <i>Staff cannot complete forms without client IDs. (finite clause)</i>"
       ],
       [
         "Our new project manager is usually very calm, though she ___ quite demanding when deadlines approach.",
@@ -984,7 +984,7 @@
         "can't have been",
         "cans be",
         "is able",
-        "✔ <b>can be</b>: uses 'can + bare infinitive' to express an occasional characteristic of the subject ('Il lui arrive d'être...')..<br>✘ <b>can't have been</b>: expresses past disbelief rather than a recurring occasional trait.. <i>She can't have been angry yesterday; she was smiling all day. (past deduction)</i><br>✘ <b>cans be</b>: ungrammatical -s ending on a modal verb.. <i>Winters in Vienna can be quite cold. (no -s on can)</i><br>✘ <b>is able</b>: incomplete without 'to' and conveys ability rather than an occasional trait.. <i>She is able to handle tight deadlines. (ability)</i>"
+        "✔ <b>can be</b>: uses 'can + bare infinitive' to express an occasional characteristic of the subject ('Il lui arrive d'être...').<br>✘ <b>can't have been</b>: expresses past disbelief rather than a recurring occasional trait. <i>She can't have been angry yesterday; she was smiling all day. (past deduction)</i><br>✘ <b>cans be</b>: ungrammatical -s ending on a modal verb. <i>Winters in Vienna can be quite cold. (no -s on can)</i><br>✘ <b>is able</b>: incomplete without 'to' and conveys ability rather than an occasional trait. <i>She is able to handle tight deadlines. (ability)</i>"
       ],
       [
         "All candidates ___ pass a medical examination before starting work on the offshore platform.",
@@ -992,7 +992,7 @@
         "will must",
         "musts",
         "must to",
-        "✔ <b>will have to</b>: replaces 'must' in the future with 'will have to', since modals have no future form..<br>✘ <b>will must</b>: classic trap: 'will must' is ungrammatical because modals cannot follow 'will'.. <i>Staff will have to wear helmets on site. (future substitute)</i><br>✘ <b>musts</b>: ungrammatical -s ending on a modal.. <i>Every worker must sign the safety log. (no -s)</i><br>✘ <b>must to</b>: ungrammatical insertion of 'to' after 'must'.. <i>Candidates must submit a medical certificate. (bare infinitive)</i>"
+        "✔ <b>will have to</b>: replaces 'must' in the future with 'will have to', since modals have no future form.<br>✘ <b>will must</b>: classic trap: 'will must' is ungrammatical because modals cannot follow 'will'. <i>Staff will have to wear helmets on site. (future substitute)</i><br>✘ <b>musts</b>: ungrammatical -s ending on a modal. <i>Every worker must sign the safety log. (no -s)</i><br>✘ <b>must to</b>: ungrammatical insertion of 'to' after 'must'. <i>Candidates must submit a medical certificate. (bare infinitive)</i>"
       ],
       [
         "Summer temperatures in Marseille ___ over 35 degrees Celsius in July and August.",
@@ -1000,7 +1000,7 @@
         "can to reach",
         "cans reach",
         "can't have reached",
-        "✔ <b>can reach</b>: expresses a general/occasional possibility ('Il arrive que les températures atteignent...')..<br>✘ <b>can to reach</b>: trap: modals are followed by a bare infinitive without 'to'.. <i>Traffic on the coastal road can get very heavy in summer. (bare infinitive)</i><br>✘ <b>cans reach</b>: trap: modals never take -s in the third person.. <i>The Mistral wind can blow for several days. (no -s)</i><br>✘ <b>can't have reached</b>: expresses past disbelief rather than a general seasonal characteristic.. <i>It can't have reached 35 degrees in January! (past deduction)</i>"
+        "✔ <b>can reach</b>: expresses a general/occasional possibility ('Il arrive que les températures atteignent...').<br>✘ <b>can to reach</b>: trap: modals are followed by a bare infinitive without 'to'. <i>Traffic on the coastal road can get very heavy in summer. (bare infinitive)</i><br>✘ <b>cans reach</b>: trap: modals never take -s in the third person. <i>The Mistral wind can blow for several days. (no -s)</i><br>✘ <b>can't have reached</b>: expresses past disbelief rather than a general seasonal characteristic. <i>It can't have reached 35 degrees in January! (past deduction)</i>"
       ],
       [
         "He ___ the email yesterday because his internet connection was down all day.",
@@ -1008,7 +1008,7 @@
         "can't sent",
         "can't had sent",
         "doesn't can send",
-        "✔ <b>can't have sent</b>: uses 'can't have + past participle' for logical impossibility in the past..<br>✘ <b>can't sent</b>: trap: missing 'have' before the past participle 'sent'.. <i>She can't have received the fax yesterday. (have + V-ed)</i><br>✘ <b>can't had sent</b>: trap: modals take bare infinitive 'have', never 'had'.. <i>They can't have left the office before 6:00 PM. (have + V-ed)</i><br>✘ <b>doesn't can send</b>: trap: modals never use the auxiliary 'doesn't'.. <i>He can't send large files without compressing them. (present inability)</i>"
+        "✔ <b>can't have sent</b>: uses 'can't have + past participle' for logical impossibility in the past.<br>✘ <b>can't sent</b>: trap: missing 'have' before the past participle 'sent'. <i>She can't have received the fax yesterday. (have + V-ed)</i><br>✘ <b>can't had sent</b>: trap: modals take bare infinitive 'have', never 'had'. <i>They can't have left the office before 6:00 PM. (have + V-ed)</i><br>✘ <b>doesn't can send</b>: trap: modals never use the auxiliary 'doesn't'. <i>He can't send large files without compressing them. (present inability)</i>"
       ],
       [
         "Will the technicians ___ repair the conveyor belt before the morning shift arrives?",
@@ -1016,7 +1016,7 @@
         "can",
         "could",
         "able to",
-        "✔ <b>be able to</b>: uses 'be able to' after 'Will + subject' to form a future question about ability..<br>✘ <b>can</b>: trap: 'Will... can' is ungrammatical in English.. <i>Will you be able to join the meeting tomorrow? (future substitute)</i><br>✘ <b>could</b>: trap: 'could' cannot combine with 'Will'.. <i>Could the technicians fix it tonight? (without 'Will')</i><br>✘ <b>able to</b>: missing the bare infinitive 'be'.. <i>Will she be ready for the presentation? (requires 'be')</i>"
+        "✔ <b>be able to</b>: uses 'be able to' after 'Will + subject' to form a future question about ability.<br>✘ <b>can</b>: trap: 'Will... can' is ungrammatical in English. <i>Will you be able to join the meeting tomorrow? (future substitute)</i><br>✘ <b>could</b>: trap: 'could' cannot combine with 'Will'. <i>Could the technicians fix it tonight? (without 'Will')</i><br>✘ <b>able to</b>: missing the bare infinitive 'be'. <i>Will she be ready for the presentation? (requires 'be')</i>"
       ],
       [
         "Even experienced negotiators ___ caught off guard when a client suddenly changes terms.",
@@ -1024,7 +1024,7 @@
         "can to be",
         "cans be",
         "can't have",
-        "✔ <b>can be</b>: expresses an occasional occurrence or general vulnerability ('Il arrive même aux négociateurs expérimentés d'être pris au dépourvu')..<br>✘ <b>can to be</b>: trap: 'can' never takes 'to'.. <i>Complex contracts can be difficult to interpret. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: 'can' never adds -s.. <i>Last-minute changes can cause delays. (no -s)</i><br>✘ <b>can't have</b>: incomplete without a past participle ('been') and expresses past disbelief.. <i>They can't have been prepared for that sudden demand. (with 'been')</i>"
+        "✔ <b>can be</b>: expresses an occasional occurrence or general vulnerability ('Il arrive même aux négociateurs expérimentés d'être pris au dépourvu').<br>✘ <b>can to be</b>: trap: 'can' never takes 'to'. <i>Complex contracts can be difficult to interpret. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: 'can' never adds -s. <i>Last-minute changes can cause delays. (no -s)</i><br>✘ <b>can't have</b>: incomplete without a past participle ('been') and expresses past disbelief. <i>They can't have been prepared for that sudden demand. (with 'been')</i>"
       ],
       [
         "___ your supervisor authorize overtime pay without approval from human resources?",
@@ -1032,7 +1032,7 @@
         "Does can",
         "Is can",
         "Cans",
-        "✔ <b>Can</b>: direct subject-modal inversion without 'does' or -s..<br>✘ <b>Does can</b>: trap: never use 'does' with a modal.. <i>Can the department head approve this invoice? (no 'does')</i><br>✘ <b>Is can</b>: trap: never combine 'is' with 'can'.. <i>Is your supervisor able to sign off on overtime? (with 'able to')</i><br>✘ <b>Cans</b>: trap: modals never take -s.. <i>Can the software export data to Excel? (no -s)</i>"
+        "✔ <b>Can</b>: direct subject-modal inversion without 'does' or -s.<br>✘ <b>Does can</b>: trap: never use 'does' with a modal. <i>Can the department head approve this invoice? (no 'does')</i><br>✘ <b>Is can</b>: trap: never combine 'is' with 'can'. <i>Is your supervisor able to sign off on overtime? (with 'able to')</i><br>✘ <b>Cans</b>: trap: modals never take -s. <i>Can the software export data to Excel? (no -s)</i>"
       ],
       [
         "We ___ reach the supplier by phone all afternoon, so we sent an urgent email instead.",
@@ -1040,7 +1040,7 @@
         "didn't can",
         "haven't could",
         "won't be able to",
-        "✔ <b>weren't able to</b>: past simple 'weren't able to' matches the finished past context ('so we sent...')..<br>✘ <b>didn't can</b>: trap: 'didn't can' is ungrammatical.. <i>We couldn't reach them yesterday afternoon. (couldn't)</i><br>✘ <b>haven't could</b>: trap: 'can' has no past participle ('haven't could' is impossible).. <i>We haven't been able to reach them yet. (present perfect)</i><br>✘ <b>won't be able to</b>: future tense conflicts with 'so we sent...'.. <i>We won't be able to call them tomorrow. (future)</i>"
+        "✔ <b>weren't able to</b>: past simple 'weren't able to' matches the finished past context ('so we sent...').<br>✘ <b>didn't can</b>: trap: 'didn't can' is ungrammatical. <i>We couldn't reach them yesterday afternoon. (couldn't)</i><br>✘ <b>haven't could</b>: trap: 'can' has no past participle ('haven't could' is impossible). <i>We haven't been able to reach them yet. (present perfect)</i><br>✘ <b>won't be able to</b>: future tense conflicts with 'so we sent...'. <i>We won't be able to call them tomorrow. (future)</i>"
       ],
       [
         "You ___ a valid security badge to enter the laboratory; tailgating behind another employee is strictly forbidden.",
@@ -1048,7 +1048,7 @@
         "must to have",
         "musts have",
         "do must have",
-        "✔ <b>must have</b>: uses 'must + bare infinitive' without 'to', -s, or 'do'..<br>✘ <b>must to have</b>: trap: 'must' cannot be followed by 'to'.. <i>Visitors must sign in at the front desk. (bare infinitive)</i><br>✘ <b>musts have</b>: trap: 'must' never takes -s.. <i>Every driver must wear a high-visibility vest. (no -s)</i><br>✘ <b>do must have</b>: trap: modals never take 'do'.. <i>Must all staff complete the fire safety training? (inversion)</i>"
+        "✔ <b>must have</b>: uses 'must + bare infinitive' without 'to', -s, or 'do'.<br>✘ <b>must to have</b>: trap: 'must' cannot be followed by 'to'. <i>Visitors must sign in at the front desk. (bare infinitive)</i><br>✘ <b>musts have</b>: trap: 'must' never takes -s. <i>Every driver must wear a high-visibility vest. (no -s)</i><br>✘ <b>do must have</b>: trap: modals never take 'do'. <i>Must all staff complete the fire safety training? (inversion)</i>"
       ],
       [
         "That ___ the CEO's signature on the letter—he has been on a medical leave in Switzerland for three weeks!",
@@ -1056,7 +1056,7 @@
         "can't have been",
         "can be",
         "mustn't be",
-        "✔ <b>can't be</b>: expresses disbelief about a current document being examined ('That can't be...')..<br>✘ <b>can't have been</b>: refers to a past event rather than the signature currently in front of the speaker.. <i>He can't have signed this letter yesterday; he was in Switzerland. (past action)</i><br>✘ <b>can be</b>: expresses possibility, contradicting his three-week absence.. <i>It could be a digital stamp applied by his secretary. (possibility)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief.. <i>You mustn't forge a signature. (prohibition)</i>"
+        "✔ <b>can't be</b>: expresses disbelief about a current document being examined ('That can't be...').<br>✘ <b>can't have been</b>: refers to a past event rather than the signature currently in front of the speaker. <i>He can't have signed this letter yesterday; he was in Switzerland. (past action)</i><br>✘ <b>can be</b>: expresses possibility, contradicting his three-week absence. <i>It could be a digital stamp applied by his secretary. (possibility)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief. <i>You mustn't forge a signature. (prohibition)</i>"
       ],
       [
         "Although he is usually reserved, Mark ___ surprisingly humorous during informal team lunches.",
@@ -1064,7 +1064,7 @@
         "can't have been",
         "cans be",
         "is unable to",
-        "✔ <b>can be</b>: uses 'can be' to describe an occasional characteristic of a person ('Il lui arrive d'être drôle')..<br>✘ <b>can't have been</b>: refers to a past deduction rather than a recurring personality trait.. <i>He can't have been joking when he announced the layoffs. (past deduction)</i><br>✘ <b>cans be</b>: ungrammatical -s on modal 'can'.. <i>Even quiet colleagues can surprise you. (no -s)</i><br>✘ <b>is unable to</b>: means 'not able to', contradicting 'surprisingly humorous'.. <i>He is unable to attend lunch today. (inability)</i>"
+        "✔ <b>can be</b>: uses 'can be' to describe an occasional characteristic of a person ('Il lui arrive d'être drôle').<br>✘ <b>can't have been</b>: refers to a past deduction rather than a recurring personality trait. <i>He can't have been joking when he announced the layoffs. (past deduction)</i><br>✘ <b>cans be</b>: ungrammatical -s on modal 'can'. <i>Even quiet colleagues can surprise you. (no -s)</i><br>✘ <b>is unable to</b>: means 'not able to', contradicting 'surprisingly humorous'. <i>He is unable to attend lunch today. (inability)</i>"
       ],
       [
         "If the server migration succeeds tonight, users ___ log in normally by 7:00 AM tomorrow.",
@@ -1072,7 +1072,7 @@
         "will can",
         "can to",
         "have been able to",
-        "✔ <b>will be able to</b>: uses future substitute 'will be able to' matching 'by 7:00 AM tomorrow'..<br>✘ <b>will can</b>: trap: 'will can' is ungrammatical.. <i>Clients will be able to download invoices tomorrow. (will be able to)</i><br>✘ <b>can to</b>: trap: 'can' never takes 'to'.. <i>Users can reset their passwords anytime. (bare infinitive)</i><br>✘ <b>have been able to</b>: present perfect conflicts with 'tomorrow'.. <i>Users have been able to log in since this morning. (present perfect)</i>"
+        "✔ <b>will be able to</b>: uses future substitute 'will be able to' matching 'by 7:00 AM tomorrow'.<br>✘ <b>will can</b>: trap: 'will can' is ungrammatical. <i>Clients will be able to download invoices tomorrow. (will be able to)</i><br>✘ <b>can to</b>: trap: 'can' never takes 'to'. <i>Users can reset their passwords anytime. (bare infinitive)</i><br>✘ <b>have been able to</b>: present perfect conflicts with 'tomorrow'. <i>Users have been able to log in since this morning. (present perfect)</i>"
       ],
       [
         "She ___ all the data in the shared drive; she doesn't even have write permissions for that folder.",
@@ -1080,7 +1080,7 @@
         "can't delete",
         "can't be deleting",
         "mustn't have deleted",
-        "✔ <b>can't have deleted</b>: deduces past impossibility from lack of permissions ('can't have + past participle')..<br>✘ <b>can't delete</b>: refers to general inability rather than a specific past deletion.. <i>Read-only users can't delete shared files. (general rule)</i><br>✘ <b>can't be deleting</b>: refers to an action in progress now rather than an already deleted file.. <i>She can't be deleting files now; her account is suspended. (now)</i><br>✘ <b>mustn't have deleted</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'.. <i>She couldn't have deleted the folder without admin rights. (couldn't have)</i>"
+        "✔ <b>can't have deleted</b>: deduces past impossibility from lack of permissions ('can't have + past participle').<br>✘ <b>can't delete</b>: refers to general inability rather than a specific past deletion. <i>Read-only users can't delete shared files. (general rule)</i><br>✘ <b>can't be deleting</b>: refers to an action in progress now rather than an already deleted file. <i>She can't be deleting files now; her account is suspended. (now)</i><br>✘ <b>mustn't have deleted</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'. <i>She couldn't have deleted the folder without admin rights. (couldn't have)</i>"
       ],
       [
         "___ I park my bicycle in the courtyard while I drop off this package at reception?",
@@ -1088,7 +1088,7 @@
         "Do can",
         "Am able",
         "Can to",
-        "✔ <b>Can</b>: direct modal question asking for permission..<br>✘ <b>Do can</b>: trap: modals never use 'do'.. <i>Can I leave my helmet at the desk? (no 'do')</i><br>✘ <b>Am able</b>: incomplete without 'I... to'.. <i>Am I able to park in the courtyard? (requires 'Am I... to')</i><br>✘ <b>Can to</b>: trap: 'can' is never followed by 'to'.. <i>Can I use the freight elevator? (bare infinitive)</i>"
+        "✔ <b>Can</b>: direct modal question asking for permission.<br>✘ <b>Do can</b>: trap: modals never use 'do'. <i>Can I leave my helmet at the desk? (no 'do')</i><br>✘ <b>Am able</b>: incomplete without 'I... to'. <i>Am I able to park in the courtyard? (requires 'Am I... to')</i><br>✘ <b>Can to</b>: trap: 'can' is never followed by 'to'. <i>Can I use the freight elevator? (bare infinitive)</i>"
       ],
       [
         "We have never ___ find a supplier who offers both faster shipping and lower unit prices.",
@@ -1096,7 +1096,7 @@
         "could",
         "can",
         "able to",
-        "✔ <b>been able to</b>: uses 'been able to' after 'have never' to form the Present Perfect..<br>✘ <b>could</b>: trap: 'can' has no past participle ('have never could' is ungrammatical).. <i>We have never been able to match their pricing. (present perfect)</i><br>✘ <b>can</b>: trap: bare modal cannot follow 'have never'.. <i>We can rarely find such competitive rates. (present simple)</i><br>✘ <b>able to</b>: missing 'been' after 'have never'.. <i>She has never been able to attend the annual gala. (requires 'been')</i>"
+        "✔ <b>been able to</b>: uses 'been able to' after 'have never' to form the Present Perfect.<br>✘ <b>could</b>: trap: 'can' has no past participle ('have never could' is ungrammatical). <i>We have never been able to match their pricing. (present perfect)</i><br>✘ <b>can</b>: trap: bare modal cannot follow 'have never'. <i>We can rarely find such competitive rates. (present simple)</i><br>✘ <b>able to</b>: missing 'been' after 'have never'. <i>She has never been able to attend the annual gala. (requires 'been')</i>"
       ],
       [
         "Public transit in central Vienna ___ very reliable, though occasional delays still happen during heavy snow.",
@@ -1104,7 +1104,7 @@
         "can to be",
         "cans be",
         "couldn't have",
-        "✔ <b>can be</b>: uses 'can be' to express a general/occasional truth..<br>✘ <b>can to be</b>: trap: 'can' never takes 'to'.. <i>Commuting by train can save a lot of time. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: modals never take -s.. <i>Delays can occur during peak hours. (no -s)</i><br>✘ <b>couldn't have</b>: incomplete past modal form.. <i>The train couldn't have arrived on time in that blizzard. (past deduction)</i>"
+        "✔ <b>can be</b>: uses 'can be' to express a general/occasional truth.<br>✘ <b>can to be</b>: trap: 'can' never takes 'to'. <i>Commuting by train can save a lot of time. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: modals never take -s. <i>Delays can occur during peak hours. (no -s)</i><br>✘ <b>couldn't have</b>: incomplete past modal form. <i>The train couldn't have arrived on time in that blizzard. (past deduction)</i>"
       ],
       [
         "Why ___ the accounting software generate a consolidated balance sheet for both branches?",
@@ -1112,7 +1112,7 @@
         "doesn't can",
         "isn't can",
         "can't to",
-        "✔ <b>can't</b>: uses 'can't' directly before the subject in a negative question..<br>✘ <b>doesn't can</b>: trap: never combine 'doesn't' with a modal.. <i>Why can't the printer connect to Wi-Fi? (no 'doesn't')</i><br>✘ <b>isn't can</b>: trap: never combine 'isn't' with 'can'.. <i>Why isn't the software able to export PDFs? (with 'able to')</i><br>✘ <b>can't to</b>: trap: never put 'to' after 'can't'.. <i>Why can't we merge the two spreadsheets? (bare infinitive)</i>"
+        "✔ <b>can't</b>: uses 'can't' directly before the subject in a negative question.<br>✘ <b>doesn't can</b>: trap: never combine 'doesn't' with a modal. <i>Why can't the printer connect to Wi-Fi? (no 'doesn't')</i><br>✘ <b>isn't can</b>: trap: never combine 'isn't' with 'can'. <i>Why isn't the software able to export PDFs? (with 'able to')</i><br>✘ <b>can't to</b>: trap: never put 'to' after 'can't'. <i>Why can't we merge the two spreadsheets? (bare infinitive)</i>"
       ],
       [
         "They ___ the contract terms without consulting the board of directors first.",
@@ -1120,7 +1120,7 @@
         "cannot alters",
         "don't can alter",
         "cannot to alter",
-        "✔ <b>cannot alter</b>: uses 'cannot + bare infinitive' without -s, 'don't', or 'to'..<br>✘ <b>cannot alters</b>: trap: no -s on the verb after a modal.. <i>No employee cannot—rather, no employee can alter approved budgets. (bare infinitive)</i><br>✘ <b>don't can alter</b>: trap: no 'don't' before a modal.. <i>They cannot sign without legal review. (no 'don't')</i><br>✘ <b>cannot to alter</b>: trap: no 'to' after a modal.. <i>We cannot guarantee delivery before Monday. (bare infinitive)</i>"
+        "✔ <b>cannot alter</b>: uses 'cannot + bare infinitive' without -s, 'don't', or 'to'.<br>✘ <b>cannot alters</b>: trap: no -s on the verb after a modal. <i>No employee cannot—rather, no employee can alter approved budgets. (bare infinitive)</i><br>✘ <b>don't can alter</b>: trap: no 'don't' before a modal. <i>They cannot sign without legal review. (no 'don't')</i><br>✘ <b>cannot to alter</b>: trap: no 'to' after a modal. <i>We cannot guarantee delivery before Monday. (bare infinitive)</i>"
       ],
       [
         "You ___ your passport at home—how did you get through airport security in Lyon?",
@@ -1128,7 +1128,7 @@
         "can't leave",
         "can't be leaving",
         "can have left",
-        "✔ <b>can't have left</b>: expresses logical impossibility in the past ('how did you get through security?')..<br>✘ <b>can't leave</b>: refers to general habit/inability rather than a specific past trip.. <i>You can't board an international flight without a passport. (general rule)</i><br>✘ <b>can't be leaving</b>: refers to an action happening now rather than 'how did you get through'.. <i>You can't be leaving already; the meeting just started! (now)</i><br>✘ <b>can have left</b>: affirmative 'can have' is unidiomatic for deduction (use 'must have').. <i>You must have packed it in your carry-on bag! (affirmative deduction)</i>"
+        "✔ <b>can't have left</b>: expresses logical impossibility in the past ('how did you get through security?').<br>✘ <b>can't leave</b>: refers to general habit/inability rather than a specific past trip. <i>You can't board an international flight without a passport. (general rule)</i><br>✘ <b>can't be leaving</b>: refers to an action happening now rather than 'how did you get through'. <i>You can't be leaving already; the meeting just started! (now)</i><br>✘ <b>can have left</b>: affirmative 'can have' is unidiomatic for deduction (use 'must have'). <i>You must have packed it in your carry-on bag! (affirmative deduction)</i>"
       ],
       [
         "If you finish your internship report early, you ___ help us prepare the presentation slides.",
@@ -1136,7 +1136,7 @@
         "will can",
         "can to",
         "have been able",
-        "✔ <b>will be able to</b>: uses 'will be able to' in the main clause of a first conditional sentence..<br>✘ <b>will can</b>: trap: 'will can' is ungrammatical.. <i>You will be able to leave early on Friday. (will be able to)</i><br>✘ <b>can to</b>: trap: 'can' never takes 'to'.. <i>You can start reviewing the slides whenever you're ready. (bare infinitive)</i><br>✘ <b>have been able</b>: present perfect missing 'to' and mismatched with future condition.. <i>You have been able to make great progress this week. (present perfect)</i>"
+        "✔ <b>will be able to</b>: uses 'will be able to' in the main clause of a first conditional sentence.<br>✘ <b>will can</b>: trap: 'will can' is ungrammatical. <i>You will be able to leave early on Friday. (will be able to)</i><br>✘ <b>can to</b>: trap: 'can' never takes 'to'. <i>You can start reviewing the slides whenever you're ready. (bare infinitive)</i><br>✘ <b>have been able</b>: present perfect missing 'to' and mismatched with future condition. <i>You have been able to make great progress this week. (present perfect)</i>"
       ],
       [
         "Despite having only a week to prepare, the students ___ deliver a clear, well-structured presentation.",
@@ -1144,7 +1144,7 @@
         "could have",
         "can",
         "will be able to",
-        "✔ <b>were able to</b>: uses 'were able to' for a specific successful accomplishment in the past..<br>✘ <b>could have</b>: incomplete without a past participle and means they failed to do it.. <i>They could have included more charts if they had more time. (unrealized past)</i><br>✘ <b>can</b>: present tense conflicts with the past context.. <i>Engineering students can handle tight project schedules. (general present)</i><br>✘ <b>will be able to</b>: future tense conflicts with the past context.. <i>They will be able to present their findings next month. (future)</i>"
+        "✔ <b>were able to</b>: uses 'were able to' for a specific successful accomplishment in the past.<br>✘ <b>could have</b>: incomplete without a past participle and means they failed to do it. <i>They could have included more charts if they had more time. (unrealized past)</i><br>✘ <b>can</b>: present tense conflicts with the past context. <i>Engineering students can handle tight project schedules. (general present)</i><br>✘ <b>will be able to</b>: future tense conflicts with the past context. <i>They will be able to present their findings next month. (future)</i>"
       ],
       [
         "Even a minor formatting error in a spreadsheet ___ misleading financial projections.",
@@ -1152,7 +1152,7 @@
         "cans cause",
         "can causes",
         "can to cause",
-        "✔ <b>can cause</b>: uses 'can + bare infinitive' with no -s endings and no 'to'..<br>✘ <b>cans cause</b>: trap: modals never take -s.. <i>A single typo can break the entire formula. (no -s)</i><br>✘ <b>can causes</b>: trap: main verbs after modals never take -s.. <i>High humidity can damage sensitive electronics. (bare infinitive)</i><br>✘ <b>can to cause</b>: trap: 'can' never takes 'to'.. <i>Poor ventilation can reduce equipment lifespan. (no 'to')</i>"
+        "✔ <b>can cause</b>: uses 'can + bare infinitive' with no -s endings and no 'to'.<br>✘ <b>cans cause</b>: trap: modals never take -s. <i>A single typo can break the entire formula. (no -s)</i><br>✘ <b>can causes</b>: trap: main verbs after modals never take -s. <i>High humidity can damage sensitive electronics. (bare infinitive)</i><br>✘ <b>can to cause</b>: trap: 'can' never takes 'to'. <i>Poor ventilation can reduce equipment lifespan. (no 'to')</i>"
       ],
       [
         "He ___ asleep at his desk right now; I just heard him speaking on a conference call!",
@@ -1160,7 +1160,7 @@
         "can't have been",
         "can be",
         "mustn't be",
-        "✔ <b>can't be</b>: expresses immediate disbelief about a present state ('right now')..<br>✘ <b>can't have been</b>: refers to a past state rather than 'right now'.. <i>He can't have been asleep during the presentation; he asked three questions. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting 'I just heard him speaking'.. <i>He could be tired after his overnight flight. (possibility)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief.. <i>Staff mustn't sleep during night shifts. (prohibition)</i>"
+        "✔ <b>can't be</b>: expresses immediate disbelief about a present state ('right now').<br>✘ <b>can't have been</b>: refers to a past state rather than 'right now'. <i>He can't have been asleep during the presentation; he asked three questions. (past)</i><br>✘ <b>can be</b>: expresses possibility, contradicting 'I just heard him speaking'. <i>He could be tired after his overnight flight. (possibility)</i><br>✘ <b>mustn't be</b>: expresses prohibition rather than disbelief. <i>Staff mustn't sleep during night shifts. (prohibition)</i>"
       ],
       [
         "We are sorry that we ___ attend your product launch in Paris next Friday.",
@@ -1168,7 +1168,7 @@
         "won't can",
         "can't to",
         "haven't been able to",
-        "✔ <b>will be unable to</b>: uses formal future negative substitute 'will be unable to' matching 'next Friday'..<br>✘ <b>won't can</b>: trap: 'won't can' does not exist in English.. <i>We won't be able to send a representative next week. (won't be able to)</i><br>✘ <b>can't to</b>: trap: 'can't' never takes 'to'.. <i>We can't make it to Paris next Friday. (bare infinitive)</i><br>✘ <b>haven't been able to</b>: present perfect contradicts the future time marker 'next Friday'.. <i>We haven't been able to book our tickets yet. (present perfect)</i>"
+        "✔ <b>will be unable to</b>: uses formal future negative substitute 'will be unable to' matching 'next Friday'.<br>✘ <b>won't can</b>: trap: 'won't can' does not exist in English. <i>We won't be able to send a representative next week. (won't be able to)</i><br>✘ <b>can't to</b>: trap: 'can't' never takes 'to'. <i>We can't make it to Paris next Friday. (bare infinitive)</i><br>✘ <b>haven't been able to</b>: present perfect contradicts the future time marker 'next Friday'. <i>We haven't been able to book our tickets yet. (present perfect)</i>"
       ],
       [
         "___ the new quality-control sensor detect hairline cracks in aluminum castings?",
@@ -1176,7 +1176,7 @@
         "Does can",
         "Is can",
         "Cans",
-        "✔ <b>Can</b>: direct subject-modal inversion without 'does', 'is', or -s..<br>✘ <b>Does can</b>: trap: never use 'does' with a modal.. <i>Can the system operate in sub-zero temperatures? (no 'does')</i><br>✘ <b>Is can</b>: trap: never combine 'is' with 'can'.. <i>Is the sensor able to measure surface roughness? (with 'able to')</i><br>✘ <b>Cans</b>: trap: modals never take -s.. <i>Can this battery last twelve hours? (no -s)</i>"
+        "✔ <b>Can</b>: direct subject-modal inversion without 'does', 'is', or -s.<br>✘ <b>Does can</b>: trap: never use 'does' with a modal. <i>Can the system operate in sub-zero temperatures? (no 'does')</i><br>✘ <b>Is can</b>: trap: never combine 'is' with 'can'. <i>Is the sensor able to measure surface roughness? (with 'able to')</i><br>✘ <b>Cans</b>: trap: modals never take -s. <i>Can this battery last twelve hours? (no -s)</i>"
       ],
       [
         "They ___ the train at 8:05 AM; the station surveillance footage shows them buying tickets at 8:20 AM.",
@@ -1184,7 +1184,7 @@
         "can't catch",
         "can't be catching",
         "mustn't have caught",
-        "✔ <b>can't have caught</b>: deduces past impossibility from timestamped evidence ('at 8:05 AM... at 8:20 AM')..<br>✘ <b>can't catch</b>: refers to general inability rather than a specific missed train.. <i>You can't catch the express train without a seat reservation. (rule)</i><br>✘ <b>can't be catching</b>: refers to an action happening now rather than at 8:05 AM.. <i>They can't be boarding now; the platform is empty. (now)</i><br>✘ <b>mustn't have caught</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'.. <i>They couldn't have caught the earlier train. (couldn't have)</i>"
+        "✔ <b>can't have caught</b>: deduces past impossibility from timestamped evidence ('at 8:05 AM... at 8:20 AM').<br>✘ <b>can't catch</b>: refers to general inability rather than a specific missed train. <i>You can't catch the express train without a seat reservation. (rule)</i><br>✘ <b>can't be catching</b>: refers to an action happening now rather than at 8:05 AM. <i>They can't be boarding now; the platform is empty. (now)</i><br>✘ <b>mustn't have caught</b>: non-standard for negative deduction; use 'can't have' or 'couldn't have'. <i>They couldn't have caught the earlier train. (couldn't have)</i>"
       ],
       [
         "Negotiating with international suppliers ___ challenging when time zones and public holidays differ.",
@@ -1192,7 +1192,7 @@
         "can to be",
         "cans be",
         "unable to be",
-        "✔ <b>can be</b>: uses 'can be' to express a general/occasional characteristic of a situation..<br>✘ <b>can to be</b>: trap: 'can' is never followed by 'to'.. <i>Cross-border logistics can require extra buffer time. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: 'can' never adds -s.. <i>Currency fluctuations can affect profit margins. (no -s)</i><br>✘ <b>unable to be</b>: missing finite verb and wrong meaning.. <i>Suppliers are sometimes unable to ship during holidays. (personal subject)</i>"
+        "✔ <b>can be</b>: uses 'can be' to express a general/occasional characteristic of a situation.<br>✘ <b>can to be</b>: trap: 'can' is never followed by 'to'. <i>Cross-border logistics can require extra buffer time. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: 'can' never adds -s. <i>Currency fluctuations can affect profit margins. (no -s)</i><br>✘ <b>unable to be</b>: missing finite verb and wrong meaning. <i>Suppliers are sometimes unable to ship during holidays. (personal subject)</i>"
       ],
       [
         "You ___ your receipt if you want to claim a reimbursement for your business lunch.",
@@ -1200,7 +1200,7 @@
         "must to keep",
         "musts keep",
         "do must keep",
-        "✔ <b>must keep</b>: uses 'must + bare infinitive' without 'to', -s, or 'do'..<br>✘ <b>must to keep</b>: trap: 'must' never takes 'to'.. <i>Employees must submit expense claims within 15 days. (bare infinitive)</i><br>✘ <b>musts keep</b>: trap: 'must' never takes -s.. <i>Every invoice must include a VAT number. (no -s)</i><br>✘ <b>do must keep</b>: trap: never use 'do' with a modal.. <i>Must I attach the original receipt? (inversion)</i>"
+        "✔ <b>must keep</b>: uses 'must + bare infinitive' without 'to', -s, or 'do'.<br>✘ <b>must to keep</b>: trap: 'must' never takes 'to'. <i>Employees must submit expense claims within 15 days. (bare infinitive)</i><br>✘ <b>musts keep</b>: trap: 'must' never takes -s. <i>Every invoice must include a VAT number. (no -s)</i><br>✘ <b>do must keep</b>: trap: never use 'do' with a modal. <i>Must I attach the original receipt? (inversion)</i>"
       ],
       [
         "She has worked in Zurich for three years, so she ___ navigate the Swiss rail network effortlessly.",
@@ -1208,7 +1208,7 @@
         "can't",
         "cans",
         "can to",
-        "✔ <b>can</b>: expresses acquired practical ability in the present..<br>✘ <b>can't</b>: expresses inability, contradicting 'worked in Zurich for three years... effortlessly'.. <i>Newcomers can't always understand the regional ticket zones at first. (inability)</i><br>✘ <b>cans</b>: trap: modals never take -s.. <i>She can speak Swiss German fairly well now. (no -s)</i><br>✘ <b>can to</b>: trap: 'can' never takes 'to'.. <i>She can commute from Bern to Zurich in under an hour. (bare infinitive)</i>"
+        "✔ <b>can</b>: expresses acquired practical ability in the present.<br>✘ <b>can't</b>: expresses inability, contradicting 'worked in Zurich for three years... effortlessly'. <i>Newcomers can't always understand the regional ticket zones at first. (inability)</i><br>✘ <b>cans</b>: trap: modals never take -s. <i>She can speak Swiss German fairly well now. (no -s)</i><br>✘ <b>can to</b>: trap: 'can' never takes 'to'. <i>She can commute from Bern to Zurich in under an hour. (bare infinitive)</i>"
       ],
       [
         "I'd love ___ attend the workshop in person, but I have a mandatory lab session on campus that afternoon.",
@@ -1216,7 +1216,7 @@
         "to can",
         "can",
         "able to",
-        "✔ <b>to be able to</b>: uses infinitive 'to be able to' after 'I'd love', since 'can' has no infinitive form..<br>✘ <b>to can</b>: trap: 'can' never follows 'to'.. <i>He would love to be able to join the Vienna trip. (to be able to)</i><br>✘ <b>can</b>: trap: bare modal cannot follow 'I'd love'.. <i>I can watch the recorded session later. (finite clause)</i><br>✘ <b>able to</b>: missing 'to be' after 'I'd love'.. <i>I am not able to attend in person. (finite 'am')</i>"
+        "✔ <b>to be able to</b>: uses infinitive 'to be able to' after 'I'd love', since 'can' has no infinitive form.<br>✘ <b>to can</b>: trap: 'can' never follows 'to'. <i>He would love to be able to join the Vienna trip. (to be able to)</i><br>✘ <b>can</b>: trap: bare modal cannot follow 'I'd love'. <i>I can watch the recorded session later. (finite clause)</i><br>✘ <b>able to</b>: missing 'to be' after 'I'd love'. <i>I am not able to attend in person. (finite 'am')</i>"
       ]
     ]
   }
