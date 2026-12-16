@@ -1941,6 +1941,9 @@ function getBlockBaselinePct(ruleName, blockIdx) {
 }
 
 function computeSessionReference(doneItems, isSingleCourse) {
+   if (!doneItems || !doneItems.length) {
+  return { sessionPct: 0, referencePct: 0, refLabel: "", diff: 0, targetLabel: "", targetGap: null };
+}
   const sessionCorrect = doneItems.filter(x => x.ok).length;
   const sessionTotal = doneItems.length;
   const sessionPct = sessionTotal ? (100 * sessionCorrect) / sessionTotal : 0;
