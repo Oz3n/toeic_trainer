@@ -1,5 +1,6 @@
 {
-  "For, during, while, ago, since & there is/are": {
+    "type": "full",
+    "rule": "For, during, while, ago, since & there is/are",
     "tip": "Use 'for' + duration (for 5 years) with Past Simple (finished) or Present Perfect (ongoing); 'during' + noun (during the meeting); 'while' + subject + verb (while I was working). For 'il y a': 'ago' + Past Simple (5 years ago), 'for/since' + Present Perfect (for 5 years / since 2021), 'there is/are' + noun, and 'it is' + distance.",
     "blocks": [
       "for vs how long (Past Simple vs Present Perfect)",
@@ -1219,5 +1220,4 @@
         "✔ <b>during</b>: preposition followed by the noun phrase 'the entire flight'.<br>✘ <b>while</b>: conjunction requiring a clause with a verb (e.g., while the aircraft is in flight). <i>Keep devices in airplane mode while the aircraft is flying. (clause)</i><br>✘ <b>for</b>: used with a counted duration (e.g., for three hours), not a noun phrase like 'the entire flight'. <i>The flight lasted for three hours. (duration)</i><br>✘ <b>ago</b>: adverb placed after a past time duration. <i>The flight landed an hour ago. (past duration)</i>"
       ]
     ]
-  }
 }
