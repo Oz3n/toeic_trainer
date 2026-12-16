@@ -1401,7 +1401,7 @@ function home(restoreScroll = false) {
       <button class="main" onclick="startChecked()">${t("startSelected")}</button></div>
     <h3>${t("progressHeading")}</h3>` + bar(t("allRulesLabel"), total()) + `
     <div class="bar"><button onclick="progress()">${t("detailedProgressBtn")}</button><button onclick="rules()">${t("rulesBtn")}</button></div>`;
-
+     bindCardEvents();
   if (restoreScroll) restoreScrollFor("home");
 }
 
@@ -1419,7 +1419,12 @@ function rules(restoreScroll = false) {
       const bodyText = t("translateRuleNote", RULES[r].full || RULES[r].tip);
       return `<details><summary><b>${isFav ? "★ " : ""}${r}</b></summary>${bodyText}</details>`;
     }).join("");
-   $.querySelectorAll(".fav-btn[data-fav-rule]").forEach(btn => {
+   bindCardEvents();
+  if (restoreScroll) restoreScrollFor("rules");
+}
+
+function bindCardEvents() {
+  $.querySelectorAll(".fav-btn[data-fav-rule]").forEach(btn => {
     btn.addEventListener("click", () => toggleFavorite(decodeURIComponent(btn.dataset.favRule)));
   });
   $.querySelectorAll(".start-rule-btn[data-start-rule]").forEach(btn => {
@@ -1435,12 +1440,8 @@ function rules(restoreScroll = false) {
       start([rName], Number.isNaN(bIdx) ? null : bIdx);
     });
   });
-  if (!doneItems || !doneItems.length) {
-    return { sessionPct: 0, referencePct: 0, refLabel: "", diff: 0, targetLabel: "", targetGap: null };
-  }
-  if (restoreScroll) restoreScrollFor("rules");
 }
-
+   
 function startChecked() {
   const names = [...document.querySelectorAll(".chk:checked")].map(c => decodeURIComponent(c.dataset.rule));
   if (names.length) start(names); else alert(t("selectOneRuleAlert"));
