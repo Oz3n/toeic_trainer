@@ -1088,8 +1088,8 @@ function logHistory(r, items, courseCount = null) {
   const h = getHistory();
   const rec = h[r] = h[r] || { whole: [], parts: {} };
   const c = items.filter(x => x.ok).length;
-  const t = items.length;
-  const entry = courseCount ? [date, c, t, courseCount] : [date, c, t];
+   const total = items.length;
+  const entry = courseCount ? [date, c, total, courseCount] : [date, c, total];
   rec.whole.push(entry);
   const map = RULES[r].map, byPart = {};
   items.forEach(x => { const p = map ? +map[x.k] : 0; (byPart[p] = byPart[p] || []).push(x); });
@@ -1106,10 +1106,10 @@ function histList(entries) {
   if (!entries || !entries.length) return "";
   const sorted = entries.slice().sort((a, b) => a[0] < b[0] ? 1 : -1);
   return sorted.map(item => {
-    const [date, c, t, courseCount] = item;
-    const pct = t ? Math.round(100 * c / t) : 0;
-    const courseTag = courseCount ? ` · ${t("allCoursesTag", courseCount)}` : "";
-    return `<div class="pr"><small>${date} — ${c}/${t} (${pct}%)${courseTag}</small><div class="track"><i style="width:${pct}%;background:#8BCEF7"></i></div></div>`;
+      const [date, c, total, courseCount] = item;
+      const pct = total ? Math.round(100 * c / total) : 0;
+      const courseTag = courseCount ? ` · ${t("allCoursesTag", courseCount)}` : "";
+    return `<div class="pr"><small>${date} — ${c}/${total} (${pct}%)${courseTag}</small><div class="track"><i style="width:${pct}%;background:#8BCEF7"></i></div></div>`;
   }).join("");
 }
 
