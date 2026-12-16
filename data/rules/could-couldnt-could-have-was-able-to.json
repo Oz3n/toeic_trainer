@@ -1,5 +1,6 @@
 {
-  "Could, couldn't, could have, couldn't have & was able to": {
+  "type": "full",
+  "rule": "Could, couldn't, could have, couldn't have & was able to",
     "tip": "Use 'could' for permanent past ability, past permission, conditional ability, polite requests, or present/future possibility. Use 'was/were able to' (managed to) for a single specific past achievement—though in the negative ('couldn't' / 'wasn't able to'), both work. Use 'could have + past participle' for unrealized past possibility/eventuality or reproach/regret, and 'couldn't have + past participle' for past impossibility (unlike 'might not have', which means 'might not have succeeded').",
     "blocks": [
       "could / couldn't: past ability, permission & inability",
@@ -1219,5 +1220,4 @@
         "✔ <b>were able to</b>: uses 'were able to' for a single specific past success ('nous avons réussi à trouver deux places').<br>✘ <b>could</b>: for a one-time past achievement, English uses 'were able to / managed to' instead of 'could'. <i>From the balcony, spectators could see the entire stage clearly. (general past perception)</i><br>✘ <b>could have</b>: implies they didn't find seats, contradicting 'Even though... packed'. <i>We could have sat in the front row if we had arrived twenty minutes earlier. (unrealized past)</i><br>✘ <b>can</b>: present tense, mismatching 'was packed'. <i>Guests can choose any unreserved seat. (present)</i>"
       ]
     ]
-  }
 }
