@@ -1,5 +1,6 @@
 {
-  "Modals overview: can, can't, can't have & be able to": {
+    "type": "full",
+    "rule": "Modals overview: can, can't, can't have & be able to",
     "tip": "Modals never take -s in the 3rd person singular, never use 'do', and are followed by a bare infinitive (can read) or 'have + past participle' (can't have stolen). Use 'can / can't' for ability, permission, prohibition, or impossibility/disbelief, and substitute 'be able to / be unable to' for missing tenses (will be able to, have been able to).",
     "blocks": [
       "Modal grammar rules (no -s, no do, bare infinitive)",
@@ -1220,4 +1221,3 @@
       ]
     ]
   }
-}
