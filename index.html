@@ -1558,7 +1558,7 @@ function show(v) {
     if (view == i) html += `<button class="next main" onclick="advance()">${t("nextBtn")}</button>`;
     html += prevBtn + nextStepBtn + returnCurBtn;
     html += `<div class="why">${it.expl}</div>`;
-    html += `<details class="rulebox"><summary>${t("rulePrefix", it.r)}</summary>${t("translateRuleNote", RULES[it.r].full || RULES[r].tip)}</details>`;
+    html += `<details class="rulebox"><summary>${t("rulePrefix", it.r)}</summary>${t("translateRuleNote", RULES[it.r].full || RULES[it.r].tip)}</details>`;
   }
   $.innerHTML = html;
   if (!answered) {
