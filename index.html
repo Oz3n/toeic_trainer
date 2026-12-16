@@ -1333,7 +1333,7 @@ function renderRecommendationsHtml() {
           <span class="rec-card-title">${item.title}</span>
           <span class="rec-card-reason">${item.reason}</span>
         </div>
-        <button class="main rec-go-btn" onclick="start([decodeURIComponent('${safeRule}')], ${item.blockIdx})">${t("recStartBtn")}</button>
+        <button class="main rec-go-btn" data-rec-rule="${safeRule}" data-rec-block="${item.blockIdx}">${t("recStartBtn")}</button>
       </div>`;
     }).join("")}
   </section>`;
@@ -1391,10 +1391,10 @@ function home(restoreScroll = false) {
       const safeRule = encodeURIComponent(r);
       return `<div class="card ${isFav ? "fav-card" : ""}">
         <input type="checkbox" class="chk" data-rule="${safeRule}">
-        <button class="fav-btn ${isFav ? "is-fav" : ""}" title="${isFav ? t("removeFav") : t("addFav")}" onclick="toggleFavorite(decodeURIComponent('${safeRule}'))">${isFav ? "★" : "☆"}</button>
+        <button class="fav-btn ${isFav ? "is-fav" : ""}" title="${isFav ? t("removeFav") : t("addFav")}" data-fav-rule="${safeRule}">${isFav ? "★" : "☆"}</button>
         ${buildBlockDropdown(r)}
         <div><b>${r}</b> (${t("questionsCountLabel", RULES[r].q.length)})<small>${progressText(r)}</small></div>
-        <button onclick="start([decodeURIComponent('${safeRule}')], selectedRuleBlocks[decodeURIComponent('${safeRule}')] ?? null)">→</button>
+        <button class="start-rule-btn" data-start-rule="${safeRule}">→</button>
       </div>`;
     }).join("") +
     `<div class="bar"><button onclick="document.querySelectorAll('.chk').forEach(c=>c.checked=true)">${t("selectAll")}</button>
@@ -1419,6 +1419,25 @@ function rules(restoreScroll = false) {
       const bodyText = t("translateRuleNote", RULES[r].full || RULES[r].tip);
       return `<details><summary><b>${isFav ? "★ " : ""}${r}</b></summary>${bodyText}</details>`;
     }).join("");
+   $.querySelectorAll(".fav-btn[data-fav-rule]").forEach(btn => {
+    btn.addEventListener("click", () => toggleFavorite(decodeURIComponent(btn.dataset.favRule)));
+  });
+  $.querySelectorAll(".start-rule-btn[data-start-rule]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const rName = decodeURIComponent(btn.dataset.startRule);
+      start([rName], selectedRuleBlocks[rName] ?? null);
+    });
+  });
+  $.querySelectorAll(".rec-go-btn[data-rec-rule]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const rName = decodeURIComponent(btn.dataset.recRule);
+      const bIdx = Number(btn.dataset.recBlock);
+      start([rName], Number.isNaN(bIdx) ? null : bIdx);
+    });
+  });
+  if (!doneItems || !doneItems.length) {
+    return { sessionPct: 0, referencePct: 0, refLabel: "", diff: 0, targetLabel: "", targetGap: null };
+  }
   if (restoreScroll) restoreScrollFor("rules");
 }
 
