@@ -626,6 +626,7 @@ const sb = supabase.createClient(SB_PROJECT_URL, SB_PUBLISHABLE_KEY);
 
 let currentUser = null;
 let selectedRuleBlocks = {}; // { [ruleName]: number | null }
+let lastSession = null; // { names, specificBlock }
 let accountMenuOpen = false;
 let syncState = "saved"; // "syncing" | "saved" | "error"
 let showFirstLoginPseudoModal = false;
@@ -1502,6 +1503,7 @@ function sampleRegularBalanced(candidates, targetCount) {
 }
 
 function start(names, specificBlock = null) {
+  lastSession = { names: names.slice(), specificBlock };
   saveScrollFor(currentViewName);
   currentViewName = "session";
   const settings = getSettings();
@@ -1527,9 +1529,17 @@ function start(names, specificBlock = null) {
   });
 
   const cappedCount = Math.min(targetCount, candidates.length);
-  list = random
-    ? shuffle(candidates).slice(0, cappedCount)
-    : sampleRegularBalanced(candidates, cappedCount);
+  const stats = getP();
+  const isSeen = c => !!stats[c.r]?.[c.k];
+  const unseen = candidates.filter(c => !isSeen(c));
+  const seen = candidates.filter(isSeen);
+  const pickFrom = (pool, n) => random ? shuffle(pool).slice(0, n) : sampleRegularBalanced(pool, n);
+
+  const fromUnseen = pickFrom(unseen, Math.min(unseen.length, cappedCount));
+  const fromSeen = pickFrom(seen, cappedCount - fromUnseen.length);
+  list = [...fromUnseen, ...fromSeen];
+  if (random) list = shuffle(list);
+  else list.sort((a, b) => Math.floor(a.k / BLOCK) - Math.floor(b.k / BLOCK)); // keep easy → hard order
 
   i = 0;
   score = 0;
@@ -1537,6 +1547,10 @@ function start(names, specificBlock = null) {
   show();
 }
 
+function restartLast() {
+  if (lastSession) start(lastSession.names, lastSession.specificBlock);
+}
+   
 function show(v) {
   view = v === undefined ? i : v;
   if (!Array.isArray(list) || view >= list.length) return end();
@@ -2268,7 +2282,10 @@ function end(reuseContext = false, restoreScroll = false) {
         <h2>${endScore} / ${done.length}${allTag}</h2>
         <p style="margin:4px 0 0"><small>${pctScore}% ${t("sessionAccuracyLabel")}</small></p>
       </div>
-      <button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button>
+         <div style="display:flex;gap:8px">
+        <button class="home-pill-btn" onclick="restartLast()">Restart</button>
+        <button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button>
+      </div>
     </div>
     ${refCardHtml}
     ${feedbackHtml}
