@@ -636,7 +636,8 @@ let showFirstLoginPseudoModal = false;
 const DEFAULT_SETTINGS = {
   mode: 0,           // 0 = Regular (easy -> hard), 1 = Random
   countPreset: 20,   // 20 | 30 | 40 | "custom"
-  customCount: 20    // 1..100 when countPreset === "custom"
+  customCount: 20,   // 1..100 when countPreset === "custom"
+  recHidden: false
 };
 
 function clampCount(val) {
@@ -1353,7 +1354,6 @@ function renderRecommendationsHtml() {
       </div>`;
     }).join("")}
   </section>`;
-}</section>`;
 }
 
 function home(restoreScroll = false) {
