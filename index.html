@@ -624,7 +624,7 @@ function restoreScrollFor(viewKey) {
 const SB_PROJECT_URL = "https://fazlcfuqqykrwemogwbb.supabase.co";
 const SB_PUBLISHABLE_KEY = "sb_publishable_M_re4NfAALbdETQXnufVew_Q8BAK8Lv";
 const sb = supabase.createClient(SB_PROJECT_URL, SB_PUBLISHABLE_KEY);
-const DEFAULT_SETTINGS = {mode: 0, countPreset: 20, customCount: 20,recHidden: false    // true = "Recommended for you" collapsed};
+const DEFAULT_SETTINGS = {mode: 0, countPreset: 20, customCount: 20,recHidden: false};    // true = "Recommended for you" collapsed
 
 let currentUser = null;
 let selectedRuleBlocks = {}; // { [ruleName]: number | null }
