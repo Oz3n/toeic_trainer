@@ -65,6 +65,7 @@ h3{margin:1.2em 0 .4em}
 .rec-card-title{display:block;font-weight:700;font-size:14px}
 .rec-card-reason{display:block;font-size:12px;opacity:.78;margin-top:2px}
 .rec-go-btn{width:auto !important;margin:0 !important;padding:7px 12px !important;font-size:13px !important;font-weight:600;border-radius:8px;flex-shrink:0}
+.rec-toggle-btn{width:auto;margin:0;padding:4px 12px}
 
 /* Page title row with Home button */
 .page-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 12px}
@@ -623,6 +624,7 @@ function restoreScrollFor(viewKey) {
 const SB_PROJECT_URL = "https://fazlcfuqqykrwemogwbb.supabase.co";
 const SB_PUBLISHABLE_KEY = "sb_publishable_M_re4NfAALbdETQXnufVew_Q8BAK8Lv";
 const sb = supabase.createClient(SB_PROJECT_URL, SB_PUBLISHABLE_KEY);
+const DEFAULT_SETTINGS = {mode: 0, countPreset: 20, customCount: 20,recHidden: false    // true = "Recommended for you" collapsed};
 
 let currentUser = null;
 let selectedRuleBlocks = {}; // { [ruleName]: number | null }
@@ -649,7 +651,7 @@ function getSettings() {
     const mode = raw.mode == 1 ? 1 : 0;
     const countPreset = [20, 30, 40, "custom"].includes(raw.countPreset) ? raw.countPreset : 20;
     const customCount = clampCount(raw.customCount ?? 20);
-    return { mode, countPreset, customCount };
+    return { mode, countPreset, customCount, recHidden: raw.recHidden === true };
   } catch (e) {
     return { ...DEFAULT_SETTINGS };
   }
@@ -659,7 +661,8 @@ function saveSettings(nextSettings) {
   const clean = {
     mode: nextSettings.mode == 1 ? 1 : 0,
     countPreset: [20, 30, 40, "custom"].includes(nextSettings.countPreset) ? nextSettings.countPreset : 20,
-    customCount: clampCount(nextSettings.customCount ?? 20)
+    customCount: clampCount(nextSettings.customCount ?? 20),
+    recHidden: nextSettings.recHidden === true
   };
   try {
     localStorage.setItem("toeicSettings", JSON.stringify(clean));
@@ -730,6 +733,12 @@ function saveFavorites(favArr) {
   return unique;
 }
 
+function toggleRecommendations() {
+  const cur = getSettings();
+  saveSettings({ ...cur, recHidden: !cur.recHidden });
+  rerenderInPlace();
+}
+   
 function toggleFavorite(ruleName) {
   const favs = getFavorites();
   const idx = favs.indexOf(ruleName);
@@ -1325,9 +1334,15 @@ function getPracticeRecommendations() {
 function renderRecommendationsHtml() {
   const recs = getPracticeRecommendations();
   if (!recs.length) return "";
+  const hidden = getSettings().recHidden;
+  const fr = getLang() === "fr";
+  const toggleLabel = hidden ? (fr ? "Afficher" : "Show") : (fr ? "Masquer" : "Hide");
   return `<section class="rec-section">
-    <div class="rec-header"><h3>${t("recHeading")}</h3></div>
-    ${recs.map(item => {
+    <div class="rec-header">
+      <h3>${t("recHeading")}</h3>
+      <button class="rec-toggle-btn" onclick="toggleRecommendations()">${toggleLabel}</button>
+    </div>
+    ${hidden ? "" : recs.map(item => {
       const safeRule = encodeURIComponent(item.ruleName);
       return `<div class="rec-card">
         <div class="rec-card-info">
@@ -1338,6 +1353,7 @@ function renderRecommendationsHtml() {
       </div>`;
     }).join("")}
   </section>`;
+}</section>`;
 }
 
 function home(restoreScroll = false) {
