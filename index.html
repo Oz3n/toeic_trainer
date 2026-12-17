@@ -633,13 +633,6 @@ let accountMenuOpen = false;
 let syncState = "saved"; // "syncing" | "saved" | "error"
 let showFirstLoginPseudoModal = false;
 
-const DEFAULT_SETTINGS = {
-  mode: 0,
-  countPreset: 20,
-  customCount: 20,
-  recHidden: false // true = "Recommended for you" collapsed
-};
-
 function clampCount(val) {
   const n = parseInt(val, 10);
   if (Number.isNaN(n)) return 20;
