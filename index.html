@@ -125,10 +125,6 @@ h3{margin:1.2em 0 .4em}
 <div id="app"></div>
 <script>
 /* ===========================================================
-   RULES ARE LOADED EXTERNALLY FROM ./data/rules.json
-   To add or edit rules, update data/rules.json directly.
-   =========================================================== */
-/* ===========================================================
    RULES ARE LOADED FROM ./data/manifest.json
    Supports full rule files + multiple batch files per rule
    (e.g., data/batches/time-markers-001.json, -002.json).
@@ -161,6 +157,53 @@ function isBatchEntry(filePath, payload) {
     if (t === "full" || t === "rule") return false;
   }
   return /(?:^|\/)batches\//i.test(filePath) || /(?:[-_](?:batch[-_]?)?\d+)\.json$/i.test(filePath);
+}
+
+function normalizeMap(rawMap) {
+  if (Array.isArray(rawMap)) return rawMap.map(v => String(v).trim()).filter(Boolean);
+  if (typeof rawMap === "string") return rawMap.replace(/[\s+]+/g, "").split("");
+  return [];
+}
+
+function getQuestionBlock(ruleName, qIdx) {
+  const rObj = RULES[ruleName];
+  if (!rObj || !Array.isArray(rObj.map)) return 0;
+  const raw = rObj.map[qIdx];
+  const n = parseInt(raw, 10);
+  return Number.isNaN(n) || n < 0 ? 0 : n;
+}
+
+function getRuleBlockCount(ruleName) {
+  const rObj = RULES[ruleName];
+  if (!rObj) return 1;
+  let maxFromMap = 0;
+  if (Array.isArray(rObj.map) && rObj.map.length) {
+    for (const raw of rObj.map) {
+      const n = parseInt(raw, 10);
+      if (!Number.isNaN(n) && n + 1 > maxFromMap) maxFromMap = n + 1;
+    }
+  }
+  const blocksLen = Array.isArray(rObj.blocks) ? rObj.blocks.length : 0;
+  const partsLen = Array.isArray(rObj.parts) ? rObj.parts.length : 0;
+  return Math.max(1, maxFromMap, blocksLen, partsLen);
+}
+
+function getBlockLabel(ruleName, bIdx) {
+  const rObj = RULES[ruleName];
+  if (!rObj) return "";
+  if (Array.isArray(rObj.blocks) && rObj.blocks[bIdx]) return rObj.blocks[bIdx];
+  if (Array.isArray(rObj.parts) && rObj.parts[bIdx]) return rObj.parts[bIdx];
+  return "";
+}
+
+function getBlockIndices(ruleName, bIdx) {
+  const rObj = RULES[ruleName];
+  if (!rObj || !Array.isArray(rObj.q)) return [];
+  const out = [];
+  for (let k = 0; k < rObj.q.length; k++) {
+    if (getQuestionBlock(ruleName, k) === bIdx) out.push(k);
+  }
+  return out;
 }
 
 function ensureRuleContainer(ruleName) {
@@ -281,7 +324,7 @@ async function loadRules() {
         rule: ruleName,
         q: Array.isArray(data?.q) ? data.q.slice() : [],
         why: Array.isArray(data?.why) ? data.why.slice() : [],
-        map: Array.isArray(data?.map) ? data.map.slice() : [],
+        map: normalizeMap(data?.map),
         blocks: Array.isArray(data?.blocks) ? data.blocks.slice() : [],
         parts: Array.isArray(data?.parts) ? data.parts.slice() : []
       };
@@ -358,7 +401,7 @@ function setLangLocal(lang) {
 const I18N = {
   en: {
     loadingRules: "Loading rules...",
-    loadRulesError: (msg) => `Unable to load <code>data/rules.json</code> (${msg}). Make sure the file is located next to <code>index.html</code>.`,
+    loadRulesError: (msg) => `Unable to load <code>data/manifest.json</code> (${msg}). Make sure the file is located next to <code>index.html</code>.`,
     mainMenuTitle: "Main menu",
     signInGoogle: "Sign in with Google",
     signOut: "Sign out",
@@ -379,6 +422,10 @@ const I18N = {
     langButtonLabel: (cur) => cur === "fr" ? "Language: FR → EN" : "Language: EN → FR",
     langBadge: (cur) => cur.toUpperCase(),
     homeBtn: "Home",
+    restartBtn: "Restart",
+    qStatsBadge: (attempts, correct, trail) => `Seen ${attempts}× · ${correct}/${attempts}${trail ? ` · ${trail}` : ""}`,
+    qStatsTitle: "Per-question stats (hardest first)",
+    qStatsNone: "No question answered yet in this rule.",
     settingsHeading: "1. Settings",
     modeRegular: "Regular (easy → hard)",
     modeRandom: "Random",
@@ -452,7 +499,7 @@ const I18N = {
   },
   fr: {
     loadingRules: "Chargement des règles...",
-    loadRulesError: (msg) => `Impossible de charger <code>data/rules.json</code> (${msg}). Vérifie que le fichier est bien présent au même niveau que <code>index.html</code>.`,
+    loadRulesError: (msg) => `Impossible de charger <code>data/manifest.json</code> (${msg}). Vérifie que le fichier est bien présent au même niveau que <code>index.html</code>.`,
     mainMenuTitle: "Menu principal",
     signInGoogle: "Se connecter avec Google",
     signOut: "Se déconnecter",
@@ -473,6 +520,10 @@ const I18N = {
     langButtonLabel: (cur) => cur === "fr" ? "Langue : FR → EN" : "Langue : EN → FR",
     langBadge: (cur) => cur.toUpperCase(),
     homeBtn: "Accueil",
+    restartBtn: "Recommencer",
+    qStatsBadge: (attempts, correct, trail) => `Vue ${attempts}× · ${correct}/${attempts}${trail ? ` · ${trail}` : ""}`,
+    qStatsTitle: "Stats par question (les plus difficiles d'abord)",
+    qStatsNone: "Aucune question répondue dans cette règle.",
     settingsHeading: "1. Paramètres",
     modeRegular: "Classique (facile → difficile)",
     modeRandom: "Aléatoire",
@@ -927,7 +978,8 @@ async function syncPull() {
         const clean = {
           mode: s.mode == 1 ? 1 : 0,
           countPreset: [20, 30, 40, "custom"].includes(s.countPreset) ? s.countPreset : 20,
-          customCount: clampCount(s.customCount ?? 20)
+          customCount: clampCount(s.customCount ?? 20),
+          recHidden: s.recHidden === true
         };
         localStorage.setItem("toeicSettings", JSON.stringify(clean));
       }
@@ -1043,7 +1095,6 @@ function goHome() {
 }
 
 let list, i, score, played, playedAllCourses;
-const BLOCK = 20; // questions per block
 const $ = document.getElementById("app");
 const shuffle = a => a.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 
@@ -1073,9 +1124,40 @@ function renderCurrentScreen() {
 
 function getP() { try { return JSON.parse(localStorage.getItem("toeicStats")) || {}; } catch (e) { return {}; } }
 function record(r, k, ok) {
-  const p = getP(), s = (p[r] = p[r] || {}), x = (s[k] = s[k] || [0, 0, 0]);
-  x[0]++; x[1] += ok ? 1 : 0; x[2] = ok ? 1 : 0;
+  const p = getP(), s = (p[r] = p[r] || {});
+  const x = Array.isArray(s[k]) ? s[k] : [0, 0, 0, []];
+  if (!Array.isArray(x[3])) x[3] = [];
+  x[0]++;
+  x[1] += ok ? 1 : 0;
+  x[2] = ok ? 1 : 0;
+  x[3].push(ok ? 1 : 0);
+  if (x[3].length > 20) x[3] = x[3].slice(-20);
+  s[k] = x;
   try { localStorage.setItem("toeicStats", JSON.stringify(p)); setPendingSync(true); syncPush();} catch (e) {}
+}
+
+function getQuestionStats(ruleName, qIdx) {
+  const entry = (getP()[ruleName] || {})[qIdx];
+  if (!Array.isArray(entry) || !entry[0]) {
+    return { attempts: 0, correct: 0, lastOk: null, acc: 0, hist: [], struggleScore: -1 };
+  }
+  const attempts = Number(entry[0] || 0);
+  const correct = Number(entry[1] || 0);
+  const lastOk = Number(entry[2] ? 1 : 0);
+  const hist = Array.isArray(entry[3]) ? entry[3].map(v => v ? 1 : 0) : [];
+  const acc = attempts > 0 ? correct / attempts : 0;
+  const recentHist = hist.length ? hist.slice(-5) : null;
+  const recentAcc = recentHist ? (recentHist.reduce((a, b) => a + b, 0) / recentHist.length) : acc;
+  // Lower score = higher priority when reviewing seen questions
+  const struggleScore = (lastOk * 2) + recentAcc + (acc * 0.25);
+  return { attempts, correct, lastOk, acc, hist, struggleScore };
+}
+
+function formatQuestionTrailHtml(ruleName, qIdx) {
+  const qs = getQuestionStats(ruleName, qIdx);
+  if (!qs.attempts) return "";
+  const trail = qs.hist.slice(-10).map(v => v ? `<span style="color:#22c55e">✓</span>` : `<span style="color:#ef4444">✗</span>`).join(" ");
+  return `<div style="margin-top:6px;font-size:12px;opacity:.8">${t("qStatsBadge", qs.attempts, qs.correct, trail)}</div>`;
 }
 
 function getHistory() { try { return JSON.parse(localStorage.getItem("toeicHistory")) || {}; } catch (e) { return {}; } }
@@ -1156,6 +1238,26 @@ function progressText(r) {
   return s.seen ? t("seenSummary", Math.round(100 * s.ok / s.n), s.seen, s.n) : t("notStarted");
 }
 
+function buildQuestionStatsHtml(ruleName) {
+  const qList = (RULES[ruleName] && RULES[ruleName].q) || [];
+  const items = [];
+  for (let k = 0; k < qList.length; k++) {
+    const qs = getQuestionStats(ruleName, k);
+    if (qs.attempts > 0) items.push({ k, q: qList[k][0], qs });
+  }
+  if (!items.length) return `<details style="margin-top:8px"><summary><small>${t("qStatsTitle")} (0)</small></summary><p><small>${t("qStatsNone")}</small></p></details>`;
+  items.sort((a, b) => a.qs.struggleScore - b.qs.struggleScore || b.qs.attempts - a.qs.attempts);
+  const rows = items.map(it => {
+    const bNum = getQuestionBlock(ruleName, it.k) + 1;
+    const trail = it.qs.hist.slice(-10).map(v => v ? `<span style="color:#22c55e">✓</span>` : `<span style="color:#ef4444">✗</span>`).join(" ");
+    return `<div style="padding:6px 0;border-bottom:1px solid rgba(128,128,128,.2);font-size:13px">
+      <div><b>B${bNum}</b> · ${it.q}</div>
+      <div style="opacity:.82;margin-top:2px">${t("qStatsBadge", it.qs.attempts, it.qs.correct, trail)}</div>
+    </div>`;
+  }).join("");
+  return `<details style="margin-top:8px"><summary><small>${t("qStatsTitle")} (${items.length})</small></summary>${rows}</details>`;
+}
+
 function progress(restoreScroll = false) {
   if (currentViewName && currentViewName !== "progress") {
     saveScrollFor(currentViewName);
@@ -1172,6 +1274,7 @@ function progress(restoreScroll = false) {
       let html = `<details><summary><b>${r}</b> · ${progressText(r)}</summary>` +
         bar(t("wholeRuleLabel"), stat(r)) + histList(rh.whole);
       (RULES[r].parts || []).forEach((p, j) => { html += bar(p, stat(r, j)) + histList(rh.parts[j]); });
+      html += buildQuestionStatsHtml(r);
       return html + `</details>`;
     }).join("") +
     `<p><small>${t("progressFootnote")}</small></p>
@@ -1236,17 +1339,15 @@ function getOrderedRuleNames() {
 }
 
 function buildBlockDropdown(ruleName) {
-  const qCount = RULES[ruleName].q.length;
-  const numBlocks = Math.ceil(qCount / BLOCK);
+  const numBlocks = getRuleBlockCount(ruleName);
   const currentSel = selectedRuleBlocks[ruleName] ?? null;
   const safeRule = encodeURIComponent(ruleName);
 
   let opts = `<option value="all" ${currentSel === null ? "selected" : ""}>${t("allBlocks")}</option>`;
   for (let b = 0; b < numBlocks; b++) {
-    const startIdx = b * BLOCK;
-    const endIdx = Math.min(qCount, (b + 1) * BLOCK);
-    const bLen = endIdx - startIdx;
-    const labelName = (RULES[ruleName].blocks && RULES[ruleName].blocks[b]) ? RULES[ruleName].blocks[b] : "";
+    const bLen = getBlockIndices(ruleName, b).length;
+    if (!bLen) continue;
+    const labelName = getBlockLabel(ruleName, b);
     opts += `<option value="${b}" ${currentSel === b ? "selected" : ""}>${t("blockPrefix", b + 1, bLen, labelName)}</option>`;
   }
 
@@ -1267,21 +1368,21 @@ function getPracticeRecommendations() {
     const qList = RULES[r].q || [];
     if (!qList.length) return;
     const ruleStats = rawStats[r] || {};
-    const numBlocks = Math.ceil(qList.length / BLOCK);
+    const numBlocks = getRuleBlockCount(r);
 
     for (let b = 0; b < numBlocks; b++) {
-      const start = b * BLOCK;
-      const end = Math.min(qList.length, (b + 1) * BLOCK);
+      const indices = getBlockIndices(r, b);
+      if (!indices.length) continue;
       let attempts = 0;
       let correct = 0;
-      for (let idx = start; idx < end; idx++) {
+      for (const idx of indices) {
         const entry = ruleStats[idx];
         if (entry) {
           attempts += Number(entry[0] || 0);
           correct += Number(entry[1] || 0);
         }
       }
-      const bLabel = t("blockShort", b + 1, (RULES[r].blocks && RULES[r].blocks[b]) ? RULES[r].blocks[b] : "");
+      const bLabel = t("blockShort", b + 1, getBlockLabel(r, b));
       if (attempts === 0) {
         candidates.push({
           priority: 2, // unseen block
@@ -1464,7 +1565,7 @@ function sampleRegularBalanced(candidates, targetCount) {
 
   const byBlock = new Map();
   candidates.forEach(item => {
-    const b = Math.floor(item.k / BLOCK);
+    const b = getQuestionBlock(item.r, item.k);
     if (!byBlock.has(b)) byBlock.set(b, []);
     byBlock.get(b).push(item);
   });
@@ -1528,7 +1629,7 @@ function start(names, specificBlock = null) {
   names.forEach(r => {
     if (!RULES[r]) return;
     RULES[r].q.forEach((q, k) => {
-      const bIdx = Math.floor(k / BLOCK);
+      const bIdx = getQuestionBlock(r, k);
       if (specificBlock !== null && specificBlock !== undefined && bIdx !== specificBlock) return;
       candidates.push({
         r, k, q,
@@ -1538,17 +1639,26 @@ function start(names, specificBlock = null) {
   });
 
   const cappedCount = Math.min(targetCount, candidates.length);
-  const stats = getP();
-  const isSeen = c => !!stats[c.r]?.[c.k];
-  const unseen = candidates.filter(c => !isSeen(c));
-  const seen = candidates.filter(isSeen);
-  const pickFrom = (pool, n) => random ? shuffle(pool).slice(0, n) : sampleRegularBalanced(pool, n);
+  const unseen = [];
+  const seen = [];
+  candidates.forEach(c => {
+    const qs = getQuestionStats(c.r, c.k);
+    if (qs.attempts === 0) unseen.push(c);
+    else seen.push({ c, score: qs.struggleScore, tie: Math.random() });
+  });
 
-  const fromUnseen = pickFrom(unseen, Math.min(unseen.length, cappedCount));
-  const fromSeen = pickFrom(seen, cappedCount - fromUnseen.length);
+  const pickFromUnseen = (pool, n) => random ? shuffle(pool).slice(0, n) : sampleRegularBalanced(pool, n);
+  const fromUnseen = pickFromUnseen(unseen, Math.min(unseen.length, cappedCount));
+  const needFromSeen = cappedCount - fromUnseen.length;
+  let fromSeen = [];
+  if (needFromSeen > 0) {
+    // Prioritize questions the user struggles with most (lowest struggleScore first)
+    seen.sort((a, b) => a.score - b.score || a.tie - b.tie);
+    fromSeen = seen.slice(0, needFromSeen).map(x => x.c);
+  }
   list = [...fromUnseen, ...fromSeen];
   if (random) list = shuffle(list);
-  else list.sort((a, b) => Math.floor(a.k / BLOCK) - Math.floor(b.k / BLOCK)); // keep easy → hard order
+  else list.sort((a, b) => getQuestionBlock(a.r, a.k) - getQuestionBlock(b.r, b.k)); // keep easy → hard block order
 
   i = 0;
   score = 0;
@@ -1566,7 +1676,7 @@ function show(v) {
   const it = list[view], [sentence, good, w1, w2, w3, why] = it.q, opts = it.opts;
   const answered = it.ok !== undefined;
   const answeredCount = list.filter(x => x.ok !== undefined).length;
-  const blockNum = Math.floor(it.k / BLOCK) + 1;
+  const blockNum = getQuestionBlock(it.r, it.k) + 1;
   const qNum = view + 1;
   const qTotal = list.length;
   const qPct = qTotal ? Math.round(100 * qNum / qTotal) : 0;
@@ -1600,7 +1710,7 @@ function show(v) {
   } else {
     if (view == i) html += `<button class="next main" onclick="advance()">${t("nextBtn")}</button>`;
     html += prevBtn + nextStepBtn + returnCurBtn;
-    html += `<div class="why">${it.expl}</div>`;
+    html += `<div class="why">${it.expl}${formatQuestionTrailHtml(it.r, it.k)}</div>`;
     html += `<details class="rulebox"><summary>${t("rulePrefix", it.r)}</summary>${t("translateRuleNote", RULES[it.r].full || RULES[it.r].tip)}</details>`;
   }
   $.innerHTML = html;
@@ -1972,7 +2082,7 @@ function getBlockBaselinePct(ruleName, blockIdx) {
   let attempts = 0;
   let correct = 0;
   qList.forEach((_, idx) => {
-    if (Math.floor(idx / BLOCK) !== blockIdx) return;
+    if (getQuestionBlock(ruleName, idx) !== blockIdx) return;
     const entry = s[idx];
     if (entry) {
       attempts += Number(entry[0] || 0);
@@ -2019,7 +2129,7 @@ function computeSessionReference(doneItems, isSingleCourse) {
       const r = doneItems[0].r;
       const blockGroups = new Map();
       doneItems.forEach(x => {
-        const b = Math.floor(x.k / BLOCK);
+        const b = getQuestionBlock(x.r, x.k);
         if (!blockGroups.has(b)) blockGroups.set(b, []);
         blockGroups.get(b).push(x);
       });
@@ -2035,7 +2145,7 @@ function computeSessionReference(doneItems, isSingleCourse) {
         }
       });
       if (worstBlock !== null) {
-        targetLabel = t("blockShort", worstBlock + 1, (RULES[r].blocks && RULES[r].blocks[worstBlock]) ? RULES[r].blocks[worstBlock] : "");
+        targetLabel = t("blockShort", worstBlock + 1, getBlockLabel(r, worstBlock));
         targetGap = worstGap;
       }
     } else {
@@ -2149,7 +2259,7 @@ function renderEndCorrectionDetail(idx) {
     return;
   }
   const x = endSessionItems[idx];
-  const blockNum = Math.floor(x.k / BLOCK) + 1;
+  const blockNum = getQuestionBlock(x.r, x.k) + 1;
   const statusLabel = x.ok ? t("correctTag") : t("incorrectTag");
   panel.style.display = "block";
   panel.innerHTML = `
@@ -2157,6 +2267,7 @@ function renderEndCorrectionDetail(idx) {
     <div class="c-sent">${x.q[0]}</div>
     <div class="c-ans">${t("youPrefix")} <b>${x.pick}</b> → ${t("correctPrefix")} <b>${x.q[1]}</b></div>
     ${x.expl ? `<div class="c-why">${x.expl}</div>` : ""}
+    ${formatQuestionTrailHtml(x.r, x.k)}
   `;
 }
 
@@ -2272,11 +2383,11 @@ function end(reuseContext = false, restoreScroll = false) {
     const items = done.filter(x => x.r == r);
     if (!items.length) return;
     const ruleBody = `<p><small>${progressText(r)}</small></p>` +
-      Array.from({ length: Math.ceil(RULES[r].q.length / BLOCK) }, (_, b) => {
-        const g = items.filter(x => Math.floor(x.k / BLOCK) == b);
+      Array.from({ length: getRuleBlockCount(r) }, (_, b) => {
+        const g = items.filter(x => getQuestionBlock(x.r, x.k) == b);
         const bad = g.filter(x => !x.ok);
         if (!g.length) return "";
-        const label = (RULES[r].blocks || [])[b] || "";
+        const label = getBlockLabel(r, b);
         return `<p><b>${t("blockScoreTitle", b + 1, label, g.length - bad.length, g.length)}</b></p>` +
           (bad.length ? "<ul>" + bad.map(x => `<li>${x.q[0]}<br>${t("youPrefix")} ${x.pick} → ${t("correctPrefix")} <b>${x.q[1]}</b>${x.expl ? `<details><summary>${t("whySummary")}</summary>` + x.expl + "</details>" : ""}</li>`).join("") + "</ul>" : `<p>${t("noMistakes")}</p>`);
       }).join("") +
@@ -2292,7 +2403,7 @@ function end(reuseContext = false, restoreScroll = false) {
         <p style="margin:4px 0 0"><small>${pctScore}% ${t("sessionAccuracyLabel")}</small></p>
       </div>
          <div style="display:flex;gap:8px">
-        <button class="home-pill-btn" onclick="restartLast()">Restart</button>
+        <button class="home-pill-btn" onclick="restartLast()">${t("restartBtn")}</button>
         <button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button>
       </div>
     </div>
