@@ -984,6 +984,7 @@ function record(r, k, ok) {
   x[2] = ok ? 1 : 0;
   x[3].push(ok ? 1 : 0);
   if (x[3].length > 20) x[3] = x[3].slice(-20);
+  x[4] = Date.now();
   s[qId] = x;
   if (isLegacyNumeric && Object.prototype.hasOwnProperty.call(s, legacyKey)) {
     delete s[legacyKey];
@@ -996,21 +997,44 @@ function record(r, k, ok) {
   syncQuestionStatRow(qId, x);
 }
 
+function getQuestionDifficulty(ruleName, qIdx) {
+  const numBlocks = getRuleBlockCount(ruleName);
+  if (numBlocks <= 1) return 0.5;
+  const bIdx = getQuestionBlock(ruleName, qIdx);
+  return Math.max(0, Math.min(1, bIdx / (numBlocks - 1)));
+}
+
 function getQuestionStats(ruleName, qIdx) {
   const entry = getRawQuestionStatEntry(getP()[ruleName], ruleName, qIdx);
+  const difficulty = getQuestionDifficulty(ruleName, qIdx);
   if (!Array.isArray(entry) || !entry[0]) {
-    return { attempts: 0, correct: 0, lastOk: null, acc: 0, hist: [], struggleScore: -1 };
+    return { attempts: 0, correct: 0, lastOk: null, acc: 0, hist: [], struggleScore: -1, srsUrgency: 0, difficulty };
   }
   const attempts = Number(entry[0] || 0);
   const correct = Number(entry[1] || 0);
   const lastOk = Number(entry[2] ? 1 : 0);
   const hist = Array.isArray(entry[3]) ? entry[3].map(v => v ? 1 : 0) : [];
+  const lastSeenAt = Number(entry[4] || 0);
   const acc = attempts > 0 ? correct / attempts : 0;
   const recentHist = hist.length ? hist.slice(-5) : null;
   const recentAcc = recentHist ? (recentHist.reduce((a, b) => a + b, 0) / recentHist.length) : acc;
+
+  let streak = 0;
+  for (let idx = hist.length - 1; idx >= 0; idx--) {
+    if (hist[idx] === 1) streak++;
+    else break;
+  }
+
+  const daysSince = lastSeenAt > 0 ? Math.max(0, (Date.now() - lastSeenAt) / 86400000) : 3;
+  const targetIntervalDays = Math.max(0.5, Math.pow(2, streak) * (1.2 - 0.5 * difficulty));
+  const dueRatio = Math.min(3.0, daysSince / targetIntervalDays);
+  const errorPressure = (1 - recentAcc) * 2.2 + (lastOk === 0 ? 1.8 : 0);
+  // Higher srsUrgency = more urgent to review
+  const srsUrgency = errorPressure + (dueRatio * 1.5) + (difficulty * 0.4);
+
   // Lower score = higher priority when reviewing seen questions
   const struggleScore = (lastOk * 2) + recentAcc + (acc * 0.25);
-  return { attempts, correct, lastOk, acc, hist, struggleScore };
+  return { attempts, correct, lastOk, acc, hist, struggleScore, srsUrgency, difficulty };
 }
 
 function formatQuestionTrailHtml(ruleName, qIdx) {
@@ -1513,19 +1537,27 @@ async function start(names, specificBlock = null) {
   candidates.forEach(c => {
     const qs = getQuestionStats(c.r, c.k);
     if (qs.attempts === 0) unseen.push(c);
-    else seen.push({ c, score: qs.struggleScore, tie: Math.random() });
+    else seen.push({ c, urgency: qs.srsUrgency, tie: Math.random() });
   });
 
+  // Sort seen questions by SRS urgency (highest first)
+  seen.sort((a, b) => b.urgency - a.urgency || a.tie - b.tie);
+
+  // Reserve up to 30% of the session for due/struggling seen questions (srsUrgency >= 2.5)
+  const dueSeen = seen.filter(x => x.urgency >= 2.5);
+  const reviewQuota = Math.min(dueSeen.length, Math.floor(cappedCount * 0.3));
+  const fromDueSeen = dueSeen.slice(0, reviewQuota).map(x => x.c);
+
   const pickFromUnseen = (pool, n) => random ? shuffle(pool).slice(0, n) : sampleRegularBalanced(pool, n);
-  const fromUnseen = pickFromUnseen(unseen, Math.min(unseen.length, cappedCount));
-  const needFromSeen = cappedCount - fromUnseen.length;
-  let fromSeen = [];
-  if (needFromSeen > 0) {
-    // Prioritize questions the user struggles with most (lowest struggleScore first)
-    seen.sort((a, b) => a.score - b.score || a.tie - b.tie);
-    fromSeen = seen.slice(0, needFromSeen).map(x => x.c);
-  }
-  list = [...fromUnseen, ...fromSeen];
+  const needUnseen = Math.min(unseen.length, cappedCount - fromDueSeen.length);
+  const fromUnseen = pickFromUnseen(unseen, needUnseen);
+
+  const remainingNeed = cappedCount - fromDueSeen.length - fromUnseen.length;
+  const extraSeen = remainingNeed > 0
+    ? seen.slice(reviewQuota, reviewQuota + remainingNeed).map(x => x.c)
+    : [];
+
+  list = [...fromDueSeen, ...fromUnseen, ...extraSeen];
   if (random) list = shuffle(list);
   else list.sort((a, b) => getQuestionBlock(a.r, a.k) - getQuestionBlock(b.r, b.k)); // keep easy → hard block order
 
