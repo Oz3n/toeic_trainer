@@ -29,11 +29,11 @@
       "q": "All candidates ___ provide a government-issued ID before the test begins.",
       "a": "must",
       "w": [
-        "musts",
+        "needs",
         "having to",
-        "must to"
+        "ought"
       ],
-      "why": "✔ <b>must</b>: expresses an obligation; must never takes -s or to.<br>✘ <b>musts</b>: not a valid form of must. <i>The policy musts apply to everyone.</i><br>✘ <b>having to</b>: not a finite verb form; cannot stand alone as the main verb. <i>Staff having to show ID is confusing.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>You must to arrive early.</i>"
+      "why": "✔ <b>must</b>: expresses a strong obligation using 'must + bare infinitive' (no -s and no 'to').<br>✘ <b>needs</b>: requires 'to' before a verb ('needs to') and agrees only with singular subjects. <i>Every candidate needs to bring a valid ID.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to show ID at the entrance is standard.</i><br>✘ <b>ought</b>: requires 'to' before the infinitive ('ought to') and expresses advice rather than a strict rule. <i>You ought to arrive fifteen minutes early.</i>"
     },
     {
       "id": "modal-verbs_0002",
@@ -42,10 +42,10 @@
       "a": "had to",
       "w": [
         "must",
-        "musted",
-        "has to"
+        "has to",
+        "having to"
       ],
-      "why": "✔ <b>had to</b>: the past tense of have to, used because must has no past form.<br>✘ <b>must</b>: has no past tense; it cannot refer to yesterday. <i>Yesterday, everyone must attend. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>He musted finish early.</i><br>✘ <b>has to</b>: wrong tense; needed is the past form, not the present. <i>She has to finish it now, not yesterday.</i>"
+      "why": "✔ <b>had to</b>: the past tense of 'have to', used because 'must' has no past form for obligation.<br>✘ <b>must</b>: expresses present/future obligation only and cannot refer to a completed past event. <i>Every employee must complete the annual training.</i><br>✘ <b>has to</b>: present tense form, which clashes with the completed past timeframe. <i>She has to complete the training before Friday.</i><br>✘ <b>having to</b>: a participle phrase that cannot function alone as the main finite verb. <i>Having to work overtime was exhausting.</i>"
     },
     {
       "id": "modal-verbs_0003",
@@ -77,11 +77,11 @@
       "q": "The new regulation means every supplier ___ submit quarterly reports.",
       "a": "must",
       "w": [
-        "musting",
-        "must to",
-        "musts"
+        "needs",
+        "having to",
+        "ought"
       ],
-      "why": "✔ <b>must</b>: expresses an obligation created by the regulation.<br>✘ <b>musting</b>: not a valid form of must. <i>Suppliers are musting to comply.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Every supplier must to submit reports.</i><br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The rule musts apply here.</i>"
+      "why": "✔ <b>must</b>: expresses a strong obligation using 'must + bare infinitive' (no -s and no 'to').<br>✘ <b>needs</b>: requires 'to' before a verb ('needs to') and agrees only with singular subjects. <i>Every candidate needs to bring a valid ID.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to show ID at the entrance is standard.</i><br>✘ <b>ought</b>: requires 'to' before the infinitive ('ought to') and expresses advice rather than a strict rule. <i>You ought to arrive fifteen minutes early.</i>"
     },
     {
       "id": "modal-verbs_0006",
@@ -90,10 +90,10 @@
       "a": "had to",
       "w": [
         "must",
-        "musted",
-        "have to"
+        "has to",
+        "having to"
       ],
-      "why": "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to a past situation. <i>In the past, interns must work unpaid. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>They musted accept the terms.</i><br>✘ <b>have to</b>: wrong tense; the sentence is clearly about the past. <i>Interns have to work unpaid now, not in the past.</i>"
+      "why": "✔ <b>had to</b>: the past tense of 'have to', used because 'must' has no past form for obligation.<br>✘ <b>must</b>: expresses present/future obligation only and cannot refer to a completed past event. <i>Every employee must complete the annual training.</i><br>✘ <b>has to</b>: present tense form, which clashes with the completed past timeframe. <i>She has to complete the training before Friday.</i><br>✘ <b>having to</b>: a participle phrase that cannot function alone as the main finite verb. <i>Having to work overtime was exhausting.</i>"
     },
     {
       "id": "modal-verbs_0007",
@@ -101,11 +101,11 @@
       "q": "You ___ wear a hard hat whenever you are on the construction site.",
       "a": "must",
       "w": [
-        "musting",
-        "musts",
-        "must to"
+        "needs",
+        "having to",
+        "ought"
       ],
-      "why": "✔ <b>must</b>: expresses a safety obligation.<br>✘ <b>musting</b>: not a valid form of must. <i>Workers are musting wear hats.</i><br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The rule musts apply to visitors too.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>You must to wear a hard hat.</i>"
+      "why": "✔ <b>must</b>: expresses a strong obligation using 'must + bare infinitive' (no -s and no 'to').<br>✘ <b>needs</b>: requires 'to' before a verb ('needs to') and agrees only with singular subjects. <i>Every candidate needs to bring a valid ID.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to show ID at the entrance is standard.</i><br>✘ <b>ought</b>: requires 'to' before the infinitive ('ought to') and expresses advice rather than a strict rule. <i>You ought to arrive fifteen minutes early.</i>"
     },
     {
       "id": "modal-verbs_0008",
@@ -114,10 +114,10 @@
       "a": "had to",
       "w": [
         "must",
-        "musted",
+        "has to",
         "having to"
       ],
-      "why": "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to last month's situation. <i>Last month, the team must work overtime. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>The team musted finish by Monday.</i><br>✘ <b>having to</b>: not a finite verb; cannot stand alone as the main verb. <i>The team having to work overtime was unexpected.</i>"
+      "why": "✔ <b>had to</b>: the past tense of 'have to', used because 'must' has no past form for obligation.<br>✘ <b>must</b>: expresses present/future obligation only and cannot refer to a completed past event. <i>Every employee must complete the annual training.</i><br>✘ <b>has to</b>: present tense form, which clashes with the completed past timeframe. <i>She has to complete the training before Friday.</i><br>✘ <b>having to</b>: a participle phrase that cannot function alone as the main finite verb. <i>Having to work overtime was exhausting.</i>"
     },
     {
       "id": "modal-verbs_0009",
@@ -137,11 +137,11 @@
       "q": "Every new hire ___ attend the orientation session on their first day.",
       "a": "must",
       "w": [
-        "musts",
-        "must to",
-        "musting"
+        "needs",
+        "having to",
+        "ought"
       ],
-      "why": "✔ <b>must</b>: expresses a company obligation.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>Policy musts be followed.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Every hire must to attend.</i><br>✘ <b>musting</b>: not a valid form of must. <i>HR is musting that everyone attend.</i>"
+      "why": "✔ <b>must</b>: expresses a strong obligation using 'must + bare infinitive' (no -s and no 'to').<br>✘ <b>needs</b>: requires 'to' before a verb ('needs to') and agrees only with singular subjects. <i>Every candidate needs to bring a valid ID.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to show ID at the entrance is standard.</i><br>✘ <b>ought</b>: requires 'to' before the infinitive ('ought to') and expresses advice rather than a strict rule. <i>You ought to arrive fifteen minutes early.</i>"
     },
     {
       "id": "modal-verbs_0011",
@@ -149,11 +149,11 @@
       "q": "She ___ redo the entire spreadsheet because of a formatting error.",
       "a": "has to",
       "w": [
-        "musts",
-        "must to",
-        "musting"
+        "must have",
+        "ought",
+        "having to"
       ],
-      "why": "✔ <b>has to</b>: the third-person singular present form of have to.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>She musts fix the sheet.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>She must to fix the sheet.</i><br>✘ <b>musting</b>: not a valid form of must. <i>She is musting to fix it.</i>"
+      "why": "✔ <b>has to</b>: the third-person singular present form of 'have to' expressing an external obligation.<br>✘ <b>must have</b>: requires a past participle to express a past deduction, not a bare infinitive for present obligation. <i>She must have fixed the error already.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice rather than a strict requirement. <i>She ought to double-check the formulas.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to redo the spreadsheet took two hours.</i>"
     },
     {
       "id": "modal-verbs_0012",
@@ -161,11 +161,11 @@
       "q": "Every applicant ___ submit two reference letters.",
       "a": "has to",
       "w": [
-        "must to",
-        "musts",
+        "must have",
+        "ought",
         "having to"
       ],
-      "why": "✔ <b>has to</b>: the third-person singular present form of have to.<br>✘ <b>must to</b>: modals are never followed by to. <i>Every applicant must to submit letters.</i><br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The rule musts apply to all.</i><br>✘ <b>having to</b>: not a finite verb form here. <i>Having to submit letters is normal.</i>"
+      "why": "✔ <b>has to</b>: the third-person singular present form of 'have to' expressing an external obligation.<br>✘ <b>must have</b>: requires a past participle to express a past deduction, not a bare infinitive for present obligation. <i>She must have fixed the error already.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice rather than a strict requirement. <i>She ought to double-check the formulas.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to redo the spreadsheet took two hours.</i>"
     },
     {
       "id": "modal-verbs_0013",
@@ -173,11 +173,11 @@
       "q": "The manual states that operators ___ wear protective goggles at all times.",
       "a": "must",
       "w": [
-        "musts",
-        "must to",
-        "musting"
+        "needs",
+        "having to",
+        "ought"
       ],
-      "why": "✔ <b>must</b>: expresses a safety obligation stated in the manual.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The manual musts be followed.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Operators must to wear goggles.</i><br>✘ <b>musting</b>: not a valid form of must. <i>Operators are musting comply.</i>"
+      "why": "✔ <b>must</b>: expresses a strong obligation using 'must + bare infinitive' (no -s and no 'to').<br>✘ <b>needs</b>: requires 'to' before a verb ('needs to') and agrees only with singular subjects. <i>Every candidate needs to bring a valid ID.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to show ID at the entrance is standard.</i><br>✘ <b>ought</b>: requires 'to' before the infinitive ('ought to') and expresses advice rather than a strict rule. <i>You ought to arrive fifteen minutes early.</i>"
     },
     {
       "id": "modal-verbs_0014",
@@ -186,10 +186,10 @@
       "a": "had to",
       "w": [
         "must",
-        "musted",
-        "has to"
+        "has to",
+        "having to"
       ],
-      "why": "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to last night's event. <i>Last night, the IT team must rebuild it. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>The team musted work until midnight.</i><br>✘ <b>has to</b>: wrong tense; the sentence describes a completed past event. <i>The IT team has to rebuild it now, not last night.</i>"
+      "why": "✔ <b>had to</b>: the past tense of 'have to', used because 'must' has no past form for obligation.<br>✘ <b>must</b>: expresses present/future obligation only and cannot refer to a completed past event. <i>Every employee must complete the annual training.</i><br>✘ <b>has to</b>: present tense form, which clashes with the completed past timeframe. <i>She has to complete the training before Friday.</i><br>✘ <b>having to</b>: a participle phrase that cannot function alone as the main finite verb. <i>Having to work overtime was exhausting.</i>"
     },
     {
       "id": "modal-verbs_0015",
@@ -209,11 +209,11 @@
       "q": "All drivers ___ carry proof of insurance in their vehicle.",
       "a": "must",
       "w": [
-        "musts",
-        "musting",
-        "must to"
+        "needs",
+        "having to",
+        "ought"
       ],
-      "why": "✔ <b>must</b>: expresses a legal obligation.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The law musts be followed.</i><br>✘ <b>musting</b>: not a valid form of must. <i>Drivers are musting comply.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>Drivers must to carry proof.</i>"
+      "why": "✔ <b>must</b>: expresses a strong obligation using 'must + bare infinitive' (no -s and no 'to').<br>✘ <b>needs</b>: requires 'to' before a verb ('needs to') and agrees only with singular subjects. <i>Every candidate needs to bring a valid ID.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to show ID at the entrance is standard.</i><br>✘ <b>ought</b>: requires 'to' before the infinitive ('ought to') and expresses advice rather than a strict rule. <i>You ought to arrive fifteen minutes early.</i>"
     },
     {
       "id": "modal-verbs_0017",
@@ -222,10 +222,10 @@
       "a": "had to",
       "w": [
         "must",
-        "musted",
-        "have to"
+        "has to",
+        "having to"
       ],
-      "why": "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to the completed past event. <i>She must reschedule it yesterday. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>She musted call everyone.</i><br>✘ <b>have to</b>: wrong tense; the sentence is clearly about a past event. <i>She has to reschedule it tomorrow, not yesterday.</i>"
+      "why": "✔ <b>had to</b>: the past tense of 'have to', used because 'must' has no past form for obligation.<br>✘ <b>must</b>: expresses present/future obligation only and cannot refer to a completed past event. <i>Every employee must complete the annual training.</i><br>✘ <b>has to</b>: present tense form, which clashes with the completed past timeframe. <i>She has to complete the training before Friday.</i><br>✘ <b>having to</b>: a participle phrase that cannot function alone as the main finite verb. <i>Having to work overtime was exhausting.</i>"
     },
     {
       "id": "modal-verbs_0018",
@@ -245,11 +245,11 @@
       "q": "This machine ___ be serviced every six months according to the manual.",
       "a": "must",
       "w": [
-        "musts",
-        "must to",
-        "musting"
+        "needs",
+        "having to",
+        "ought"
       ],
-      "why": "✔ <b>must</b>: expresses an obligation set out in the manual.<br>✘ <b>musts</b>: not a valid form; must never takes -s. <i>The manual musts be followed.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>The machine must to be serviced.</i><br>✘ <b>musting</b>: not a valid form of must. <i>The machine is musting be serviced.</i>"
+      "why": "✔ <b>must</b>: expresses a strong obligation using 'must + bare infinitive' (no -s and no 'to').<br>✘ <b>needs</b>: requires 'to' before a verb ('needs to') and agrees only with singular subjects. <i>Every candidate needs to bring a valid ID.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to show ID at the entrance is standard.</i><br>✘ <b>ought</b>: requires 'to' before the infinitive ('ought to') and expresses advice rather than a strict rule. <i>You ought to arrive fifteen minutes early.</i>"
     },
     {
       "id": "modal-verbs_0020",
@@ -258,10 +258,10 @@
       "a": "had to",
       "w": [
         "must",
-        "musted",
-        "has to"
+        "has to",
+        "having to"
       ],
-      "why": "✔ <b>had to</b>: the past tense of have to, since must has no past form.<br>✘ <b>must</b>: cannot refer to last year's event. <i>Last year, the company must relocate. (invalid)</i><br>✘ <b>musted</b>: not a standard English word. <i>The company musted sign a new lease.</i><br>✘ <b>has to</b>: wrong tense; the sentence describes a completed past event. <i>The company has to relocate again now, not last year.</i>"
+      "why": "✔ <b>had to</b>: the past tense of 'have to', used because 'must' has no past form for obligation.<br>✘ <b>must</b>: expresses present/future obligation only and cannot refer to a completed past event. <i>Every employee must complete the annual training.</i><br>✘ <b>has to</b>: present tense form, which clashes with the completed past timeframe. <i>She has to complete the training before Friday.</i><br>✘ <b>having to</b>: a participle phrase that cannot function alone as the main finite verb. <i>Having to work overtime was exhausting.</i>"
     },
     {
       "id": "modal-verbs_0021",
@@ -989,11 +989,11 @@
       "q": "You ___ back up your files before updating the software.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "had better to"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives advice about a sensible precaution.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to back up your files.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds recommend backups.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to back up your files.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0082",
@@ -1037,11 +1037,11 @@
       "q": "We ___ inform the client about the delay as soon as possible.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "had better to"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives advice about the right course of action.<br>✘ <b>should to</b>: modals are never followed by to. <i>We should to inform the client.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>We had better to inform the client.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0086",
@@ -1073,11 +1073,11 @@
       "q": "If the printer keeps jamming, you ___ call IT support.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "had ought"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives sensible advice for the situation.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to call IT support.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this step.</i><br>✘ <b>had ought</b>: not a standard English combination; it is either had better or ought to. <i>You had ought call IT support.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0089",
@@ -1085,11 +1085,11 @@
       "q": "You ___ double-check the figures before sending the invoice.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "had ought"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives advice about a careful business practice.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to double-check the figures.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had ought</b>: not a standard English combination. <i>You had ought check the figures.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0090",
@@ -1121,11 +1121,11 @@
       "q": "You ___ not rely only on verbal agreements in business.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "oughts"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives general advice about sound business practice.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to not rely on them.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds warn against this.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>You oughts not rely on them.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0093",
@@ -1133,11 +1133,11 @@
       "q": "If the client calls again, you ___ apologize for the delay first.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "had better to"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives advice about the right first step.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to apologize first.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Guidelines shoulds require this.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to apologize first.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0094",
@@ -1169,11 +1169,11 @@
       "q": "We ___ consider a backup supplier in case of delays.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "had ought"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives advice as a precaution against future delays.<br>✘ <b>should to</b>: modals are never followed by to. <i>We should to consider a backup.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had ought</b>: not a standard English combination. <i>We had ought consider a backup.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0097",
@@ -1181,11 +1181,11 @@
       "q": "You ___ not open that attachment; it looks suspicious.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "oughts"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives advice as a precaution against a suspicious file.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to not open it.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>IT shoulds warn staff about this.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>You oughts not open it.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0098",
@@ -1217,11 +1217,11 @@
       "q": "You ___ keep a copy of every signed contract.",
       "a": "should",
       "w": [
-        "should to",
-        "shoulds",
-        "had better to"
+        "ought",
+        "have",
+        "need"
       ],
-      "why": "✔ <b>should</b>: gives advice about sound record-keeping.<br>✘ <b>should to</b>: modals are never followed by to. <i>You should to keep a copy.</i><br>✘ <b>shoulds</b>: not a valid form; should never takes -s. <i>Policy shoulds require this.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>You had better to keep a copy.</i>"
+      "why": "✔ <b>should</b>: gives sensible practical advice using 'should + bare infinitive'.<br>✘ <b>ought</b>: expresses similar advice but always requires 'to' before the verb ('ought to'). <i>You ought to back up your files regularly.</i><br>✘ <b>have</b>: requires 'to' ('have to') to express obligation, or a past participle for present perfect. <i>You have to save your work before closing.</i><br>✘ <b>need</b>: in affirmative statements, requires 'to' before a verb ('need to'). <i>We need to inform the client today.</i>"
     },
     {
       "id": "modal-verbs_0101",
@@ -1361,11 +1361,11 @@
       "q": "There's a light on upstairs; someone ___ still be in the building.",
       "a": "might",
       "w": [
-        "must to",
-        "cans",
-        "mighting"
+        "must have",
+        "is able",
+        "ought"
       ],
-      "why": "✔ <b>might</b>: expresses a reasonable but uncertain possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>Someone must to still be in the building.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>Someone cans still be in the building.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>Someone is mighting be in the building.</i>"
+      "why": "✔ <b>might</b>: expresses a reasonable but uncertain present or future possibility.<br>✘ <b>must have</b>: expresses a strong deduction about the past and requires a past participle, not a bare infinitive. <i>Someone must have left the light on.</i><br>✘ <b>is able</b>: requires 'to' ('is able to') and expresses capability rather than uncertain possibility. <i>The courier is able to deliver today.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice or expectation rather than tentative possibility. <i>We ought to double-check the figures.</i>"
     },
     {
       "id": "modal-verbs_0113",
@@ -1373,11 +1373,11 @@
       "q": "The shipment ___ arrive today, but I'm not completely sure.",
       "a": "could",
       "w": [
-        "must to",
-        "coulding",
-        "cans"
+        "must have",
+        "is able",
+        "ought"
       ],
-      "why": "✔ <b>could</b>: expresses a reasonable but uncertain possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>The shipment must to arrive today.</i><br>✘ <b>coulding</b>: not a valid form of could. <i>The shipment is coulding arrive.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>The shipment cans arrive today.</i>"
+      "why": "✔ <b>could</b>: expresses a reasonable but uncertain present or future possibility.<br>✘ <b>must have</b>: expresses a strong deduction about the past and requires a past participle, not a bare infinitive. <i>Someone must have left the light on.</i><br>✘ <b>is able</b>: requires 'to' ('is able to') and expresses capability rather than uncertain possibility. <i>The courier is able to deliver today.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice or expectation rather than tentative possibility. <i>We ought to double-check the figures.</i>"
     },
     {
       "id": "modal-verbs_0114",
@@ -1385,11 +1385,11 @@
       "q": "It ___ rain later, so bring an umbrella just in case.",
       "a": "might",
       "w": [
-        "must to",
-        "mighting",
-        "cans"
+        "must have",
+        "is able",
+        "ought"
       ],
-      "why": "✔ <b>might</b>: expresses an uncertain future possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>It must to rain later.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>It is mighting rain later.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>It cans rain later.</i>"
+      "why": "✔ <b>might</b>: expresses a reasonable but uncertain present or future possibility.<br>✘ <b>must have</b>: expresses a strong deduction about the past and requires a past participle, not a bare infinitive. <i>Someone must have left the light on.</i><br>✘ <b>is able</b>: requires 'to' ('is able to') and expresses capability rather than uncertain possibility. <i>The courier is able to deliver today.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice or expectation rather than tentative possibility. <i>We ought to double-check the figures.</i>"
     },
     {
       "id": "modal-verbs_0115",
@@ -1397,11 +1397,11 @@
       "q": "The figures ___ be wrong; I'd recommend double-checking them.",
       "a": "could",
       "w": [
-        "must to",
-        "coulding",
-        "cans"
+        "must have",
+        "is able",
+        "ought"
       ],
-      "why": "✔ <b>could</b>: expresses an uncertain possibility worth checking.<br>✘ <b>must to</b>: modals are never followed by to. <i>The figures must to be wrong.</i><br>✘ <b>coulding</b>: not a valid form of could. <i>The figures are coulding be wrong.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>The figures cans be wrong.</i>"
+      "why": "✔ <b>could</b>: expresses a reasonable but uncertain present or future possibility.<br>✘ <b>must have</b>: expresses a strong deduction about the past and requires a past participle, not a bare infinitive. <i>Someone must have left the light on.</i><br>✘ <b>is able</b>: requires 'to' ('is able to') and expresses capability rather than uncertain possibility. <i>The courier is able to deliver today.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice or expectation rather than tentative possibility. <i>We ought to double-check the figures.</i>"
     },
     {
       "id": "modal-verbs_0116",
@@ -1409,11 +1409,11 @@
       "q": "She ___ be in a meeting, but let's try calling again.",
       "a": "might",
       "w": [
-        "must to",
-        "mighting",
-        "cans"
+        "must have",
+        "is able",
+        "ought"
       ],
-      "why": "✔ <b>might</b>: expresses an uncertain, tentative possibility.<br>✘ <b>must to</b>: modals are never followed by to. <i>She must to be in a meeting.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>She is mighting be in a meeting.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>She cans be in a meeting.</i>"
+      "why": "✔ <b>might</b>: expresses a reasonable but uncertain present or future possibility.<br>✘ <b>must have</b>: expresses a strong deduction about the past and requires a past participle, not a bare infinitive. <i>Someone must have left the light on.</i><br>✘ <b>is able</b>: requires 'to' ('is able to') and expresses capability rather than uncertain possibility. <i>The courier is able to deliver today.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice or expectation rather than tentative possibility. <i>We ought to double-check the figures.</i>"
     },
     {
       "id": "modal-verbs_0117",
@@ -1433,11 +1433,11 @@
       "q": "This ___ be the wrong file; let me check the name again.",
       "a": "might",
       "w": [
-        "must to",
-        "mighting",
-        "cans"
+        "must have",
+        "is able",
+        "ought"
       ],
-      "why": "✔ <b>might</b>: expresses a tentative possibility worth checking.<br>✘ <b>must to</b>: modals are never followed by to. <i>This must to be the wrong file.</i><br>✘ <b>mighting</b>: not a valid form of might. <i>This is mighting be the wrong file.</i><br>✘ <b>cans</b>: not a valid form; can never takes -s as a modal. <i>This cans be the wrong file.</i>"
+      "why": "✔ <b>might</b>: expresses a reasonable but uncertain present or future possibility.<br>✘ <b>must have</b>: expresses a strong deduction about the past and requires a past participle, not a bare infinitive. <i>Someone must have left the light on.</i><br>✘ <b>is able</b>: requires 'to' ('is able to') and expresses capability rather than uncertain possibility. <i>The courier is able to deliver today.</i><br>✘ <b>ought</b>: requires 'to' ('ought to') and expresses advice or expectation rather than tentative possibility. <i>We ought to double-check the figures.</i>"
     },
     {
       "id": "modal-verbs_0119",
@@ -1470,10 +1470,10 @@
       "a": "must have",
       "w": [
         "must",
-        "musted have",
-        "must has"
+        "had",
+        "should"
       ],
-      "why": "✔ <b>must have</b>: expresses a confident conclusion about a past situation.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past; must alone cannot. <i>Everyone must gone home. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>Everyone musted have gone home.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>Everyone must has gone home.</i>"
+      "why": "✔ <b>must have</b>: expresses a confident logical deduction about a past event ('must have + past participle').<br>✘ <b>must</b>: cannot precede a past participle directly; 'have' is required to refer to the past. <i>Everyone must leave the building by 7:00 PM.</i><br>✘ <b>had</b>: states a plain past perfect fact rather than a logical deduction based on evidence. <i>Everyone had already gone home when I arrived.</i><br>✘ <b>should</b>: cannot precede a past participle without 'have', and expresses advice rather than deduction. <i>Everyone should lock the door when leaving.</i>"
     },
     {
       "id": "modal-verbs_0122",
@@ -1482,10 +1482,10 @@
       "a": "should have",
       "w": [
         "should",
-        "should has",
-        "shoulded have"
+        "had",
+        "must"
       ],
-      "why": "✔ <b>should have</b>: expresses criticism about a past action that didn't happen.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>You should tell me earlier. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>You should has told me.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>You shoulded have told me.</i>"
+      "why": "✔ <b>should have</b>: expresses regret or criticism about a missed past action ('should have + past participle').<br>✘ <b>should</b>: cannot precede a past participle without 'have'; it takes a bare infinitive for present/future advice. <i>You should tell me earlier next time.</i><br>✘ <b>had</b>: states a neutral past perfect fact rather than regret or criticism. <i>You had already booked the flights before prices rose.</i><br>✘ <b>must</b>: cannot precede a past participle without 'have', and expresses present obligation. <i>We must check the figures before sending the report.</i>"
     },
     {
       "id": "modal-verbs_0123",
@@ -1506,10 +1506,10 @@
       "a": "must have",
       "w": [
         "must",
-        "musted have",
-        "must has"
+        "had",
+        "should"
       ],
-      "why": "✔ <b>must have</b>: expresses a confident conclusion about a past event.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past. <i>He must seen the message. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>He musted have seen it.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>He must has seen it.</i>"
+      "why": "✔ <b>must have</b>: expresses a confident logical deduction about a past event ('must have + past participle').<br>✘ <b>must</b>: cannot precede a past participle directly; 'have' is required to refer to the past. <i>Everyone must leave the building by 7:00 PM.</i><br>✘ <b>had</b>: states a plain past perfect fact rather than a logical deduction based on evidence. <i>Everyone had already gone home when I arrived.</i><br>✘ <b>should</b>: cannot precede a past participle without 'have', and expresses advice rather than deduction. <i>Everyone should lock the door when leaving.</i>"
     },
     {
       "id": "modal-verbs_0125",
@@ -1530,10 +1530,10 @@
       "a": "should have",
       "w": [
         "should",
-        "should has",
-        "shoulded have"
+        "had",
+        "must"
       ],
-      "why": "✔ <b>should have</b>: expresses criticism about a missed past opportunity.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>We should book the flights earlier. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>We should has booked them.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>We shoulded have booked them.</i>"
+      "why": "✔ <b>should have</b>: expresses regret or criticism about a missed past action ('should have + past participle').<br>✘ <b>should</b>: cannot precede a past participle without 'have'; it takes a bare infinitive for present/future advice. <i>You should tell me earlier next time.</i><br>✘ <b>had</b>: states a neutral past perfect fact rather than regret or criticism. <i>You had already booked the flights before prices rose.</i><br>✘ <b>must</b>: cannot precede a past participle without 'have', and expresses present obligation. <i>We must check the figures before sending the report.</i>"
     },
     {
       "id": "modal-verbs_0127",
@@ -1578,10 +1578,10 @@
       "a": "should have",
       "w": [
         "should",
-        "should has",
-        "shoulded have"
+        "had",
+        "must"
       ],
-      "why": "✔ <b>should have</b>: expresses criticism about a missed past step.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>You should check the figures first. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>You should has checked them.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>You shoulded have checked them.</i>"
+      "why": "✔ <b>should have</b>: expresses regret or criticism about a missed past action ('should have + past participle').<br>✘ <b>should</b>: cannot precede a past participle without 'have'; it takes a bare infinitive for present/future advice. <i>You should tell me earlier next time.</i><br>✘ <b>had</b>: states a neutral past perfect fact rather than regret or criticism. <i>You had already booked the flights before prices rose.</i><br>✘ <b>must</b>: cannot precede a past participle without 'have', and expresses present obligation. <i>We must check the figures before sending the report.</i>"
     },
     {
       "id": "modal-verbs_0131",
@@ -1590,10 +1590,10 @@
       "a": "must have",
       "w": [
         "must",
-        "musted have",
-        "must has"
+        "had",
+        "should"
       ],
-      "why": "✔ <b>must have</b>: expresses a confident conclusion about a past event.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past. <i>She must taken the earlier train. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>She musted have taken it.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>She must has taken it.</i>"
+      "why": "✔ <b>must have</b>: expresses a confident logical deduction about a past event ('must have + past participle').<br>✘ <b>must</b>: cannot precede a past participle directly; 'have' is required to refer to the past. <i>Everyone must leave the building by 7:00 PM.</i><br>✘ <b>had</b>: states a plain past perfect fact rather than a logical deduction based on evidence. <i>Everyone had already gone home when I arrived.</i><br>✘ <b>should</b>: cannot precede a past participle without 'have', and expresses advice rather than deduction. <i>Everyone should lock the door when leaving.</i>"
     },
     {
       "id": "modal-verbs_0132",
@@ -1626,10 +1626,10 @@
       "a": "should have",
       "w": [
         "should",
-        "should has",
-        "shoulded have"
+        "had",
+        "must"
       ],
-      "why": "✔ <b>should have</b>: expresses regret about a missed past action.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>I should ask for help sooner. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>I should has asked sooner.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>I shoulded have asked sooner.</i>"
+      "why": "✔ <b>should have</b>: expresses regret or criticism about a missed past action ('should have + past participle').<br>✘ <b>should</b>: cannot precede a past participle without 'have'; it takes a bare infinitive for present/future advice. <i>You should tell me earlier next time.</i><br>✘ <b>had</b>: states a neutral past perfect fact rather than regret or criticism. <i>You had already booked the flights before prices rose.</i><br>✘ <b>must</b>: cannot precede a past participle without 'have', and expresses present obligation. <i>We must check the figures before sending the report.</i>"
     },
     {
       "id": "modal-verbs_0135",
@@ -1674,10 +1674,10 @@
       "a": "must have",
       "w": [
         "must",
-        "musted have",
-        "must has"
+        "had",
+        "should"
       ],
-      "why": "✔ <b>must have</b>: expresses a confident conclusion about a past situation.<br>✘ <b>must</b>: needs have plus the past participle to refer to the past. <i>He must known about the merger. (invalid, missing have)</i><br>✘ <b>musted have</b>: not a standard English form; must never takes -ed. <i>He musted have known about it.</i><br>✘ <b>must has</b>: must is never followed by has; it takes have regardless of the subject. <i>He must has known about it.</i>"
+      "why": "✔ <b>must have</b>: expresses a confident logical deduction about a past event ('must have + past participle').<br>✘ <b>must</b>: cannot precede a past participle directly; 'have' is required to refer to the past. <i>Everyone must leave the building by 7:00 PM.</i><br>✘ <b>had</b>: states a plain past perfect fact rather than a logical deduction based on evidence. <i>Everyone had already gone home when I arrived.</i><br>✘ <b>should</b>: cannot precede a past participle without 'have', and expresses advice rather than deduction. <i>Everyone should lock the door when leaving.</i>"
     },
     {
       "id": "modal-verbs_0139",
@@ -1686,10 +1686,10 @@
       "a": "should have",
       "w": [
         "should",
-        "should has",
-        "shoulded have"
+        "had",
+        "must"
       ],
-      "why": "✔ <b>should have</b>: expresses that waiting was unnecessary, with hindsight.<br>✘ <b>should</b>: needs have plus the past participle to refer to the past. <i>You should wait for me. (present form, wrong tense)</i><br>✘ <b>should has</b>: should is never followed by has; it takes have regardless of the subject. <i>You should has waited for me.</i><br>✘ <b>shoulded have</b>: not a standard English form; should never takes -ed. <i>You shoulded have waited for me.</i>"
+      "why": "✔ <b>should have</b>: expresses regret or criticism about a missed past action ('should have + past participle').<br>✘ <b>should</b>: cannot precede a past participle without 'have'; it takes a bare infinitive for present/future advice. <i>You should tell me earlier next time.</i><br>✘ <b>had</b>: states a neutral past perfect fact rather than regret or criticism. <i>You had already booked the flights before prices rose.</i><br>✘ <b>must</b>: cannot precede a past participle without 'have', and expresses present obligation. <i>We must check the figures before sending the report.</i>"
     },
     {
       "id": "modal-verbs_0140",

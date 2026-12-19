@@ -491,11 +491,11 @@
       "q": "This ___ is far more useful than the previous one.",
       "a": "advice",
       "w": [
-        "advices",
+        "advisor",
         "advise",
         "advising"
       ],
-      "why": "✔ <b>advice</b>: the correct uncountable noun form; advice has no plural.<br>✘ <b>advices</b>: not standard English; advice never takes -s. <i>These advices are useful. (ungrammatical)</i><br>✘ <b>advise</b>: a verb meaning to recommend, not the noun here. <i>This advise is useful. (wrong word class)</i><br>✘ <b>advising</b>: a gerund or participle form of the verb advise, not the noun here. <i>This advising is useful. (wrong word class)</i>"
+      "why": "✔ <b>advice</b>: the uncountable noun meaning guidance or recommendations.<br>✘ <b>advisor</b>: a countable noun referring to a person who gives guidance, not the guidance itself ('more useful'). <i>Our financial advisor recommended a conservative plan.</i><br>✘ <b>advise</b>: a verb meaning to recommend, not a noun that can follow 'This'. <i>I advise you to review the contract carefully.</i><br>✘ <b>advising</b>: a gerund/participle of the verb 'advise', not the standard noun for a piece of guidance here. <i>Advising new interns takes patience.</i>"
     },
     {
       "id": "countable-and-uncountable-nouns_0041",
@@ -575,11 +575,11 @@
       "q": "I need some ___ on how to format this quarterly report.",
       "a": "advice",
       "w": [
-        "advices",
-        "a advice",
-        "advise"
+        "advisor",
+        "advise",
+        "advising"
       ],
-      "why": "✔ <b>advice</b>: the correct uncountable noun; advice has no plural and takes no article alone.<br>✘ <b>advices</b>: not standard English; advice never takes -s. <i>I need some advices on the format. (ungrammatical)</i><br>✘ <b>a advice</b>: advice is uncountable and cannot take the article a directly. <i>I need a advice on the format. (ungrammatical)</i><br>✘ <b>advise</b>: a verb meaning to recommend, not the noun here. <i>I need some advise on the format. (wrong word class)</i>"
+      "why": "✔ <b>advice</b>: an uncountable noun that pairs naturally with 'some' and never takes a plural -s.<br>✘ <b>advisor</b>: a singular countable noun referring to a person, which requires an article ('an advisor') and doesn't fit 'some ___ on how to format'. <i>I need an advisor to review my portfolio.</i><br>✘ <b>advise</b>: a verb meaning to recommend, not a noun after 'some'. <i>Could you advise me on how to format this report?</i><br>✘ <b>advising</b>: a gerund/participle referring to the act of giving counsel, not the guidance requested after 'some'. <i>She enjoys advising junior analysts.</i>"
     },
     {
       "id": "countable-and-uncountable-nouns_0048",
@@ -599,11 +599,11 @@
       "q": "This piece of ___ needs to be fixed before the shipment is sealed.",
       "a": "equipment",
       "w": [
-        "equipments",
+        "equipped",
         "equip",
         "equipping"
       ],
-      "why": "✔ <b>equipment</b>: the correct uncountable noun; equipment has no plural form.<br>✘ <b>equipments</b>: not standard English; equipment never takes -s. <i>This piece of equipments needs fixing. (ungrammatical)</i><br>✘ <b>equip</b>: a verb meaning to provide with tools, not the noun here. <i>This piece of equip needs fixing. (wrong word class)</i><br>✘ <b>equipping</b>: a gerund or participle form of the verb equip, not the noun here. <i>This piece of equipping needs fixing. (wrong word class)</i>"
+      "why": "✔ <b>equipment</b>: an uncountable noun referring to tools or machinery; 'a piece of equipment' makes it countable.<br>✘ <b>equipped</b>: an adjective or past participle meaning supplied with tools, not a noun after 'piece of'. <i>The laboratory is fully equipped for optical testing.</i><br>✘ <b>equip</b>: a verb meaning to provide with tools, not a noun after 'piece of'. <i>We need to equip the new workshop before Monday.</i><br>✘ <b>equipping</b>: a gerund/participle meaning the act of supplying tools, not a physical item after 'piece of'. <i>Equipping the lab took three weeks.</i>"
     },
     {
       "id": "countable-and-uncountable-nouns_0050",

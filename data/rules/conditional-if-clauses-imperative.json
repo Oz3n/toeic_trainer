@@ -26,10 +26,10 @@
       "a": "would",
       "w": [
         "will",
-        "woulds",
-        "would to"
+        "had",
+        "was"
       ],
-      "why": "✔ <b>would</b>: 'would + base verb' expresses the future-in-the-past / present conditional in reported speech.<br>✘ <b>will</b>: after a past reporting verb ('said'), 'will' backshifts to 'would' rather than staying in the future. <i>He says he will change jobs soon. (present 'says' keeps 'will', whereas past 'said' requires 'would')</i><br>✘ <b>woulds</b>: modals never take a third-person singular '-s' ending. <i>He said he woulds change jobs soon. (ungrammatical; modals are invariant)</i><br>✘ <b>would to</b>: modals are followed by a bare infinitive without 'to'. <i>He said he would to change jobs soon. (ungrammatical; never put 'to' after 'would')</i>"
+      "why": "✔ <b>would</b>: 'would + base verb' expresses the future-in-the-past in reported speech after past 'said'.<br>✘ <b>will</b>: used after a present reporting verb ('says'), whereas past 'said' backshifts 'will' to 'would'. <i>He says he will change jobs soon.</i><br>✘ <b>had</b>: auxiliary for the past perfect, which requires a past participle ('changed'), not bare 'change'. <i>He said he had changed jobs last year.</i><br>✘ <b>was</b>: past auxiliary 'be', which requires '-ing' ('was changing') or a past participle, not bare 'change'. <i>He said he was changing jobs soon.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0002",
@@ -62,10 +62,10 @@
       "a": "should",
       "w": [
         "shall",
-        "would to",
-        "shoulds"
+        "would have",
+        "had"
       ],
-      "why": "✔ <b>should</b>: 'should + base verb' is the standard modal used today to give practical advice.<br>✘ <b>shall</b>: in modern English, 'shall' is no longer used for second-person statements or advice. <i>You shall back up your files. (archaic command; modern English uses 'should' for advice)</i><br>✘ <b>would to</b>: modals are followed by a bare infinitive without 'to'. <i>You would to back up your files. (ungrammatical; remove 'to' after modals)</i><br>✘ <b>shoulds</b>: modals never take an '-s' ending. <i>He shoulds back up his files. (ungrammatical; modals are invariant)</i>"
+      "why": "✔ <b>should</b>: 'should + base verb' is the standard modal used to give practical advice.<br>✘ <b>shall</b>: used in modern English mainly for first-person offers/suggestions ('Shall I/we...?'), not second-person advice. <i>Shall I back up your catalogs for you?</i><br>✘ <b>would have</b>: requires a past participle ('backed up') to express an unrealized past action, not present advice. <i>You would have backed them up if you had had time.</i><br>✘ <b>had</b>: requires 'better' ('had better back up') or a past participle ('had backed up'), not bare 'back up' alone. <i>You had better back up your catalogs first.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0005",
@@ -134,10 +134,10 @@
       "a": "should",
       "w": [
         "shall",
-        "would to",
-        "shoulded"
+        "would have",
+        "were"
       ],
-      "why": "✔ <b>should</b>: 'should + base verb' expresses strong practical advice or recommendation.<br>✘ <b>shall</b>: in modern English, 'shall' is not used with 'you' to give advice. <i>You shall wear safety goggles. (archaic; modern English uses 'should' for advice)</i><br>✘ <b>would to</b>: modals never take 'to' before the infinitive. <i>You would to wear safety goggles. (ungrammatical; remove 'to' after modals)</i><br>✘ <b>shoulded</b>: modals never take past '-ed' endings. <i>You shoulded wear safety goggles. (ungrammatical; modals are invariant)</i>"
+      "why": "✔ <b>should</b>: 'should + base verb' expresses strong practical advice or a safety recommendation.<br>✘ <b>shall</b>: used in modern English for first-person offers/suggestions ('Shall we...?'), not second-person advice. <i>Shall we check the safety equipment first?</i><br>✘ <b>would have</b>: requires a past participle ('worn') for a counterfactual past, clashing with habitual 'whenever you operate'. <i>You would have worn goggles if they had been available.</i><br>✘ <b>were</b>: past form of 'be', which cannot precede the bare infinitive 'wear'. <i>You were wearing safety goggles during the last test.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0011",
@@ -195,9 +195,9 @@
       "w": [
         "would have",
         "shall",
-        "would to"
+        "were"
       ],
-      "why": "✔ <b>should</b>: 'should + base verb' gives practical advice in a real present/future context ('If you want...').<br>✘ <b>would have</b>: 'would have' requires a past participle ('read' pronounced /red/) and expresses a counterfactual past, clashing with 'every day'. <i>You would have read it yesterday if you'd had time. (counterfactual past, not present advice)</i><br>✘ <b>shall</b>: in modern English, 'shall' is not used with 'you' to offer advice. <i>You shall read articles every day. (archaic command; modern English uses 'should')</i><br>✘ <b>would to</b>: modals never take 'to' before the infinitive. <i>You would to read articles every day. (ungrammatical; remove 'to' after modals)</i>"
+      "why": "✔ <b>should</b>: 'should + base verb' gives practical advice in a real present/future context ('If you want...').<br>✘ <b>would have</b>: requires a past participle ('read') for a counterfactual past, clashing with 'every day'. <i>You would have read it yesterday if you had had time.</i><br>✘ <b>shall</b>: used in modern English for first-person offers/suggestions ('Shall we...?'), not second-person advice. <i>Shall we read one technical article together?</i><br>✘ <b>were</b>: past form of 'be', which cannot precede the bare infinitive 'read'. <i>You were reading technical articles all afternoon.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0016",
@@ -230,10 +230,10 @@
       "a": "would",
       "w": [
         "will",
-        "would to",
-        "woulds"
+        "had",
+        "were"
       ],
-      "why": "✔ <b>would</b>: present conditional / future-in-the-past ('would + base verb') following the past reporting verb 'announced'.<br>✘ <b>will</b>: after past 'announced', 'will' backshifts to 'would'. <i>They announce that they will publish them. (present 'announce' takes 'will', whereas past 'announced' takes 'would')</i><br>✘ <b>would to</b>: modals are followed by a bare infinitive without 'to'. <i>They announced they would to publish them. (ungrammatical; remove 'to' after 'would')</i><br>✘ <b>woulds</b>: modals never take '-s'. <i>The jury woulds publish the rankings. (ungrammatical; modals are invariant)</i>"
+      "why": "✔ <b>would</b>: future-in-the-past ('would + base verb') following the past reporting verb 'announced'.<br>✘ <b>will</b>: used after a present reporting verb ('announce'), whereas past 'announced' backshifts 'will' to 'would'. <i>They announce that they will publish the rankings soon.</i><br>✘ <b>had</b>: past perfect auxiliary requiring a past participle ('published'), not bare 'publish'. <i>They announced that they had published the rankings.</i><br>✘ <b>were</b>: past auxiliary 'be', which requires '-ing' or a past participle, not bare 'publish'. <i>They announced that they were publishing the rankings on Tuesday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0019",
@@ -278,10 +278,10 @@
       "a": "should",
       "w": [
         "shall",
-        "would to",
-        "shoulds"
+        "would have",
+        "have"
       ],
-      "why": "✔ <b>should</b>: 'should + base verb' gives sound DIY advice.<br>✘ <b>shall</b>: modern English does not use 'shall' with 'you' for advice. <i>You shall double-check the wall first. (archaic command; modern English uses 'should')</i><br>✘ <b>would to</b>: modals never take 'to' before the infinitive. <i>You would to double-check the wall. (ungrammatical; remove 'to' after modals)</i><br>✘ <b>shoulds</b>: modals never take '-s'. <i>He shoulds double-check the wall. (ungrammatical; modals are invariant)</i>"
+      "why": "✔ <b>should</b>: 'should + base verb' gives sound practical advice.<br>✘ <b>shall</b>: used in modern English for first-person offers/suggestions ('Shall I...?'), not second-person advice. <i>Shall I check the drywall thickness for you?</i><br>✘ <b>would have</b>: requires a past participle ('double-checked') for a counterfactual past, not present advice. <i>You would have double-checked it if you had brought the stud finder.</i><br>✘ <b>have</b>: requires 'to' ('have to double-check') for obligation or a past participle ('have double-checked') for present perfect. <i>You have to double-check the wall before drilling.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0023",
@@ -314,10 +314,10 @@
       "a": "would",
       "w": [
         "will",
-        "would to",
-        "is would"
+        "had",
+        "was"
       ],
-      "why": "✔ <b>would</b>: present conditional / future-in-the-past ('would + base verb') following past 'told'.<br>✘ <b>will</b>: after past 'told', 'will' backshifts to 'would'. <i>She tells us it will arrive soon. (present 'tells' takes 'will', whereas past 'told' takes 'would')</i><br>✘ <b>would to</b>: modals never take 'to' before the infinitive. <i>She told us it would to arrive soon. (ungrammatical; remove 'to' after 'would')</i><br>✘ <b>is would</b>: two auxiliaries cannot be stacked together ('is would' is impossible). <i>The analyzer is would arrive soon. (invalid double auxiliary)</i>"
+      "why": "✔ <b>would</b>: future-in-the-past ('would + base verb') following the past reporting verb 'told'.<br>✘ <b>will</b>: used after a present reporting verb ('tells'), whereas past 'told' backshifts 'will' to 'would'. <i>The supervisor tells us that the analyzer will arrive soon.</i><br>✘ <b>had</b>: past perfect auxiliary requiring a past participle ('arrived'), not bare 'arrive'. <i>The supervisor told us that the analyzer had arrived.</i><br>✘ <b>was</b>: past auxiliary 'be', which requires '-ing' ('was arriving') rather than bare 'arrive'. <i>The supervisor told us that the analyzer was arriving on Friday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0026",
@@ -375,9 +375,9 @@
       "w": [
         "would have",
         "shall",
-        "would to"
+        "were"
       ],
-      "why": "✔ <b>should</b>: 'should + base verb' gives sensible advice ('tu devrais faire une pause').<br>✘ <b>would have</b>: 'would have' requires a past participle ('taken') and expresses a counterfactual past, clashing with present 'If you feel'. <i>You would have taken a break if you'd felt dizzy yesterday. (counterfactual past, not present advice)</i><br>✘ <b>shall</b>: in modern English, 'shall' is not used with 'you' to give advice. <i>You shall take a short break. (archaic command; modern English uses 'should')</i><br>✘ <b>would to</b>: modals never take 'to' before the infinitive. <i>You would to take a short break. (ungrammatical; remove 'to' after modals)</i>"
+      "why": "✔ <b>should</b>: 'should + base verb' gives sensible present advice paired with 'If you feel'.<br>✘ <b>would have</b>: requires a past participle ('taken') for a counterfactual past, clashing with present 'If you feel'. <i>You would have taken a break yesterday if you had felt dizzy.</i><br>✘ <b>shall</b>: used in modern English for first-person offers/suggestions ('Shall we...?'), not second-person advice. <i>Shall we take a short break outside?</i><br>✘ <b>were</b>: past form of 'be', which cannot precede the bare infinitive 'take'. <i>You were taking a break when I called.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0031",

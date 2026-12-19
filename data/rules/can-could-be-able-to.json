@@ -35,11 +35,11 @@
       "q": "Our new software developer ___ three programming languages fluently.",
       "a": "can speak",
       "w": [
-        "cans speak",
-        "can to speak",
-        "does can speak"
+        "is speaking",
+        "has spoken",
+        "speaking"
       ],
-      "why": "✔ <b>can speak</b>: modals never take -s in the third person singular and are followed by a bare infinitive.<br>✘ <b>cans speak</b>: ungrammatical because modal verbs never take a third-person -s ending. <i>She can speak German fluently. (no -s on can)</i><br>✘ <b>can to speak</b>: ungrammatical because 'can' is followed by an infinitive without 'to'. <i>He can analyze complex datasets. (bare infinitive)</i><br>✘ <b>does can speak</b>: ungrammatical because modals never use the auxiliary 'do/does'. <i>Can he code in Python? (subject-modal inversion)</i>"
+      "why": "✔ <b>can speak</b>: expresses a general present ability using 'can + bare infinitive' without -s.<br>✘ <b>is speaking</b>: present continuous describes an action happening right now, not a permanent language skill. <i>She is speaking with a client on the phone right now.</i><br>✘ <b>has spoken</b>: present perfect refers to a past experience or completed speech, not general fluency. <i>He has spoken at three international conferences this year.</i><br>✘ <b>speaking</b>: a participle alone cannot serve as the main finite verb of the sentence. <i>Speaking three languages fluently is a major asset.</i>"
     },
     {
       "id": "can-could-be-able-to_0002",
@@ -107,11 +107,11 @@
       "q": "Mr. Weber ___ the contract yesterday if he had checked his inbox.",
       "a": "could have signed",
       "w": [
-        "could sign to",
-        "cans have signed",
-        "did can sign"
+        "could sign",
+        "can sign",
+        "was signing"
       ],
-      "why": "✔ <b>could have signed</b>: follows the exact pattern 'modal + have + past participle' for an unrealized past possibility.<br>✘ <b>could sign to</b>: ungrammatical placement of 'to' after a bare infinitive. <i>He could sign the contract today. (bare infinitive)</i><br>✘ <b>cans have signed</b>: ungrammatical because modals never add -s. <i>She could have sent the draft earlier. (no -s on modal)</i><br>✘ <b>did can sign</b>: ungrammatical use of 'did' with a modal. <i>Could he sign the document yesterday? (no auxiliary did)</i>"
+      "why": "✔ <b>could have signed</b>: follows 'modal + have + past participle' for an unrealized past possibility paired with 'if he had checked'.<br>✘ <b>could sign</b>: expresses present/future conditional possibility ('if he checked'), not a counterfactual past with 'yesterday'. <i>He could sign the contract today if he checked his inbox.</i><br>✘ <b>can sign</b>: expresses present ability or permission, clashing with 'yesterday' and 'if he had checked'. <i>Mr. Weber can sign the contract as soon as he arrives.</i><br>✘ <b>was signing</b>: past continuous describes an action in progress in the past, not an unrealized conditional possibility. <i>Mr. Weber was signing the contract when his phone rang.</i>"
     },
     {
       "id": "can-could-be-able-to_0008",
@@ -131,11 +131,11 @@
       "q": "The new automated scanner ___ up to 120 pages per minute.",
       "a": "can process",
       "w": [
-        "cans process",
-        "can processes",
-        "can to process"
+        "is processing",
+        "processed",
+        "processing"
       ],
-      "why": "✔ <b>can process</b>: third-person singular subjects take 'can + bare infinitive' with no -s on either word.<br>✘ <b>cans process</b>: ungrammatical -s ending on the modal 'can'. <i>The printer can handle heavy cardstock. (no -s)</i><br>✘ <b>can processes</b>: ungrammatical -s ending on the main verb after a modal. <i>The system can detect errors automatically. (bare infinitive)</i><br>✘ <b>can to process</b>: ungrammatical insertion of 'to' after a modal. <i>The device can scan double-sided sheets. (no 'to')</i>"
+      "why": "✔ <b>can process</b>: expresses a machine's technical capacity using 'can + bare infinitive'.<br>✘ <b>is processing</b>: present continuous describes a current ongoing job, not a general specification. <i>The scanner is processing a large batch right now.</i><br>✘ <b>processed</b>: past simple describes a single completed past job rather than a standing capability. <i>The scanner processed 120 pages during yesterday's test.</i><br>✘ <b>processing</b>: a participle alone cannot function as the finite main verb. <i>Processing 120 pages per minute saves the team hours.</i>"
     },
     {
       "id": "can-could-be-able-to_0010",
@@ -191,11 +191,11 @@
       "q": "How many languages ___ your new sales representative speak?",
       "a": "can",
       "w": [
-        "does can",
-        "cans",
-        "is can"
+        "does",
+        "is",
+        "has"
       ],
-      "why": "✔ <b>can</b>: questions with modals place 'can' directly before the subject without 'does' or -s.<br>✘ <b>does can</b>: ungrammatical combination of 'does' and 'can'. <i>How fast can the machine print? (no 'does')</i><br>✘ <b>cans</b>: ungrammatical -s inflection on a modal verb. <i>How well can she negotiate in Spanish? (no -s)</i><br>✘ <b>is can</b>: ungrammatical combination of 'is' and 'can'. <i>How soon can he start? (no 'is')</i>"
+      "why": "✔ <b>can</b>: asks about ability using direct subject-modal inversion ('can + subject + bare infinitive').<br>✘ <b>does</b>: asks about a regular habit or fact rather than ability; here 'can' fits capability better, though 'does' would ask what languages they actually use. <i>How many languages does the company support?</i><br>✘ <b>is</b>: auxiliary 'be' cannot precede the bare infinitive 'speak'. <i>Is your new sales representative speaking with the client?</i><br>✘ <b>has</b>: auxiliary 'have' requires a past participle ('spoken'), not the bare infinitive 'speak'. <i>Has your sales representative spoken to the client yet?</i>"
     },
     {
       "id": "can-could-be-able-to_0015",
@@ -215,11 +215,11 @@
       "q": "No external contractor ___ the production floor without safety goggles.",
       "a": "can enter",
       "w": [
-        "cans enter",
-        "can enters",
-        "can to enter"
+        "is entering",
+        "entered",
+        "entering"
       ],
-      "why": "✔ <b>can enter</b>: third-person singular subject takes 'can + bare infinitive' without any -s endings.<br>✘ <b>cans enter</b>: ungrammatical -s ending on the modal 'can'. <i>No visitor can enter unescorted. (no -s on can)</i><br>✘ <b>can enters</b>: ungrammatical -s ending on the verb 'enter' after a modal. <i>No employee can bypass security checks. (bare infinitive)</i><br>✘ <b>can to enter</b>: ungrammatical 'to' after a modal. <i>No one can smoke inside the warehouse. (no 'to')</i>"
+      "why": "✔ <b>can enter</b>: expresses a standing permission rule using 'can + bare infinitive'.<br>✘ <b>is entering</b>: present continuous describes a specific action happening right now, not a general safety rule. <i>A contractor is entering the production floor now.</i><br>✘ <b>entered</b>: past simple refers to a completed past event rather than a permanent safety policy. <i>No external contractor entered the building yesterday.</i><br>✘ <b>entering</b>: a participle alone cannot act as the main finite verb of the clause. <i>Entering the production floor without goggles is prohibited.</i>"
     },
     {
       "id": "can-could-be-able-to_0017",
@@ -251,11 +251,11 @@
       "q": "___ your team deliver the prototype before the trade fair in Munich?",
       "a": "Can",
       "w": [
-        "Does can",
-        "Is can",
-        "Cans"
+        "Is",
+        "Has",
+        "Were"
       ],
-      "why": "✔ <b>Can</b>: inverts 'Can' and the subject 'your team' without 'does' or -s.<br>✘ <b>Does can</b>: ungrammatical use of 'does' with a modal. <i>Can your supplier meet this deadline? (no 'does')</i><br>✘ <b>Is can</b>: ungrammatical combination of 'is' and 'can'. <i>Is your team able to deliver it? (uses 'able to')</i><br>✘ <b>Cans</b>: ungrammatical -s ending on 'can'. <i>Can the factory produce 5,000 units? (no -s)</i>"
+      "why": "✔ <b>Can</b>: asks about ability/feasibility using direct subject-modal inversion before the bare infinitive 'deliver'.<br>✘ <b>Is</b>: auxiliary 'be' cannot precede the bare infinitive 'deliver' without 'able to' or '-ing'. <i>Is your team able to deliver the prototype on time?</i><br>✘ <b>Has</b>: auxiliary 'have' requires a past participle ('delivered'), not the bare infinitive 'deliver'. <i>Has your team delivered the prototype yet?</i><br>✘ <b>Were</b>: plural past form of 'be', which neither agrees with singular 'your team' nor precedes bare 'deliver'. <i>Were the engineers ready for the trade fair?</i>"
     },
     {
       "id": "can-could-be-able-to_0020",
@@ -263,11 +263,11 @@
       "q": "Our legal counsel ___ the revised terms before tomorrow's press release.",
       "a": "must review",
       "w": [
-        "musts review",
-        "must to review",
-        "does must review"
+        "is reviewing",
+        "reviewed",
+        "reviewing"
       ],
-      "why": "✔ <b>must review</b>: modals like 'must' take no -s, no 'do', and a bare infinitive.<br>✘ <b>musts review</b>: ungrammatical -s ending on a modal verb. <i>She must approve the final text. (no -s)</i><br>✘ <b>must to review</b>: ungrammatical 'to' after a modal. <i>We must verify all figures first. (bare infinitive)</i><br>✘ <b>does must review</b>: ungrammatical use of 'does' with a modal. <i>Must he sign every page? (subject-modal inversion)</i>"
+      "why": "✔ <b>must review</b>: expresses a mandatory obligation before tomorrow's press release using 'must + bare infinitive'.<br>✘ <b>is reviewing</b>: present continuous describes an action happening at this moment rather than an obligation. <i>Our legal counsel is reviewing the draft right now.</i><br>✘ <b>reviewed</b>: past simple states a completed past action, clashing with the upcoming obligation before tomorrow. <i>Our legal counsel reviewed the previous contract last week.</i><br>✘ <b>reviewing</b>: a participle alone cannot serve as the finite main verb. <i>Reviewing the revised terms takes about an hour.</i>"
     },
     {
       "id": "can-could-be-able-to_0021",
@@ -359,11 +359,11 @@
       "q": "This compact printer ___ easily on a standard office desk.",
       "a": "can fit",
       "w": [
-        "cans fit",
-        "can fits",
-        "can to fit"
+        "is fitting",
+        "fitted",
+        "fitting"
       ],
-      "why": "✔ <b>can fit</b>: takes 'can + bare infinitive' with no -s on either the modal or the main verb.<br>✘ <b>cans fit</b>: ungrammatical -s on 'can'. <i>The monitor can rotate vertically. (no -s)</i><br>✘ <b>can fits</b>: ungrammatical -s on 'fit' after a modal. <i>The router can support fifty connections. (bare infinitive)</i><br>✘ <b>can to fit</b>: ungrammatical 'to' after 'can'. <i>This cable can transmit 4K video. (no 'to')</i>"
+      "why": "✔ <b>can fit</b>: expresses a general physical capability using 'can + bare infinitive'.<br>✘ <b>is fitting</b>: present continuous is not used for a static physical dimension/capability. <i>The technician is fitting a new tray onto the printer.</i><br>✘ <b>fitted</b>: past simple refers to a completed past event rather than a general product feature. <i>The old printer fitted neatly on the corner desk.</i><br>✘ <b>fitting</b>: a participle alone cannot serve as the finite main verb. <i>Fitting all the equipment on one desk was easy.</i>"
     },
     {
       "id": "can-could-be-able-to_0029",
@@ -371,11 +371,11 @@
       "q": "Why ___ the marketing department launch the campaign before testing the landing page?",
       "a": "should",
       "w": [
-        "does should",
-        "shoulds",
-        "should to"
+        "is",
+        "has",
+        "was"
       ],
-      "why": "✔ <b>should</b>: inverts 'should' and the subject directly without 'does', -s, or 'to'.<br>✘ <b>does should</b>: ungrammatical use of 'does' with a modal. <i>Why should we approve this budget? (no 'does')</i><br>✘ <b>shoulds</b>: ungrammatical -s ending on a modal. <i>When should he submit the report? (no -s)</i><br>✘ <b>should to</b>: ungrammatical 'to' after 'should'. <i>Where should they store the samples? (bare infinitive)</i>"
+      "why": "✔ <b>should</b>: questions the wisdom of an action using direct inversion ('should + subject + bare infinitive').<br>✘ <b>is</b>: auxiliary 'be' cannot precede the bare infinitive 'launch'. <i>Why is the marketing department launching the campaign early?</i><br>✘ <b>has</b>: auxiliary 'have' requires a past participle ('launched'), not the bare infinitive 'launch'. <i>Why has the department launched the campaign already?</i><br>✘ <b>was</b>: past auxiliary 'be' cannot precede the bare infinitive 'launch'. <i>Why was the campaign launched before testing?</i>"
     },
     {
       "id": "can-could-be-able-to_0030",
@@ -1476,10 +1476,10 @@
       "a": "can be",
       "w": [
         "can't have been",
-        "cans be",
-        "is able"
+        "must have been",
+        "is able to"
       ],
-      "why": "✔ <b>can be</b>: uses 'can + bare infinitive' to express an occasional characteristic of the subject ('Il lui arrive d'être...').<br>✘ <b>can't have been</b>: expresses past disbelief rather than a recurring occasional trait. <i>She can't have been angry yesterday; she was smiling all day. (past deduction)</i><br>✘ <b>cans be</b>: ungrammatical -s ending on a modal verb. <i>Winters in Vienna can be quite cold. (no -s on can)</i><br>✘ <b>is able</b>: incomplete without 'to' and conveys ability rather than an occasional trait. <i>She is able to handle tight deadlines. (ability)</i>"
+      "why": "✔ <b>can be</b>: uses 'can + bare infinitive' to express an occasional characteristic of the subject.<br>✘ <b>can't have been</b>: expresses past disbelief rather than a recurring present trait. <i>She can't have been angry yesterday; she was smiling all day.</i><br>✘ <b>must have been</b>: expresses a strong deduction about a past event, not a general personality trait. <i>She must have been exhausted after that long week.</i><br>✘ <b>is able to</b>: requires a bare infinitive ('is able to be') and expresses capability rather than an occasional trait. <i>She is able to handle tight deadlines calmly.</i>"
     },
     {
       "id": "can-could-be-able-to_0122",
@@ -1487,11 +1487,11 @@
       "q": "All candidates ___ pass a medical examination before starting work on the offshore platform.",
       "a": "will have to",
       "w": [
-        "will must",
-        "musts",
-        "must to"
+        "had to",
+        "must have",
+        "having to"
       ],
-      "why": "✔ <b>will have to</b>: replaces 'must' in the future with 'will have to', since modals have no future form.<br>✘ <b>will must</b>: classic trap: 'will must' is ungrammatical because modals cannot follow 'will'. <i>Staff will have to wear helmets on site. (future substitute)</i><br>✘ <b>musts</b>: ungrammatical -s ending on a modal. <i>Every worker must sign the safety log. (no -s)</i><br>✘ <b>must to</b>: ungrammatical insertion of 'to' after 'must'. <i>Candidates must submit a medical certificate. (bare infinitive)</i>"
+      "why": "✔ <b>will have to</b>: replaces 'must' in the future with 'will have to', since modals have no future form.<br>✘ <b>had to</b>: expresses a past obligation, clashing with 'before starting work' for future candidates. <i>Last year's candidates had to pass a medical exam.</i><br>✘ <b>must have</b>: requires a past participle ('passed') to express a past deduction, not a future obligation before 'pass'. <i>He must have passed the exam to get hired.</i><br>✘ <b>having to</b>: a participle phrase that cannot stand alone as the main finite verb. <i>Having to pass a medical exam is standard offshore.</i>"
     },
     {
       "id": "can-could-be-able-to_0123",
@@ -1499,11 +1499,11 @@
       "q": "Summer temperatures in Marseille ___ over 35 degrees Celsius in July and August.",
       "a": "can reach",
       "w": [
-        "can to reach",
-        "cans reach",
-        "can't have reached"
+        "reached",
+        "can't have reached",
+        "are reaching"
       ],
-      "why": "✔ <b>can reach</b>: expresses a general/occasional possibility ('Il arrive que les températures atteignent...').<br>✘ <b>can to reach</b>: trap: modals are followed by a bare infinitive without 'to'. <i>Traffic on the coastal road can get very heavy in summer. (bare infinitive)</i><br>✘ <b>cans reach</b>: trap: modals never take -s in the third person. <i>The Mistral wind can blow for several days. (no -s)</i><br>✘ <b>can't have reached</b>: expresses past disbelief rather than a general seasonal characteristic. <i>It can't have reached 35 degrees in January! (past deduction)</i>"
+      "why": "✔ <b>can reach</b>: expresses a general/occasional seasonal possibility ('can + bare infinitive').<br>✘ <b>reached</b>: past simple refers to a specific finished past event rather than a general summer pattern. <i>Temperatures reached 38 degrees last August.</i><br>✘ <b>can't have reached</b>: expresses past disbelief rather than a recurring seasonal characteristic. <i>It can't have reached 35 degrees in January!</i><br>✘ <b>are reaching</b>: present continuous describes a current rising trend right now, not a general fact about July and August. <i>Temperatures are reaching record highs this week.</i>"
     },
     {
       "id": "can-could-be-able-to_0124",
@@ -1535,11 +1535,11 @@
       "q": "Even experienced negotiators ___ caught off guard when a client suddenly changes terms.",
       "a": "can be",
       "w": [
-        "can to be",
-        "cans be",
+        "could have",
+        "were",
         "can't have"
       ],
-      "why": "✔ <b>can be</b>: expresses an occasional occurrence or general vulnerability ('Il arrive même aux négociateurs expérimentés d'être pris au dépourvu').<br>✘ <b>can to be</b>: trap: 'can' never takes 'to'. <i>Complex contracts can be difficult to interpret. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: 'can' never adds -s. <i>Last-minute changes can cause delays. (no -s)</i><br>✘ <b>can't have</b>: incomplete without a past participle ('been') and expresses past disbelief. <i>They can't have been prepared for that sudden demand. (with 'been')</i>"
+      "why": "✔ <b>can be</b>: expresses a general/occasional passive possibility ('can be caught off guard').<br>✘ <b>could have</b>: requires 'been' before 'caught' ('could have been caught') to form a past passive. <i>They could have been caught off guard yesterday.</i><br>✘ <b>were</b>: past simple passive refers to a specific past incident rather than a general truth with 'when a client suddenly changes'. <i>They were caught off guard during last week's meeting.</i><br>✘ <b>can't have</b>: requires 'been' before 'caught' and expresses past disbelief. <i>They can't have been prepared for that sudden demand.</i>"
     },
     {
       "id": "can-could-be-able-to_0127",
@@ -1547,11 +1547,11 @@
       "q": "___ your supervisor authorize overtime pay without approval from human resources?",
       "a": "Can",
       "w": [
-        "Does can",
-        "Is can",
-        "Cans"
+        "Is",
+        "Has",
+        "Was"
       ],
-      "why": "✔ <b>Can</b>: direct subject-modal inversion without 'does' or -s.<br>✘ <b>Does can</b>: trap: never use 'does' with a modal. <i>Can the department head approve this invoice? (no 'does')</i><br>✘ <b>Is can</b>: trap: never combine 'is' with 'can'. <i>Is your supervisor able to sign off on overtime? (with 'able to')</i><br>✘ <b>Cans</b>: trap: modals never take -s. <i>Can the software export data to Excel? (no -s)</i>"
+      "why": "✔ <b>Can</b>: asks about authority/permission using direct subject-modal inversion before bare 'authorize'.<br>✘ <b>Is</b>: auxiliary 'be' cannot precede the bare infinitive 'authorize' without 'able to' or '-ing'. <i>Is your supervisor able to authorize overtime pay?</i><br>✘ <b>Has</b>: auxiliary 'have' requires a past participle ('authorized'), not bare 'authorize'. <i>Has your supervisor authorized the overtime pay yet?</i><br>✘ <b>Was</b>: past auxiliary 'be' cannot precede bare 'authorize'. <i>Was the overtime pay authorized by HR?</i>"
     },
     {
       "id": "can-could-be-able-to_0128",
@@ -1571,11 +1571,11 @@
       "q": "You ___ a valid security badge to enter the laboratory; tailgating behind another employee is strictly forbidden.",
       "a": "must have",
       "w": [
-        "must to have",
-        "musts have",
-        "do must have"
+        "had to have",
+        "having",
+        "might have"
       ],
-      "why": "✔ <b>must have</b>: uses 'must + bare infinitive' without 'to', -s, or 'do'.<br>✘ <b>must to have</b>: trap: 'must' cannot be followed by 'to'. <i>Visitors must sign in at the front desk. (bare infinitive)</i><br>✘ <b>musts have</b>: trap: 'must' never takes -s. <i>Every driver must wear a high-visibility vest. (no -s)</i><br>✘ <b>do must have</b>: trap: modals never take 'do'. <i>Must all staff complete the fire safety training? (inversion)</i>"
+      "why": "✔ <b>must have</b>: expresses a strict present obligation ('must + bare infinitive').<br>✘ <b>had to have</b>: past obligation, clashing with the present rule 'is strictly forbidden'. <i>Visitors had to have a temporary badge last year.</i><br>✘ <b>having</b>: a participle alone cannot function as the main finite verb. <i>Having a valid security badge is mandatory.</i><br>✘ <b>might have</b>: expresses weak possibility rather than a strict requirement. <i>You might have a spare badge in your locker.</i>"
     },
     {
       "id": "can-could-be-able-to_0130",
@@ -1596,10 +1596,10 @@
       "a": "can be",
       "w": [
         "can't have been",
-        "cans be",
+        "could have been",
         "is unable to"
       ],
-      "why": "✔ <b>can be</b>: uses 'can be' to describe an occasional characteristic of a person ('Il lui arrive d'être drôle').<br>✘ <b>can't have been</b>: refers to a past deduction rather than a recurring personality trait. <i>He can't have been joking when he announced the layoffs. (past deduction)</i><br>✘ <b>cans be</b>: ungrammatical -s on modal 'can'. <i>Even quiet colleagues can surprise you. (no -s)</i><br>✘ <b>is unable to</b>: means 'not able to', contradicting 'surprisingly humorous'. <i>He is unable to attend lunch today. (inability)</i>"
+      "why": "✔ <b>can be</b>: uses 'can be' to describe an occasional characteristic of a person.<br>✘ <b>can't have been</b>: expresses a past deduction rather than a recurring personality trait. <i>He can't have been joking when he announced the layoffs.</i><br>✘ <b>could have been</b>: expresses an unrealized past possibility, not a present occasional trait. <i>He could have been a great comedian.</i><br>✘ <b>is unable to</b>: requires a bare infinitive ('be') and means 'not able to', contradicting 'surprisingly humorous'. <i>He is unable to attend lunch today.</i>"
     },
     {
       "id": "can-could-be-able-to_0132",
@@ -1655,11 +1655,11 @@
       "q": "Public transit in central Vienna ___ very reliable, though occasional delays still happen during heavy snow.",
       "a": "can be",
       "w": [
-        "can to be",
-        "cans be",
+        "could have",
+        "was",
         "couldn't have"
       ],
-      "why": "✔ <b>can be</b>: uses 'can be' to express a general/occasional truth.<br>✘ <b>can to be</b>: trap: 'can' never takes 'to'. <i>Commuting by train can save a lot of time. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: modals never take -s. <i>Delays can occur during peak hours. (no -s)</i><br>✘ <b>couldn't have</b>: incomplete past modal form. <i>The train couldn't have arrived on time in that blizzard. (past deduction)</i>"
+      "why": "✔ <b>can be</b>: uses 'can be' to express a general present truth.<br>✘ <b>could have</b>: requires 'been' ('could have been') and refers to an unrealized past situation. <i>The commute could have been much longer without the U-Bahn.</i><br>✘ <b>was</b>: past simple refers to a finished past situation, clashing with 'still happen'. <i>Public transit was very reliable during our stay last year.</i><br>✘ <b>couldn't have</b>: requires 'been' and expresses past impossibility. <i>The train couldn't have arrived on time in that blizzard.</i>"
     },
     {
       "id": "can-could-be-able-to_0137",
@@ -1727,11 +1727,11 @@
       "q": "Even a minor formatting error in a spreadsheet ___ misleading financial projections.",
       "a": "can cause",
       "w": [
-        "cans cause",
-        "can causes",
-        "can to cause"
+        "caused",
+        "is causing",
+        "causing"
       ],
-      "why": "✔ <b>can cause</b>: uses 'can + bare infinitive' with no -s endings and no 'to'.<br>✘ <b>cans cause</b>: trap: modals never take -s. <i>A single typo can break the entire formula. (no -s)</i><br>✘ <b>can causes</b>: trap: main verbs after modals never take -s. <i>High humidity can damage sensitive electronics. (bare infinitive)</i><br>✘ <b>can to cause</b>: trap: 'can' never takes 'to'. <i>Poor ventilation can reduce equipment lifespan. (no 'to')</i>"
+      "why": "✔ <b>can cause</b>: uses 'can + bare infinitive' to express a general possibility.<br>✘ <b>caused</b>: past simple refers to a single completed past event rather than a general risk. <i>A minor formatting error caused the discrepancy yesterday.</i><br>✘ <b>is causing</b>: present continuous refers to a specific ongoing problem right now. <i>That broken formula is causing errors in the summary tab.</i><br>✘ <b>causing</b>: a participle alone cannot function as the main finite verb. <i>Causing misleading projections is a serious audit risk.</i>"
     },
     {
       "id": "can-could-be-able-to_0143",
@@ -1763,11 +1763,11 @@
       "q": "___ the new quality-control sensor detect hairline cracks in aluminum castings?",
       "a": "Can",
       "w": [
-        "Does can",
-        "Is can",
-        "Cans"
+        "Is",
+        "Has",
+        "Was"
       ],
-      "why": "✔ <b>Can</b>: direct subject-modal inversion without 'does', 'is', or -s.<br>✘ <b>Does can</b>: trap: never use 'does' with a modal. <i>Can the system operate in sub-zero temperatures? (no 'does')</i><br>✘ <b>Is can</b>: trap: never combine 'is' with 'can'. <i>Is the sensor able to measure surface roughness? (with 'able to')</i><br>✘ <b>Cans</b>: trap: modals never take -s. <i>Can this battery last twelve hours? (no -s)</i>"
+      "why": "✔ <b>Can</b>: asks about technical capability using direct subject-modal inversion before bare 'detect'.<br>✘ <b>Is</b>: auxiliary 'be' cannot precede the bare infinitive 'detect' without 'able to'. <i>Is the sensor able to detect hairline cracks?</i><br>✘ <b>Has</b>: auxiliary 'have' requires a past participle ('detected'), not bare 'detect'. <i>Has the sensor detected any cracks in this batch?</i><br>✘ <b>Was</b>: past auxiliary 'be' cannot precede bare 'detect'. <i>Was a hairline crack detected during inspection?</i>"
     },
     {
       "id": "can-could-be-able-to_0146",
@@ -1787,11 +1787,11 @@
       "q": "Negotiating with international suppliers ___ challenging when time zones and public holidays differ.",
       "a": "can be",
       "w": [
-        "can to be",
-        "cans be",
-        "unable to be"
+        "could have",
+        "was",
+        "being"
       ],
-      "why": "✔ <b>can be</b>: uses 'can be' to express a general/occasional characteristic of a situation.<br>✘ <b>can to be</b>: trap: 'can' is never followed by 'to'. <i>Cross-border logistics can require extra buffer time. (bare infinitive)</i><br>✘ <b>cans be</b>: trap: 'can' never adds -s. <i>Currency fluctuations can affect profit margins. (no -s)</i><br>✘ <b>unable to be</b>: missing finite verb and wrong meaning. <i>Suppliers are sometimes unable to ship during holidays. (personal subject)</i>"
+      "why": "✔ <b>can be</b>: uses 'can be' to express a general/occasional characteristic of a situation.<br>✘ <b>could have</b>: requires 'been' ('could have been') and refers to an unrealized past situation. <i>The negotiation could have been easier with a local interpreter.</i><br>✘ <b>was</b>: past simple refers to a finished past event, clashing with present 'differ'. <i>Negotiating that contract was challenging last year.</i><br>✘ <b>being</b>: a participle alone cannot serve as the main finite verb of the sentence. <i>Being patient helps when time zones differ.</i>"
     },
     {
       "id": "can-could-be-able-to_0148",
@@ -1799,11 +1799,11 @@
       "q": "You ___ your receipt if you want to claim a reimbursement for your business lunch.",
       "a": "must keep",
       "w": [
-        "must to keep",
-        "musts keep",
-        "do must keep"
+        "had to keep",
+        "kept",
+        "keeping"
       ],
-      "why": "✔ <b>must keep</b>: uses 'must + bare infinitive' without 'to', -s, or 'do'.<br>✘ <b>must to keep</b>: trap: 'must' never takes 'to'. <i>Employees must submit expense claims within 15 days. (bare infinitive)</i><br>✘ <b>musts keep</b>: trap: 'must' never takes -s. <i>Every invoice must include a VAT number. (no -s)</i><br>✘ <b>do must keep</b>: trap: never use 'do' with a modal. <i>Must I attach the original receipt? (inversion)</i>"
+      "why": "✔ <b>must keep</b>: uses 'must + bare infinitive' to express a present requirement paired with 'if you want'.<br>✘ <b>had to keep</b>: past obligation, which clashes with the present/future condition 'if you want to claim'. <i>We had to keep all paper receipts under the old policy.</i><br>✘ <b>kept</b>: past simple states a completed past action rather than a present rule. <i>She kept her receipt and received a full refund.</i><br>✘ <b>keeping</b>: a participle alone cannot serve as the finite main verb. <i>Keeping your receipts makes expense reporting faster.</i>"
     },
     {
       "id": "can-could-be-able-to_0149",
@@ -1812,10 +1812,10 @@
       "a": "can",
       "w": [
         "can't",
-        "cans",
-        "can to"
+        "could have",
+        "is able"
       ],
-      "why": "✔ <b>can</b>: expresses acquired practical ability in the present.<br>✘ <b>can't</b>: expresses inability, contradicting 'worked in Zurich for three years... effortlessly'. <i>Newcomers can't always understand the regional ticket zones at first. (inability)</i><br>✘ <b>cans</b>: trap: modals never take -s. <i>She can speak Swiss German fairly well now. (no -s)</i><br>✘ <b>can to</b>: trap: 'can' never takes 'to'. <i>She can commute from Bern to Zurich in under an hour. (bare infinitive)</i>"
+      "why": "✔ <b>can</b>: expresses acquired practical ability in the present.<br>✘ <b>can't</b>: expresses inability, contradicting 'worked in Zurich for three years... effortlessly'. <i>Newcomers can't always understand the regional ticket zones at first.</i><br>✘ <b>could have</b>: requires a past participle ('navigated') and refers to an unrealized past possibility. <i>She could have navigated the system easily if she had had a map.</i><br>✘ <b>is able</b>: incomplete without 'to' ('is able to navigate'). <i>She is able to navigate the Swiss rail network effortlessly.</i>"
     },
     {
       "id": "can-could-be-able-to_0150",
@@ -3536,14 +3536,14 @@
     {
       "id": "can-could-be-able-to_0293",
       "block": 9,
-      "q": "I tried restarting the router three times, but I still ___ connect to the university VPN.",
+      "q": "I refreshed the authentication token twice yesterday, but I still ___ access the shared laboratory database.",
       "a": "couldn't",
       "w": [
         "can't",
         "could",
         "couldn't have"
       ],
-      "why": "✔ <b>couldn't</b>: in the negative, 'couldn't' (like 'wasn't able to') works naturally for a single past failure.<br>✘ <b>can't</b>: present tense, mismatching 'I tried restarting'. <i>I can't connect to the VPN right now. (present)</i><br>✘ <b>could</b>: affirmative 'could' contradicts 'but I still...'. <i>I was able to connect after updating the security certificate. (affirmative punctual past)</i><br>✘ <b>couldn't have</b>: incomplete without a past participle ('connected'). <i>Nobody could have connected while the gateway was down. (with V-ed)</i>"
+      "why": "✔ <b>couldn't</b>: in the negative, 'couldn't' (like 'wasn't able to') expresses a single past failure.<br>✘ <b>can't</b>: present tense, which mismatches the past timeframe 'yesterday'. <i>I can't access the database right now.</i><br>✘ <b>could</b>: affirmative 'could' contradicts 'but I still...' and is not used for a single past achievement. <i>I was able to access it after IT reset my permissions.</i><br>✘ <b>couldn't have</b>: requires a past participle ('accessed') and expresses past impossibility. <i>He couldn't have accessed the database without a valid token.</i>"
     },
     {
       "id": "can-could-be-able-to_0294",

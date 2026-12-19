@@ -25,11 +25,11 @@
       "q": "The regional logistics coordinator ___ send the signed customs manifest tomorrow morning.",
       "a": "will",
       "w": [
-        "wills",
-        "will to",
-        "is will"
+        "has",
+        "is",
+        "was"
       ],
-      "why": "✔ <b>will</b>: invariant modal 'will' followed directly by the bare infinitive 'send' for a future statement.<br>✘ <b>wills</b>: modals never take a third-person singular '-s' ending. <i>The coordinator wills send the file tomorrow. (ungrammatical; modals never take '-s')</i><br>✘ <b>will to</b>: modals are followed by a bare infinitive without 'to'. <i>The coordinator will to send the file tomorrow. (ungrammatical; never use 'to' after 'will')</i><br>✘ <b>is will</b>: two auxiliaries cannot be stacked together ('is will' is impossible). <i>The coordinator is will send the file tomorrow. (invalid double auxiliary)</i>"
+      "why": "✔ <b>will</b>: invariant modal 'will' followed directly by the bare infinitive 'send' for a future action ('tomorrow morning').<br>✘ <b>has</b>: present perfect auxiliary requiring a past participle ('sent'), not bare 'send', and clashing with 'tomorrow morning'. <i>The coordinator has sent the manifest already.</i><br>✘ <b>is</b>: auxiliary 'be' requiring '-ing' ('is sending') or a past participle, not bare 'send'. <i>The coordinator is sending the manifest right now.</i><br>✘ <b>was</b>: past auxiliary 'be', clashing with 'tomorrow morning' and unable to precede bare 'send'. <i>The coordinator was sending the manifest when the system crashed.</i>"
     },
     {
       "id": "expressing-the-future_0002",
@@ -85,11 +85,11 @@
       "q": "I'm afraid the external auditors ___ be able to review the Q4 spreadsheets until next Tuesday.",
       "a": "won't",
       "w": [
-        "willn't",
+        "haven't",
         "don't",
         "aren't"
       ],
-      "why": "✔ <b>won't</b>: contracted negative modal ('will not' = 'won't') + bare infinitive 'be' for future inability.<br>✘ <b>willn't</b>: non-existent contraction; the negative contraction of 'will not' is irregular ('won't'). <i>They willn't be able to review it. (incorrect contraction; 'will + not' contracts to 'won't')</i><br>✘ <b>don't</b>: present simple negative auxiliary, which clashes with future 'until next Tuesday'. <i>They don't be able to review it. (ungrammatical with 'be' and wrong tense)</i><br>✘ <b>aren't</b>: negative of 'be', which cannot precede the bare infinitive 'be' ('aren't be' is impossible). <i>They aren't be able to review it. (invalid double 'be' construction)</i>"
+      "why": "✔ <b>won't</b>: contracted negative modal ('will not') + bare infinitive 'be' for future inability ('until next Tuesday').<br>✘ <b>haven't</b>: present perfect negative auxiliary requiring a past participle ('been'), not bare 'be'. <i>The auditors haven't been able to review the file yet.</i><br>✘ <b>don't</b>: present simple negative auxiliary for action verbs, not used before 'be able to'. <i>The auditors don't review spreadsheets on weekends.</i><br>✘ <b>aren't</b>: present negative of 'be', which is followed directly by 'able to' (not 'be able to'). <i>The auditors aren't able to review the file today.</i>"
     },
     {
       "id": "expressing-the-future_0007",
@@ -157,11 +157,11 @@
       "q": "I promise I ___ forget to back up the raw camera files onto the external SSD tonight.",
       "a": "won't",
       "w": [
-        "willn't",
+        "haven't",
         "don't",
         "am not"
       ],
-      "why": "✔ <b>won't</b>: contracted negative modal ('will not' = 'won't') + bare infinitive 'forget' for a future promise.<br>✘ <b>willn't</b>: non-existent spelling; 'will + not' contracts to 'won't'. <i>I promise I willn't forget. (invalid contraction; use 'won't')</i><br>✘ <b>don't</b>: present simple negative, which clashes with a promise about 'tonight'. <i>I promise I don't forget tonight. (wrong tense for a future promise)</i><br>✘ <b>am not</b>: negative of 'be', which cannot precede the bare infinitive 'forget'. <i>I am not forget to back them up. (ungrammatical; 'am not' cannot precede bare 'forget')</i>"
+      "why": "✔ <b>won't</b>: contracted negative modal ('will not') + bare infinitive 'forget' for a future promise ('tonight').<br>✘ <b>haven't</b>: present perfect negative requiring a past participle ('forgotten'), not bare 'forget'. <i>I haven't forgotten to back up the files.</i><br>✘ <b>don't</b>: present simple negative used for general habits, not a one-time promise about tonight. <i>I don't usually forget my backup drive.</i><br>✘ <b>am not</b>: present negative of 'be', which cannot precede the bare infinitive 'forget'. <i>I am not forgetting anything important.</i>"
     },
     {
       "id": "expressing-the-future_0013",
@@ -181,11 +181,11 @@
       "q": "The new quality-control protocol ___ apply to all incoming electronic components starting Monday.",
       "a": "will",
       "w": [
-        "wills",
-        "will to",
-        "is apply"
+        "has",
+        "is",
+        "was"
       ],
-      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'apply' states a future rule taking effect 'starting Monday'.<br>✘ <b>wills</b>: modals never take '-s' in the third-person singular. <i>The protocol wills apply on Monday. (ungrammatical; modals are invariant)</i><br>✘ <b>will to</b>: modals take a bare infinitive without 'to'. <i>The protocol will to apply on Monday. (ungrammatical; remove 'to' after 'will')</i><br>✘ <b>is apply</b>: auxiliary 'is' cannot precede the bare infinitive 'apply'. <i>The protocol is apply starting Monday. (invalid verb combination)</i>"
+      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'apply' states a future rule taking effect 'starting Monday'.<br>✘ <b>has</b>: present perfect auxiliary requiring a past participle ('applied'), not bare 'apply'. <i>The protocol has applied to all components since May.</i><br>✘ <b>is</b>: auxiliary 'be' cannot precede the bare infinitive 'apply'. <i>The new protocol is applying strict tolerances.</i><br>✘ <b>was</b>: past auxiliary 'be', clashing with future 'starting Monday' and unable to precede bare 'apply'. <i>The old protocol was applied last year.</i>"
     },
     {
       "id": "expressing-the-future_0015",
@@ -241,11 +241,11 @@
       "q": "You ___ need a physical residence permit card to open a local bank account in Vienna.",
       "a": "will",
       "w": [
-        "will to",
-        "are need",
-        "will needed"
+        "have",
+        "are",
+        "were"
       ],
-      "why": "✔ <b>will</b>: invariant modal 'will' + bare infinitive 'need' for a future requirement.<br>✘ <b>will to</b>: modals are followed by a bare infinitive without 'to'. <i>You will to need a residence card. (ungrammatical; never put 'to' after 'will')</i><br>✘ <b>are need</b>: auxiliary 'are' cannot precede the bare infinitive 'need'. <i>You are need a residence card. (invalid verb combination)</i><br>✘ <b>will needed</b>: past forms cannot follow the modal 'will'. <i>You will needed a residence card. (ungrammatical; 'will' requires bare 'need')</i>"
+      "why": "✔ <b>will</b>: invariant modal 'will' + bare infinitive 'need' expresses a future requirement.<br>✘ <b>have</b>: present perfect auxiliary requiring a past participle ('needed'), not bare 'need'. <i>You have needed a permit for that procedure before.</i><br>✘ <b>are</b>: present auxiliary 'be', which cannot precede the bare infinitive 'need'. <i>You are required to show a residence permit.</i><br>✘ <b>were</b>: past auxiliary 'be', which cannot precede bare 'need'. <i>You were required to register within three days.</i>"
     },
     {
       "id": "expressing-the-future_0020",
@@ -265,11 +265,11 @@
       "q": "The municipal permitting office ___ issue a decision until all structural calculations are submitted.",
       "a": "won't",
       "w": [
-        "willn't",
+        "doesn't",
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: negative modal ('will not') + bare infinitive 'issue' for a future negative condition ('until... are submitted').<br>✘ <b>willn't</b>: non-existent contraction; 'will + not' contracts to 'won't'. <i>The office willn't issue a decision. (incorrect contraction; use 'won't')</i><br>✘ <b>isn't</b>: negative of 'be', which cannot precede the bare infinitive 'issue'. <i>The office isn't issue a decision. (ungrammatical; 'isn't' cannot precede bare 'issue')</i><br>✘ <b>hasn't</b>: negative of 'have', which cannot precede the bare infinitive 'issue'. <i>The office hasn't issue a decision. (ungrammatical; 'hasn't' requires 'issued')</i>"
+      "why": "✔ <b>won't</b>: negative modal ('will not') + bare infinitive 'issue' for a future condition ('until... are submitted').<br>✘ <b>doesn't</b>: present simple negative used for general routines, whereas 'won't' fits this specific pending decision. <i>The office doesn't issue permits on weekends.</i><br>✘ <b>isn't</b>: present negative of 'be', which cannot precede the bare infinitive 'issue'. <i>The office isn't issuing permits this week.</i><br>✘ <b>hasn't</b>: present perfect negative requiring a past participle ('issued'), not bare 'issue'. <i>The office hasn't issued a decision yet.</i>"
     },
     {
       "id": "expressing-the-future_0022",
@@ -339,9 +339,9 @@
       "w": [
         "aren't",
         "haven't",
-        "willn't"
+        "don't"
       ],
-      "why": "✔ <b>won't</b>: negative modal ('will not') + bare infinitive 'stay' predicts a negative consequence.<br>✘ <b>aren't</b>: negative of 'be', which cannot precede the bare infinitive 'stay'. <i>Heavy shelves aren't stay level on drywall. (ungrammatical; 'aren't' cannot precede bare 'stay')</i><br>✘ <b>haven't</b>: negative of 'have', which cannot precede the bare infinitive 'stay'. <i>Heavy shelves haven't stay level. (ungrammatical; 'haven't' requires 'stayed')</i><br>✘ <b>willn't</b>: non-existent contraction; 'will + not' contracts to 'won't'. <i>Heavy shelves willn't stay level. (incorrect contraction; use 'won't')</i>"
+      "why": "✔ <b>won't</b>: negative modal ('will not') + bare infinitive 'stay' predicts a negative outcome.<br>✘ <b>aren't</b>: present negative of 'be', which cannot precede the bare infinitive 'stay'. <i>Heavy shelves aren't safe without wall anchors.</i><br>✘ <b>haven't</b>: present perfect negative requiring a past participle ('stayed'), not bare 'stay'. <i>The shelves haven't stayed level since last month.</i><br>✘ <b>don't</b>: present simple negative used for general facts, whereas 'won't' expresses the predicted consequence. <i>Standard plastic plugs don't hold heavy loads in drywall.</i>"
     },
     {
       "id": "expressing-the-future_0028",
@@ -351,9 +351,9 @@
       "w": [
         "is",
         "does",
-        "wills"
+        "has"
       ],
-      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'coordinate' in a subject question about the future ('once you leave').<br>✘ <b>is</b>: auxiliary 'is' cannot precede the bare infinitive 'coordinate'. <i>Who is coordinate the outreach emails? (ungrammatical; 'is' cannot precede bare 'coordinate')</i><br>✘ <b>does</b>: present simple auxiliary, which clashes with future 'once you leave'. <i>Who does coordinate them once you leave? (wrong tense for future timeframe)</i><br>✘ <b>wills</b>: modals never take a third-person singular '-s' ending. <i>Who wills coordinate the emails? (ungrammatical; modals are invariant)</i>"
+      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'coordinate' asks about a future responsibility ('once you leave').<br>✘ <b>is</b>: auxiliary 'be' cannot precede the bare infinitive 'coordinate'. <i>Who is coordinating the outreach emails this week?</i><br>✘ <b>does</b>: present simple auxiliary used for current routines, clashing with future 'once you leave'. <i>Who coordinates the outreach emails right now?</i><br>✘ <b>has</b>: present perfect auxiliary requiring a past participle ('coordinated'), not bare 'coordinate'. <i>Who has coordinated the emails so far?</i>"
     },
     {
       "id": "expressing-the-future_0029",
@@ -386,10 +386,10 @@
       "a": "won't",
       "w": [
         "won't be coming",
-        "isn't come",
-        "doesn't came"
+        "isn't coming",
+        "didn't come"
       ],
-      "why": "✔ <b>won't</b>: 'won't + base verb' ('She won't come') expresses active REFUSAL or unwillingness ('parce qu'elle ne veut pas').<br>✘ <b>won't be coming</b>: future continuous negative ('won't be coming') expresses neutral inability or schedule conflict ('parce qu'elle ne peut pas'), not active refusal. <i>She won't be coming because she has a dentist appointment. (neutral inability, whereas refusal uses 'won't come')</i><br>✘ <b>isn't come</b>: ungrammatical mix of 'isn't' and bare 'come'. <i>She isn't come to the dinner. (invalid verb combination)</i><br>✘ <b>doesn't came</b>: ungrammatical mix of 'doesn't' and past 'came'. <i>She doesn't came to the dinner. (invalid verb form)</i>"
+      "why": "✔ <b>won't</b>: 'won't + base verb' ('She won't come') expresses active refusal or unwillingness.<br>✘ <b>won't be coming</b>: future continuous negative expresses neutral inability or a schedule conflict, not deliberate refusal, and cannot precede bare 'come'. <i>She won't be coming because she has a dentist appointment.</i><br>✘ <b>isn't coming</b>: present continuous states a neutral plan/arrangement and cannot precede bare 'come'. <i>She isn't coming to the dinner tonight.</i><br>✘ <b>didn't come</b>: past simple refers to a finished past event and cannot precede bare 'come'. <i>She didn't come to last week's dinner.</i>"
     },
     {
       "id": "expressing-the-future_0032",

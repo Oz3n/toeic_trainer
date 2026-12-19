@@ -481,11 +481,11 @@
       "q": "He ___ played tennis for three months because of a wrist injury he suffered in October.",
       "a": "hadn't",
       "w": [
-        "didn't had",
-        "didn't have",
+        "didn't",
+        "hasn't",
         "wasn't"
       ],
-      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') — correctly formed without 'did'.<br>✘ <b>didn't had</b>: ungrammatical classic auxiliary error: . <i>He didn't had played for three months. (ungrammatical; never combine 'didn't' with 'had')</i><br>✘ <b>didn't have</b>: never use 'didn't have + past participle' to form a negative past perfect. <i>He didn't have played tennis. (ungrammatical; past perfect negatives use 'hadn't played')</i><br>✘ <b>wasn't</b>: past negative of 'be', which cannot precede active past participle 'played'. <i>He wasn't played tennis for three months. (nonsensical passive construction)</i>"
+      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') showing an action not completed before a past reference point.<br>✘ <b>didn't</b>: past simple negative auxiliary, which requires a bare infinitive rather than a past participle. <i>He didn't finish the report on time.</i><br>✘ <b>hasn't</b>: present perfect negative, which links to the present and clashes with a completed past narrative. <i>She hasn't realized the issue yet.</i><br>✘ <b>wasn't</b>: past negative of 'be', used for passive voice or '-ing' continuous forms, not active past perfect. <i>The prototype wasn't tested under full load.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0040",
@@ -721,11 +721,11 @@
       "q": "She ___ realized that she had left her access badge inside the lab until she reached the main gate.",
       "a": "hadn't",
       "w": [
-        "didn't had",
+        "didn't",
         "hasn't",
         "wasn't"
       ],
-      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') showing an earlier state before 'until she reached'.<br>✘ <b>didn't had</b>: ungrammatical double-auxiliary error ('didn't had realized'); past perfect negatives use 'hadn't', never 'didn't had'. <i>She didn't had realized her mistake. (ungrammatical; never use 'didn't' with 'had')</i><br>✘ <b>hasn't</b>: present perfect negative, which clashes with past 'until she reached'. <i>She hasn't realized it until she reached the gate. (present perfect clashes with past 'reached')</i><br>✘ <b>wasn't</b>: past negative of 'be', which cannot precede active past participle 'realized'. <i>She wasn't realized her mistake. (ungrammatical passive construction)</i>"
+      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') showing an action not completed before a past reference point.<br>✘ <b>didn't</b>: past simple negative auxiliary, which requires a bare infinitive rather than a past participle. <i>He didn't finish the report on time.</i><br>✘ <b>hasn't</b>: present perfect negative, which links to the present and clashes with a completed past narrative. <i>She hasn't realized the issue yet.</i><br>✘ <b>wasn't</b>: past negative of 'be', used for passive voice or '-ing' continuous forms, not active past perfect. <i>The prototype wasn't tested under full load.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0060",
@@ -1513,11 +1513,11 @@
       "q": "The client rejected the first prototype because the engineering team ___ tested it under full load.",
       "a": "hadn't",
       "w": [
-        "didn't had",
-        "didn't have",
-        "hasn't"
+        "didn't",
+        "hasn't",
+        "wasn't"
       ],
-      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') — formed directly with 'hadn't', never 'didn't had'.<br>✘ <b>didn't had</b>: never form a negative past perfect with 'didn't had'. <i>The team didn't had tested it under load. (ungrammatical; never combine 'didn't' with 'had')</i><br>✘ <b>didn't have</b>: also explicitly warned against on the sheet: never use 'didn't have + past participle' for past perfect. <i>The team didn't have tested it. (ungrammatical; use 'hadn't tested')</i><br>✘ <b>hasn't</b>: present perfect negative, which clashes with past 'rejected'. <i>The team hasn't tested it before the client rejected it. (present perfect clashes with past 'rejected')</i>"
+      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') showing an action not completed before a past reference point.<br>✘ <b>didn't</b>: past simple negative auxiliary, which requires a bare infinitive rather than a past participle. <i>He didn't finish the report on time.</i><br>✘ <b>hasn't</b>: present perfect negative, which links to the present and clashes with a completed past narrative. <i>She hasn't realized the issue yet.</i><br>✘ <b>wasn't</b>: past negative of 'be', used for passive voice or '-ing' continuous forms, not active past perfect. <i>The prototype wasn't tested under full load.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0126",
@@ -1621,11 +1621,11 @@
       "q": "He ___ finished writing his civil engineering internship report until two days before the deadline.",
       "a": "hadn't",
       "w": [
-        "didn't had",
+        "didn't",
         "hasn't",
         "wasn't"
       ],
-      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') — correctly formed without 'didn't'.<br>✘ <b>didn't had</b>: <i>He didn't had finished his report until then. (ungrammatical; never use 'didn't' with 'had')</i><br>✘ <b>hasn't</b>: present perfect negative, which clashes with the past timeframe ('until two days before the deadline'). <i>He hasn't finished his report until two days before. (present perfect clashes with past deadline)</i><br>✘ <b>wasn't</b>: past negative of 'be', which cannot precede active past participle 'finished'. <i>He wasn't finished his report until then. (wrong auxiliary for active transitive 'finish')</i>"
+      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') showing an action not completed before a past reference point.<br>✘ <b>didn't</b>: past simple negative auxiliary, which requires a bare infinitive rather than a past participle. <i>He didn't finish the report on time.</i><br>✘ <b>hasn't</b>: present perfect negative, which links to the present and clashes with a completed past narrative. <i>She hasn't realized the issue yet.</i><br>✘ <b>wasn't</b>: past negative of 'be', used for passive voice or '-ing' continuous forms, not active past perfect. <i>The prototype wasn't tested under full load.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0135",
@@ -1657,11 +1657,11 @@
       "q": "Why ___ the backup generator kicked in automatically when the grid voltage dropped last night?",
       "a": "hadn't",
       "w": [
-        "didn't had",
+        "didn't",
         "hasn't",
         "wasn't"
       ],
-      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') asking why an expected prior action failed to happen before 'dropped'.<br>✘ <b>didn't had</b>: ungrammatical double auxiliary ('Why didn't had the generator kicked in'); invert 'hadn't' directly. <i>Why didn't had the generator kicked in? (ungrammatical; never combine 'didn't' with 'had')</i><br>✘ <b>hasn't</b>: present perfect negative, which clashes with 'last night'. <i>Why hasn't the generator kicked in last night? (present perfect clashes with 'last night')</i><br>✘ <b>wasn't</b>: past negative of 'be', which cannot precede active past participle 'kicked in'. <i>Why wasn't the generator kicked in? (wrong auxiliary; active 'kick in' takes 'hadn't')</i>"
+      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') showing an action not completed before a past reference point.<br>✘ <b>didn't</b>: past simple negative auxiliary, which requires a bare infinitive rather than a past participle. <i>He didn't finish the report on time.</i><br>✘ <b>hasn't</b>: present perfect negative, which links to the present and clashes with a completed past narrative. <i>She hasn't realized the issue yet.</i><br>✘ <b>wasn't</b>: past negative of 'be', used for passive voice or '-ing' continuous forms, not active past perfect. <i>The prototype wasn't tested under full load.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0138",
@@ -1777,11 +1777,11 @@
       "q": "He ___ realized how noisy the 3D printer's cooling fan was until he moved it onto his desk.",
       "a": "hadn't",
       "w": [
-        "didn't had",
+        "didn't",
         "hasn't",
         "wasn't"
       ],
-      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') — correctly formed without 'didn't'.<br>✘ <b>didn't had</b>: never combine 'didn't' with 'had'. <i>He didn't had realized how noisy it was. (ungrammatical; never use 'didn't' with 'had')</i><br>✘ <b>hasn't</b>: present perfect negative, which clashes with past 'until he moved it'. <i>He hasn't realized it until he moved it. (present perfect clashes with past 'moved')</i><br>✘ <b>wasn't</b>: past negative of 'be', which cannot precede active past participle 'realized'. <i>He wasn't realized how noisy it was. (nonsensical passive construction)</i>"
+      "why": "✔ <b>hadn't</b>: contracted past perfect negative ('had not + past participle') showing an action not completed before a past reference point.<br>✘ <b>didn't</b>: past simple negative auxiliary, which requires a bare infinitive rather than a past participle. <i>He didn't finish the report on time.</i><br>✘ <b>hasn't</b>: present perfect negative, which links to the present and clashes with a completed past narrative. <i>She hasn't realized the issue yet.</i><br>✘ <b>wasn't</b>: past negative of 'be', used for passive voice or '-ing' continuous forms, not active past perfect. <i>The prototype wasn't tested under full load.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0148",

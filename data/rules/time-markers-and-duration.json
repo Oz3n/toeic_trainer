@@ -246,14 +246,14 @@
     {
       "id": "time-markers-and-duration_0018",
       "block": 0,
-      "q": "How long have you worked here? — ___ 2020.",
+      "q": "How long have you been working in the Marseille office? — ___ 2021.",
       "a": "Since",
       "w": [
         "For",
         "Ago",
         "During"
       ],
-      "why": "✔ <b>Since</b>: 2020 is a starting point.<br>✘ <b>For</b>: a duration. <i>For 2020, I have worked here.</i><br>✘ <b>Ago</b>: needs the simple past. <i>I worked here ago 2020.</i><br>✘ <b>During</b>: noun only. <i>During 2020, I have worked here.</i>"
+      "why": "✔ <b>Since</b>: introduces a specific starting point in time ('2021') with the present perfect.<br>✘ <b>For</b>: introduces a duration (length of time), not a calendar year. <i>I have been working here for five years.</i><br>✘ <b>Ago</b>: follows a duration with the past simple to mean 'before now'. <i>I joined the Marseille office five years ago.</i><br>✘ <b>During</b>: precedes a named period or event, usually with the past simple. <i>I completed my internship during the summer of 2021.</i>"
     },
     {
       "id": "time-markers-and-duration_0019",
@@ -414,14 +414,14 @@
     {
       "id": "time-markers-and-duration_0032",
       "block": 1,
-      "q": "Don't use your phone ___ the flight.",
+      "q": "Passengers are asked to keep their devices silent ___ the safety briefing.",
       "a": "during",
       "w": [
         "while",
         "for",
         "since"
       ],
-      "why": "✔ <b>during</b>: followed by a noun (the flight).<br>✘ <b>while</b>: needs a clause or -ing. <i>Don't talk while you are flying.</i><br>✘ <b>for</b>: a duration. <i>I slept for the flight.</i><br>✘ <b>since</b>: a starting point. <i>Since the flight, I have been tired.</i>"
+      "why": "✔ <b>during</b>: preposition followed directly by the noun phrase 'the safety briefing'.<br>✘ <b>while</b>: conjunction requiring a clause (subject + verb) or a participle. <i>Please stay seated while the crew is presenting the briefing.</i><br>✘ <b>for</b>: introduces a measured duration rather than a named event. <i>The safety briefing lasts for five minutes.</i><br>✘ <b>since</b>: marks a starting point in time, normally with a perfect tense. <i>The cabin has been quiet since takeoff.</i>"
     },
     {
       "id": "time-markers-and-duration_0033",
@@ -438,14 +438,14 @@
     {
       "id": "time-markers-and-duration_0034",
       "block": 1,
-      "q": "Our office was closed ___ the renovation.",
+      "q": "The laboratory remained inaccessible ___ the electrical upgrade.",
       "a": "during",
       "w": [
         "while",
         "ago",
         "since"
       ],
-      "why": "✔ <b>during</b>: followed by a noun (the renovation).<br>✘ <b>while</b>: needs a clause or -ing. <i>We closed while renovating.</i><br>✘ <b>ago</b>: follows a duration. <i>We closed two months ago.</i><br>✘ <b>since</b>: a starting point. <i>We have been closed since the renovation.</i>"
+      "why": "✔ <b>during</b>: preposition followed by the noun phrase 'the electrical upgrade'.<br>✘ <b>while</b>: conjunction requiring a subject and verb or an '-ing' participle. <i>The lab remained closed while technicians were upgrading the wiring.</i><br>✘ <b>ago</b>: adverb placed after a past duration to mean 'before now'. <i>The upgrade finished two weeks ago.</i><br>✘ <b>since</b>: marks a starting point up to the present with a perfect tense. <i>The lab has been operational since the upgrade.</i>"
     },
     {
       "id": "time-markers-and-duration_0035",
@@ -546,14 +546,14 @@
     {
       "id": "time-markers-and-duration_0043",
       "block": 1,
-      "q": "The firm grew rapidly ___ the 1990s.",
+      "q": "The logistics network expanded rapidly ___ the early 2000s.",
       "a": "during",
       "w": [
         "since",
         "for",
         "ago"
       ],
-      "why": "✔ <b>during</b>: a period in the past (the 1990s), simple past.<br>✘ <b>since</b>: a starting point, with the present perfect. <i>The firm has grown rapidly since the 1990s.</i><br>✘ <b>for</b>: a duration. <i>The firm grew rapidly for the 1990s.</i><br>✘ <b>ago</b>: follows a duration. <i>The firm grew rapidly ago the 1990s.</i>"
+      "why": "✔ <b>during</b>: preposition followed by a named past period ('the early 2000s') with the past simple.<br>✘ <b>since</b>: marks a starting point continuing up to the present, requiring the present perfect. <i>The network has expanded steadily since the early 2000s.</i><br>✘ <b>for</b>: introduces a counted duration (length of time), not a named decade. <i>The network expanded rapidly for ten years.</i><br>✘ <b>ago</b>: adverb placed after a duration to measure back from now. <i>The company opened its first hub twenty years ago.</i>"
     },
     {
       "id": "time-markers-and-duration_0044",
@@ -1098,14 +1098,14 @@
     {
       "id": "time-markers-and-duration_0089",
       "block": 4,
-      "q": "Hardly had the CEO arrived ___ the meeting began.",
+      "q": "Hardly had the keynote speaker stepped onto the stage ___ the microphone cut out.",
       "a": "when",
       "w": [
         "than",
         "after",
         "since"
       ],
-      "why": "✔ <b>when</b>: Hardly... when (inversion).<br>✘ <b>than</b>: used with no sooner, not hardly. <i>Hardly had the CEO arrived than the meeting began.</i><br>✘ <b>after</b>: needs a simple sequence, not inversion. <i>Hardly had the CEO arrived after the meeting began.</i><br>✘ <b>since</b>: a starting point. <i>Hardly had the CEO arrived since the meeting began.</i>"
+      "why": "✔ <b>when</b>: pairs with 'Hardly... when' (with inversion) to express that one event happened immediately after another.<br>✘ <b>than</b>: pairs with 'No sooner... than', not with 'Hardly'. <i>No sooner had the speaker arrived than the microphone cut out.</i><br>✘ <b>after</b>: introduces a standard chronological clause without the 'Hardly... when' inversion. <i>The microphone cut out right after she stepped onto the stage.</i><br>✘ <b>since</b>: introduces a starting point or a reason, not an immediate sequence after 'Hardly'. <i>The audio has worked fine since the technician replaced the cable.</i>"
     },
     {
       "id": "time-markers-and-duration_0090",

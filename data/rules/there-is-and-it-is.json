@@ -232,14 +232,14 @@
     {
       "id": "there-is-and-it-is_0019",
       "block": 0,
-      "q": "___ any technical issues during the live product demonstration yesterday?",
+      "q": "___ any unexpected delays during the freight inspection at the port yesterday?",
       "a": "Were there",
       "w": [
         "Was there",
-        "Did there",
+        "Had there",
         "It was"
       ],
-      "why": "✔ <b>Were there</b>: past simple question form of 'there were' agreeing with plural 'any technical issues'.<br>✘ <b>Was there</b>: singular past verb, which disagrees with plural 'technical issues'. <i>Was there any technical issue during the demo? (singular noun)</i><br>✘ <b>Did there</b>: ungrammatical auxiliary ('did' cannot precede 'there' without a main verb like 'exist'). <i>Did any issues arise during the demo? (main verb 'arise')</i><br>✘ <b>It was</b>: statement word order with impersonal 'it', not a question about existence. <i>It was a smooth demonstration yesterday. (statement)</i>"
+      "why": "✔ <b>Were there</b>: past simple existential question agreeing with the plural noun 'delays'.<br>✘ <b>Was there</b>: singular past existential form, which requires a singular or uncountable noun. <i>Was there any delay at the port yesterday?</i><br>✘ <b>Had there</b>: past perfect auxiliary requiring 'been' ('Had there been...') before the noun. <i>Had there been any delays before the strike?</i><br>✘ <b>It was</b>: declarative word order with impersonal 'it', not an existential question. <i>It was a smooth inspection yesterday.</i>"
     },
     {
       "id": "there-is-and-it-is_0020",

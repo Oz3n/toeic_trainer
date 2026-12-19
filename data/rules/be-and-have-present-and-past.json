@@ -361,11 +361,11 @@
       "q": "I ___ sure whether the courier left the parcel at reception or with security.",
       "a": "'m not",
       "w": [
-        "amn't",
+        "haven't",
         "don't",
         "aren't"
       ],
-      "why": "✔ <b>'m not</b>: the standard contracted negative of 'I am' ('I'm not') used before the adjective 'sure'.<br>✘ <b>amn't</b>: a non-standard contraction that does not exist in standard English. <i>I amn't sure where the parcel is. (invalid contraction in standard English)</i><br>✘ <b>don't</b>: the negative present auxiliary for main verbs, which cannot precede the adjective 'sure'. <i>I don't sure where the parcel is. (ungrammatical; adjectives take 'be', not 'do')</i><br>✘ <b>aren't</b>: the contracted negative of 'are not', which does not agree with 'I' in declarative statements. <i>I aren't sure about the delivery. (ungrammatical; 'I' takes 'am not' / ''m not')</i>"
+      "why": "✔ <b>'m not</b>: the standard contracted negative of 'I am' ('I'm not') used before the adjective 'sure'.<br>✘ <b>haven't</b>: the negative auxiliary of 'have', used with a past participle or 'got', not before an adjective like 'sure'. <i>I haven't checked reception yet.</i><br>✘ <b>don't</b>: the negative present auxiliary for action verbs, which cannot precede the adjective 'sure'. <i>I don't know where the courier left the parcel.</i><br>✘ <b>aren't</b>: the contracted negative of 'are not', used with 'you', 'we', and 'they', not with 'I' in statements. <i>We aren't sure whether the parcel arrived.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0030",
@@ -855,9 +855,9 @@
       "w": [
         "has",
         "have",
-        "did had"
+        "was having"
       ],
-      "why": "✔ <b>had</b>: the affirmative past simple form of 'have', matching 'last week'.<br>✘ <b>has</b>: the singular present form, which conflicts with 'last week'. <i>The prototype has thermal issues last week. (present verb with a past marker)</i><br>✘ <b>have</b>: the plural/base present form, wrong in both number and tense. <i>The prototype have thermal issues last week. (wrong number and wrong tense)</i><br>✘ <b>did had</b>: ungrammatical combination; 'did' cannot pair with 'had'. <i>The prototype did had thermal issues. (double past error)</i>"
+      "why": "✔ <b>had</b>: the affirmative past simple form of 'have', matching the completed past marker 'last week'.<br>✘ <b>has</b>: the third-person singular present form, used for current facts rather than a finished event last week. <i>The prototype has several thermal issues right now.</i><br>✘ <b>have</b>: the plural/base present form, which neither agrees with singular 'prototype' nor fits 'last week'. <i>The prototypes have excellent thermal stability.</i><br>✘ <b>was having</b>: the past continuous, used for an ongoing action interrupted by another event rather than a simple completed fact. <i>The team was having a review when the test failed.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0071",
@@ -1599,9 +1599,9 @@
       "w": [
         "Is there",
         "Has it",
-        "Do there have"
+        "Have they"
       ],
-      "why": "✔ <b>Are there</b>: existential 'y a-t-il' in a question with plural 'chairs' requires 'Are there'.<br>✘ <b>Is there</b>: used in singular existential questions, whereas 'chairs' is plural. <i>Is there enough chairs for everyone? (singular 'Is there' with plural 'chairs')</i><br>✘ <b>Has it</b>: a literal translation of French 'a-t-il', ungrammatical for existence. <i>Has it enough chairs in Room B? (French interference; use 'Are there')</i><br>✘ <b>Do there have</b>: ungrammatical existential question structure. <i>Do there have enough chairs? (existential clauses use 'be', not 'do have')</i>"
+      "why": "✔ <b>Are there</b>: existential 'y a-t-il' in a question with plural 'chairs' requires 'Are there'.<br>✘ <b>Is there</b>: used in singular or uncountable existential questions, whereas 'chairs' is plural. <i>Is there enough space in Conference Room B?</i><br>✘ <b>Has it</b>: used in present perfect questions with a past participle ('Has it arrived?'), not to express existence. <i>Has it been reserved for twenty-five participants?</i><br>✘ <b>Have they</b>: asks about possession or a completed action by specific people, not whether chairs exist in a room. <i>Have they set up enough chairs in Room B?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0133",
