@@ -1,7 +1,9 @@
 {
+  "id": "passives-be-done-been-done-being-done",
   "type": "full",
   "rule": "Passives: be done / been done / being done",
   "tip": "The passive is be + past participle. Simple: is/was/will be done. Perfect: has/had/will have been done. Progressive: is/was being done. After a modal: must be done (never must being / must have, unless referring to the past: must have been done). Causative: have/get something done.",
+  "full": "<h3>Passives: the full rule</h3>\n<p>Every passive form is built from be + past participle. The tense or modal changes only the be part.</p>\n<p><b>1. Simple passive</b></p>\n<ul><li><i>is done</i> (present), <i>was done</i> (past), <i>will be done</i> (future).</li></ul>\n<p><b>2. Perfect and progressive passives</b></p>\n<ul><li><i>has been done</i> / <i>had been done</i> / <i>will have been done</i> (perfect, a completed result).</li><li><i>is being done</i> / <i>was being done</i> (progressive, an action in progress).</li></ul>\n<p><b>3. Passives with modals, gerunds, infinitives</b></p>\n<ul><li>Modal + be + past participle: <i>must be done, should be done.</i></li><li>Modal + have been + past participle, for the past: <i>should have been tested.</i></li><li>After a gerund-taking verb or preposition: <i>being</i> + past participle: <i>avoid being asked, insist on being informed.</i></li><li>After an infinitive-taking verb: <i>to be</i> + past participle: <i>pleased to be offered, needs to be reviewed.</i></li></ul>\n<p><b>4. Causative passives and reporting</b></p>\n<ul><li>have/get + object + past participle: <i>She had her laptop repaired.</i> <i>We got the office renovated.</i></li><li>Passive reporting: <i>It is said that... / The CEO is believed to have known...</i></li></ul>",
   "blocks": [
     "Simple passive: is/was/will be + past participle",
     "Perfect & progressive passives",
@@ -10,574 +12,850 @@
   ],
   "parts": [
     "1. Simple passive: is/was/will be + past participle",
-    "2. Perfect and progressive passives",
+    "2. Perfect & progressive passives",
     "3. Passives with modals, gerunds, infinitives",
     "4. Causative passives, reporting structures, traps"
   ],
-  "map": "0000000000000000000111111111111111112222222222222222223333333333333333",
-  "why": [
-    "✔ <b>is</b>: the present simple passive, for a routine, repeated action.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a general routine. <i>Every invoice was checked yesterday. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future passive, the wrong tense for a stated routine. <i>Every invoice will be checked next week. (future, wrong tense here)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>Every invoice has checked. (ungrammatical passive form)</i>",
-    "✔ <b>was</b>: the past simple passive, matching last Friday.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>The contract is signed last Friday. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future passive, the wrong tense for a past event. <i>The contract will be signed last Friday. (ungrammatical; mixes future with a past time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The contract has signed. (ungrammatical passive form)</i>",
-    "✔ <b>will be</b>: the future simple passive, matching next quarter.<br>✘ <b>are</b>: the present simple passive, the wrong tense for a future event. <i>The regulations are implemented next quarter. (less natural for a planned future change)</i><br>✘ <b>were</b>: the past simple passive, the wrong tense for a future event. <i>The regulations were implemented next quarter. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>The regulations have implemented. (ungrammatical passive form)</i>",
-    "✔ <b>are</b>: the present simple passive, for a standing rule.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a current, standing rule. <i>All visitors were required to sign in. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current rule. <i>All visitors will be required to sign in. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>All visitors have required to sign in. (ungrammatical passive form)</i>",
-    "✔ <b>was</b>: the past simple passive, describing a completed event.<br>✘ <b>is</b>: the present simple passive, less natural here without more context suggesting an ongoing state. <i>The shipment is delayed due to a problem at customs. (also possible as a current state, but was fits a reported past event)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a reported past event. <i>The shipment will be delayed due to customs. (future, wrong tense here)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The shipment has delayed. (ungrammatical passive form)</i>",
-    "✔ <b>will be</b>: the future simple passive, matching next month.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future event. <i>The product line is launched next month. (less natural for a planned future event)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future event. <i>The product line was launched next month. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The product line has launched. (ungrammatical passive form)</i>",
-    "✔ <b>is</b>: the present simple passive, for a current, standing policy.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a current policy. <i>Payment was accepted in cash. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current policy. <i>Payment will be accepted in cash. (future, wrong tense here)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>Payment has accepted. (ungrammatical passive form)</i>",
-    "✔ <b>will be</b>: the future simple passive, matching the future condition as soon as.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a planned future action. <i>The old equipment is replaced as soon as the budget is approved. (less natural for a future plan)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future action. <i>The old equipment was replaced as soon as the budget is approved. (ungrammatical, mixes tenses)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The old equipment has replaced. (ungrammatical passive form)</i>",
-    "✔ <b>was</b>: the past simple passive, matching the past date 1998.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>This building is constructed in 1998. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a past event. <i>This building will be constructed in 1998. (ungrammatical; mixes future with a past date)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>This building has constructed. (ungrammatical passive form)</i>",
-    "✔ <b>is</b>: the present simple passive, for a standing company policy.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a general policy. <i>Every application was reviewed within five days. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a stated, general policy. <i>Every application will be reviewed within five days. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete, and wrong number; the passive needs be + past participle, not have alone. <i>Every application have reviewed. (ungrammatical passive form)</i>",
-    "✔ <b>will be</b>: the future simple passive, matching next year.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future event. <i>The warehouse is relocated next year. (less natural for a planned future event)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future event. <i>The warehouse was relocated next year. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The warehouse has relocated. (ungrammatical passive form)</i>",
-    "✔ <b>are</b>: the present simple passive, for a standing security rule.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a current rule. <i>Confidential files were stored in a locked cabinet. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current rule. <i>Confidential files will be stored in a locked cabinet. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>Confidential files have stored. (ungrammatical passive form)</i>",
-    "✔ <b>was</b>: the past simple passive, matching yesterday.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>The decision is made at yesterday's meeting. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a past event. <i>The decision will be made at yesterday's meeting. (ungrammatical; mixes future with a past time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The decision has made. (ungrammatical passive form)</i>",
-    "✔ <b>will be</b>: the future simple passive, matching the future condition once the review is complete.<br>✘ <b>are</b>: the present simple passive, the wrong tense for a planned future action. <i>New guidelines are introduced once the review is complete. (less natural for a future plan)</i><br>✘ <b>were</b>: the past simple passive, the wrong tense for a future action. <i>New guidelines were introduced once the review is complete. (ungrammatical, mixes tenses)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>New guidelines have introduced. (ungrammatical passive form)</i>",
-    "✔ <b>are</b>: the present simple passive, for a routine quality process.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a stated routine. <i>The samples were tested every batch last year. (past, wrong tense if not specified)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a stated routine. <i>The samples will be tested every batch. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>The samples have tested. (ungrammatical passive form)</i>",
-    "✔ <b>was</b>: the past simple passive, matching last week.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>The merger is announced last week. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a past event. <i>The merger will be announced last week. (ungrammatical; mixes future with a past time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The merger has announced. (ungrammatical passive form)</i>",
-    "✔ <b>will be</b>: the future simple passive, matching by the end of the week.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future deadline. <i>A revised proposal is submitted by the end of the week. (less natural for a stated future deadline)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future deadline. <i>A revised proposal was submitted by the end of the week. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>A revised proposal has submitted. (ungrammatical passive form)</i>",
-    "✔ <b>are</b>: the present simple passive, for an automated, recurring process.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a current, automated routine. <i>The invoices were sent out automatically. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current routine. <i>The invoices will be sent out automatically. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>The invoices have sent. (ungrammatical passive form)</i>",
-    "✔ <b>will be</b>: the future simple passive, matching starting next Monday.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future event. <i>The office is closed starting next Monday. (less natural for a planned future event)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future event. <i>The office was closed starting next Monday. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The office has closed starting next Monday. (ungrammatical passive form)</i>",
-    "✔ <b>is</b>: is being + past participle is the present progressive passive, for an action happening right now.<br>✘ <b>was</b>: was being would be the past progressive passive, the wrong tense for right now. <i>The report was being reviewed right now. (mismatched time marker)</i><br>✘ <b>has</b>: has been is the present perfect passive, used for a completed result, not an ongoing action right now. <i>The report has being reviewed right now. (ungrammatical combination)</i><br>✘ <b>had</b>: had been is the past perfect passive, the wrong tense for right now. <i>The report had being reviewed right now. (ungrammatical combination)</i>",
-    "✔ <b>had</b>: had been is the past perfect passive, for an action completed before another past moment.<br>✘ <b>have</b>: have been is the present perfect passive, the wrong tense for a past-before-past sequence. <i>The documents have already been signed when I arrived. (tense mismatch with the past time clause)</i><br>✘ <b>has</b>: wrong number; has been is singular, but documents is plural. <i>The documents has already been signed. (subject-verb mismatch)</i><br>✘ <b>was</b>: incomplete; the past perfect passive needs had been, not was alone. <i>The documents was already signed when I arrived. (missing had, wrong structure)</i>",
-    "✔ <b>will have</b>: will have been is the future perfect passive, for an action that will be completed by a future point.<br>✘ <b>have</b>: have been is the present perfect passive, the wrong tense for a future deadline. <i>All the orders have been processed by the end of the day. (less precise for a stated future deadline)</i><br>✘ <b>had</b>: had been is the past perfect passive, the wrong tense for a future deadline. <i>All the orders had been processed by the end of the day. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>are</b>: incomplete; the future perfect passive needs will have been, not are alone. <i>All the orders are been processed by the end of the day. (ungrammatical)</i>",
-    "✔ <b>has been</b>: has been renovated is the correct present perfect passive here, describing a state that has continued over the stated period.<br>✘ <b>has been being</b>: not a standard English combination; the perfect progressive passive is rarely used this way with renovated. <i>The building has been being renovated for six months. (unnatural, overly complex)</i><br>✘ <b>is being</b>: is being renovated is the present progressive passive, missing the sense of duration given by for the past six months. <i>The building is being renovated for the past six months. (tense doesn't match the stated duration)</i><br>✘ <b>was being</b>: was being renovated is the past progressive passive, the wrong tense for an action continuing up to now. <i>The building was being renovated for the past six months. (wrong tense for a period up to now)</i>",
-    "✔ <b>was being</b>: was being repaired is the past progressive passive, for an action in progress at that past moment.<br>✘ <b>is being</b>: is being repaired is the present progressive passive, the wrong tense for a past moment. <i>The machine is being repaired when the technician arrived. (tense mismatch)</i><br>✘ <b>had been</b>: had been repaired is the past perfect passive, implying the repair was already finished, the wrong meaning here. <i>The machine had been repaired when the technician arrived. (implies it was already fixed, different meaning)</i><br>✘ <b>has been</b>: has been repaired is the present perfect passive, the wrong tense for a clearly past sequence. <i>The machine has been repaired when the technician arrived. (tense mismatch)</i>",
-    "✔ <b>has been</b>: has been discussed is the present perfect passive, for a repeated action continuing up to now.<br>✘ <b>was being</b>: was being discussed is the past progressive passive, the wrong tense for an action continuing up to now. <i>The policy was being discussed since it was introduced. (tense mismatch with since)</i><br>✘ <b>had been</b>: had been discussed is the past perfect passive, the wrong tense for an action continuing up to now. <i>The policy had been discussed since it was introduced. (wrong tense for a period up to now)</i><br>✘ <b>is being</b>: is being discussed is the present progressive passive, which doesn't fit the ongoing, repeated sense given by since. <i>The policy is being discussed since it was introduced. (tense mismatch)</i>",
-    "✔ <b>had been</b>: had been double-checked is the past perfect passive, for an action completed before another past action.<br>✘ <b>have been</b>: have been double-checked is the present perfect passive, the wrong tense for a sequence entirely in the past. <i>The figures have been double-checked before they were submitted. (tense mismatch)</i><br>✘ <b>has been</b>: wrong number; has been is singular, but figures is plural. <i>The figures has been double-checked. (subject-verb mismatch)</i><br>✘ <b>was being</b>: was being double-checked is the past progressive passive, suggesting an ongoing action, not a completed one before another past event. <i>The figures was being double-checked before submission. (wrong tense and number)</i>",
-    "✔ <b>is being</b>: is being upgraded is the present progressive passive, for an action happening right now.<br>✘ <b>was being</b>: was being upgraded is the past progressive passive, the wrong tense for right now. <i>The system was being upgraded right now. (mismatched time marker)</i><br>✘ <b>has been</b>: has been upgraded is the present perfect passive, for a completed result, not an action in progress right now. <i>The system has been upgraded as we speak. (wrong tense for an ongoing action)</i><br>✘ <b>had been</b>: had been upgraded is the past perfect passive, the wrong tense for right now. <i>The system had been upgraded right now. (ungrammatical combination)</i>",
-    "✔ <b>will have been</b>: will have been organized is the future perfect passive, for an action completed before a future point.<br>✘ <b>have been</b>: have been organized is the present perfect passive, the wrong tense for a future deadline. <i>All the files have been organized by the time they arrive. (less precise for a future deadline)</i><br>✘ <b>had been</b>: had been organized is the past perfect passive, the wrong tense for a future deadline. <i>All the files had been organized by the time they arrive. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>are being</b>: are being organized is the present progressive passive, the wrong tense for a completed future action. <i>All the files are being organized by the time they arrive. (wrong tense)</i>",
-    "✔ <b>was being</b>: was being handled is the past progressive passive, for an action in progress during that past period.<br>✘ <b>is being</b>: is being handled is the present progressive passive, the wrong tense for a past period. <i>The complaint is being handled while the manager was on leave. (tense mismatch)</i><br>✘ <b>had been</b>: had been handled is the past perfect passive, implying it was already finished, a different meaning than being in progress. <i>The complaint had been handled while the manager was on leave. (implies it was already resolved, different meaning)</i><br>✘ <b>has been</b>: has been handled is the present perfect passive, the wrong tense for a clearly past period. <i>The complaint has been handled while the manager was on leave. (tense mismatch)</i>",
-    "✔ <b>will have been</b>: will have been trained is the future perfect passive, for an action completed before a future point.<br>✘ <b>have been</b>: have been trained is the present perfect passive, the wrong tense for a future deadline expressed with before they start. <i>The new hires have been trained before they start. (less precise for a stated future sequence)</i><br>✘ <b>had been</b>: had been trained is the past perfect passive, the wrong tense for a future deadline. <i>The new hires had been trained before they start. (ungrammatical; mixes past with a future sequence)</i><br>✘ <b>are being</b>: are being trained is the present progressive passive, the wrong tense for a completed future action. <i>The new hires are being trained before they start. (wrong tense)</i>",
-    "✔ <b>is being</b>: is being redecorated is the present progressive passive, for an action happening at the moment.<br>✘ <b>was being</b>: was being redecorated is the past progressive passive, the wrong tense for at the moment. <i>The lobby was being redecorated at the moment. (mismatched time marker)</i><br>✘ <b>has been</b>: has been redecorated is the present perfect passive, for a completed result, not an ongoing action right now. <i>The lobby has been redecorated at the moment. (wrong tense for an ongoing action)</i><br>✘ <b>had been</b>: had been redecorated is the past perfect passive, the wrong tense for at the moment. <i>The lobby had been redecorated at the moment. (ungrammatical combination)</i>",
-    "✔ <b>had been</b>: had been reconciled is the past perfect passive, for an action completed before another past moment, here the director joining.<br>✘ <b>have been</b>: have been reconciled is the present perfect passive, the wrong tense for a past-before-past sequence. <i>The accounts have been reconciled by the time the director joined. (tense mismatch)</i><br>✘ <b>will have been</b>: will have been reconciled is the future perfect passive, the wrong tense for a past sequence. <i>The accounts will have been reconciled by the time the director joined. (ungrammatical; mixes future with a past sequence)</i><br>✘ <b>are being</b>: are being reconciled is the present progressive passive, the wrong tense entirely. <i>The accounts are being reconciled by the time the director joined. (wrong tense)</i>",
-    "✔ <b>will have been</b>: will have been finalized is the future perfect passive, for an action completed before a future point.<br>✘ <b>has been</b>: has been finalized is the present perfect passive, the wrong tense for a future deadline. <i>The presentation has been finalized by tomorrow morning. (less precise for a stated future deadline)</i><br>✘ <b>had been</b>: had been finalized is the past perfect passive, the wrong tense for a future deadline. <i>The presentation had been finalized by tomorrow morning. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>is being</b>: is being finalized is the present progressive passive, the wrong tense for a completed future action. <i>The presentation is being finalized by tomorrow morning. (wrong tense)</i>",
-    "✔ <b>were being</b>: were being cleaned is the past progressive passive, for an action in progress during that past period.<br>✘ <b>are being</b>: are being cleaned is the present progressive passive, the wrong tense for a past, closed period. <i>The carpets are being cleaned while the office was closed. (tense mismatch)</i><br>✘ <b>have been</b>: have been cleaned is the present perfect passive, the wrong tense for a clearly past period. <i>The carpets have been cleaned while the office was closed. (tense mismatch)</i><br>✘ <b>had been</b>: had been cleaned is the past perfect passive, implying it was already finished before that period, a different meaning than being in progress. <i>The carpets had been cleaned while the office was closed. (implies it was already done, different meaning)</i>",
-    "✔ <b>is</b>: the present simple passive fits best for a stated recurring routine, not a perfect or progressive form.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a current, recurring routine. <i>The warehouse inventory was counted twice a year. (past, wrong tense here)</i><br>✘ <b>has been</b>: has been counted suggests a single completed action or ongoing result, not a stated recurring schedule. <i>The inventory has been counted twice a year. (less natural for a described routine)</i><br>✘ <b>is being</b>: is being counted suggests a single action in progress right now, not a general recurring schedule. <i>The inventory is being counted twice a year. (wrong tense for a routine)</i>",
-    "✔ <b>will have been</b>: will have been open is the future perfect passive, for a state that will have continued up to a future point.<br>✘ <b>has been</b>: has been open is the present perfect, the wrong tense for a point stated in the future. <i>The branch has been open for a month by next Friday. (tense mismatch with by next Friday)</i><br>✘ <b>had been</b>: had been open is the past perfect, the wrong tense for a future reference point. <i>The branch had been open for a month by next Friday. (ungrammatical; mixes past with a future reference)</i><br>✘ <b>is being</b>: is being open is not a standard passive progressive structure with this adjective-like participle. <i>The branch is being open for a month by next Friday. (ungrammatical)</i>",
-    "✔ <b>must be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>must being</b>: not a valid passive structure; a modal is followed by be, not being. <i>All reports must being submitted. (ungrammatical)</i><br>✘ <b>must</b>: incomplete; a modal passive needs be + past participle, not must alone. <i>All reports must submitted. (missing be)</i><br>✘ <b>must have</b>: must have submitted would mean a deduction about the past, the wrong meaning for a future deadline. <i>All reports must have submitted by Friday. (wrong meaning, a deduction, not an instruction)</i>",
-    "✔ <b>should be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>should being</b>: not a valid passive structure; a modal is followed by be, not being. <i>This issue should being resolved. (ungrammatical)</i><br>✘ <b>should</b>: incomplete; a modal passive needs be + past participle, not should alone. <i>This issue should resolved. (missing be)</i><br>✘ <b>should has</b>: not a standard English combination; should is followed by have, not has, and even should have would mean criticism about the past here, a different meaning. <i>This issue should has resolved. (ungrammatical)</i>",
-    "✔ <b>should</b>: should have been tested is the correct past modal passive, expressing criticism about an insufficient past action.<br>✘ <b>should be</b>: should be tested refers to the present or future, not criticism about a completed past action. <i>The new system should be tested more thoroughly. (present/future meaning, not criticism of the past)</i><br>✘ <b>should being</b>: not a valid passive structure. <i>The new system should being tested. (ungrammatical)</i><br>✘ <b>should has</b>: not a standard English combination; the correct form is should have, never should has. <i>The new system should has tested. (ungrammatical)</i>",
-    "✔ <b>must be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>must</b>: incomplete; a modal passive needs be + past participle, not must alone. <i>The budget must approved. (missing be)</i><br>✘ <b>must being</b>: not a valid passive structure; a modal is followed by be, not being. <i>The budget must being approved. (ungrammatical)</i><br>✘ <b>must have</b>: must have approved would mean a deduction about the past, the wrong meaning for a required future step. <i>The budget must have approved before funds are released. (wrong meaning, a deduction, not a requirement)</i>",
-    "✔ <b>being</b>: avoid is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow avoid; avoid needs a gerund. <i>He avoided be asked. (ungrammatical)</i><br>✘ <b>to be</b>: avoid is never followed by a to-infinitive. <i>He avoided to be asked. (ungrammatical)</i><br>✘ <b>having</b>: having asked would be an active perfect gerund, not the passive form needed here. <i>He avoided having asked. (wrong voice, active rather than passive)</i>",
-    "✔ <b>to be</b>: pleased is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow pleased in this structure. <i>She was pleased being offered the promotion. (less natural; pleased usually takes a to-infinitive)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>She was pleased to being offered the promotion. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after pleased. <i>She was pleased be offered the promotion. (ungrammatical, missing to)</i>",
-    "✔ <b>being</b>: a preposition like on is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which cannot follow a preposition like on. <i>The manager insists on be informed. (ungrammatical)</i><br>✘ <b>to be</b>: a to-infinitive cannot directly follow the preposition on in this pattern. <i>The manager insists on to be informed. (ungrammatical)</i><br>✘ <b>having</b>: having informed would be an active perfect gerund, the wrong voice for this meaning. <i>The manager insists on having informed. (wrong voice, active rather than passive)</i>",
-    "✔ <b>to be</b>: likely is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow likely in this structure. <i>The project is likely being delayed again. (changes the meaning to an ongoing action, not a prediction)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The project is likely to being delayed. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after likely. <i>The project is likely be delayed. (ungrammatical, missing to)</i>",
-    "✔ <b>being</b>: appreciate is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow appreciate; it needs a gerund. <i>The staff appreciated be consulted. (ungrammatical)</i><br>✘ <b>to be</b>: appreciate is not typically followed by a to-infinitive. <i>The staff appreciated to be consulted. (ungrammatical)</i><br>✘ <b>having</b>: having consulted would be an active perfect gerund, the wrong voice for this meaning. <i>The staff appreciated having consulted. (wrong voice, active rather than passive)</i>",
-    "✔ <b>to be</b>: expect is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow expect in this structure. <i>Candidates can expect being contacted. (less natural; expect usually takes a to-infinitive)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>Candidates can expect to being contacted. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after expect. <i>Candidates can expect be contacted. (ungrammatical, missing to)</i>",
-    "✔ <b>being</b>: risk is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow risk; it needs a gerund. <i>The equipment risks be damaged. (ungrammatical)</i><br>✘ <b>to be</b>: risk is not typically followed by a to-infinitive in this sense. <i>The equipment risks to be damaged. (ungrammatical)</i><br>✘ <b>having</b>: having damaged would be an active perfect gerund, the wrong voice for this meaning. <i>The equipment risks having damaged. (wrong voice, active rather than passive)</i>",
-    "✔ <b>to be</b>: need is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow need in this common structure. <i>The contract needs being reviewed. (less standard; needs to be is more natural here)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The contract needs to being reviewed. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after needs. <i>The contract needs be reviewed. (ungrammatical, missing to)</i>",
-    "✔ <b>being</b>: regret is followed by a gerund when referring to a past event, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow regret in this sense; it needs a gerund. <i>He regretted be excluded. (ungrammatical)</i><br>✘ <b>to be</b>: regretted to be would be used only before announcing bad news, a very different, formal pattern not matching here. <i>He regretted to be excluded. (wrong structure for this meaning)</i><br>✘ <b>having</b>: having excluded would be an active perfect gerund, the wrong voice for this meaning. <i>He regretted having excluded. (wrong voice, active rather than passive)</i>",
-    "✔ <b>have been</b>: could have been deleted is a past modal passive, expressing a possible past event.<br>✘ <b>being</b>: not a valid structure after could in this sense; the passive after a past modal needs have been, not being. <i>These files could being deleted. (ungrammatical)</i><br>✘ <b>be</b>: could be deleted refers to a present or future possibility, not specifically a past event during the update. <i>These files could be deleted during the update. (less precise, present/future meaning)</i><br>✘ <b>has been</b>: not a standard English combination; a modal is followed by have, not has, regardless of the subject. <i>These files could has been deleted. (ungrammatical)</i>",
-    "✔ <b>be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>being</b>: not a valid passive structure; a modal is followed by be, not being. <i>All applicants must being notified. (ungrammatical)</i><br>✘ <b>have</b>: incomplete; this would need have been, not have alone, to form a valid past modal passive. <i>All applicants must have notified. (ungrammatical, missing been)</i><br>✘ <b>has</b>: not a standard English combination; a modal is never followed by has. <i>All applicants must has notified. (ungrammatical)</i>",
-    "✔ <b>being</b>: risk is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow risk; it needs a gerund. <i>The firm can't risk be seen as careless. (ungrammatical)</i><br>✘ <b>to be</b>: risk is not typically followed by a to-infinitive in this sense. <i>The firm can't risk to be seen as careless. (ungrammatical)</i><br>✘ <b>having</b>: having seen would be an active perfect gerund, the wrong voice for this meaning. <i>The firm can't risk having seen as careless. (wrong voice, nonsensical)</i>",
-    "✔ <b>to be</b>: be entitled + to be + past participle is the correct passive infinitive pattern.<br>✘ <b>being</b>: a gerund, which doesn't fit the to-infinitive pattern required after entitled. <i>The new hires are entitled being reimbursed. (ungrammatical)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The new hires are entitled to being reimbursed. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after entitled. <i>The new hires are entitled be reimbursed. (ungrammatical, missing to)</i>",
-    "✔ <b>being</b>: can't stand is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow stand in this sense; it needs a gerund. <i>The manager can't stand be interrupted. (ungrammatical)</i><br>✘ <b>to be</b>: stand is not typically followed by a to-infinitive in this sense. <i>The manager can't stand to be interrupted. (less standard; being is more natural after can't stand)</i><br>✘ <b>having</b>: having interrupted would be an active perfect gerund, the wrong voice for this meaning. <i>The manager can't stand having interrupted. (wrong voice, nonsensical)</i>",
-    "✔ <b>repaired</b>: have something + past participle is the causative passive, meaning someone else did it for her.<br>✘ <b>repair</b>: a bare infinitive; the causative passive needs the past participle, not the base form. <i>She had her laptop repair. (ungrammatical passive causative)</i><br>✘ <b>repairing</b>: a gerund, which doesn't fit this causative structure. <i>She had her laptop repairing. (ungrammatical, implies something else)</i><br>✘ <b>to repair</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>She had her laptop to repair. (ungrammatical)</i>",
-    "✔ <b>renovated</b>: get something + past participle is another common causative passive form.<br>✘ <b>renovate</b>: a bare infinitive; the causative passive needs the past participle. <i>We're getting the office renovate. (ungrammatical)</i><br>✘ <b>renovating</b>: a gerund, which doesn't fit this causative structure. <i>We're getting the office renovating. (changes the meaning)</i><br>✘ <b>to renovate</b>: a to-infinitive doesn't fit the causative passive pattern with get. <i>We're getting the office to renovate. (ungrammatical)</i>",
-    "✔ <b>is</b>: it + is + reported is the standard passive reporting structure, introducing a general statement.<br>✘ <b>was</b>: also possible, but is is the more common, neutral choice when the exact time isn't specified and the news feels current. <i>It was reported that the talks have collapsed. (also grammatical, but less neutral without more context)</i><br>✘ <b>has</b>: incomplete; the reporting passive needs be + past participle, not has alone. <i>It has reported that the talks have collapsed. (ungrammatical, wrong voice)</i><br>✘ <b>had</b>: incomplete; the reporting passive needs be + past participle, not had alone. <i>It had reported that the talks have collapsed. (ungrammatical, wrong voice)</i>",
-    "✔ <b>are said</b>: be said + to-infinitive is a passive reporting structure, meaning people say this.<br>✘ <b>are telling</b>: tell is not typically used in this passive reporting pattern with to-infinitive. <i>The talks are telling to have collapsed. (ungrammatical)</i><br>✘ <b>are speaking</b>: speak is not typically used in this passive reporting pattern. <i>The talks are speaking to have collapsed. (ungrammatical)</i><br>✘ <b>have said</b>: wrong voice; this is active, meaning the talks themselves said something, a nonsensical meaning here. <i>The talks have said to have collapsed. (wrong voice, nonsensical)</i>",
-    "✔ <b>is believed</b>: be believed + to-infinitive is a passive reporting structure, meaning people believe this.<br>✘ <b>is believing</b>: believe is rarely used in the progressive, and this form doesn't fit the reporting pattern. <i>The CEO is believing to have known. (ungrammatical)</i><br>✘ <b>believes</b>: active voice, meaning the CEO believes something himself, a different meaning than being the subject of others' belief. <i>The CEO believes to have known about the fraud. (wrong voice, different meaning)</i><br>✘ <b>has believed</b>: active voice, the wrong voice for this reporting structure. <i>The CEO has believed to have known about the fraud. (wrong voice, nonsensical)</i>",
-    "✔ <b>is said</b>: be said + to-infinitive is a passive reporting structure, meaning people say this about her.<br>✘ <b>is saying</b>: active progressive, meaning she herself is saying something, a different meaning. <i>The assistant is saying to be efficient. (wrong voice, nonsensical)</i><br>✘ <b>says</b>: active voice, meaning she says something herself, not that others describe her this way. <i>The assistant says to be efficient. (wrong voice, different meaning)</i><br>✘ <b>has said</b>: active voice, the wrong voice for this reporting structure. <i>The assistant has said to be efficient. (wrong voice, nonsensical)</i>",
-    "✔ <b>to have finished</b>: be supposed + to have + past participle expresses an expectation about something that should already be done.<br>✘ <b>to finish</b>: to finish alone expresses a simple expectation about the future, not specifically that it should already be done by now. <i>He is supposed to finish the report by Friday. (also grammatical, but less precise about the missed expectation)</i><br>✘ <b>finishing</b>: a gerund, which doesn't fit directly after supposed. <i>He is supposed finishing the report. (ungrammatical)</i><br>✘ <b>finished</b>: a bare past participle, which doesn't fit directly after supposed without to have. <i>He is supposed finished the report. (ungrammatical)</i>",
-    "✔ <b>to be</b>: be rumored + to be + past participle is the correct passive reporting pattern.<br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The cuts are rumored to being announced. (ungrammatical)</i><br>✘ <b>being</b>: a gerund alone, which doesn't follow the to-infinitive pattern needed after rumored. <i>The cuts are rumored being announced. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after rumored. <i>The cuts are rumored be announced. (ungrammatical, missing to)</i>",
-    "✔ <b>is thought</b>: be thought + to have been + past participle is a passive reporting structure about a past event.<br>✘ <b>is thinking</b>: think is rarely used in the progressive, and this form doesn't fit the reporting pattern. <i>The data is thinking to have been corrupted. (ungrammatical)</i><br>✘ <b>thinks</b>: active voice, meaning the data itself thinks something, a nonsensical meaning. <i>The data thinks to have been corrupted. (wrong voice, nonsensical)</i><br>✘ <b>has thought</b>: active voice, the wrong voice for this reporting structure. <i>The data has thought to have been corrupted. (wrong voice, nonsensical)</i>",
-    "✔ <b>translated</b>: have something + past participle is the causative passive, meaning someone else did the translation.<br>✘ <b>translate</b>: a bare infinitive; the causative passive needs the past participle. <i>We had the contract translate. (ungrammatical)</i><br>✘ <b>translating</b>: a gerund, which doesn't fit this causative structure. <i>We had the contract translating. (changes the meaning)</i><br>✘ <b>to translate</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>We had the contract to translate. (ungrammatical)</i>",
-    "✔ <b>to release</b>: be expected + to-infinitive is the standard passive reporting pattern about a future action.<br>✘ <b>releasing</b>: a gerund, which doesn't fit this reporting pattern after expected. <i>The company is expected releasing its results. (ungrammatical)</i><br>✘ <b>release</b>: a bare infinitive without to, which doesn't fit after expected. <i>The company is expected release its results. (ungrammatical, missing to)</i><br>✘ <b>released</b>: a bare past participle, the wrong form; expected needs to release here, an active-style infinitive, not the passive form. <i>The company is expected released its results. (ungrammatical)</i>",
-    "✔ <b>notarized</b>: get something + past participle is a causative passive form, meaning someone else notarizes them.<br>✘ <b>notarize</b>: a bare infinitive; the causative passive needs the past participle. <i>They are getting the contracts notarize. (ungrammatical)</i><br>✘ <b>notarizing</b>: a gerund, which doesn't fit this causative structure. <i>They are getting the contracts notarizing. (changes the meaning)</i><br>✘ <b>to notarize</b>: a to-infinitive doesn't fit the causative passive pattern with get. <i>They are getting the contracts to notarize. (ungrammatical)</i>",
-    "✔ <b>redesigned</b>: have something + past participle is the causative passive, meaning someone else does the redesign.<br>✘ <b>redesign</b>: a bare infinitive; the causative passive needs the past participle. <i>She is having her slides redesign. (ungrammatical)</i><br>✘ <b>redesigning</b>: a gerund, which doesn't fit this causative structure. <i>She is having her slides redesigning. (changes the meaning)</i><br>✘ <b>to redesign</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>She is having her slides to redesign. (ungrammatical)</i>",
-    "✔ <b>is thought</b>: be thought + to have + past participle is a passive reporting structure about a past event.<br>✘ <b>is thinking</b>: think is rarely used in the progressive, and this form doesn't fit the reporting pattern. <i>The suspect is thinking to have fled. (ungrammatical)</i><br>✘ <b>thinks</b>: active voice, meaning the suspect thinks something himself, a nonsensical meaning here. <i>The suspect thinks to have fled the country. (wrong voice, nonsensical)</i><br>✘ <b>has thought</b>: active voice, the wrong voice for this reporting structure. <i>The suspect has thought to have fled. (wrong voice, nonsensical)</i>",
-    "✔ <b>are reported</b>: be reported + to have + past participle is a passive reporting structure about a past trend.<br>✘ <b>are reporting</b>: active progressive, meaning the profits themselves are reporting something, a nonsensical meaning. <i>The profits are reporting to have risen. (wrong voice, nonsensical)</i><br>✘ <b>report</b>: active voice, meaning the profits themselves report something, also nonsensical. <i>The profits report to have risen sharply. (wrong voice, nonsensical)</i><br>✘ <b>have reported</b>: active voice, the wrong voice for this reporting structure. <i>The profits have reported to have risen sharply. (wrong voice, nonsensical)</i>",
-    "✔ <b>printed</b>: have something + past participle is the causative passive, meaning an outside agency does the printing.<br>✘ <b>print</b>: a bare infinitive; the causative passive needs the past participle. <i>We're having the report print. (ungrammatical)</i><br>✘ <b>printing</b>: a gerund, which doesn't fit this causative structure. <i>We're having the report printing. (changes the meaning)</i><br>✘ <b>to print</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>We're having the report to print. (ungrammatical)</i>"
-  ],
-  "full": "<h3>Passives: the full rule</h3>\n<p>Every passive form is built from be + past participle. The tense or modal changes only the be part.</p>\n<p><b>1. Simple passive</b></p>\n<ul><li><i>is done</i> (present), <i>was done</i> (past), <i>will be done</i> (future).</li></ul>\n<p><b>2. Perfect and progressive passives</b></p>\n<ul><li><i>has been done</i> / <i>had been done</i> / <i>will have been done</i> (perfect, a completed result).</li><li><i>is being done</i> / <i>was being done</i> (progressive, an action in progress).</li></ul>\n<p><b>3. Passives with modals, gerunds, infinitives</b></p>\n<ul><li>Modal + be + past participle: <i>must be done, should be done.</i></li><li>Modal + have been + past participle, for the past: <i>should have been tested.</i></li><li>After a gerund-taking verb or preposition: <i>being</i> + past participle: <i>avoid being asked, insist on being informed.</i></li><li>After an infinitive-taking verb: <i>to be</i> + past participle: <i>pleased to be offered, needs to be reviewed.</i></li></ul>\n<p><b>4. Causative passives and reporting</b></p>\n<ul><li>have/get + object + past participle: <i>She had her laptop repaired.</i> <i>We got the office renovated.</i></li><li>Passive reporting: <i>It is said that... / The CEO is believed to have known...</i></li></ul>",
-  "q": [
-    [
-      "Every invoice ___ checked before it is approved for payment.",
-      "is",
-      "was",
-      "will be",
-      "has"
-    ],
-    [
-      "The contract ___ signed by both parties last Friday.",
-      "was",
-      "is",
-      "will be",
-      "has"
-    ],
-    [
-      "The new regulations ___ implemented next quarter.",
-      "will be",
-      "are",
-      "were",
-      "have"
-    ],
-    [
-      "All visitors ___ required to sign in at reception.",
-      "are",
-      "were",
-      "will be",
-      "have"
-    ],
-    [
-      "The shipment ___ delayed due to a problem at customs.",
-      "was",
-      "is",
-      "will be",
-      "has"
-    ],
-    [
-      "The new product line ___ launched at next month's trade fair.",
-      "will be",
-      "is",
-      "was",
-      "has"
-    ],
-    [
-      "Payment ___ accepted in cash, card, or bank transfer at this branch.",
-      "is",
-      "was",
-      "will be",
-      "has"
-    ],
-    [
-      "The old equipment ___ replaced as soon as the new budget is approved.",
-      "will be",
-      "is",
-      "was",
-      "has"
-    ],
-    [
-      "This building ___ constructed in 1998.",
-      "was",
-      "is",
-      "will be",
-      "has"
-    ],
-    [
-      "Every application ___ reviewed within five business days.",
-      "is",
-      "was",
-      "will be",
-      "have"
-    ],
-    [
-      "The warehouse ___ relocated to a bigger site next year.",
-      "will be",
-      "is",
-      "was",
-      "has"
-    ],
-    [
-      "Confidential files ___ stored in a locked cabinet at all times.",
-      "are",
-      "were",
-      "will be",
-      "have"
-    ],
-    [
-      "The decision ___ made by the board at yesterday's meeting.",
-      "was",
-      "is",
-      "will be",
-      "has"
-    ],
-    [
-      "New safety guidelines ___ introduced once the review is complete.",
-      "will be",
-      "are",
-      "were",
-      "have"
-    ],
-    [
-      "The samples ___ tested in our laboratory every batch.",
-      "are",
-      "were",
-      "will be",
-      "have"
-    ],
-    [
-      "The merger ___ announced to staff only last week.",
-      "was",
-      "is",
-      "will be",
-      "has"
-    ],
-    [
-      "A revised proposal ___ submitted by the end of the week.",
-      "will be",
-      "is",
-      "was",
-      "has"
-    ],
-    [
-      "The invoices ___ sent out automatically at the end of each month.",
-      "are",
-      "were",
-      "will be",
-      "have"
-    ],
-    [
-      "The office ___ closed for renovations starting next Monday.",
-      "will be",
-      "is",
-      "was",
-      "has"
-    ],
-    [
-      "The report ___ being reviewed right now by the legal team.",
-      "is",
-      "was",
-      "has",
-      "had"
-    ],
-    [
-      "The documents ___ already been signed when I arrived at the office.",
-      "had",
-      "have",
-      "has",
-      "was"
-    ],
-    [
-      "All the orders ___ been processed by the end of the day.",
-      "will have",
-      "have",
-      "had",
-      "are"
-    ],
-    [
-      "The building ___ renovated for the past six months.",
-      "has been being",
-      "has been",
-      "is being",
-      "was being"
-    ],
-    [
-      "The machine ___ repaired when the technician finally arrived.",
-      "was being",
-      "is being",
-      "had been",
-      "has been"
-    ],
-    [
-      "The new policy ___ discussed at every meeting since it was introduced.",
-      "has been",
-      "was being",
-      "had been",
-      "is being"
-    ],
-    [
-      "The figures ___ double-checked before they were submitted to the board.",
-      "had been",
-      "have been",
-      "has been",
-      "was being"
-    ],
-    [
-      "The system ___ upgraded as we speak, so please don't log in right now.",
-      "is being",
-      "was being",
-      "has been",
-      "had been"
-    ],
-    [
-      "By the time the auditors arrive, all the files ___ organized.",
-      "will have been",
-      "have been",
-      "had been",
-      "are being"
-    ],
-    [
-      "The client's complaint ___ handled while the manager was on leave.",
-      "was being",
-      "is being",
-      "had been",
-      "has been"
-    ],
-    [
-      "The new hires ___ trained for two weeks before they start on the floor.",
-      "will have been",
-      "have been",
-      "had been",
-      "are being"
-    ],
-    [
-      "The lobby ___ redecorated at the moment, so please use the side entrance.",
-      "is being",
-      "was being",
-      "has been",
-      "had been"
-    ],
-    [
-      "The accounts ___ reconciled by the time the new finance director joined.",
-      "had been",
-      "have been",
-      "will have been",
-      "are being"
-    ],
-    [
-      "The presentation ___ finalized by the time you arrive tomorrow morning.",
-      "will have been",
-      "has been",
-      "had been",
-      "is being"
-    ],
-    [
-      "The hallway carpets ___ cleaned while the office was closed for the holidays.",
-      "were being",
-      "are being",
-      "have been",
-      "had been"
-    ],
-    [
-      "The warehouse inventory ___ counted twice a year, usually in June and December.",
-      "is",
-      "was",
-      "has been",
-      "is being"
-    ],
-    [
-      "By next Friday, the new branch ___ open for almost a month.",
-      "will have been",
-      "has been",
-      "had been",
-      "is being"
-    ],
-    [
-      "All expense reports ___ submitted by Friday at the latest.",
-      "must be",
-      "must being",
-      "must",
-      "must have"
-    ],
-    [
-      "This issue ___ resolved before the client notices it.",
-      "should be",
-      "should being",
-      "should",
-      "should has"
-    ],
-    [
-      "The new system ___ have been tested more thoroughly before launch.",
-      "should",
-      "should be",
-      "should being",
-      "should has"
-    ],
-    [
-      "The budget ___ approved by the finance committee before any funds are released.",
-      "must be",
-      "must",
-      "must being",
-      "must have"
-    ],
-    [
-      "He avoided ___ asked about the delayed shipment during the call.",
-      "being",
-      "be",
-      "to be",
-      "having"
-    ],
-    [
-      "She was pleased ___ offered the promotion so soon.",
-      "to be",
-      "being",
-      "to being",
-      "be"
-    ],
-    [
-      "The manager insists on ___ informed of any changes immediately.",
-      "being",
-      "be",
-      "to be",
-      "having"
-    ],
-    [
-      "The project is likely ___ delayed again due to staffing issues.",
-      "to be",
-      "being",
-      "to being",
-      "be"
-    ],
-    [
-      "The staff appreciated ___ consulted before the policy was finalized.",
-      "being",
-      "be",
-      "to be",
-      "having"
-    ],
-    [
-      "Candidates can expect ___ contacted within two weeks of the interview.",
-      "to be",
-      "being",
-      "to being",
-      "be"
-    ],
-    [
-      "The equipment risks ___ damaged if it isn't stored properly.",
-      "being",
-      "be",
-      "to be",
-      "having"
-    ],
-    [
-      "The contract needs ___ reviewed by legal before it is signed.",
-      "to be",
-      "being",
-      "to being",
-      "be"
-    ],
-    [
-      "He regretted ___ excluded from the final decision-making meeting.",
-      "being",
-      "be",
-      "to be",
-      "having"
-    ],
-    [
-      "These files could ___ accidentally deleted during the system update.",
-      "have been",
-      "being",
-      "be",
-      "has been"
-    ],
-    [
-      "All applicants must ___ notified of the outcome within thirty days.",
-      "be",
-      "being",
-      "have",
-      "has"
-    ],
-    [
-      "The firm can't risk ___ seen as careless with client data.",
-      "being",
-      "be",
-      "to be",
-      "having"
-    ],
-    [
-      "The new hires are entitled ___ reimbursed for their relocation expenses.",
-      "to be",
-      "being",
-      "to being",
-      "be"
-    ],
-    [
-      "The manager can't stand ___ interrupted while she is presenting.",
-      "being",
-      "be",
-      "to be",
-      "having"
-    ],
-    [
-      "She had her laptop ___ repaired by the IT department.",
-      "repaired",
-      "repair",
-      "repairing",
-      "to repair"
-    ],
-    [
-      "We're getting the office ___ renovated next month.",
-      "renovated",
-      "renovate",
-      "renovating",
-      "to renovate"
-    ],
-    [
-      "It ___ reported that the merger talks have collapsed.",
-      "is",
-      "was",
-      "has",
-      "had"
-    ],
-    [
-      "The merger talks ___ to have collapsed, according to several sources.",
-      "are said",
-      "are telling",
-      "are speaking",
-      "have said"
-    ],
-    [
-      "The CEO ___ to have known about the fraud for months.",
-      "is believed",
-      "is believing",
-      "believes",
-      "has believed"
-    ],
-    [
-      "Our new assistant ___ to be extremely efficient, according to her previous manager.",
-      "is said",
-      "is saying",
-      "says",
-      "has said"
-    ],
-    [
-      "He is supposed ___ the report by Friday, but he hasn't started yet.",
-      "to have finished",
-      "to finish",
-      "finishing",
-      "finished"
-    ],
-    [
-      "The budget cuts are rumored ___ announced at next week's meeting.",
-      "to be",
-      "to being",
-      "being",
-      "be"
-    ],
-    [
-      "The data ___ to have been corrupted during the server migration.",
-      "is thought",
-      "is thinking",
-      "thinks",
-      "has thought"
-    ],
-    [
-      "We had the contract ___ translated into three languages for the overseas partners.",
-      "translated",
-      "translate",
-      "translating",
-      "to translate"
-    ],
-    [
-      "The company is expected ___ its third-quarter results next Tuesday.",
-      "to release",
-      "releasing",
-      "release",
-      "released"
-    ],
-    [
-      "They are getting the contracts ___ notarized before the final signing.",
-      "notarized",
-      "notarize",
-      "notarizing",
-      "to notarize"
-    ],
-    [
-      "She is having her presentation slides ___ redesigned by the marketing team.",
-      "redesigned",
-      "redesign",
-      "redesigning",
-      "to redesign"
-    ],
-    [
-      "The suspect ___ to have fled the country before the investigation began.",
-      "is thought",
-      "is thinking",
-      "thinks",
-      "has thought"
-    ],
-    [
-      "The company's profits ___ to have risen sharply this quarter.",
-      "are reported",
-      "are reporting",
-      "report",
-      "have reported"
-    ],
-    [
-      "We're having the annual report ___ printed by an outside agency this year.",
-      "printed",
-      "print",
-      "printing",
-      "to print"
-    ]
+  "questions": [
+    {
+      "id": "passives-be-done-been-done-being-done_0001",
+      "block": 0,
+      "q": "Every invoice ___ checked before it is approved for payment.",
+      "a": "is",
+      "w": [
+        "was",
+        "will be",
+        "has"
+      ],
+      "why": "✔ <b>is</b>: the present simple passive, for a routine, repeated action.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a general routine. <i>Every invoice was checked yesterday. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future passive, the wrong tense for a stated routine. <i>Every invoice will be checked next week. (future, wrong tense here)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>Every invoice has checked. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0002",
+      "block": 0,
+      "q": "The contract ___ signed by both parties last Friday.",
+      "a": "was",
+      "w": [
+        "is",
+        "will be",
+        "has"
+      ],
+      "why": "✔ <b>was</b>: the past simple passive, matching last Friday.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>The contract is signed last Friday. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future passive, the wrong tense for a past event. <i>The contract will be signed last Friday. (ungrammatical; mixes future with a past time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The contract has signed. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0003",
+      "block": 0,
+      "q": "The new regulations ___ implemented next quarter.",
+      "a": "will be",
+      "w": [
+        "are",
+        "were",
+        "have"
+      ],
+      "why": "✔ <b>will be</b>: the future simple passive, matching next quarter.<br>✘ <b>are</b>: the present simple passive, the wrong tense for a future event. <i>The regulations are implemented next quarter. (less natural for a planned future change)</i><br>✘ <b>were</b>: the past simple passive, the wrong tense for a future event. <i>The regulations were implemented next quarter. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>The regulations have implemented. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0004",
+      "block": 0,
+      "q": "All visitors ___ required to sign in at reception.",
+      "a": "are",
+      "w": [
+        "were",
+        "will be",
+        "have"
+      ],
+      "why": "✔ <b>are</b>: the present simple passive, for a standing rule.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a current, standing rule. <i>All visitors were required to sign in. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current rule. <i>All visitors will be required to sign in. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>All visitors have required to sign in. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0005",
+      "block": 0,
+      "q": "The shipment ___ delayed due to a problem at customs.",
+      "a": "was",
+      "w": [
+        "is",
+        "will be",
+        "has"
+      ],
+      "why": "✔ <b>was</b>: the past simple passive, describing a completed event.<br>✘ <b>is</b>: the present simple passive, less natural here without more context suggesting an ongoing state. <i>The shipment is delayed due to a problem at customs. (also possible as a current state, but was fits a reported past event)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a reported past event. <i>The shipment will be delayed due to customs. (future, wrong tense here)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The shipment has delayed. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0006",
+      "block": 0,
+      "q": "The new product line ___ launched at next month's trade fair.",
+      "a": "will be",
+      "w": [
+        "is",
+        "was",
+        "has"
+      ],
+      "why": "✔ <b>will be</b>: the future simple passive, matching next month.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future event. <i>The product line is launched next month. (less natural for a planned future event)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future event. <i>The product line was launched next month. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The product line has launched. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0007",
+      "block": 0,
+      "q": "Payment ___ accepted in cash, card, or bank transfer at this branch.",
+      "a": "is",
+      "w": [
+        "was",
+        "will be",
+        "has"
+      ],
+      "why": "✔ <b>is</b>: the present simple passive, for a current, standing policy.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a current policy. <i>Payment was accepted in cash. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current policy. <i>Payment will be accepted in cash. (future, wrong tense here)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>Payment has accepted. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0008",
+      "block": 0,
+      "q": "The old equipment ___ replaced as soon as the new budget is approved.",
+      "a": "will be",
+      "w": [
+        "is",
+        "was",
+        "has"
+      ],
+      "why": "✔ <b>will be</b>: the future simple passive, matching the future condition as soon as.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a planned future action. <i>The old equipment is replaced as soon as the budget is approved. (less natural for a future plan)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future action. <i>The old equipment was replaced as soon as the budget is approved. (ungrammatical, mixes tenses)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The old equipment has replaced. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0009",
+      "block": 0,
+      "q": "This building ___ constructed in 1998.",
+      "a": "was",
+      "w": [
+        "is",
+        "will be",
+        "has"
+      ],
+      "why": "✔ <b>was</b>: the past simple passive, matching the past date 1998.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>This building is constructed in 1998. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a past event. <i>This building will be constructed in 1998. (ungrammatical; mixes future with a past date)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>This building has constructed. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0010",
+      "block": 0,
+      "q": "Every application ___ reviewed within five business days.",
+      "a": "is",
+      "w": [
+        "was",
+        "will be",
+        "have"
+      ],
+      "why": "✔ <b>is</b>: the present simple passive, for a standing company policy.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a general policy. <i>Every application was reviewed within five days. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a stated, general policy. <i>Every application will be reviewed within five days. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete, and wrong number; the passive needs be + past participle, not have alone. <i>Every application have reviewed. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0011",
+      "block": 0,
+      "q": "The warehouse ___ relocated to a bigger site next year.",
+      "a": "will be",
+      "w": [
+        "is",
+        "was",
+        "has"
+      ],
+      "why": "✔ <b>will be</b>: the future simple passive, matching next year.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future event. <i>The warehouse is relocated next year. (less natural for a planned future event)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future event. <i>The warehouse was relocated next year. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The warehouse has relocated. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0012",
+      "block": 0,
+      "q": "Confidential files ___ stored in a locked cabinet at all times.",
+      "a": "are",
+      "w": [
+        "were",
+        "will be",
+        "have"
+      ],
+      "why": "✔ <b>are</b>: the present simple passive, for a standing security rule.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a current rule. <i>Confidential files were stored in a locked cabinet. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current rule. <i>Confidential files will be stored in a locked cabinet. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>Confidential files have stored. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0013",
+      "block": 0,
+      "q": "The decision ___ made by the board at yesterday's meeting.",
+      "a": "was",
+      "w": [
+        "is",
+        "will be",
+        "has"
+      ],
+      "why": "✔ <b>was</b>: the past simple passive, matching yesterday.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>The decision is made at yesterday's meeting. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a past event. <i>The decision will be made at yesterday's meeting. (ungrammatical; mixes future with a past time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The decision has made. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0014",
+      "block": 0,
+      "q": "New safety guidelines ___ introduced once the review is complete.",
+      "a": "will be",
+      "w": [
+        "are",
+        "were",
+        "have"
+      ],
+      "why": "✔ <b>will be</b>: the future simple passive, matching the future condition once the review is complete.<br>✘ <b>are</b>: the present simple passive, the wrong tense for a planned future action. <i>New guidelines are introduced once the review is complete. (less natural for a future plan)</i><br>✘ <b>were</b>: the past simple passive, the wrong tense for a future action. <i>New guidelines were introduced once the review is complete. (ungrammatical, mixes tenses)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>New guidelines have introduced. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0015",
+      "block": 0,
+      "q": "The samples ___ tested in our laboratory every batch.",
+      "a": "are",
+      "w": [
+        "were",
+        "will be",
+        "have"
+      ],
+      "why": "✔ <b>are</b>: the present simple passive, for a routine quality process.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a stated routine. <i>The samples were tested every batch last year. (past, wrong tense if not specified)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a stated routine. <i>The samples will be tested every batch. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>The samples have tested. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0016",
+      "block": 0,
+      "q": "The merger ___ announced to staff only last week.",
+      "a": "was",
+      "w": [
+        "is",
+        "will be",
+        "has"
+      ],
+      "why": "✔ <b>was</b>: the past simple passive, matching last week.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a completed past event. <i>The merger is announced last week. (ungrammatical; mixes present with a past time marker)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a past event. <i>The merger will be announced last week. (ungrammatical; mixes future with a past time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The merger has announced. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0017",
+      "block": 0,
+      "q": "A revised proposal ___ submitted by the end of the week.",
+      "a": "will be",
+      "w": [
+        "is",
+        "was",
+        "has"
+      ],
+      "why": "✔ <b>will be</b>: the future simple passive, matching by the end of the week.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future deadline. <i>A revised proposal is submitted by the end of the week. (less natural for a stated future deadline)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future deadline. <i>A revised proposal was submitted by the end of the week. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>A revised proposal has submitted. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0018",
+      "block": 0,
+      "q": "The invoices ___ sent out automatically at the end of each month.",
+      "a": "are",
+      "w": [
+        "were",
+        "will be",
+        "have"
+      ],
+      "why": "✔ <b>are</b>: the present simple passive, for an automated, recurring process.<br>✘ <b>were</b>: the past simple passive, the wrong tense for a current, automated routine. <i>The invoices were sent out automatically. (past, wrong tense here)</i><br>✘ <b>will be</b>: the future simple passive, the wrong tense for a current routine. <i>The invoices will be sent out automatically. (future, wrong tense here)</i><br>✘ <b>have</b>: incomplete; the passive needs be + past participle, not have alone. <i>The invoices have sent. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0019",
+      "block": 0,
+      "q": "The office ___ closed for renovations starting next Monday.",
+      "a": "will be",
+      "w": [
+        "is",
+        "was",
+        "has"
+      ],
+      "why": "✔ <b>will be</b>: the future simple passive, matching starting next Monday.<br>✘ <b>is</b>: the present simple passive, the wrong tense for a future event. <i>The office is closed starting next Monday. (less natural for a planned future event)</i><br>✘ <b>was</b>: the past simple passive, the wrong tense for a future event. <i>The office was closed starting next Monday. (ungrammatical; mixes past with a future time marker)</i><br>✘ <b>has</b>: incomplete; the passive needs be + past participle, not has alone. <i>The office has closed starting next Monday. (ungrammatical passive form)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0020",
+      "block": 1,
+      "q": "The report ___ being reviewed right now by the legal team.",
+      "a": "is",
+      "w": [
+        "was",
+        "has",
+        "had"
+      ],
+      "why": "✔ <b>is</b>: is being + past participle is the present progressive passive, for an action happening right now.<br>✘ <b>was</b>: was being would be the past progressive passive, the wrong tense for right now. <i>The report was being reviewed right now. (mismatched time marker)</i><br>✘ <b>has</b>: has been is the present perfect passive, used for a completed result, not an ongoing action right now. <i>The report has being reviewed right now. (ungrammatical combination)</i><br>✘ <b>had</b>: had been is the past perfect passive, the wrong tense for right now. <i>The report had being reviewed right now. (ungrammatical combination)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0021",
+      "block": 1,
+      "q": "The documents ___ already been signed when I arrived at the office.",
+      "a": "had",
+      "w": [
+        "have",
+        "has",
+        "was"
+      ],
+      "why": "✔ <b>had</b>: had been is the past perfect passive, for an action completed before another past moment.<br>✘ <b>have</b>: have been is the present perfect passive, the wrong tense for a past-before-past sequence. <i>The documents have already been signed when I arrived. (tense mismatch with the past time clause)</i><br>✘ <b>has</b>: wrong number; has been is singular, but documents is plural. <i>The documents has already been signed. (subject-verb mismatch)</i><br>✘ <b>was</b>: incomplete; the past perfect passive needs had been, not was alone. <i>The documents was already signed when I arrived. (missing had, wrong structure)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0022",
+      "block": 1,
+      "q": "All the orders ___ been processed by the end of the day.",
+      "a": "will have",
+      "w": [
+        "have",
+        "had",
+        "are"
+      ],
+      "why": "✔ <b>will have</b>: will have been is the future perfect passive, for an action that will be completed by a future point.<br>✘ <b>have</b>: have been is the present perfect passive, the wrong tense for a future deadline. <i>All the orders have been processed by the end of the day. (less precise for a stated future deadline)</i><br>✘ <b>had</b>: had been is the past perfect passive, the wrong tense for a future deadline. <i>All the orders had been processed by the end of the day. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>are</b>: incomplete; the future perfect passive needs will have been, not are alone. <i>All the orders are been processed by the end of the day. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0023",
+      "block": 1,
+      "q": "The building ___ renovated for the past six months.",
+      "a": "has been being",
+      "w": [
+        "has been",
+        "is being",
+        "was being"
+      ],
+      "why": "✔ <b>has been</b>: has been renovated is the correct present perfect passive here, describing a state that has continued over the stated period.<br>✘ <b>has been being</b>: not a standard English combination; the perfect progressive passive is rarely used this way with renovated. <i>The building has been being renovated for six months. (unnatural, overly complex)</i><br>✘ <b>is being</b>: is being renovated is the present progressive passive, missing the sense of duration given by for the past six months. <i>The building is being renovated for the past six months. (tense doesn't match the stated duration)</i><br>✘ <b>was being</b>: was being renovated is the past progressive passive, the wrong tense for an action continuing up to now. <i>The building was being renovated for the past six months. (wrong tense for a period up to now)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0024",
+      "block": 1,
+      "q": "The machine ___ repaired when the technician finally arrived.",
+      "a": "was being",
+      "w": [
+        "is being",
+        "had been",
+        "has been"
+      ],
+      "why": "✔ <b>was being</b>: was being repaired is the past progressive passive, for an action in progress at that past moment.<br>✘ <b>is being</b>: is being repaired is the present progressive passive, the wrong tense for a past moment. <i>The machine is being repaired when the technician arrived. (tense mismatch)</i><br>✘ <b>had been</b>: had been repaired is the past perfect passive, implying the repair was already finished, the wrong meaning here. <i>The machine had been repaired when the technician arrived. (implies it was already fixed, different meaning)</i><br>✘ <b>has been</b>: has been repaired is the present perfect passive, the wrong tense for a clearly past sequence. <i>The machine has been repaired when the technician arrived. (tense mismatch)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0025",
+      "block": 1,
+      "q": "The new policy ___ discussed at every meeting since it was introduced.",
+      "a": "has been",
+      "w": [
+        "was being",
+        "had been",
+        "is being"
+      ],
+      "why": "✔ <b>has been</b>: has been discussed is the present perfect passive, for a repeated action continuing up to now.<br>✘ <b>was being</b>: was being discussed is the past progressive passive, the wrong tense for an action continuing up to now. <i>The policy was being discussed since it was introduced. (tense mismatch with since)</i><br>✘ <b>had been</b>: had been discussed is the past perfect passive, the wrong tense for an action continuing up to now. <i>The policy had been discussed since it was introduced. (wrong tense for a period up to now)</i><br>✘ <b>is being</b>: is being discussed is the present progressive passive, which doesn't fit the ongoing, repeated sense given by since. <i>The policy is being discussed since it was introduced. (tense mismatch)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0026",
+      "block": 1,
+      "q": "The figures ___ double-checked before they were submitted to the board.",
+      "a": "had been",
+      "w": [
+        "have been",
+        "has been",
+        "was being"
+      ],
+      "why": "✔ <b>had been</b>: had been double-checked is the past perfect passive, for an action completed before another past action.<br>✘ <b>have been</b>: have been double-checked is the present perfect passive, the wrong tense for a sequence entirely in the past. <i>The figures have been double-checked before they were submitted. (tense mismatch)</i><br>✘ <b>has been</b>: wrong number; has been is singular, but figures is plural. <i>The figures has been double-checked. (subject-verb mismatch)</i><br>✘ <b>was being</b>: was being double-checked is the past progressive passive, suggesting an ongoing action, not a completed one before another past event. <i>The figures was being double-checked before submission. (wrong tense and number)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0027",
+      "block": 1,
+      "q": "The system ___ upgraded as we speak, so please don't log in right now.",
+      "a": "is being",
+      "w": [
+        "was being",
+        "has been",
+        "had been"
+      ],
+      "why": "✔ <b>is being</b>: is being upgraded is the present progressive passive, for an action happening right now.<br>✘ <b>was being</b>: was being upgraded is the past progressive passive, the wrong tense for right now. <i>The system was being upgraded right now. (mismatched time marker)</i><br>✘ <b>has been</b>: has been upgraded is the present perfect passive, for a completed result, not an action in progress right now. <i>The system has been upgraded as we speak. (wrong tense for an ongoing action)</i><br>✘ <b>had been</b>: had been upgraded is the past perfect passive, the wrong tense for right now. <i>The system had been upgraded right now. (ungrammatical combination)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0028",
+      "block": 1,
+      "q": "By the time the auditors arrive, all the files ___ organized.",
+      "a": "will have been",
+      "w": [
+        "have been",
+        "had been",
+        "are being"
+      ],
+      "why": "✔ <b>will have been</b>: will have been organized is the future perfect passive, for an action completed before a future point.<br>✘ <b>have been</b>: have been organized is the present perfect passive, the wrong tense for a future deadline. <i>All the files have been organized by the time they arrive. (less precise for a future deadline)</i><br>✘ <b>had been</b>: had been organized is the past perfect passive, the wrong tense for a future deadline. <i>All the files had been organized by the time they arrive. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>are being</b>: are being organized is the present progressive passive, the wrong tense for a completed future action. <i>All the files are being organized by the time they arrive. (wrong tense)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0029",
+      "block": 1,
+      "q": "The client's complaint ___ handled while the manager was on leave.",
+      "a": "was being",
+      "w": [
+        "is being",
+        "had been",
+        "has been"
+      ],
+      "why": "✔ <b>was being</b>: was being handled is the past progressive passive, for an action in progress during that past period.<br>✘ <b>is being</b>: is being handled is the present progressive passive, the wrong tense for a past period. <i>The complaint is being handled while the manager was on leave. (tense mismatch)</i><br>✘ <b>had been</b>: had been handled is the past perfect passive, implying it was already finished, a different meaning than being in progress. <i>The complaint had been handled while the manager was on leave. (implies it was already resolved, different meaning)</i><br>✘ <b>has been</b>: has been handled is the present perfect passive, the wrong tense for a clearly past period. <i>The complaint has been handled while the manager was on leave. (tense mismatch)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0030",
+      "block": 1,
+      "q": "The new hires ___ trained for two weeks before they start on the floor.",
+      "a": "will have been",
+      "w": [
+        "have been",
+        "had been",
+        "are being"
+      ],
+      "why": "✔ <b>will have been</b>: will have been trained is the future perfect passive, for an action completed before a future point.<br>✘ <b>have been</b>: have been trained is the present perfect passive, the wrong tense for a future deadline expressed with before they start. <i>The new hires have been trained before they start. (less precise for a stated future sequence)</i><br>✘ <b>had been</b>: had been trained is the past perfect passive, the wrong tense for a future deadline. <i>The new hires had been trained before they start. (ungrammatical; mixes past with a future sequence)</i><br>✘ <b>are being</b>: are being trained is the present progressive passive, the wrong tense for a completed future action. <i>The new hires are being trained before they start. (wrong tense)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0031",
+      "block": 1,
+      "q": "The lobby ___ redecorated at the moment, so please use the side entrance.",
+      "a": "is being",
+      "w": [
+        "was being",
+        "has been",
+        "had been"
+      ],
+      "why": "✔ <b>is being</b>: is being redecorated is the present progressive passive, for an action happening at the moment.<br>✘ <b>was being</b>: was being redecorated is the past progressive passive, the wrong tense for at the moment. <i>The lobby was being redecorated at the moment. (mismatched time marker)</i><br>✘ <b>has been</b>: has been redecorated is the present perfect passive, for a completed result, not an ongoing action right now. <i>The lobby has been redecorated at the moment. (wrong tense for an ongoing action)</i><br>✘ <b>had been</b>: had been redecorated is the past perfect passive, the wrong tense for at the moment. <i>The lobby had been redecorated at the moment. (ungrammatical combination)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0032",
+      "block": 1,
+      "q": "The accounts ___ reconciled by the time the new finance director joined.",
+      "a": "had been",
+      "w": [
+        "have been",
+        "will have been",
+        "are being"
+      ],
+      "why": "✔ <b>had been</b>: had been reconciled is the past perfect passive, for an action completed before another past moment, here the director joining.<br>✘ <b>have been</b>: have been reconciled is the present perfect passive, the wrong tense for a past-before-past sequence. <i>The accounts have been reconciled by the time the director joined. (tense mismatch)</i><br>✘ <b>will have been</b>: will have been reconciled is the future perfect passive, the wrong tense for a past sequence. <i>The accounts will have been reconciled by the time the director joined. (ungrammatical; mixes future with a past sequence)</i><br>✘ <b>are being</b>: are being reconciled is the present progressive passive, the wrong tense entirely. <i>The accounts are being reconciled by the time the director joined. (wrong tense)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0033",
+      "block": 1,
+      "q": "The presentation ___ finalized by the time you arrive tomorrow morning.",
+      "a": "will have been",
+      "w": [
+        "has been",
+        "had been",
+        "is being"
+      ],
+      "why": "✔ <b>will have been</b>: will have been finalized is the future perfect passive, for an action completed before a future point.<br>✘ <b>has been</b>: has been finalized is the present perfect passive, the wrong tense for a future deadline. <i>The presentation has been finalized by tomorrow morning. (less precise for a stated future deadline)</i><br>✘ <b>had been</b>: had been finalized is the past perfect passive, the wrong tense for a future deadline. <i>The presentation had been finalized by tomorrow morning. (ungrammatical; mixes past with a future deadline)</i><br>✘ <b>is being</b>: is being finalized is the present progressive passive, the wrong tense for a completed future action. <i>The presentation is being finalized by tomorrow morning. (wrong tense)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0034",
+      "block": 1,
+      "q": "The hallway carpets ___ cleaned while the office was closed for the holidays.",
+      "a": "were being",
+      "w": [
+        "are being",
+        "have been",
+        "had been"
+      ],
+      "why": "✔ <b>were being</b>: were being cleaned is the past progressive passive, for an action in progress during that past period.<br>✘ <b>are being</b>: are being cleaned is the present progressive passive, the wrong tense for a past, closed period. <i>The carpets are being cleaned while the office was closed. (tense mismatch)</i><br>✘ <b>have been</b>: have been cleaned is the present perfect passive, the wrong tense for a clearly past period. <i>The carpets have been cleaned while the office was closed. (tense mismatch)</i><br>✘ <b>had been</b>: had been cleaned is the past perfect passive, implying it was already finished before that period, a different meaning than being in progress. <i>The carpets had been cleaned while the office was closed. (implies it was already done, different meaning)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0035",
+      "block": 1,
+      "q": "The warehouse inventory ___ counted twice a year, usually in June and December.",
+      "a": "is",
+      "w": [
+        "was",
+        "has been",
+        "is being"
+      ],
+      "why": "✔ <b>is</b>: the present simple passive fits best for a stated recurring routine, not a perfect or progressive form.<br>✘ <b>was</b>: the past simple passive, the wrong tense for a current, recurring routine. <i>The warehouse inventory was counted twice a year. (past, wrong tense here)</i><br>✘ <b>has been</b>: has been counted suggests a single completed action or ongoing result, not a stated recurring schedule. <i>The inventory has been counted twice a year. (less natural for a described routine)</i><br>✘ <b>is being</b>: is being counted suggests a single action in progress right now, not a general recurring schedule. <i>The inventory is being counted twice a year. (wrong tense for a routine)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0036",
+      "block": 1,
+      "q": "By next Friday, the new branch ___ open for almost a month.",
+      "a": "will have been",
+      "w": [
+        "has been",
+        "had been",
+        "is being"
+      ],
+      "why": "✔ <b>will have been</b>: will have been open is the future perfect passive, for a state that will have continued up to a future point.<br>✘ <b>has been</b>: has been open is the present perfect, the wrong tense for a point stated in the future. <i>The branch has been open for a month by next Friday. (tense mismatch with by next Friday)</i><br>✘ <b>had been</b>: had been open is the past perfect, the wrong tense for a future reference point. <i>The branch had been open for a month by next Friday. (ungrammatical; mixes past with a future reference)</i><br>✘ <b>is being</b>: is being open is not a standard passive progressive structure with this adjective-like participle. <i>The branch is being open for a month by next Friday. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0037",
+      "block": 2,
+      "q": "All expense reports ___ submitted by Friday at the latest.",
+      "a": "must be",
+      "w": [
+        "must being",
+        "must",
+        "must have"
+      ],
+      "why": "✔ <b>must be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>must being</b>: not a valid passive structure; a modal is followed by be, not being. <i>All reports must being submitted. (ungrammatical)</i><br>✘ <b>must</b>: incomplete; a modal passive needs be + past participle, not must alone. <i>All reports must submitted. (missing be)</i><br>✘ <b>must have</b>: must have submitted would mean a deduction about the past, the wrong meaning for a future deadline. <i>All reports must have submitted by Friday. (wrong meaning, a deduction, not an instruction)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0038",
+      "block": 2,
+      "q": "This issue ___ resolved before the client notices it.",
+      "a": "should be",
+      "w": [
+        "should being",
+        "should",
+        "should has"
+      ],
+      "why": "✔ <b>should be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>should being</b>: not a valid passive structure; a modal is followed by be, not being. <i>This issue should being resolved. (ungrammatical)</i><br>✘ <b>should</b>: incomplete; a modal passive needs be + past participle, not should alone. <i>This issue should resolved. (missing be)</i><br>✘ <b>should has</b>: not a standard English combination; should is followed by have, not has, and even should have would mean criticism about the past here, a different meaning. <i>This issue should has resolved. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0039",
+      "block": 2,
+      "q": "The new system ___ have been tested more thoroughly before launch.",
+      "a": "should",
+      "w": [
+        "should be",
+        "should being",
+        "should has"
+      ],
+      "why": "✔ <b>should</b>: should have been tested is the correct past modal passive, expressing criticism about an insufficient past action.<br>✘ <b>should be</b>: should be tested refers to the present or future, not criticism about a completed past action. <i>The new system should be tested more thoroughly. (present/future meaning, not criticism of the past)</i><br>✘ <b>should being</b>: not a valid passive structure. <i>The new system should being tested. (ungrammatical)</i><br>✘ <b>should has</b>: not a standard English combination; the correct form is should have, never should has. <i>The new system should has tested. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0040",
+      "block": 2,
+      "q": "The budget ___ approved by the finance committee before any funds are released.",
+      "a": "must be",
+      "w": [
+        "must",
+        "must being",
+        "must have"
+      ],
+      "why": "✔ <b>must be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>must</b>: incomplete; a modal passive needs be + past participle, not must alone. <i>The budget must approved. (missing be)</i><br>✘ <b>must being</b>: not a valid passive structure; a modal is followed by be, not being. <i>The budget must being approved. (ungrammatical)</i><br>✘ <b>must have</b>: must have approved would mean a deduction about the past, the wrong meaning for a required future step. <i>The budget must have approved before funds are released. (wrong meaning, a deduction, not a requirement)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0041",
+      "block": 2,
+      "q": "He avoided ___ asked about the delayed shipment during the call.",
+      "a": "being",
+      "w": [
+        "be",
+        "to be",
+        "having"
+      ],
+      "why": "✔ <b>being</b>: avoid is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow avoid; avoid needs a gerund. <i>He avoided be asked. (ungrammatical)</i><br>✘ <b>to be</b>: avoid is never followed by a to-infinitive. <i>He avoided to be asked. (ungrammatical)</i><br>✘ <b>having</b>: having asked would be an active perfect gerund, not the passive form needed here. <i>He avoided having asked. (wrong voice, active rather than passive)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0042",
+      "block": 2,
+      "q": "She was pleased ___ offered the promotion so soon.",
+      "a": "to be",
+      "w": [
+        "being",
+        "to being",
+        "be"
+      ],
+      "why": "✔ <b>to be</b>: pleased is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow pleased in this structure. <i>She was pleased being offered the promotion. (less natural; pleased usually takes a to-infinitive)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>She was pleased to being offered the promotion. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after pleased. <i>She was pleased be offered the promotion. (ungrammatical, missing to)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0043",
+      "block": 2,
+      "q": "The manager insists on ___ informed of any changes immediately.",
+      "a": "being",
+      "w": [
+        "be",
+        "to be",
+        "having"
+      ],
+      "why": "✔ <b>being</b>: a preposition like on is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which cannot follow a preposition like on. <i>The manager insists on be informed. (ungrammatical)</i><br>✘ <b>to be</b>: a to-infinitive cannot directly follow the preposition on in this pattern. <i>The manager insists on to be informed. (ungrammatical)</i><br>✘ <b>having</b>: having informed would be an active perfect gerund, the wrong voice for this meaning. <i>The manager insists on having informed. (wrong voice, active rather than passive)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0044",
+      "block": 2,
+      "q": "The project is likely ___ delayed again due to staffing issues.",
+      "a": "to be",
+      "w": [
+        "being",
+        "to being",
+        "be"
+      ],
+      "why": "✔ <b>to be</b>: likely is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow likely in this structure. <i>The project is likely being delayed again. (changes the meaning to an ongoing action, not a prediction)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The project is likely to being delayed. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after likely. <i>The project is likely be delayed. (ungrammatical, missing to)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0045",
+      "block": 2,
+      "q": "The staff appreciated ___ consulted before the policy was finalized.",
+      "a": "being",
+      "w": [
+        "be",
+        "to be",
+        "having"
+      ],
+      "why": "✔ <b>being</b>: appreciate is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow appreciate; it needs a gerund. <i>The staff appreciated be consulted. (ungrammatical)</i><br>✘ <b>to be</b>: appreciate is not typically followed by a to-infinitive. <i>The staff appreciated to be consulted. (ungrammatical)</i><br>✘ <b>having</b>: having consulted would be an active perfect gerund, the wrong voice for this meaning. <i>The staff appreciated having consulted. (wrong voice, active rather than passive)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0046",
+      "block": 2,
+      "q": "Candidates can expect ___ contacted within two weeks of the interview.",
+      "a": "to be",
+      "w": [
+        "being",
+        "to being",
+        "be"
+      ],
+      "why": "✔ <b>to be</b>: expect is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow expect in this structure. <i>Candidates can expect being contacted. (less natural; expect usually takes a to-infinitive)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>Candidates can expect to being contacted. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after expect. <i>Candidates can expect be contacted. (ungrammatical, missing to)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0047",
+      "block": 2,
+      "q": "The equipment risks ___ damaged if it isn't stored properly.",
+      "a": "being",
+      "w": [
+        "be",
+        "to be",
+        "having"
+      ],
+      "why": "✔ <b>being</b>: risk is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow risk; it needs a gerund. <i>The equipment risks be damaged. (ungrammatical)</i><br>✘ <b>to be</b>: risk is not typically followed by a to-infinitive in this sense. <i>The equipment risks to be damaged. (ungrammatical)</i><br>✘ <b>having</b>: having damaged would be an active perfect gerund, the wrong voice for this meaning. <i>The equipment risks having damaged. (wrong voice, active rather than passive)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0048",
+      "block": 2,
+      "q": "The contract needs ___ reviewed by legal before it is signed.",
+      "a": "to be",
+      "w": [
+        "being",
+        "to being",
+        "be"
+      ],
+      "why": "✔ <b>to be</b>: need is typically followed by a to-infinitive, and the passive infinitive is to be + past participle.<br>✘ <b>being</b>: a gerund, which doesn't naturally follow need in this common structure. <i>The contract needs being reviewed. (less standard; needs to be is more natural here)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The contract needs to being reviewed. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after needs. <i>The contract needs be reviewed. (ungrammatical, missing to)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0049",
+      "block": 2,
+      "q": "He regretted ___ excluded from the final decision-making meeting.",
+      "a": "being",
+      "w": [
+        "be",
+        "to be",
+        "having"
+      ],
+      "why": "✔ <b>being</b>: regret is followed by a gerund when referring to a past event, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow regret in this sense; it needs a gerund. <i>He regretted be excluded. (ungrammatical)</i><br>✘ <b>to be</b>: regretted to be would be used only before announcing bad news, a very different, formal pattern not matching here. <i>He regretted to be excluded. (wrong structure for this meaning)</i><br>✘ <b>having</b>: having excluded would be an active perfect gerund, the wrong voice for this meaning. <i>He regretted having excluded. (wrong voice, active rather than passive)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0050",
+      "block": 2,
+      "q": "These files could ___ accidentally deleted during the system update.",
+      "a": "have been",
+      "w": [
+        "being",
+        "be",
+        "has been"
+      ],
+      "why": "✔ <b>have been</b>: could have been deleted is a past modal passive, expressing a possible past event.<br>✘ <b>being</b>: not a valid structure after could in this sense; the passive after a past modal needs have been, not being. <i>These files could being deleted. (ungrammatical)</i><br>✘ <b>be</b>: could be deleted refers to a present or future possibility, not specifically a past event during the update. <i>These files could be deleted during the update. (less precise, present/future meaning)</i><br>✘ <b>has been</b>: not a standard English combination; a modal is followed by have, not has, regardless of the subject. <i>These files could has been deleted. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0051",
+      "block": 2,
+      "q": "All applicants must ___ notified of the outcome within thirty days.",
+      "a": "be",
+      "w": [
+        "being",
+        "have",
+        "has"
+      ],
+      "why": "✔ <b>be</b>: a modal in the passive is formed with modal + be + past participle.<br>✘ <b>being</b>: not a valid passive structure; a modal is followed by be, not being. <i>All applicants must being notified. (ungrammatical)</i><br>✘ <b>have</b>: incomplete; this would need have been, not have alone, to form a valid past modal passive. <i>All applicants must have notified. (ungrammatical, missing been)</i><br>✘ <b>has</b>: not a standard English combination; a modal is never followed by has. <i>All applicants must has notified. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0052",
+      "block": 2,
+      "q": "The firm can't risk ___ seen as careless with client data.",
+      "a": "being",
+      "w": [
+        "be",
+        "to be",
+        "having"
+      ],
+      "why": "✔ <b>being</b>: risk is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow risk; it needs a gerund. <i>The firm can't risk be seen as careless. (ungrammatical)</i><br>✘ <b>to be</b>: risk is not typically followed by a to-infinitive in this sense. <i>The firm can't risk to be seen as careless. (ungrammatical)</i><br>✘ <b>having</b>: having seen would be an active perfect gerund, the wrong voice for this meaning. <i>The firm can't risk having seen as careless. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0053",
+      "block": 2,
+      "q": "The new hires are entitled ___ reimbursed for their relocation expenses.",
+      "a": "to be",
+      "w": [
+        "being",
+        "to being",
+        "be"
+      ],
+      "why": "✔ <b>to be</b>: be entitled + to be + past participle is the correct passive infinitive pattern.<br>✘ <b>being</b>: a gerund, which doesn't fit the to-infinitive pattern required after entitled. <i>The new hires are entitled being reimbursed. (ungrammatical)</i><br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The new hires are entitled to being reimbursed. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after entitled. <i>The new hires are entitled be reimbursed. (ungrammatical, missing to)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0054",
+      "block": 2,
+      "q": "The manager can't stand ___ interrupted while she is presenting.",
+      "a": "being",
+      "w": [
+        "be",
+        "to be",
+        "having"
+      ],
+      "why": "✔ <b>being</b>: can't stand is followed by a gerund, and the passive gerund is being + past participle.<br>✘ <b>be</b>: a bare infinitive, which doesn't follow stand in this sense; it needs a gerund. <i>The manager can't stand be interrupted. (ungrammatical)</i><br>✘ <b>to be</b>: stand is not typically followed by a to-infinitive in this sense. <i>The manager can't stand to be interrupted. (less standard; being is more natural after can't stand)</i><br>✘ <b>having</b>: having interrupted would be an active perfect gerund, the wrong voice for this meaning. <i>The manager can't stand having interrupted. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0055",
+      "block": 3,
+      "q": "She had her laptop ___ repaired by the IT department.",
+      "a": "repaired",
+      "w": [
+        "repair",
+        "repairing",
+        "to repair"
+      ],
+      "why": "✔ <b>repaired</b>: have something + past participle is the causative passive, meaning someone else did it for her.<br>✘ <b>repair</b>: a bare infinitive; the causative passive needs the past participle, not the base form. <i>She had her laptop repair. (ungrammatical passive causative)</i><br>✘ <b>repairing</b>: a gerund, which doesn't fit this causative structure. <i>She had her laptop repairing. (ungrammatical, implies something else)</i><br>✘ <b>to repair</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>She had her laptop to repair. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0056",
+      "block": 3,
+      "q": "We're getting the office ___ renovated next month.",
+      "a": "renovated",
+      "w": [
+        "renovate",
+        "renovating",
+        "to renovate"
+      ],
+      "why": "✔ <b>renovated</b>: get something + past participle is another common causative passive form.<br>✘ <b>renovate</b>: a bare infinitive; the causative passive needs the past participle. <i>We're getting the office renovate. (ungrammatical)</i><br>✘ <b>renovating</b>: a gerund, which doesn't fit this causative structure. <i>We're getting the office renovating. (changes the meaning)</i><br>✘ <b>to renovate</b>: a to-infinitive doesn't fit the causative passive pattern with get. <i>We're getting the office to renovate. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0057",
+      "block": 3,
+      "q": "It ___ reported that the merger talks have collapsed.",
+      "a": "is",
+      "w": [
+        "was",
+        "has",
+        "had"
+      ],
+      "why": "✔ <b>is</b>: it + is + reported is the standard passive reporting structure, introducing a general statement.<br>✘ <b>was</b>: also possible, but is is the more common, neutral choice when the exact time isn't specified and the news feels current. <i>It was reported that the talks have collapsed. (also grammatical, but less neutral without more context)</i><br>✘ <b>has</b>: incomplete; the reporting passive needs be + past participle, not has alone. <i>It has reported that the talks have collapsed. (ungrammatical, wrong voice)</i><br>✘ <b>had</b>: incomplete; the reporting passive needs be + past participle, not had alone. <i>It had reported that the talks have collapsed. (ungrammatical, wrong voice)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0058",
+      "block": 3,
+      "q": "The merger talks ___ to have collapsed, according to several sources.",
+      "a": "are said",
+      "w": [
+        "are telling",
+        "are speaking",
+        "have said"
+      ],
+      "why": "✔ <b>are said</b>: be said + to-infinitive is a passive reporting structure, meaning people say this.<br>✘ <b>are telling</b>: tell is not typically used in this passive reporting pattern with to-infinitive. <i>The talks are telling to have collapsed. (ungrammatical)</i><br>✘ <b>are speaking</b>: speak is not typically used in this passive reporting pattern. <i>The talks are speaking to have collapsed. (ungrammatical)</i><br>✘ <b>have said</b>: wrong voice; this is active, meaning the talks themselves said something, a nonsensical meaning here. <i>The talks have said to have collapsed. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0059",
+      "block": 3,
+      "q": "The CEO ___ to have known about the fraud for months.",
+      "a": "is believed",
+      "w": [
+        "is believing",
+        "believes",
+        "has believed"
+      ],
+      "why": "✔ <b>is believed</b>: be believed + to-infinitive is a passive reporting structure, meaning people believe this.<br>✘ <b>is believing</b>: believe is rarely used in the progressive, and this form doesn't fit the reporting pattern. <i>The CEO is believing to have known. (ungrammatical)</i><br>✘ <b>believes</b>: active voice, meaning the CEO believes something himself, a different meaning than being the subject of others' belief. <i>The CEO believes to have known about the fraud. (wrong voice, different meaning)</i><br>✘ <b>has believed</b>: active voice, the wrong voice for this reporting structure. <i>The CEO has believed to have known about the fraud. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0060",
+      "block": 3,
+      "q": "Our new assistant ___ to be extremely efficient, according to her previous manager.",
+      "a": "is said",
+      "w": [
+        "is saying",
+        "says",
+        "has said"
+      ],
+      "why": "✔ <b>is said</b>: be said + to-infinitive is a passive reporting structure, meaning people say this about her.<br>✘ <b>is saying</b>: active progressive, meaning she herself is saying something, a different meaning. <i>The assistant is saying to be efficient. (wrong voice, nonsensical)</i><br>✘ <b>says</b>: active voice, meaning she says something herself, not that others describe her this way. <i>The assistant says to be efficient. (wrong voice, different meaning)</i><br>✘ <b>has said</b>: active voice, the wrong voice for this reporting structure. <i>The assistant has said to be efficient. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0061",
+      "block": 3,
+      "q": "He is supposed ___ the report by Friday, but he hasn't started yet.",
+      "a": "to have finished",
+      "w": [
+        "to finish",
+        "finishing",
+        "finished"
+      ],
+      "why": "✔ <b>to have finished</b>: be supposed + to have + past participle expresses an expectation about something that should already be done.<br>✘ <b>to finish</b>: to finish alone expresses a simple expectation about the future, not specifically that it should already be done by now. <i>He is supposed to finish the report by Friday. (also grammatical, but less precise about the missed expectation)</i><br>✘ <b>finishing</b>: a gerund, which doesn't fit directly after supposed. <i>He is supposed finishing the report. (ungrammatical)</i><br>✘ <b>finished</b>: a bare past participle, which doesn't fit directly after supposed without to have. <i>He is supposed finished the report. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0062",
+      "block": 3,
+      "q": "The budget cuts are rumored ___ announced at next week's meeting.",
+      "a": "to be",
+      "w": [
+        "to being",
+        "being",
+        "be"
+      ],
+      "why": "✔ <b>to be</b>: be rumored + to be + past participle is the correct passive reporting pattern.<br>✘ <b>to being</b>: not a standard English combination; to is followed by the base form be, not being. <i>The cuts are rumored to being announced. (ungrammatical)</i><br>✘ <b>being</b>: a gerund alone, which doesn't follow the to-infinitive pattern needed after rumored. <i>The cuts are rumored being announced. (ungrammatical)</i><br>✘ <b>be</b>: a bare infinitive without to, which doesn't fit after rumored. <i>The cuts are rumored be announced. (ungrammatical, missing to)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0063",
+      "block": 3,
+      "q": "The data ___ to have been corrupted during the server migration.",
+      "a": "is thought",
+      "w": [
+        "is thinking",
+        "thinks",
+        "has thought"
+      ],
+      "why": "✔ <b>is thought</b>: be thought + to have been + past participle is a passive reporting structure about a past event.<br>✘ <b>is thinking</b>: think is rarely used in the progressive, and this form doesn't fit the reporting pattern. <i>The data is thinking to have been corrupted. (ungrammatical)</i><br>✘ <b>thinks</b>: active voice, meaning the data itself thinks something, a nonsensical meaning. <i>The data thinks to have been corrupted. (wrong voice, nonsensical)</i><br>✘ <b>has thought</b>: active voice, the wrong voice for this reporting structure. <i>The data has thought to have been corrupted. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0064",
+      "block": 3,
+      "q": "We had the contract ___ translated into three languages for the overseas partners.",
+      "a": "translated",
+      "w": [
+        "translate",
+        "translating",
+        "to translate"
+      ],
+      "why": "✔ <b>translated</b>: have something + past participle is the causative passive, meaning someone else did the translation.<br>✘ <b>translate</b>: a bare infinitive; the causative passive needs the past participle. <i>We had the contract translate. (ungrammatical)</i><br>✘ <b>translating</b>: a gerund, which doesn't fit this causative structure. <i>We had the contract translating. (changes the meaning)</i><br>✘ <b>to translate</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>We had the contract to translate. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0065",
+      "block": 3,
+      "q": "The company is expected ___ its third-quarter results next Tuesday.",
+      "a": "to release",
+      "w": [
+        "releasing",
+        "release",
+        "released"
+      ],
+      "why": "✔ <b>to release</b>: be expected + to-infinitive is the standard passive reporting pattern about a future action.<br>✘ <b>releasing</b>: a gerund, which doesn't fit this reporting pattern after expected. <i>The company is expected releasing its results. (ungrammatical)</i><br>✘ <b>release</b>: a bare infinitive without to, which doesn't fit after expected. <i>The company is expected release its results. (ungrammatical, missing to)</i><br>✘ <b>released</b>: a bare past participle, the wrong form; expected needs to release here, an active-style infinitive, not the passive form. <i>The company is expected released its results. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0066",
+      "block": 3,
+      "q": "They are getting the contracts ___ notarized before the final signing.",
+      "a": "notarized",
+      "w": [
+        "notarize",
+        "notarizing",
+        "to notarize"
+      ],
+      "why": "✔ <b>notarized</b>: get something + past participle is a causative passive form, meaning someone else notarizes them.<br>✘ <b>notarize</b>: a bare infinitive; the causative passive needs the past participle. <i>They are getting the contracts notarize. (ungrammatical)</i><br>✘ <b>notarizing</b>: a gerund, which doesn't fit this causative structure. <i>They are getting the contracts notarizing. (changes the meaning)</i><br>✘ <b>to notarize</b>: a to-infinitive doesn't fit the causative passive pattern with get. <i>They are getting the contracts to notarize. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0067",
+      "block": 3,
+      "q": "She is having her presentation slides ___ redesigned by the marketing team.",
+      "a": "redesigned",
+      "w": [
+        "redesign",
+        "redesigning",
+        "to redesign"
+      ],
+      "why": "✔ <b>redesigned</b>: have something + past participle is the causative passive, meaning someone else does the redesign.<br>✘ <b>redesign</b>: a bare infinitive; the causative passive needs the past participle. <i>She is having her slides redesign. (ungrammatical)</i><br>✘ <b>redesigning</b>: a gerund, which doesn't fit this causative structure. <i>She is having her slides redesigning. (changes the meaning)</i><br>✘ <b>to redesign</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>She is having her slides to redesign. (ungrammatical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0068",
+      "block": 3,
+      "q": "The suspect ___ to have fled the country before the investigation began.",
+      "a": "is thought",
+      "w": [
+        "is thinking",
+        "thinks",
+        "has thought"
+      ],
+      "why": "✔ <b>is thought</b>: be thought + to have + past participle is a passive reporting structure about a past event.<br>✘ <b>is thinking</b>: think is rarely used in the progressive, and this form doesn't fit the reporting pattern. <i>The suspect is thinking to have fled. (ungrammatical)</i><br>✘ <b>thinks</b>: active voice, meaning the suspect thinks something himself, a nonsensical meaning here. <i>The suspect thinks to have fled the country. (wrong voice, nonsensical)</i><br>✘ <b>has thought</b>: active voice, the wrong voice for this reporting structure. <i>The suspect has thought to have fled. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0069",
+      "block": 3,
+      "q": "The company's profits ___ to have risen sharply this quarter.",
+      "a": "are reported",
+      "w": [
+        "are reporting",
+        "report",
+        "have reported"
+      ],
+      "why": "✔ <b>are reported</b>: be reported + to have + past participle is a passive reporting structure about a past trend.<br>✘ <b>are reporting</b>: active progressive, meaning the profits themselves are reporting something, a nonsensical meaning. <i>The profits are reporting to have risen. (wrong voice, nonsensical)</i><br>✘ <b>report</b>: active voice, meaning the profits themselves report something, also nonsensical. <i>The profits report to have risen sharply. (wrong voice, nonsensical)</i><br>✘ <b>have reported</b>: active voice, the wrong voice for this reporting structure. <i>The profits have reported to have risen sharply. (wrong voice, nonsensical)</i>"
+    },
+    {
+      "id": "passives-be-done-been-done-being-done_0070",
+      "block": 3,
+      "q": "We're having the annual report ___ printed by an outside agency this year.",
+      "a": "printed",
+      "w": [
+        "print",
+        "printing",
+        "to print"
+      ],
+      "why": "✔ <b>printed</b>: have something + past participle is the causative passive, meaning an outside agency does the printing.<br>✘ <b>print</b>: a bare infinitive; the causative passive needs the past participle. <i>We're having the report print. (ungrammatical)</i><br>✘ <b>printing</b>: a gerund, which doesn't fit this causative structure. <i>We're having the report printing. (changes the meaning)</i><br>✘ <b>to print</b>: a to-infinitive doesn't fit the causative passive pattern with have. <i>We're having the report to print. (ungrammatical)</i>"
+    }
   ]
 }

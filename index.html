@@ -132,6 +132,7 @@ h3{margin:1.2em 0 .4em}
 let RULES = {};
 let rulesStatus = "loading"; // "loading" | "ready" | "error"
 let rulesErrorMsg = "";
+const RULES_CACHE_KEY = "toeicRulesCache_v2";
 
 function extractRuleSlugFromPath(filePath) {
   const filename = (filePath || "").split("/").pop().replace(/\.json$/i, "");
@@ -206,21 +207,27 @@ function getBlockIndices(ruleName, bIdx) {
   return out;
 }
 
-function ensureRuleContainer(ruleName) {
+function ensureRuleContainer(ruleName, slugHint = "") {
   if (!RULES[ruleName]) {
     RULES[ruleName] = {
+      id: slugHint || normalizeRuleKey(ruleName) || "rule",
       type: "full",
       rule: ruleName,
       tip: "",
       full: "",
       blocks: [],
       parts: [],
+      qIds: [],
       q: [],
       why: [],
       map: []
     };
   }
   const rObj = RULES[ruleName];
+  if (typeof rObj.id !== "string" || !rObj.id.trim()) {
+    rObj.id = slugHint || normalizeRuleKey(ruleName) || "rule";
+  }
+  if (!Array.isArray(rObj.qIds)) rObj.qIds = [];
   if (!Array.isArray(rObj.q)) rObj.q = [];
   if (!Array.isArray(rObj.why)) rObj.why = [];
   if (!Array.isArray(rObj.map)) rObj.map = [];
@@ -229,8 +236,122 @@ function ensureRuleContainer(ruleName) {
   return rObj;
 }
 
+function resolveBatchBlockString(rawVal, partsList, fallbackStr = "0") {
+  if (rawVal === undefined || rawVal === null || rawVal === "") return fallbackStr;
+  if (typeof rawVal === "number" || /^\d+$/.test(String(rawVal))) {
+    return String(rawVal);
+  }
+  if (Array.isArray(partsList)) {
+    const foundPartIdx = partsList.findIndex(
+      p => String(p).toLowerCase() === String(rawVal).toLowerCase()
+    );
+    return String(foundPartIdx >= 0 ? foundPartIdx : 0);
+  }
+  return String(rawVal);
+}
+
+function normalizeQuestionRecord(item, idx, ruleId, rawWhy, rawMap, rawQIds, partsList, defaultBlockStr = "0") {
+  if (item && typeof item === "object" && !Array.isArray(item)) {
+    const wArr = Array.isArray(item.w) ? item.w : [];
+    const whyVal = typeof item.why === "string"
+      ? item.why
+      : (Array.isArray(rawWhy) && rawWhy[idx] !== undefined && rawWhy[idx] !== null ? String(rawWhy[idx]) : "");
+    const rawBlock = item.block !== undefined && item.block !== null
+      ? item.block
+      : (Array.isArray(rawMap) ? rawMap[idx] : undefined);
+    const blockStr = resolveBatchBlockString(rawBlock, partsList, defaultBlockStr);
+    const qId = (typeof item.id === "string" && item.id.trim())
+      ? item.id.trim()
+      : ((Array.isArray(rawQIds) && typeof rawQIds[idx] === "string" && rawQIds[idx].trim())
+          ? rawQIds[idx].trim()
+          : `${ruleId}_${idx}`);
+    return {
+      qId,
+      blockStr,
+      whyVal,
+      tuple: [
+        String(item.q ?? ""),
+        String(item.a ?? ""),
+        String(wArr[0] ?? ""),
+        String(wArr[1] ?? ""),
+        String(wArr[2] ?? ""),
+        whyVal
+      ]
+    };
+  }
+
+  const arr = Array.isArray(item) ? item : [];
+  const whyVal = (arr[5] !== undefined && arr[5] !== null && arr[5] !== "")
+    ? String(arr[5])
+    : (Array.isArray(rawWhy) && rawWhy[idx] !== undefined && rawWhy[idx] !== null ? String(rawWhy[idx]) : "");
+  const rawBlock = Array.isArray(rawMap) ? rawMap[idx] : undefined;
+  const blockStr = resolveBatchBlockString(rawBlock, partsList, defaultBlockStr);
+  const qId = (Array.isArray(rawQIds) && typeof rawQIds[idx] === "string" && rawQIds[idx].trim())
+    ? rawQIds[idx].trim()
+    : `${ruleId}_${idx}`;
+
+  return {
+    qId,
+    blockStr,
+    whyVal,
+    tuple: [
+      String(arr[0] ?? ""),
+      String(arr[1] ?? ""),
+      String(arr[2] ?? ""),
+      String(arr[3] ?? ""),
+      String(arr[4] ?? ""),
+      whyVal
+    ]
+  };
+}
+
+function normalizeFullRuleData(data, slug, ruleName) {
+  const { questions: rawQuestions, q: rawQ, why: rawWhy, map: rawMapInput, qIds: rawQIds, ...restData } = data || {};
+  const ruleId = (data && typeof data.id === "string" && data.id.trim())
+    ? data.id.trim()
+    : (slug || normalizeRuleKey(ruleName) || "rule");
+  const blocks = Array.isArray(data?.blocks) ? data.blocks.slice() : [];
+  const parts = Array.isArray(data?.parts) ? data.parts.slice() : [];
+  const normMapInput = normalizeMap(rawMapInput);
+
+  const sourceList = (Array.isArray(rawQuestions) && rawQuestions.length > 0)
+    ? rawQuestions
+    : (Array.isArray(rawQ) ? rawQ : []);
+
+  const q = [];
+  const why = [];
+  const map = [];
+  const qIds = [];
+
+  sourceList.forEach((item, idx) => {
+    const rec = normalizeQuestionRecord(item, idx, ruleId, rawWhy, normMapInput, rawQIds, parts, "0");
+    q.push(rec.tuple);
+    why.push(rec.whyVal);
+    map.push(rec.blockStr);
+    qIds.push(rec.qId);
+  });
+
+  return {
+    ...restData,
+    id: ruleId,
+    rule: ruleName,
+    tip: typeof data?.tip === "string" ? data.tip : "",
+    full: typeof data?.full === "string" ? data.full : "",
+    blocks,
+    parts,
+    qIds,
+    q,
+    why,
+    map
+  };
+}
+
 function appendBatchToRule(ruleObj, batchData) {
-  if (!batchData || !Array.isArray(batchData.q) || !batchData.q.length) return;
+  if (!batchData) return;
+  const sourceList = (Array.isArray(batchData.questions) && batchData.questions.length > 0)
+    ? batchData.questions
+    : (Array.isArray(batchData.q) ? batchData.q : []);
+  if (!sourceList.length) return;
 
   if (Array.isArray(batchData.blocks) && batchData.blocks.length > ruleObj.blocks.length) {
     for (let b = ruleObj.blocks.length; b < batchData.blocks.length; b++) {
@@ -243,35 +364,34 @@ function appendBatchToRule(ruleObj, batchData) {
     }
   }
 
-  const hasMap = ruleObj.map.length > 0 || Array.isArray(batchData.map);
+  const ruleId = (typeof ruleObj.id === "string" && ruleObj.id.trim())
+    ? ruleObj.id.trim()
+    : (normalizeRuleKey(ruleObj.rule) || "rule");
+  const normBatchMap = normalizeMap(batchData.map);
   const defaultPart = batchData.part !== undefined ? String(batchData.part) : "0";
 
-  batchData.q.forEach((qItem, idx) => {
-    ruleObj.q.push(qItem);
+  sourceList.forEach((qItem, idx) => {
+    const targetIdx = ruleObj.q.length;
+    const rec = normalizeQuestionRecord(
+      qItem,
+      idx,
+      ruleId,
+      batchData.why,
+      normBatchMap,
+      batchData.qIds,
+      ruleObj.parts,
+      defaultPart
+    );
+    const effectiveId = (qItem && typeof qItem === "object" && !Array.isArray(qItem) && typeof qItem.id === "string" && qItem.id.trim())
+      ? qItem.id.trim()
+      : ((Array.isArray(batchData.qIds) && typeof batchData.qIds[idx] === "string" && batchData.qIds[idx].trim())
+          ? batchData.qIds[idx].trim()
+          : `${ruleId}_${targetIdx}`);
 
-    const whyVal =
-      (Array.isArray(batchData.why) && batchData.why[idx] !== undefined && batchData.why[idx] !== null)
-        ? batchData.why[idx]
-        : (Array.isArray(qItem) && qItem[5] !== undefined && qItem[5] !== null ? qItem[5] : "");
-    ruleObj.why.push(whyVal);
-
-    if (hasMap) {
-      let mapVal = defaultPart;
-      if (Array.isArray(batchData.map) && batchData.map[idx] !== undefined && batchData.map[idx] !== null) {
-        const rawMap = batchData.map[idx];
-        if (typeof rawMap === "number" || /^\d+$/.test(String(rawMap))) {
-          mapVal = String(rawMap);
-        } else if (Array.isArray(ruleObj.parts)) {
-          const foundPartIdx = ruleObj.parts.findIndex(
-            p => String(p).toLowerCase() === String(rawMap).toLowerCase()
-          );
-          mapVal = String(foundPartIdx >= 0 ? foundPartIdx : 0);
-        } else {
-          mapVal = String(rawMap);
-        }
-      }
-      ruleObj.map.push(mapVal);
-    }
+    ruleObj.q.push(rec.tuple);
+    ruleObj.why.push(rec.whyVal);
+    ruleObj.map.push(rec.blockStr);
+    ruleObj.qIds.push(effectiveId);
   });
 }
 
@@ -319,17 +439,11 @@ async function loadRules() {
         ? data.rule.trim()
         : slug;
 
-      nextRules[ruleName] = {
-        ...data,
-        rule: ruleName,
-        q: Array.isArray(data?.q) ? data.q.slice() : [],
-        why: Array.isArray(data?.why) ? data.why.slice() : [],
-        map: normalizeMap(data?.map),
-        blocks: Array.isArray(data?.blocks) ? data.blocks.slice() : [],
-        parts: Array.isArray(data?.parts) ? data.parts.slice() : []
-      };
+      const normalized = normalizeFullRuleData(data, slug, ruleName);
+      nextRules[ruleName] = normalized;
 
       slugToRuleName.set(normalizeRuleKey(slug), ruleName);
+      slugToRuleName.set(normalizeRuleKey(normalized.id), ruleName);
       slugToRuleName.set(normalizeRuleKey(ruleName), ruleName);
     }
 
@@ -337,6 +451,9 @@ async function loadRules() {
 
     for (const { filePath, data } of batchEntries) {
       const slug = extractRuleSlugFromPath(filePath);
+      const explicitId = (data && typeof data.id === "string" && data.id.trim())
+        ? data.id.trim()
+        : "";
       const explicitRule = (data && typeof data.rule === "string" && data.rule.trim())
         ? data.rule.trim()
         : "";
@@ -345,24 +462,29 @@ async function loadRules() {
         : "";
 
       const matchedName =
+        slugToRuleName.get(normalizeRuleKey(explicitId)) ||
         slugToRuleName.get(normalizeRuleKey(explicitSlug)) ||
         slugToRuleName.get(normalizeRuleKey(explicitRule)) ||
         slugToRuleName.get(normalizeRuleKey(slug)) ||
         explicitRule ||
         slug;
 
-      const targetRuleObj = ensureRuleContainer(matchedName);
+      const targetRuleObj = ensureRuleContainer(matchedName, explicitId || explicitSlug || slug);
       slugToRuleName.set(normalizeRuleKey(slug), matchedName);
+      slugToRuleName.set(normalizeRuleKey(targetRuleObj.id), matchedName);
       slugToRuleName.set(normalizeRuleKey(matchedName), matchedName);
       appendBatchToRule(targetRuleObj, data);
     }
 
-    try { localStorage.setItem("toeicRulesCache", JSON.stringify(RULES)); } catch (e) {}
+    try {
+      localStorage.removeItem("toeicRulesCache");
+      localStorage.setItem(RULES_CACHE_KEY, JSON.stringify(RULES));
+    } catch (e) {}
     rulesStatus = "ready";
     rulesErrorMsg = "";
   } catch (err) {
     try {
-      const cached = localStorage.getItem("toeicRulesCache");
+      const cached = localStorage.getItem(RULES_CACHE_KEY);
       if (cached) {
         RULES = JSON.parse(cached);
         rulesStatus = "ready";
@@ -640,7 +762,14 @@ function translateRuleExplanationToFr(htmlOrText) {
     ["Present vs Past time markers", "Marqueurs présent vs passé"],
     ["Perfect time markers (for/since/yet/already)", "Marqueurs des temps parfaits (for/since/yet/already)"],
     ["Future & deadline markers (by/until/within)", "Marqueurs futur et échéance (by/until/within)"],
-    ["Mixed TOEIC time traps", "Pièges temporels mixtes au TOEIC"]
+    ["Mixed TOEIC time traps", "Pièges temporels mixtes au TOEIC"],
+    ["Time markers & duration (for, since, ago, during, while, by, until)", "Marqueurs temporels et durée (for, since, ago, during, while, by, until)"],
+    ["There is / There are & It is", "There is / There are et It is"],
+    ["Can, could & be able to (ability, permission & deduction)", "Can, could et be able to (capacité, permission et déduction)"],
+    ["Modal verbs: obligation, advice & deduction", "Verbes modaux : obligation, conseil et déduction"],
+    ["Mixed TOEIC traps", "Pièges mixtes du TOEIC"],
+    ["Common TOEIC Traps", "Pièges fréquents au TOEIC"],
+    ["Common TOEIC traps", "Pièges fréquents au TOEIC"]
   ];
   for (const [enStr, frStr] of phraseMap) {
     out = out.split(enStr).join(frStr);
@@ -1123,21 +1252,89 @@ function renderCurrentScreen() {
 }
 
 function getP() { try { return JSON.parse(localStorage.getItem("toeicStats")) || {}; } catch (e) { return {}; } }
+
+function getQuestionId(ruleName, qIdx) {
+  const rObj = RULES[ruleName];
+  if (rObj && Array.isArray(rObj.qIds) && typeof rObj.qIds[qIdx] === "string" && rObj.qIds[qIdx].trim()) {
+    return rObj.qIds[qIdx].trim();
+  }
+  const slug = (rObj && typeof rObj.id === "string" && rObj.id.trim())
+    ? rObj.id.trim()
+    : (normalizeRuleKey(ruleName) || "rule");
+  return `${slug}_${qIdx}`;
+}
+
+function getRawQuestionStatEntry(ruleStatsObj, ruleName, qIdx) {
+  if (!ruleStatsObj || typeof ruleStatsObj !== "object") return undefined;
+  const qId = getQuestionId(ruleName, qIdx);
+  if (ruleStatsObj[qId] !== undefined) {
+    return Array.isArray(ruleStatsObj[qId]) ? ruleStatsObj[qId] : undefined;
+  }
+  const legacyKey = String(qIdx);
+  if (/^\d+$/.test(legacyKey) && qId !== legacyKey && Array.isArray(ruleStatsObj[legacyKey])) {
+    return ruleStatsObj[legacyKey];
+  }
+  return undefined;
+}
+
+function syncQuestionStatRow(qId, x) {
+  if (!currentUser || !currentUser.id || !qId) return;
+  if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+  try {
+    sb.from("user_question_stats")
+      .upsert(
+        {
+          user_id: currentUser.id,
+          question_id: qId,
+          attempts: x[0],
+          correct: x[1],
+          last_ok: Boolean(x[2]),
+          history: x[3],
+          updated_at: new Date().toISOString()
+        },
+        { onConflict: "user_id,question_id" }
+      )
+      .then(() => {}, () => {});
+  } catch (e) {}
+}
+
 function record(r, k, ok) {
   const p = getP(), s = (p[r] = p[r] || {});
-  const x = Array.isArray(s[k]) ? s[k] : [0, 0, 0, []];
-  if (!Array.isArray(x[3])) x[3] = [];
+  const qId = getQuestionId(r, k);
+  const legacyKey = String(k);
+  const isLegacyNumeric = /^\d+$/.test(legacyKey) && qId !== legacyKey;
+  const existing = s[qId] !== undefined
+    ? (Array.isArray(s[qId]) ? s[qId] : null)
+    : (isLegacyNumeric && Array.isArray(s[legacyKey]) ? s[legacyKey] : null);
+
+  const x = existing
+    ? [
+        Number(existing[0] || 0),
+        Number(existing[1] || 0),
+        Number(existing[2] ? 1 : 0),
+        Array.isArray(existing[3]) ? existing[3].slice() : []
+      ]
+    : [0, 0, 0, []];
+
   x[0]++;
   x[1] += ok ? 1 : 0;
   x[2] = ok ? 1 : 0;
   x[3].push(ok ? 1 : 0);
   if (x[3].length > 20) x[3] = x[3].slice(-20);
-  s[k] = x;
-  try { localStorage.setItem("toeicStats", JSON.stringify(p)); setPendingSync(true); syncPush();} catch (e) {}
+  s[qId] = x;
+  if (isLegacyNumeric && Object.prototype.hasOwnProperty.call(s, legacyKey)) {
+    delete s[legacyKey];
+  }
+  try {
+    localStorage.setItem("toeicStats", JSON.stringify(p));
+    setPendingSync(true);
+    syncPush();
+  } catch (e) {}
+  syncQuestionStatRow(qId, x);
 }
 
 function getQuestionStats(ruleName, qIdx) {
-  const entry = (getP()[ruleName] || {})[qIdx];
+  const entry = getRawQuestionStatEntry(getP()[ruleName], ruleName, qIdx);
   if (!Array.isArray(entry) || !entry[0]) {
     return { attempts: 0, correct: 0, lastOk: null, acc: 0, hist: [], struggleScore: -1 };
   }
@@ -1206,6 +1403,9 @@ function resetProgress() {
       localStorage.removeItem("toeicHistory");
       setPendingSync(true);
       syncPush();
+      if (currentUser && currentUser.id && navigator.onLine) {
+        sb.from("user_question_stats").delete().eq("user_id", currentUser.id).then(() => {}, () => {});
+      }
     } catch (e) {}
     scrollPositions.home = 0;
     home(false);
@@ -1216,7 +1416,7 @@ function stat(r, part) {
   const s = getP()[r] || {}, map = RULES[r].map, o = { n: 0, seen: 0, ok: 0, a: 0, c: 0 };
   RULES[r].q.forEach((_, k) => {
     if (part !== undefined && (map ? map[k] : 0) != part) return;
-    const x = s[k]; o.n++;
+    const x = getRawQuestionStatEntry(s, r, k); o.n++;
     if (x) { o.seen++; o.ok += x[2]; o.a += x[0]; o.c += x[1]; }
   });
   return o;
@@ -1376,7 +1576,7 @@ function getPracticeRecommendations() {
       let attempts = 0;
       let correct = 0;
       for (const idx of indices) {
-        const entry = ruleStats[idx];
+        const entry = getRawQuestionStatEntry(ruleStats, r, idx);
         if (entry) {
           attempts += Number(entry[0] || 0);
           correct += Number(entry[1] || 0);
@@ -1632,7 +1832,7 @@ function start(names, specificBlock = null) {
       const bIdx = getQuestionBlock(r, k);
       if (specificBlock !== null && specificBlock !== undefined && bIdx !== specificBlock) return;
       candidates.push({
-        r, k, q,
+        r, k, qId: getQuestionId(r, k), q,
         opts: shuffle([q[1], q[2], q[3], q[4]])
       });
     });
@@ -2065,7 +2265,7 @@ function getRuleBaselinePct(ruleName) {
   let attempts = 0;
   let correct = 0;
   qList.forEach((_, idx) => {
-    const entry = s[idx];
+    const entry = getRawQuestionStatEntry(s, ruleName, idx);
     if (entry) {
       attempts += Number(entry[0] || 0);
       correct += Number(entry[1] || 0);
@@ -2083,7 +2283,7 @@ function getBlockBaselinePct(ruleName, blockIdx) {
   let correct = 0;
   qList.forEach((_, idx) => {
     if (getQuestionBlock(ruleName, idx) !== blockIdx) return;
-    const entry = s[idx];
+    const entry = getRawQuestionStatEntry(s, ruleName, idx);
     if (entry) {
       attempts += Number(entry[0] || 0);
       correct += Number(entry[1] || 0);

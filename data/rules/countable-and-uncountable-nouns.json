@@ -1,7 +1,9 @@
 {
+  "id": "countable-and-uncountable-nouns",
   "type": "full",
   "rule": "Countable and uncountable nouns",
   "tip": "Countable nouns can be counted and have a plural (one chair, two chairs): use many, few, a few, fewer. Uncountable nouns have no plural and take a singular verb (furniture, advice, information, news, equipment, luggage, research, traffic): use much, little, a little, less.",
+  "full": "<h3>Countable and uncountable nouns: the full rule</h3>\n<p>Countable nouns can be counted and take a plural: one problem, two problems. Uncountable nouns have no plural and take a singular verb: furniture, advice, information, news, equipment, luggage, research, traffic, progress, machinery, knowledge, homework, debris.</p>\n<p><b>1. much / many / little / few</b></p>\n<ul><li><i>much</i> and <i>little</i> go with uncountable nouns: <i>much time, little evidence.</i></li><li><i>many</i> and <i>few</i> go with countable plurals: <i>many candidates, few complaints.</i></li></ul>\n<p><b>2. some / any / no / several / a number of</b></p>\n<ul><li><i>some</i> in positive statements, <i>any</i> in negatives and questions.</li><li><i>a number of</i> + plural noun takes a plural verb: <i>A number of issues need attention.</i> <i>the amount of</i> + uncountable noun takes a singular verb: <i>The amount of work is huge.</i></li></ul>\n<p><b>3. Uncountable nouns that look plural</b></p>\n<ul><li><i>furniture, advice, information, news, equipment, luggage, research, traffic, progress, machinery, debris</i> have no plural and take a singular verb: <i>The news is good.</i> <i>This equipment is old.</i></li></ul>\n<p><b>4. Fewer vs less; measure words</b></p>\n<ul><li><i>fewer</i> + countable plural: <i>fewer errors.</i> <i>less</i> + uncountable: <i>less time.</i></li><li>Measure words turn an uncountable noun into something countable: <i>a piece of advice, a loaf of bread, a sheet of paper.</i></li></ul>",
   "blocks": [
     "much / many / little / few",
     "some / any / no / several / a number of",
@@ -14,570 +16,846 @@
     "3. Uncountable nouns that look plural",
     "4. Fewer vs less; measure words"
   ],
-  "map": "0000000000000000001111111111111111112222222222222222223333333333333333",
-  "why": [
-    "✔ <b>much</b>: used with uncountable nouns like time.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We don't have many minutes left. (minutes is countable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns, not time in this sense. <i>We don't have few time left. (ungrammatical)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>We don't have a few time left. (ungrammatical)</i>",
-    "✔ <b>many</b>: used in questions with countable plural nouns like staff members.<br>✘ <b>much</b>: used with uncountable nouns, not a countable group like staff. <i>How much staff does it employ? (less natural for a countable group)</i><br>✘ <b>little</b>: means almost none, and doesn't fit this question form. <i>How little staff does it employ? (ungrammatical)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>How a little staff does it employ? (ungrammatical)</i>",
-    "✔ <b>little</b>: used with uncountable nouns like evidence, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>There are very few evidence. (ungrammatical, evidence is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>There is a few evidence. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There is very many evidence. (ungrammatical)</i>",
-    "✔ <b>a few</b>: means a small but positive number, used with countable nouns like candidates.<br>✘ <b>a little</b>: used with uncountable nouns, not a countable group like candidates. <i>Only a little candidates passed. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns. <i>Only much candidates passed. (ungrammatical)</i><br>✘ <b>little</b>: means almost none, and is used with uncountable nouns. <i>Only little candidates passed. (ungrammatical)</i>",
-    "✔ <b>little</b>: used with the uncountable noun experience, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>She has few experience. (ungrammatical, experience is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>She has a few experience. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>She has many experience. (ungrammatical)</i>",
-    "✔ <b>a little</b>: means a small but positive amount, used with the uncountable noun budget.<br>✘ <b>a few</b>: used with countable plural nouns, not uncountable ones. <i>We still have a few budget left. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We still have many budget left. (ungrammatical)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>We still have few budget left. (ungrammatical)</i>",
-    "✔ <b>much</b>: used in questions with the uncountable noun feedback.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>How many feedback did you receive? (ungrammatical, feedback is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>How few feedback did you receive? (unusual phrasing)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>How a few feedback did you receive? (ungrammatical)</i>",
-    "✔ <b>few</b>: means almost none, used with countable plural nouns like employees.<br>✘ <b>little</b>: used with uncountable nouns, not a countable group like employees. <i>Very little employees volunteered. (ungrammatical)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>Very a little employees volunteered. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns. <i>Very much employees volunteered. (ungrammatical)</i>",
-    "✔ <b>much</b>: used with the uncountable noun room (meaning space).<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There aren't many room left. (ungrammatical, room meaning space is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>There isn't few room left. (ungrammatical)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>There isn't a few room left. (ungrammatical)</i>",
-    "✔ <b>fewer</b>: the comparative of few, used with countable plural nouns like applications.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>The firm received less applications. (commonly heard, but grammatically applications is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>The firm received a little applications. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in this comparative sense. <i>The firm received much applications. (ungrammatical)</i>",
-    "✔ <b>little</b>: used with the uncountable noun information, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>We have few information. (ungrammatical, information is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>We have a few information. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We have many information. (ungrammatical)</i>",
-    "✔ <b>Few</b>: means almost none, used with countable plural nouns like departments.<br>✘ <b>Little</b>: used with uncountable nouns, not a countable group like departments. <i>Little departments reported a decrease. (ungrammatical)</i><br>✘ <b>A little</b>: means a small amount, used with uncountable nouns. <i>A little departments reported a decrease. (ungrammatical)</i><br>✘ <b>Much</b>: used with uncountable nouns, not countable plural nouns. <i>Much departments reported a decrease. (ungrammatical)</i>",
-    "✔ <b>much</b>: used in questions with the uncountable noun luggage.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>How many luggage are you bringing? (ungrammatical, luggage is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>How few luggage are you bringing? (unusual phrasing)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>How a few luggage are you bringing? (ungrammatical)</i>",
-    "✔ <b>a few</b>: means a small but positive number, used with countable nouns like suppliers.<br>✘ <b>a little</b>: used with uncountable nouns, not a countable group like suppliers. <i>Only a little suppliers met the standards. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns. <i>Only much suppliers met the standards. (ungrammatical)</i><br>✘ <b>little</b>: means almost none, and is used with uncountable nouns. <i>Only little suppliers met the standards. (ungrammatical)</i>",
-    "✔ <b>little</b>: used with the uncountable noun furniture, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>There are few furniture left. (ungrammatical, furniture is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>There is a few furniture left. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There is many furniture left. (ungrammatical)</i>",
-    "✔ <b>a little</b>: means a small but positive amount, used with the uncountable noun progress.<br>✘ <b>a few</b>: used with countable plural nouns, not uncountable ones. <i>We've made a few progress. (ungrammatical, progress is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We've made many progress. (ungrammatical)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>We've made few progress. (ungrammatical)</i>",
-    "✔ <b>Few</b>: means almost none, used with countable plural nouns like clients.<br>✘ <b>Little</b>: used with uncountable nouns, not a countable group like clients. <i>Little clients complained. (ungrammatical)</i><br>✘ <b>A little</b>: means a small amount, used with uncountable nouns. <i>A little clients complained. (ungrammatical)</i><br>✘ <b>Much</b>: used with uncountable nouns, not countable plural nouns. <i>Much clients complained. (ungrammatical)</i>",
-    "✔ <b>much</b>: used in questions with the uncountable noun advice.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>How many advice did the consultant give? (ungrammatical, advice is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>How few advice did the consultant give? (unusual phrasing)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>How a few advice did the consultant give? (ungrammatical)</i>",
-    "✔ <b>some</b>: used in positive statements with uncountable nouns like coffee.<br>✘ <b>any</b>: usually used in negatives and questions, not positive statements like this. <i>There is any coffee left. (ungrammatical in this context)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not uncountable ones. <i>There is several coffee left. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not uncountable ones. <i>There is a number of coffee left. (ungrammatical)</i>",
-    "✔ <b>any</b>: used in negative statements with uncountable nouns like information.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>We don't have some information yet. (unusual in a plain negative)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not uncountable ones. <i>We don't have several information yet. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not uncountable ones. <i>We don't have a number of information yet. (ungrammatical)</i>",
-    "✔ <b>have</b>: a number of takes a plural verb, since it refers to several employees.<br>✘ <b>has</b>: a singular verb, which doesn't match the plural meaning of a number of. <i>A number of employees has raised concerns. (subject-verb mismatch)</i><br>✘ <b>is</b>: a singular verb, incorrect here. <i>A number of employees is raising concerns. (subject-verb mismatch)</i><br>✘ <b>was</b>: a singular past verb, incorrect here. <i>A number of employees was raising concerns. (subject-verb mismatch)</i>",
-    "✔ <b>has</b>: the amount of takes a singular verb, since amount refers to an uncountable quantity.<br>✘ <b>have</b>: a plural verb, which doesn't match the singular meaning of the amount of. <i>The amount of paperwork have increased. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>The amount of paperwork are increasing. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The amount of paperwork were increasing. (subject-verb mismatch)</i>",
-    "✔ <b>several</b>: means more than two, used with countable plural nouns like complaints.<br>✘ <b>a great deal of</b>: used with uncountable nouns, not countable plural ones like complaints. <i>We received a great deal of complaints. (ungrammatical, complaints is countable)</i><br>✘ <b>any</b>: usually used in negatives and questions, not a positive statement like this. <i>We received any complaints this month. (unusual in a plain positive statement)</i><br>✘ <b>no</b>: would mean zero complaints, the opposite meaning here. <i>We received no complaints this month. (opposite meaning)</i>",
-    "✔ <b>any</b>: used in negative statements with the uncountable noun reason here.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>There isn't some reason to delay. (unusual in a plain negative)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not a single uncountable idea here. <i>There isn't several reason to delay. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not an uncountable idea here. <i>There isn't a number of reason to delay. (ungrammatical)</i>",
-    "✔ <b>money</b>: a great deal of is used with uncountable nouns like money.<br>✘ <b>dollars</b>: a countable plural noun, which doesn't follow a great deal of in this pattern. <i>A great deal of dollars has been invested. (mismatched quantifier)</i><br>✘ <b>employees</b>: a countable plural noun, unrelated to the amount invested. <i>A great deal of employees has been invested. (nonsensical)</i><br>✘ <b>hours</b>: a countable plural noun, which doesn't follow a great deal of in this pattern. <i>A great deal of hours has been invested. (mismatched quantifier)</i>",
-    "✔ <b>Several</b>: means more than two, used with countable plural nouns like proposals.<br>✘ <b>Much</b>: used with uncountable nouns, not countable plural ones like proposals. <i>Much of the proposals were approved. (ungrammatical, proposals is countable)</i><br>✘ <b>A great deal of</b>: used with uncountable nouns, not countable plural ones like proposals. <i>A great deal of the proposals were approved. (ungrammatical)</i><br>✘ <b>Little</b>: used with uncountable nouns, not countable plural ones like proposals. <i>Little of the proposals were approved. (ungrammatical)</i>",
-    "✔ <b>any</b>: typically used in questions with countable plural nouns like questions.<br>✘ <b>some</b>: usually used in questions only to offer something, not to ask generally like this. <i>Do you have some questions? (less natural as a general, open question)</i><br>✘ <b>no</b>: would mean zero questions, and doesn't fit a question form. <i>Do you have no questions? (changes the meaning, implying none expected)</i><br>✘ <b>several</b>: means more than two, and is grammatically possible but less natural as a general open question. <i>Do you have several questions? (assumes more than two already)</i>",
-    "✔ <b>no</b>: expresses a clear absence of time, matching the negative meaning of the sentence.<br>✘ <b>any</b>: needs a negative verb (wasn't) to work this way, not was. <i>There was any time to review it. (ungrammatical with a positive verb)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable noun time here. <i>There was several time to review it. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not the uncountable noun time here. <i>There was a number of time to review it. (ungrammatical)</i>",
-    "✔ <b>still need</b>: a number of takes a plural verb, since it refers to several issues.<br>✘ <b>still needs</b>: a singular verb, which doesn't match the plural meaning of a number of. <i>A number of issues still needs to be resolved. (subject-verb mismatch)</i><br>✘ <b>still is</b>: a singular verb, incorrect here. <i>A number of issues still is unresolved. (subject-verb mismatch)</i><br>✘ <b>still was</b>: a singular past verb, incorrect here. <i>A number of issues still was unresolved. (subject-verb mismatch)</i>",
-    "✔ <b>is</b>: the amount of takes a singular verb, since amount refers to an uncountable quantity.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular meaning of the amount of. <i>The amount of time we have left are very limited. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb, incorrect here. <i>The amount of time we have left have very limited. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The amount of time we have left were very limited. (subject-verb mismatch)</i>",
-    "✔ <b>no</b>: expresses a clear absence of evidence in a plain positive statement.<br>✘ <b>any</b>: typically needs a negative verb (don't have) to express absence this way. <i>We have any evidence that it's working. (ungrammatical with a positive verb)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable noun evidence. <i>We have several evidence that it's working. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not the uncountable noun evidence. <i>We have a number of evidence that it's working. (ungrammatical)</i>",
-    "✔ <b>any</b>: typically used in questions with uncountable nouns like chance.<br>✘ <b>some</b>: usually used in questions only to offer something, less natural for a general question. <i>Is there some chance it will arrive? (less natural as a general question)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable noun chance. <i>Is there several chance it will arrive? (ungrammatical)</i><br>✘ <b>no</b>: would mean zero chance, and sounds unnatural as a direct question. <i>Is there no chance it will arrive? (assumes it won't, a different question)</i>",
-    "✔ <b>speakers</b>: several is followed by a plural countable noun.<br>✘ <b>speaker</b>: a singular noun, which doesn't match several, meaning more than two. <i>Several speaker have confirmed. (subject-verb/number mismatch)</i><br>✘ <b>speaking</b>: a gerund, not a noun referring to people here. <i>Several speaking have confirmed. (ungrammatical)</i><br>✘ <b>speak</b>: a bare verb, not a noun here. <i>Several speak have confirmed. (ungrammatical)</i>",
-    "✔ <b>any</b>: used in negative statements with countable plural nouns like seats.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>There aren't some seats left. (unusual in a plain negative)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural ones like seats. <i>There aren't much seats left. (ungrammatical)</i><br>✘ <b>a little</b>: used with uncountable nouns, not countable plural ones like seats. <i>There aren't a little seats left. (ungrammatical)</i>",
-    "✔ <b>candidates</b>: a number of is followed by a plural countable noun.<br>✘ <b>candidate</b>: a singular noun, which doesn't match a number of, implying more than one. <i>A number of candidate have applied. (number mismatch)</i><br>✘ <b>candidacy</b>: an abstract noun for the state of being a candidate, not people. <i>A number of candidacy have applied. (nonsensical)</i><br>✘ <b>candidly</b>: an adverb, not a noun here. <i>A number of candidly have applied. (ungrammatical)</i>",
-    "✔ <b>any</b>: used in negative statements with the uncountable noun response here, meaning none at all.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>We didn't get some response. (unusual in a plain negative)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable idea here. <i>We didn't get several response. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not the uncountable idea here. <i>We didn't get a number of response. (ungrammatical)</i>",
-    "✔ <b>is</b>: furniture is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of furniture. <i>The new furniture are arriving next week. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The new furniture have arrived already. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The new furniture were arriving last week. (subject-verb mismatch)</i>",
-    "✔ <b>is</b>: information is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of information. <i>All of the information are confidential. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>All of the information have been shared. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>All of the information were confidential. (subject-verb mismatch)</i>",
-    "✔ <b>is</b>: equipment is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of equipment. <i>The equipment are checked every month. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The equipment have been checked. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The equipment were checked last year. (subject-verb mismatch)</i>",
-    "✔ <b>advice</b>: the correct uncountable noun form; advice has no plural.<br>✘ <b>advices</b>: not standard English; advice never takes -s. <i>These advices are useful. (ungrammatical)</i><br>✘ <b>advise</b>: a verb meaning to recommend, not the noun here. <i>This advise is useful. (wrong word class)</i><br>✘ <b>advising</b>: a gerund or participle form of the verb advise, not the noun here. <i>This advising is useful. (wrong word class)</i>",
-    "✔ <b>news</b>: the correct uncountable noun; news has no plural form.<br>✘ <b>new</b>: an adjective, not the noun referring to information. <i>The new about the merger spread quickly. (wrong word class)</i><br>✘ <b>newses</b>: not standard English; news never takes -s. <i>The newses about the merger spread quickly. (ungrammatical)</i><br>✘ <b>newest</b>: a superlative adjective, not the noun here. <i>The newest about the merger spread quickly. (wrong word class)</i>",
-    "✔ <b>was</b>: luggage is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of luggage. <i>Her luggage were lost. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>Her luggage have been lost. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>Her luggage are lost. (subject-verb mismatch)</i>",
-    "✔ <b>is</b>: research is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of research. <i>The research are still ongoing. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The research have been ongoing. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The research were still ongoing. (subject-verb mismatch)</i>",
-    "✔ <b>was</b>: traffic is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of traffic. <i>The traffic were unusually heavy. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The traffic have been heavy all week. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>The traffic are heavy this morning. (subject-verb mismatch)</i>",
-    "✔ <b>has been</b>: progress is uncountable and takes a singular verb form.<br>✘ <b>have been</b>: a plural verb form, which doesn't match the singular treatment of progress. <i>Progress have been slower than expected. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>Progress are slower than expected. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>Progress were slower than expected. (subject-verb mismatch)</i>",
-    "✔ <b>was</b>: machinery is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of machinery. <i>All of the machinery were inspected. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>All of the machinery have been inspected. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>All of the machinery are inspected regularly. (subject-verb mismatch)</i>",
-    "✔ <b>advice</b>: the correct uncountable noun; advice has no plural and takes no article alone.<br>✘ <b>advices</b>: not standard English; advice never takes -s. <i>I need some advices on the format. (ungrammatical)</i><br>✘ <b>a advice</b>: advice is uncountable and cannot take the article a directly. <i>I need a advice on the format. (ungrammatical)</i><br>✘ <b>advise</b>: a verb meaning to recommend, not the noun here. <i>I need some advise on the format. (wrong word class)</i>",
-    "✔ <b>was</b>: feedback is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of feedback. <i>The feedback were overwhelmingly positive. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The feedback have been positive. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>The feedback are positive. (subject-verb mismatch)</i>",
-    "✔ <b>equipment</b>: the correct uncountable noun; equipment has no plural form.<br>✘ <b>equipments</b>: not standard English; equipment never takes -s. <i>This piece of equipments needs fixing. (ungrammatical)</i><br>✘ <b>equip</b>: a verb meaning to provide with tools, not the noun here. <i>This piece of equip needs fixing. (wrong word class)</i><br>✘ <b>equipping</b>: a gerund or participle form of the verb equip, not the noun here. <i>This piece of equipping needs fixing. (wrong word class)</i>",
-    "✔ <b>is</b>: policy is a singular countable noun here and takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular subject policy. <i>The company's new policy are under review. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The company's new policy have been reviewed. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The company's new policy were under review. (subject-verb mismatch)</i>",
-    "✔ <b>has</b>: knowledge is uncountable and always takes a singular verb.<br>✘ <b>have</b>: a plural verb form, which doesn't match the singular treatment of knowledge. <i>Scientific knowledge have expanded rapidly. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>Scientific knowledge are expanding rapidly. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>Scientific knowledge were expanding rapidly. (subject-verb mismatch)</i>",
-    "✔ <b>is</b>: here homework is uncountable and takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of homework. <i>The committee's homework are to review the budget. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The committee's homework have been assigned. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The committee's homework were to review the budget. (subject-verb mismatch)</i>",
-    "✔ <b>debris</b>: the correct uncountable noun; debris has no plural form.<br>✘ <b>debrises</b>: not standard English; debris never takes -s. <i>Scattered debrises need to be removed. (ungrammatical)</i><br>✘ <b>a debris</b>: debris is uncountable and cannot take the article a directly. <i>Scattered a debris needs to be removed. (ungrammatical)</i><br>✘ <b>debrising</b>: not a standard English word. <i>Scattered debrising needs to be removed. (ungrammatical)</i>",
-    "✔ <b>is</b>: baggage is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of baggage. <i>All the baggage are screened. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>All the baggage have been screened. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>All the baggage were screened yesterday. (subject-verb mismatch)</i>",
-    "✔ <b>fewer</b>: the comparative of few, used with countable plural nouns like errors.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>The system has resulted in less errors. (commonly heard, but errors is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>The system has resulted in a little errors. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>The system has resulted in much errors. (ungrammatical)</i>",
-    "✔ <b>less</b>: the comparative of little, used with the uncountable noun time.<br>✘ <b>fewer</b>: the comparative of few, used with countable plural nouns, not time. <i>We now spend fewer time on data entry. (ungrammatical, time is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>We now spend a few time on data entry. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We now spend many time on data entry. (ungrammatical)</i>",
-    "✔ <b>fewer</b>: the comparative of few, used with countable plural nouns like attendees.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>There were less attendees this year. (commonly heard, but attendees is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>There were a little attendees this year. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>There were much attendees this year. (ungrammatical)</i>",
-    "✔ <b>a bit of</b>: means a small amount, used with the uncountable noun sugar.<br>✘ <b>a few</b>: means a small number, used with countable nouns, not uncountable ones like sugar. <i>Could I have a few sugar? (ungrammatical, sugar is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>Could I have many sugar? (ungrammatical)</i><br>✘ <b>fewer</b>: the comparative of few, used with countable nouns, not in this simple request. <i>Could I have fewer sugar? (ungrammatical)</i>",
-    "✔ <b>a few</b>: means a small additional number, used with the countable plural noun details.<br>✘ <b>a bit of</b>: used with uncountable nouns, not countable plural ones like details. <i>I'd like a bit of more details. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns like details. <i>I'd like much more details. (ungrammatical, though 'much more' works before an uncountable noun)</i><br>✘ <b>little</b>: means almost none, and doesn't fit this positive request. <i>I'd like little more details. (ungrammatical here)</i>",
-    "✔ <b>loaf</b>: the standard measure word for a whole unit of bread.<br>✘ <b>piece</b>: a general measure word, less specific and less natural than loaf for a whole bread unit. <i>She bought a piece of bread. (means a slice or small portion, not the whole item)</i><br>✘ <b>slice</b>: refers to a single cut portion of bread, not the whole loaf. <i>She bought a slice of bread. (a cut portion, different meaning)</i><br>✘ <b>bit</b>: too informal and vague as the standard measure word for bread. <i>She bought a bit of bread. (vague, not the standard measure word)</i>",
-    "✔ <b>piece</b>: the standard measure word for a single item of information, advice, or news.<br>✘ <b>loaf</b>: the specific measure word for bread, not information. <i>He gave a loaf of information. (ungrammatical)</i><br>✘ <b>slice</b>: the specific measure word for a cut portion, like cake or bread, not information. <i>He gave a slice of information. (unnatural here)</i><br>✘ <b>bit</b>: possible informally, but piece is the standard, more natural measure word in this business context. <i>He gave a bit of information. (less natural in formal writing)</i>",
-    "✔ <b>sheet</b>: the standard measure word for a single flat piece of paper.<br>✘ <b>piece</b>: a general measure word that also works, but sheet is the more precise, natural choice for a single flat paper item here. <i>Could you pass me that piece of paper? (also possible, but less specific than sheet)</i><br>✘ <b>slice</b>: refers to a thin cut portion of something like bread or cake, not paper. <i>Could you pass me that slice of paper? (ungrammatical here)</i><br>✘ <b>loaf</b>: the specific measure word for bread, not paper. <i>Could you pass me that loaf of paper? (ungrammatical)</i>",
-    "✔ <b>a bit of</b>: means a small amount, used with the uncountable noun truth.<br>✘ <b>a few</b>: means a small number, used with countable nouns, not uncountable ones like truth. <i>There's a few truth to what he said. (ungrammatical, truth is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There's many truth to what he said. (ungrammatical)</i><br>✘ <b>fewer</b>: the comparative of few, used with countable nouns, not in this simple statement. <i>There's fewer truth to what he said. (ungrammatical)</i>",
-    "✔ <b>fewer</b>: the comparative of few, used with the countable plural noun requests.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>We've had less requests for refunds. (commonly heard, but requests is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>We've had a little requests for refunds. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>We've had much requests for refunds. (ungrammatical)</i>",
-    "✔ <b>slice</b>: the standard measure word for a single cut portion of cake.<br>✘ <b>loaf</b>: the specific measure word for bread, not cake. <i>He ordered a loaf of cake. (ungrammatical)</i><br>✘ <b>sheet</b>: the specific measure word for flat items like paper, not cake. <i>He ordered a sheet of cake. (unnatural here)</i><br>✘ <b>piece</b>: also acceptable generally, but slice is the more precise, natural choice for a cut portion of cake. <i>He ordered a piece of cake. (also possible, but less specific than slice)</i>",
-    "✔ <b>less</b>: the comparative of little, used with the uncountable noun impact.<br>✘ <b>fewer</b>: the comparative of few, used with countable plural nouns, not uncountable ones like impact. <i>The policy has had fewer impact. (ungrammatical, impact is uncountable here)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>The policy has had a few impact. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>The policy has had many impact. (ungrammatical)</i>",
-    "✔ <b>copy</b>: the natural word for a reproduced document, not a measure word for an uncountable quantity.<br>✘ <b>piece</b>: a general measure word, but not the natural choice when referring to a document reproduction. <i>Can I get a piece of that chart? (unnatural, suggests a fragment, not a copy)</i><br>✘ <b>slice</b>: refers to a cut portion, unrelated to a document. <i>Can I get a slice of that chart? (ungrammatical here)</i><br>✘ <b>loaf</b>: the specific measure word for bread, unrelated to a document. <i>Can I get a loaf of that chart? (ungrammatical)</i>",
-    "✔ <b>a bit of</b>: means a small amount, used with the uncountable noun progress.<br>✘ <b>a few</b>: means a small number, used with countable nouns, not uncountable ones like progress. <i>There's been a few progress. (ungrammatical, progress is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There's been many progress. (ungrammatical)</i><br>✘ <b>fewer</b>: the comparative of few, used with countable nouns, not in this simple statement. <i>There's been fewer progress. (ungrammatical)</i>",
-    "✔ <b>fewer</b>: the comparative of few, used with the countable plural noun complaints.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>We're seeing less customer complaints. (commonly heard, but complaints is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>We're seeing a little customer complaints. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>We're seeing much customer complaints. (ungrammatical)</i>",
-    "✔ <b>piece</b>: the standard measure word for a single item of feedback, advice, or news.<br>✘ <b>loaf</b>: the specific measure word for bread, not feedback. <i>She gave a loaf of feedback. (ungrammatical)</i><br>✘ <b>slice</b>: the specific measure word for a cut portion, like cake or bread, not feedback. <i>She gave a slice of feedback. (unnatural here)</i><br>✘ <b>bit</b>: possible informally, but piece is the standard, more natural measure word in this context. <i>She gave a bit of feedback. (less natural in formal writing)</i>"
-  ],
-  "full": "<h3>Countable and uncountable nouns: the full rule</h3>\n<p>Countable nouns can be counted and take a plural: one problem, two problems. Uncountable nouns have no plural and take a singular verb: furniture, advice, information, news, equipment, luggage, research, traffic, progress, machinery, knowledge, homework, debris.</p>\n<p><b>1. much / many / little / few</b></p>\n<ul><li><i>much</i> and <i>little</i> go with uncountable nouns: <i>much time, little evidence.</i></li><li><i>many</i> and <i>few</i> go with countable plurals: <i>many candidates, few complaints.</i></li></ul>\n<p><b>2. some / any / no / several / a number of</b></p>\n<ul><li><i>some</i> in positive statements, <i>any</i> in negatives and questions.</li><li><i>a number of</i> + plural noun takes a plural verb: <i>A number of issues need attention.</i> <i>the amount of</i> + uncountable noun takes a singular verb: <i>The amount of work is huge.</i></li></ul>\n<p><b>3. Uncountable nouns that look plural</b></p>\n<ul><li><i>furniture, advice, information, news, equipment, luggage, research, traffic, progress, machinery, debris</i> have no plural and take a singular verb: <i>The news is good.</i> <i>This equipment is old.</i></li></ul>\n<p><b>4. Fewer vs less; measure words</b></p>\n<ul><li><i>fewer</i> + countable plural: <i>fewer errors.</i> <i>less</i> + uncountable: <i>less time.</i></li><li>Measure words turn an uncountable noun into something countable: <i>a piece of advice, a loaf of bread, a sheet of paper.</i></li></ul>",
-  "q": [
-    [
-      "We don't have ___ time left before the deadline.",
-      "much",
-      "many",
-      "few",
-      "a few"
-    ],
-    [
-      "How ___ staff does the company employ at its Marseille office?",
-      "many",
-      "much",
-      "little",
-      "a little"
-    ],
-    [
-      "There is very ___ evidence to support that claim.",
-      "little",
-      "few",
-      "a few",
-      "many"
-    ],
-    [
-      "Only ___ candidates passed the final round of interviews.",
-      "a few",
-      "a little",
-      "much",
-      "little"
-    ],
-    [
-      "She has ___ experience in project management, so she needs guidance.",
-      "little",
-      "few",
-      "a few",
-      "many"
-    ],
-    [
-      "Fortunately, we still have ___ budget left for this quarter.",
-      "a little",
-      "a few",
-      "many",
-      "few"
-    ],
-    [
-      "How ___ feedback did you receive after the presentation?",
-      "much",
-      "many",
-      "few",
-      "a few"
-    ],
-    [
-      "Very ___ employees volunteered for the overtime shift.",
-      "few",
-      "little",
-      "a little",
-      "much"
-    ],
-    [
-      "There isn't ___ room left in the storage unit for more boxes.",
-      "much",
-      "many",
-      "few",
-      "a few"
-    ],
-    [
-      "The firm received ___ applications this year compared to last year.",
-      "fewer",
-      "less",
-      "a little",
-      "much"
-    ],
-    [
-      "We have ___ information about the new regulation at this stage.",
-      "little",
-      "few",
-      "a few",
-      "many"
-    ],
-    [
-      "___ departments reported a decrease in spending this quarter.",
-      "Few",
-      "Little",
-      "A little",
-      "Much"
-    ],
-    [
-      "How ___ luggage are you planning to bring on the business trip?",
-      "much",
-      "many",
-      "few",
-      "a few"
-    ],
-    [
-      "Only ___ suppliers met the new quality standards.",
-      "a few",
-      "a little",
-      "much",
-      "little"
-    ],
-    [
-      "There is ___ furniture left in the old office; most of it was sold.",
-      "little",
-      "few",
-      "a few",
-      "many"
-    ],
-    [
-      "We've made ___ progress on the project since the last review.",
-      "a little",
-      "a few",
-      "many",
-      "few"
-    ],
-    [
-      "___ clients complained about the new pricing structure.",
-      "Few",
-      "Little",
-      "A little",
-      "Much"
-    ],
-    [
-      "How ___ advice did the consultant give you about the merger?",
-      "much",
-      "many",
-      "few",
-      "a few"
-    ],
-    [
-      "There is ___ coffee left in the pot; help yourself.",
-      "some",
-      "any",
-      "several",
-      "a number of"
-    ],
-    [
-      "We don't have ___ information on the new supplier yet.",
-      "any",
-      "some",
-      "several",
-      "a number of"
-    ],
-    [
-      "A number of employees ___ raised concerns about the new policy.",
-      "have",
-      "has",
-      "is",
-      "was"
-    ],
-    [
-      "The amount of paperwork ___ increased significantly this year.",
-      "has",
-      "have",
-      "are",
-      "were"
-    ],
-    [
-      "We received ___ complaints about the delayed shipment this month.",
-      "several",
-      "a great deal of",
-      "any",
-      "no"
-    ],
-    [
-      "There isn't ___ reason to delay the launch any further.",
-      "any",
-      "some",
-      "several",
-      "a number of"
-    ],
-    [
-      "A great deal of ___ has been invested in staff training this year.",
-      "money",
-      "dollars",
-      "employees",
-      "hours"
-    ],
-    [
-      "___ of the proposals were approved by the board.",
-      "Several",
-      "Much",
-      "A great deal of",
-      "Little"
-    ],
-    [
-      "Do you have ___ questions about the new benefits package?",
-      "any",
-      "some",
-      "no",
-      "several"
-    ],
-    [
-      "There was ___ time to review the contract before signing it.",
-      "no",
-      "any",
-      "several",
-      "a number of"
-    ],
-    [
-      "A number of issues ___ still need to be resolved before launch.",
-      "still need",
-      "still needs",
-      "still is",
-      "still was"
-    ],
-    [
-      "The amount of time we have left ___ very limited.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "We have ___ evidence that the new process is working.",
-      "no",
-      "any",
-      "several",
-      "a number of"
-    ],
-    [
-      "Is there ___ chance the delivery will arrive before Friday?",
-      "any",
-      "some",
-      "several",
-      "no"
-    ],
-    [
-      "Several ___ have already confirmed their attendance at the conference.",
-      "speakers",
-      "speaker",
-      "speaking",
-      "speak"
-    ],
-    [
-      "There aren't ___ seats left for tonight's presentation.",
-      "any",
-      "some",
-      "much",
-      "a little"
-    ],
-    [
-      "A number of ___ have expressed interest in the new role.",
-      "candidates",
-      "candidate",
-      "candidacy",
-      "candidly"
-    ],
-    [
-      "We didn't get ___ response from the supplier about the delay.",
-      "any",
-      "some",
-      "several",
-      "a number of"
-    ],
-    [
-      "The new furniture ___ arriving at the office next week.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "All of the information ___ confidential and must not be shared.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "The equipment in the lab ___ checked every month.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "This ___ is far more useful than the previous one.",
-      "advice",
-      "advices",
-      "advise",
-      "advising"
-    ],
-    [
-      "The ___ about the merger spread quickly throughout the company.",
-      "news",
-      "new",
-      "newses",
-      "newest"
-    ],
-    [
-      "Her luggage ___ lost somewhere between the two connecting flights.",
-      "was",
-      "were",
-      "have",
-      "are"
-    ],
-    [
-      "The research ___ still ongoing, so no conclusions can be drawn yet.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "The traffic on the motorway ___ unusually heavy this morning.",
-      "was",
-      "were",
-      "have",
-      "are"
-    ],
-    [
-      "Progress on the new site ___ slower than we expected.",
-      "has been",
-      "have been",
-      "are",
-      "were"
-    ],
-    [
-      "All of the machinery in the factory ___ inspected last week.",
-      "was",
-      "were",
-      "have",
-      "are"
-    ],
-    [
-      "I need some ___ on how to format this quarterly report.",
-      "advice",
-      "advices",
-      "a advice",
-      "advise"
-    ],
-    [
-      "The staff's feedback on the proposal ___ overwhelmingly positive.",
-      "was",
-      "were",
-      "have",
-      "are"
-    ],
-    [
-      "This piece of ___ needs to be fixed before the shipment is sealed.",
-      "equipment",
-      "equipments",
-      "equip",
-      "equipping"
-    ],
-    [
-      "The company's new policy ___ still under review by the legal team.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "Scientific knowledge ___ expanded rapidly over the past decade.",
-      "has",
-      "have",
-      "are",
-      "were"
-    ],
-    [
-      "The committee's homework for next week ___ to review the budget proposal.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "Scattered ___ from the factory floor needs to be removed before the audit.",
-      "debris",
-      "debrises",
-      "a debris",
-      "debrising"
-    ],
-    [
-      "All the baggage ___ screened before passengers reach the gate.",
-      "is",
-      "are",
-      "have",
-      "were"
-    ],
-    [
-      "The new system has resulted in ___ errors than the old one.",
-      "fewer",
-      "less",
-      "a little",
-      "much"
-    ],
-    [
-      "We now spend ___ time on manual data entry since switching to the new software.",
-      "less",
-      "fewer",
-      "a few",
-      "many"
-    ],
-    [
-      "There were ___ attendees at this year's conference than last year's.",
-      "fewer",
-      "less",
-      "a little",
-      "much"
-    ],
-    [
-      "Could I have ___ sugar in my coffee, please? Just a small amount.",
-      "a bit of",
-      "a few",
-      "many",
-      "fewer"
-    ],
-    [
-      "I'd like ___ more details before approving this budget.",
-      "a few",
-      "a bit of",
-      "much",
-      "little"
-    ],
-    [
-      "She bought a ___ of bread on her way home from work.",
-      "loaf",
-      "piece",
-      "slice",
-      "bit"
-    ],
-    [
-      "He gave the team a useful ___ of information about the client's needs.",
-      "piece",
-      "loaf",
-      "slice",
-      "bit"
-    ],
-    [
-      "Could you pass me that ___ of paper on the desk?",
-      "sheet",
-      "piece",
-      "slice",
-      "loaf"
-    ],
-    [
-      "There's ___ truth to what he said, but not the whole story.",
-      "a bit of",
-      "a few",
-      "many",
-      "fewer"
-    ],
-    [
-      "We've had ___ requests for refunds since the policy changed.",
-      "fewer",
-      "less",
-      "a little",
-      "much"
-    ],
-    [
-      "He ordered a ___ of cake for his birthday celebration at the office.",
-      "slice",
-      "loaf",
-      "sheet",
-      "piece"
-    ],
-    [
-      "The new policy has had ___ impact on overall productivity than expected.",
-      "less",
-      "fewer",
-      "a few",
-      "many"
-    ],
-    [
-      "Can I get a ___ of that chart to show the board tomorrow?",
-      "copy",
-      "piece",
-      "slice",
-      "loaf"
-    ],
-    [
-      "There's been ___ progress on the new contract since our last call.",
-      "a bit of",
-      "a few",
-      "many",
-      "fewer"
-    ],
-    [
-      "We're seeing ___ customer complaints this month compared to last month.",
-      "fewer",
-      "less",
-      "a little",
-      "much"
-    ],
-    [
-      "She gave him a helpful ___ of feedback after the interview.",
-      "piece",
-      "loaf",
-      "slice",
-      "bit"
-    ]
+  "questions": [
+    {
+      "id": "countable-and-uncountable-nouns_0001",
+      "block": 0,
+      "q": "We don't have ___ time left before the deadline.",
+      "a": "much",
+      "w": [
+        "many",
+        "few",
+        "a few"
+      ],
+      "why": "✔ <b>much</b>: used with uncountable nouns like time.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We don't have many minutes left. (minutes is countable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns, not time in this sense. <i>We don't have few time left. (ungrammatical)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>We don't have a few time left. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0002",
+      "block": 0,
+      "q": "How ___ staff does the company employ at its Marseille office?",
+      "a": "many",
+      "w": [
+        "much",
+        "little",
+        "a little"
+      ],
+      "why": "✔ <b>many</b>: used in questions with countable plural nouns like staff members.<br>✘ <b>much</b>: used with uncountable nouns, not a countable group like staff. <i>How much staff does it employ? (less natural for a countable group)</i><br>✘ <b>little</b>: means almost none, and doesn't fit this question form. <i>How little staff does it employ? (ungrammatical)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>How a little staff does it employ? (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0003",
+      "block": 0,
+      "q": "There is very ___ evidence to support that claim.",
+      "a": "little",
+      "w": [
+        "few",
+        "a few",
+        "many"
+      ],
+      "why": "✔ <b>little</b>: used with uncountable nouns like evidence, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>There are very few evidence. (ungrammatical, evidence is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>There is a few evidence. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There is very many evidence. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0004",
+      "block": 0,
+      "q": "Only ___ candidates passed the final round of interviews.",
+      "a": "a few",
+      "w": [
+        "a little",
+        "much",
+        "little"
+      ],
+      "why": "✔ <b>a few</b>: means a small but positive number, used with countable nouns like candidates.<br>✘ <b>a little</b>: used with uncountable nouns, not a countable group like candidates. <i>Only a little candidates passed. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns. <i>Only much candidates passed. (ungrammatical)</i><br>✘ <b>little</b>: means almost none, and is used with uncountable nouns. <i>Only little candidates passed. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0005",
+      "block": 0,
+      "q": "She has ___ experience in project management, so she needs guidance.",
+      "a": "little",
+      "w": [
+        "few",
+        "a few",
+        "many"
+      ],
+      "why": "✔ <b>little</b>: used with the uncountable noun experience, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>She has few experience. (ungrammatical, experience is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>She has a few experience. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>She has many experience. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0006",
+      "block": 0,
+      "q": "Fortunately, we still have ___ budget left for this quarter.",
+      "a": "a little",
+      "w": [
+        "a few",
+        "many",
+        "few"
+      ],
+      "why": "✔ <b>a little</b>: means a small but positive amount, used with the uncountable noun budget.<br>✘ <b>a few</b>: used with countable plural nouns, not uncountable ones. <i>We still have a few budget left. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We still have many budget left. (ungrammatical)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>We still have few budget left. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0007",
+      "block": 0,
+      "q": "How ___ feedback did you receive after the presentation?",
+      "a": "much",
+      "w": [
+        "many",
+        "few",
+        "a few"
+      ],
+      "why": "✔ <b>much</b>: used in questions with the uncountable noun feedback.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>How many feedback did you receive? (ungrammatical, feedback is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>How few feedback did you receive? (unusual phrasing)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>How a few feedback did you receive? (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0008",
+      "block": 0,
+      "q": "Very ___ employees volunteered for the overtime shift.",
+      "a": "few",
+      "w": [
+        "little",
+        "a little",
+        "much"
+      ],
+      "why": "✔ <b>few</b>: means almost none, used with countable plural nouns like employees.<br>✘ <b>little</b>: used with uncountable nouns, not a countable group like employees. <i>Very little employees volunteered. (ungrammatical)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>Very a little employees volunteered. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns. <i>Very much employees volunteered. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0009",
+      "block": 0,
+      "q": "There isn't ___ room left in the storage unit for more boxes.",
+      "a": "much",
+      "w": [
+        "many",
+        "few",
+        "a few"
+      ],
+      "why": "✔ <b>much</b>: used with the uncountable noun room (meaning space).<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There aren't many room left. (ungrammatical, room meaning space is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>There isn't few room left. (ungrammatical)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>There isn't a few room left. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0010",
+      "block": 0,
+      "q": "The firm received ___ applications this year compared to last year.",
+      "a": "fewer",
+      "w": [
+        "less",
+        "a little",
+        "much"
+      ],
+      "why": "✔ <b>fewer</b>: the comparative of few, used with countable plural nouns like applications.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>The firm received less applications. (commonly heard, but grammatically applications is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>The firm received a little applications. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in this comparative sense. <i>The firm received much applications. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0011",
+      "block": 0,
+      "q": "We have ___ information about the new regulation at this stage.",
+      "a": "little",
+      "w": [
+        "few",
+        "a few",
+        "many"
+      ],
+      "why": "✔ <b>little</b>: used with the uncountable noun information, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>We have few information. (ungrammatical, information is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>We have a few information. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We have many information. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0012",
+      "block": 0,
+      "q": "___ departments reported a decrease in spending this quarter.",
+      "a": "Few",
+      "w": [
+        "Little",
+        "A little",
+        "Much"
+      ],
+      "why": "✔ <b>Few</b>: means almost none, used with countable plural nouns like departments.<br>✘ <b>Little</b>: used with uncountable nouns, not a countable group like departments. <i>Little departments reported a decrease. (ungrammatical)</i><br>✘ <b>A little</b>: means a small amount, used with uncountable nouns. <i>A little departments reported a decrease. (ungrammatical)</i><br>✘ <b>Much</b>: used with uncountable nouns, not countable plural nouns. <i>Much departments reported a decrease. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0013",
+      "block": 0,
+      "q": "How ___ luggage are you planning to bring on the business trip?",
+      "a": "much",
+      "w": [
+        "many",
+        "few",
+        "a few"
+      ],
+      "why": "✔ <b>much</b>: used in questions with the uncountable noun luggage.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>How many luggage are you bringing? (ungrammatical, luggage is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>How few luggage are you bringing? (unusual phrasing)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>How a few luggage are you bringing? (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0014",
+      "block": 0,
+      "q": "Only ___ suppliers met the new quality standards.",
+      "a": "a few",
+      "w": [
+        "a little",
+        "much",
+        "little"
+      ],
+      "why": "✔ <b>a few</b>: means a small but positive number, used with countable nouns like suppliers.<br>✘ <b>a little</b>: used with uncountable nouns, not a countable group like suppliers. <i>Only a little suppliers met the standards. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns. <i>Only much suppliers met the standards. (ungrammatical)</i><br>✘ <b>little</b>: means almost none, and is used with uncountable nouns. <i>Only little suppliers met the standards. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0015",
+      "block": 0,
+      "q": "There is ___ furniture left in the old office; most of it was sold.",
+      "a": "little",
+      "w": [
+        "few",
+        "a few",
+        "many"
+      ],
+      "why": "✔ <b>little</b>: used with the uncountable noun furniture, meaning almost none.<br>✘ <b>few</b>: used with countable plural nouns, not uncountable ones. <i>There are few furniture left. (ungrammatical, furniture is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>There is a few furniture left. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There is many furniture left. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0016",
+      "block": 0,
+      "q": "We've made ___ progress on the project since the last review.",
+      "a": "a little",
+      "w": [
+        "a few",
+        "many",
+        "few"
+      ],
+      "why": "✔ <b>a little</b>: means a small but positive amount, used with the uncountable noun progress.<br>✘ <b>a few</b>: used with countable plural nouns, not uncountable ones. <i>We've made a few progress. (ungrammatical, progress is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We've made many progress. (ungrammatical)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>We've made few progress. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0017",
+      "block": 0,
+      "q": "___ clients complained about the new pricing structure.",
+      "a": "Few",
+      "w": [
+        "Little",
+        "A little",
+        "Much"
+      ],
+      "why": "✔ <b>Few</b>: means almost none, used with countable plural nouns like clients.<br>✘ <b>Little</b>: used with uncountable nouns, not a countable group like clients. <i>Little clients complained. (ungrammatical)</i><br>✘ <b>A little</b>: means a small amount, used with uncountable nouns. <i>A little clients complained. (ungrammatical)</i><br>✘ <b>Much</b>: used with uncountable nouns, not countable plural nouns. <i>Much clients complained. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0018",
+      "block": 0,
+      "q": "How ___ advice did the consultant give you about the merger?",
+      "a": "much",
+      "w": [
+        "many",
+        "few",
+        "a few"
+      ],
+      "why": "✔ <b>much</b>: used in questions with the uncountable noun advice.<br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>How many advice did the consultant give? (ungrammatical, advice is uncountable)</i><br>✘ <b>few</b>: means almost none, and is used with countable nouns. <i>How few advice did the consultant give? (unusual phrasing)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>How a few advice did the consultant give? (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0019",
+      "block": 1,
+      "q": "There is ___ coffee left in the pot; help yourself.",
+      "a": "some",
+      "w": [
+        "any",
+        "several",
+        "a number of"
+      ],
+      "why": "✔ <b>some</b>: used in positive statements with uncountable nouns like coffee.<br>✘ <b>any</b>: usually used in negatives and questions, not positive statements like this. <i>There is any coffee left. (ungrammatical in this context)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not uncountable ones. <i>There is several coffee left. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not uncountable ones. <i>There is a number of coffee left. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0020",
+      "block": 1,
+      "q": "We don't have ___ information on the new supplier yet.",
+      "a": "any",
+      "w": [
+        "some",
+        "several",
+        "a number of"
+      ],
+      "why": "✔ <b>any</b>: used in negative statements with uncountable nouns like information.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>We don't have some information yet. (unusual in a plain negative)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not uncountable ones. <i>We don't have several information yet. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not uncountable ones. <i>We don't have a number of information yet. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0021",
+      "block": 1,
+      "q": "A number of employees ___ raised concerns about the new policy.",
+      "a": "have",
+      "w": [
+        "has",
+        "is",
+        "was"
+      ],
+      "why": "✔ <b>have</b>: a number of takes a plural verb, since it refers to several employees.<br>✘ <b>has</b>: a singular verb, which doesn't match the plural meaning of a number of. <i>A number of employees has raised concerns. (subject-verb mismatch)</i><br>✘ <b>is</b>: a singular verb, incorrect here. <i>A number of employees is raising concerns. (subject-verb mismatch)</i><br>✘ <b>was</b>: a singular past verb, incorrect here. <i>A number of employees was raising concerns. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0022",
+      "block": 1,
+      "q": "The amount of paperwork ___ increased significantly this year.",
+      "a": "has",
+      "w": [
+        "have",
+        "are",
+        "were"
+      ],
+      "why": "✔ <b>has</b>: the amount of takes a singular verb, since amount refers to an uncountable quantity.<br>✘ <b>have</b>: a plural verb, which doesn't match the singular meaning of the amount of. <i>The amount of paperwork have increased. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>The amount of paperwork are increasing. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The amount of paperwork were increasing. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0023",
+      "block": 1,
+      "q": "We received ___ complaints about the delayed shipment this month.",
+      "a": "several",
+      "w": [
+        "a great deal of",
+        "any",
+        "no"
+      ],
+      "why": "✔ <b>several</b>: means more than two, used with countable plural nouns like complaints.<br>✘ <b>a great deal of</b>: used with uncountable nouns, not countable plural ones like complaints. <i>We received a great deal of complaints. (ungrammatical, complaints is countable)</i><br>✘ <b>any</b>: usually used in negatives and questions, not a positive statement like this. <i>We received any complaints this month. (unusual in a plain positive statement)</i><br>✘ <b>no</b>: would mean zero complaints, the opposite meaning here. <i>We received no complaints this month. (opposite meaning)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0024",
+      "block": 1,
+      "q": "There isn't ___ reason to delay the launch any further.",
+      "a": "any",
+      "w": [
+        "some",
+        "several",
+        "a number of"
+      ],
+      "why": "✔ <b>any</b>: used in negative statements with the uncountable noun reason here.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>There isn't some reason to delay. (unusual in a plain negative)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not a single uncountable idea here. <i>There isn't several reason to delay. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not an uncountable idea here. <i>There isn't a number of reason to delay. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0025",
+      "block": 1,
+      "q": "A great deal of ___ has been invested in staff training this year.",
+      "a": "money",
+      "w": [
+        "dollars",
+        "employees",
+        "hours"
+      ],
+      "why": "✔ <b>money</b>: a great deal of is used with uncountable nouns like money.<br>✘ <b>dollars</b>: a countable plural noun, which doesn't follow a great deal of in this pattern. <i>A great deal of dollars has been invested. (mismatched quantifier)</i><br>✘ <b>employees</b>: a countable plural noun, unrelated to the amount invested. <i>A great deal of employees has been invested. (nonsensical)</i><br>✘ <b>hours</b>: a countable plural noun, which doesn't follow a great deal of in this pattern. <i>A great deal of hours has been invested. (mismatched quantifier)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0026",
+      "block": 1,
+      "q": "___ of the proposals were approved by the board.",
+      "a": "Several",
+      "w": [
+        "Much",
+        "A great deal of",
+        "Little"
+      ],
+      "why": "✔ <b>Several</b>: means more than two, used with countable plural nouns like proposals.<br>✘ <b>Much</b>: used with uncountable nouns, not countable plural ones like proposals. <i>Much of the proposals were approved. (ungrammatical, proposals is countable)</i><br>✘ <b>A great deal of</b>: used with uncountable nouns, not countable plural ones like proposals. <i>A great deal of the proposals were approved. (ungrammatical)</i><br>✘ <b>Little</b>: used with uncountable nouns, not countable plural ones like proposals. <i>Little of the proposals were approved. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0027",
+      "block": 1,
+      "q": "Do you have ___ questions about the new benefits package?",
+      "a": "any",
+      "w": [
+        "some",
+        "no",
+        "several"
+      ],
+      "why": "✔ <b>any</b>: typically used in questions with countable plural nouns like questions.<br>✘ <b>some</b>: usually used in questions only to offer something, not to ask generally like this. <i>Do you have some questions? (less natural as a general, open question)</i><br>✘ <b>no</b>: would mean zero questions, and doesn't fit a question form. <i>Do you have no questions? (changes the meaning, implying none expected)</i><br>✘ <b>several</b>: means more than two, and is grammatically possible but less natural as a general open question. <i>Do you have several questions? (assumes more than two already)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0028",
+      "block": 1,
+      "q": "There was ___ time to review the contract before signing it.",
+      "a": "no",
+      "w": [
+        "any",
+        "several",
+        "a number of"
+      ],
+      "why": "✔ <b>no</b>: expresses a clear absence of time, matching the negative meaning of the sentence.<br>✘ <b>any</b>: needs a negative verb (wasn't) to work this way, not was. <i>There was any time to review it. (ungrammatical with a positive verb)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable noun time here. <i>There was several time to review it. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not the uncountable noun time here. <i>There was a number of time to review it. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0029",
+      "block": 1,
+      "q": "A number of issues ___ still need to be resolved before launch.",
+      "a": "still need",
+      "w": [
+        "still needs",
+        "still is",
+        "still was"
+      ],
+      "why": "✔ <b>still need</b>: a number of takes a plural verb, since it refers to several issues.<br>✘ <b>still needs</b>: a singular verb, which doesn't match the plural meaning of a number of. <i>A number of issues still needs to be resolved. (subject-verb mismatch)</i><br>✘ <b>still is</b>: a singular verb, incorrect here. <i>A number of issues still is unresolved. (subject-verb mismatch)</i><br>✘ <b>still was</b>: a singular past verb, incorrect here. <i>A number of issues still was unresolved. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0030",
+      "block": 1,
+      "q": "The amount of time we have left ___ very limited.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: the amount of takes a singular verb, since amount refers to an uncountable quantity.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular meaning of the amount of. <i>The amount of time we have left are very limited. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb, incorrect here. <i>The amount of time we have left have very limited. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The amount of time we have left were very limited. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0031",
+      "block": 1,
+      "q": "We have ___ evidence that the new process is working.",
+      "a": "no",
+      "w": [
+        "any",
+        "several",
+        "a number of"
+      ],
+      "why": "✔ <b>no</b>: expresses a clear absence of evidence in a plain positive statement.<br>✘ <b>any</b>: typically needs a negative verb (don't have) to express absence this way. <i>We have any evidence that it's working. (ungrammatical with a positive verb)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable noun evidence. <i>We have several evidence that it's working. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not the uncountable noun evidence. <i>We have a number of evidence that it's working. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0032",
+      "block": 1,
+      "q": "Is there ___ chance the delivery will arrive before Friday?",
+      "a": "any",
+      "w": [
+        "some",
+        "several",
+        "no"
+      ],
+      "why": "✔ <b>any</b>: typically used in questions with uncountable nouns like chance.<br>✘ <b>some</b>: usually used in questions only to offer something, less natural for a general question. <i>Is there some chance it will arrive? (less natural as a general question)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable noun chance. <i>Is there several chance it will arrive? (ungrammatical)</i><br>✘ <b>no</b>: would mean zero chance, and sounds unnatural as a direct question. <i>Is there no chance it will arrive? (assumes it won't, a different question)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0033",
+      "block": 1,
+      "q": "Several ___ have already confirmed their attendance at the conference.",
+      "a": "speakers",
+      "w": [
+        "speaker",
+        "speaking",
+        "speak"
+      ],
+      "why": "✔ <b>speakers</b>: several is followed by a plural countable noun.<br>✘ <b>speaker</b>: a singular noun, which doesn't match several, meaning more than two. <i>Several speaker have confirmed. (subject-verb/number mismatch)</i><br>✘ <b>speaking</b>: a gerund, not a noun referring to people here. <i>Several speaking have confirmed. (ungrammatical)</i><br>✘ <b>speak</b>: a bare verb, not a noun here. <i>Several speak have confirmed. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0034",
+      "block": 1,
+      "q": "There aren't ___ seats left for tonight's presentation.",
+      "a": "any",
+      "w": [
+        "some",
+        "much",
+        "a little"
+      ],
+      "why": "✔ <b>any</b>: used in negative statements with countable plural nouns like seats.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>There aren't some seats left. (unusual in a plain negative)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural ones like seats. <i>There aren't much seats left. (ungrammatical)</i><br>✘ <b>a little</b>: used with uncountable nouns, not countable plural ones like seats. <i>There aren't a little seats left. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0035",
+      "block": 1,
+      "q": "A number of ___ have expressed interest in the new role.",
+      "a": "candidates",
+      "w": [
+        "candidate",
+        "candidacy",
+        "candidly"
+      ],
+      "why": "✔ <b>candidates</b>: a number of is followed by a plural countable noun.<br>✘ <b>candidate</b>: a singular noun, which doesn't match a number of, implying more than one. <i>A number of candidate have applied. (number mismatch)</i><br>✘ <b>candidacy</b>: an abstract noun for the state of being a candidate, not people. <i>A number of candidacy have applied. (nonsensical)</i><br>✘ <b>candidly</b>: an adverb, not a noun here. <i>A number of candidly have applied. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0036",
+      "block": 1,
+      "q": "We didn't get ___ response from the supplier about the delay.",
+      "a": "any",
+      "w": [
+        "some",
+        "several",
+        "a number of"
+      ],
+      "why": "✔ <b>any</b>: used in negative statements with the uncountable noun response here, meaning none at all.<br>✘ <b>some</b>: usually used in positive statements, not typical negatives like this. <i>We didn't get some response. (unusual in a plain negative)</i><br>✘ <b>several</b>: means more than two, used with countable plural nouns, not the uncountable idea here. <i>We didn't get several response. (ungrammatical)</i><br>✘ <b>a number of</b>: used with countable plural nouns, not the uncountable idea here. <i>We didn't get a number of response. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0037",
+      "block": 2,
+      "q": "The new furniture ___ arriving at the office next week.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: furniture is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of furniture. <i>The new furniture are arriving next week. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The new furniture have arrived already. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The new furniture were arriving last week. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0038",
+      "block": 2,
+      "q": "All of the information ___ confidential and must not be shared.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: information is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of information. <i>All of the information are confidential. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>All of the information have been shared. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>All of the information were confidential. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0039",
+      "block": 2,
+      "q": "The equipment in the lab ___ checked every month.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: equipment is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of equipment. <i>The equipment are checked every month. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The equipment have been checked. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The equipment were checked last year. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0040",
+      "block": 2,
+      "q": "This ___ is far more useful than the previous one.",
+      "a": "advice",
+      "w": [
+        "advices",
+        "advise",
+        "advising"
+      ],
+      "why": "✔ <b>advice</b>: the correct uncountable noun form; advice has no plural.<br>✘ <b>advices</b>: not standard English; advice never takes -s. <i>These advices are useful. (ungrammatical)</i><br>✘ <b>advise</b>: a verb meaning to recommend, not the noun here. <i>This advise is useful. (wrong word class)</i><br>✘ <b>advising</b>: a gerund or participle form of the verb advise, not the noun here. <i>This advising is useful. (wrong word class)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0041",
+      "block": 2,
+      "q": "The ___ about the merger spread quickly throughout the company.",
+      "a": "news",
+      "w": [
+        "new",
+        "newses",
+        "newest"
+      ],
+      "why": "✔ <b>news</b>: the correct uncountable noun; news has no plural form.<br>✘ <b>new</b>: an adjective, not the noun referring to information. <i>The new about the merger spread quickly. (wrong word class)</i><br>✘ <b>newses</b>: not standard English; news never takes -s. <i>The newses about the merger spread quickly. (ungrammatical)</i><br>✘ <b>newest</b>: a superlative adjective, not the noun here. <i>The newest about the merger spread quickly. (wrong word class)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0042",
+      "block": 2,
+      "q": "Her luggage ___ lost somewhere between the two connecting flights.",
+      "a": "was",
+      "w": [
+        "were",
+        "have",
+        "are"
+      ],
+      "why": "✔ <b>was</b>: luggage is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of luggage. <i>Her luggage were lost. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>Her luggage have been lost. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>Her luggage are lost. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0043",
+      "block": 2,
+      "q": "The research ___ still ongoing, so no conclusions can be drawn yet.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: research is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of research. <i>The research are still ongoing. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The research have been ongoing. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The research were still ongoing. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0044",
+      "block": 2,
+      "q": "The traffic on the motorway ___ unusually heavy this morning.",
+      "a": "was",
+      "w": [
+        "were",
+        "have",
+        "are"
+      ],
+      "why": "✔ <b>was</b>: traffic is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of traffic. <i>The traffic were unusually heavy. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The traffic have been heavy all week. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>The traffic are heavy this morning. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0045",
+      "block": 2,
+      "q": "Progress on the new site ___ slower than we expected.",
+      "a": "has been",
+      "w": [
+        "have been",
+        "are",
+        "were"
+      ],
+      "why": "✔ <b>has been</b>: progress is uncountable and takes a singular verb form.<br>✘ <b>have been</b>: a plural verb form, which doesn't match the singular treatment of progress. <i>Progress have been slower than expected. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>Progress are slower than expected. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>Progress were slower than expected. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0046",
+      "block": 2,
+      "q": "All of the machinery in the factory ___ inspected last week.",
+      "a": "was",
+      "w": [
+        "were",
+        "have",
+        "are"
+      ],
+      "why": "✔ <b>was</b>: machinery is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of machinery. <i>All of the machinery were inspected. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>All of the machinery have been inspected. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>All of the machinery are inspected regularly. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0047",
+      "block": 2,
+      "q": "I need some ___ on how to format this quarterly report.",
+      "a": "advice",
+      "w": [
+        "advices",
+        "a advice",
+        "advise"
+      ],
+      "why": "✔ <b>advice</b>: the correct uncountable noun; advice has no plural and takes no article alone.<br>✘ <b>advices</b>: not standard English; advice never takes -s. <i>I need some advices on the format. (ungrammatical)</i><br>✘ <b>a advice</b>: advice is uncountable and cannot take the article a directly. <i>I need a advice on the format. (ungrammatical)</i><br>✘ <b>advise</b>: a verb meaning to recommend, not the noun here. <i>I need some advise on the format. (wrong word class)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0048",
+      "block": 2,
+      "q": "The staff's feedback on the proposal ___ overwhelmingly positive.",
+      "a": "was",
+      "w": [
+        "were",
+        "have",
+        "are"
+      ],
+      "why": "✔ <b>was</b>: feedback is uncountable and always takes a singular verb.<br>✘ <b>were</b>: a plural verb, which doesn't match the singular treatment of feedback. <i>The feedback were overwhelmingly positive. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The feedback have been positive. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>The feedback are positive. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0049",
+      "block": 2,
+      "q": "This piece of ___ needs to be fixed before the shipment is sealed.",
+      "a": "equipment",
+      "w": [
+        "equipments",
+        "equip",
+        "equipping"
+      ],
+      "why": "✔ <b>equipment</b>: the correct uncountable noun; equipment has no plural form.<br>✘ <b>equipments</b>: not standard English; equipment never takes -s. <i>This piece of equipments needs fixing. (ungrammatical)</i><br>✘ <b>equip</b>: a verb meaning to provide with tools, not the noun here. <i>This piece of equip needs fixing. (wrong word class)</i><br>✘ <b>equipping</b>: a gerund or participle form of the verb equip, not the noun here. <i>This piece of equipping needs fixing. (wrong word class)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0050",
+      "block": 2,
+      "q": "The company's new policy ___ still under review by the legal team.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: policy is a singular countable noun here and takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular subject policy. <i>The company's new policy are under review. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The company's new policy have been reviewed. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The company's new policy were under review. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0051",
+      "block": 2,
+      "q": "Scientific knowledge ___ expanded rapidly over the past decade.",
+      "a": "has",
+      "w": [
+        "have",
+        "are",
+        "were"
+      ],
+      "why": "✔ <b>has</b>: knowledge is uncountable and always takes a singular verb.<br>✘ <b>have</b>: a plural verb form, which doesn't match the singular treatment of knowledge. <i>Scientific knowledge have expanded rapidly. (subject-verb mismatch)</i><br>✘ <b>are</b>: a plural verb, incorrect here. <i>Scientific knowledge are expanding rapidly. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>Scientific knowledge were expanding rapidly. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0052",
+      "block": 2,
+      "q": "The committee's homework for next week ___ to review the budget proposal.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: here homework is uncountable and takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of homework. <i>The committee's homework are to review the budget. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>The committee's homework have been assigned. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>The committee's homework were to review the budget. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0053",
+      "block": 2,
+      "q": "Scattered ___ from the factory floor needs to be removed before the audit.",
+      "a": "debris",
+      "w": [
+        "debrises",
+        "a debris",
+        "debrising"
+      ],
+      "why": "✔ <b>debris</b>: the correct uncountable noun; debris has no plural form.<br>✘ <b>debrises</b>: not standard English; debris never takes -s. <i>Scattered debrises need to be removed. (ungrammatical)</i><br>✘ <b>a debris</b>: debris is uncountable and cannot take the article a directly. <i>Scattered a debris needs to be removed. (ungrammatical)</i><br>✘ <b>debrising</b>: not a standard English word. <i>Scattered debrising needs to be removed. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0054",
+      "block": 2,
+      "q": "All the baggage ___ screened before passengers reach the gate.",
+      "a": "is",
+      "w": [
+        "are",
+        "have",
+        "were"
+      ],
+      "why": "✔ <b>is</b>: baggage is uncountable and always takes a singular verb.<br>✘ <b>are</b>: a plural verb, which doesn't match the singular treatment of baggage. <i>All the baggage are screened. (subject-verb mismatch)</i><br>✘ <b>have</b>: a plural verb form, incorrect here. <i>All the baggage have been screened. (subject-verb mismatch)</i><br>✘ <b>were</b>: a plural past verb, incorrect here. <i>All the baggage were screened yesterday. (subject-verb mismatch)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0055",
+      "block": 3,
+      "q": "The new system has resulted in ___ errors than the old one.",
+      "a": "fewer",
+      "w": [
+        "less",
+        "a little",
+        "much"
+      ],
+      "why": "✔ <b>fewer</b>: the comparative of few, used with countable plural nouns like errors.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>The system has resulted in less errors. (commonly heard, but errors is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>The system has resulted in a little errors. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>The system has resulted in much errors. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0056",
+      "block": 3,
+      "q": "We now spend ___ time on manual data entry since switching to the new software.",
+      "a": "less",
+      "w": [
+        "fewer",
+        "a few",
+        "many"
+      ],
+      "why": "✔ <b>less</b>: the comparative of little, used with the uncountable noun time.<br>✘ <b>fewer</b>: the comparative of few, used with countable plural nouns, not time. <i>We now spend fewer time on data entry. (ungrammatical, time is uncountable)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>We now spend a few time on data entry. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>We now spend many time on data entry. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0057",
+      "block": 3,
+      "q": "There were ___ attendees at this year's conference than last year's.",
+      "a": "fewer",
+      "w": [
+        "less",
+        "a little",
+        "much"
+      ],
+      "why": "✔ <b>fewer</b>: the comparative of few, used with countable plural nouns like attendees.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>There were less attendees this year. (commonly heard, but attendees is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>There were a little attendees this year. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>There were much attendees this year. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0058",
+      "block": 3,
+      "q": "Could I have ___ sugar in my coffee, please? Just a small amount.",
+      "a": "a bit of",
+      "w": [
+        "a few",
+        "many",
+        "fewer"
+      ],
+      "why": "✔ <b>a bit of</b>: means a small amount, used with the uncountable noun sugar.<br>✘ <b>a few</b>: means a small number, used with countable nouns, not uncountable ones like sugar. <i>Could I have a few sugar? (ungrammatical, sugar is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>Could I have many sugar? (ungrammatical)</i><br>✘ <b>fewer</b>: the comparative of few, used with countable nouns, not in this simple request. <i>Could I have fewer sugar? (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0059",
+      "block": 3,
+      "q": "I'd like ___ more details before approving this budget.",
+      "a": "a few",
+      "w": [
+        "a bit of",
+        "much",
+        "little"
+      ],
+      "why": "✔ <b>a few</b>: means a small additional number, used with the countable plural noun details.<br>✘ <b>a bit of</b>: used with uncountable nouns, not countable plural ones like details. <i>I'd like a bit of more details. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns like details. <i>I'd like much more details. (ungrammatical, though 'much more' works before an uncountable noun)</i><br>✘ <b>little</b>: means almost none, and doesn't fit this positive request. <i>I'd like little more details. (ungrammatical here)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0060",
+      "block": 3,
+      "q": "She bought a ___ of bread on her way home from work.",
+      "a": "loaf",
+      "w": [
+        "piece",
+        "slice",
+        "bit"
+      ],
+      "why": "✔ <b>loaf</b>: the standard measure word for a whole unit of bread.<br>✘ <b>piece</b>: a general measure word, less specific and less natural than loaf for a whole bread unit. <i>She bought a piece of bread. (means a slice or small portion, not the whole item)</i><br>✘ <b>slice</b>: refers to a single cut portion of bread, not the whole loaf. <i>She bought a slice of bread. (a cut portion, different meaning)</i><br>✘ <b>bit</b>: too informal and vague as the standard measure word for bread. <i>She bought a bit of bread. (vague, not the standard measure word)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0061",
+      "block": 3,
+      "q": "He gave the team a useful ___ of information about the client's needs.",
+      "a": "piece",
+      "w": [
+        "loaf",
+        "slice",
+        "bit"
+      ],
+      "why": "✔ <b>piece</b>: the standard measure word for a single item of information, advice, or news.<br>✘ <b>loaf</b>: the specific measure word for bread, not information. <i>He gave a loaf of information. (ungrammatical)</i><br>✘ <b>slice</b>: the specific measure word for a cut portion, like cake or bread, not information. <i>He gave a slice of information. (unnatural here)</i><br>✘ <b>bit</b>: possible informally, but piece is the standard, more natural measure word in this business context. <i>He gave a bit of information. (less natural in formal writing)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0062",
+      "block": 3,
+      "q": "Could you pass me that ___ of paper on the desk?",
+      "a": "sheet",
+      "w": [
+        "piece",
+        "slice",
+        "loaf"
+      ],
+      "why": "✔ <b>sheet</b>: the standard measure word for a single flat piece of paper.<br>✘ <b>piece</b>: a general measure word that also works, but sheet is the more precise, natural choice for a single flat paper item here. <i>Could you pass me that piece of paper? (also possible, but less specific than sheet)</i><br>✘ <b>slice</b>: refers to a thin cut portion of something like bread or cake, not paper. <i>Could you pass me that slice of paper? (ungrammatical here)</i><br>✘ <b>loaf</b>: the specific measure word for bread, not paper. <i>Could you pass me that loaf of paper? (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0063",
+      "block": 3,
+      "q": "There's ___ truth to what he said, but not the whole story.",
+      "a": "a bit of",
+      "w": [
+        "a few",
+        "many",
+        "fewer"
+      ],
+      "why": "✔ <b>a bit of</b>: means a small amount, used with the uncountable noun truth.<br>✘ <b>a few</b>: means a small number, used with countable nouns, not uncountable ones like truth. <i>There's a few truth to what he said. (ungrammatical, truth is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There's many truth to what he said. (ungrammatical)</i><br>✘ <b>fewer</b>: the comparative of few, used with countable nouns, not in this simple statement. <i>There's fewer truth to what he said. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0064",
+      "block": 3,
+      "q": "We've had ___ requests for refunds since the policy changed.",
+      "a": "fewer",
+      "w": [
+        "less",
+        "a little",
+        "much"
+      ],
+      "why": "✔ <b>fewer</b>: the comparative of few, used with the countable plural noun requests.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>We've had less requests for refunds. (commonly heard, but requests is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>We've had a little requests for refunds. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>We've had much requests for refunds. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0065",
+      "block": 3,
+      "q": "He ordered a ___ of cake for his birthday celebration at the office.",
+      "a": "slice",
+      "w": [
+        "loaf",
+        "sheet",
+        "piece"
+      ],
+      "why": "✔ <b>slice</b>: the standard measure word for a single cut portion of cake.<br>✘ <b>loaf</b>: the specific measure word for bread, not cake. <i>He ordered a loaf of cake. (ungrammatical)</i><br>✘ <b>sheet</b>: the specific measure word for flat items like paper, not cake. <i>He ordered a sheet of cake. (unnatural here)</i><br>✘ <b>piece</b>: also acceptable generally, but slice is the more precise, natural choice for a cut portion of cake. <i>He ordered a piece of cake. (also possible, but less specific than slice)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0066",
+      "block": 3,
+      "q": "The new policy has had ___ impact on overall productivity than expected.",
+      "a": "less",
+      "w": [
+        "fewer",
+        "a few",
+        "many"
+      ],
+      "why": "✔ <b>less</b>: the comparative of little, used with the uncountable noun impact.<br>✘ <b>fewer</b>: the comparative of few, used with countable plural nouns, not uncountable ones like impact. <i>The policy has had fewer impact. (ungrammatical, impact is uncountable here)</i><br>✘ <b>a few</b>: means a small number, used with countable nouns. <i>The policy has had a few impact. (ungrammatical)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>The policy has had many impact. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0067",
+      "block": 3,
+      "q": "Can I get a ___ of that chart to show the board tomorrow?",
+      "a": "copy",
+      "w": [
+        "piece",
+        "slice",
+        "loaf"
+      ],
+      "why": "✔ <b>copy</b>: the natural word for a reproduced document, not a measure word for an uncountable quantity.<br>✘ <b>piece</b>: a general measure word, but not the natural choice when referring to a document reproduction. <i>Can I get a piece of that chart? (unnatural, suggests a fragment, not a copy)</i><br>✘ <b>slice</b>: refers to a cut portion, unrelated to a document. <i>Can I get a slice of that chart? (ungrammatical here)</i><br>✘ <b>loaf</b>: the specific measure word for bread, unrelated to a document. <i>Can I get a loaf of that chart? (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0068",
+      "block": 3,
+      "q": "There's been ___ progress on the new contract since our last call.",
+      "a": "a bit of",
+      "w": [
+        "a few",
+        "many",
+        "fewer"
+      ],
+      "why": "✔ <b>a bit of</b>: means a small amount, used with the uncountable noun progress.<br>✘ <b>a few</b>: means a small number, used with countable nouns, not uncountable ones like progress. <i>There's been a few progress. (ungrammatical, progress is uncountable)</i><br>✘ <b>many</b>: used with countable plural nouns, not uncountable ones. <i>There's been many progress. (ungrammatical)</i><br>✘ <b>fewer</b>: the comparative of few, used with countable nouns, not in this simple statement. <i>There's been fewer progress. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0069",
+      "block": 3,
+      "q": "We're seeing ___ customer complaints this month compared to last month.",
+      "a": "fewer",
+      "w": [
+        "less",
+        "a little",
+        "much"
+      ],
+      "why": "✔ <b>fewer</b>: the comparative of few, used with the countable plural noun complaints.<br>✘ <b>less</b>: the comparative of little, used with uncountable nouns, not countable ones. <i>We're seeing less customer complaints. (commonly heard, but complaints is countable)</i><br>✘ <b>a little</b>: means a small amount, used with uncountable nouns. <i>We're seeing a little customer complaints. (ungrammatical)</i><br>✘ <b>much</b>: used with uncountable nouns, not countable plural nouns in a comparison. <i>We're seeing much customer complaints. (ungrammatical)</i>"
+    },
+    {
+      "id": "countable-and-uncountable-nouns_0070",
+      "block": 3,
+      "q": "She gave him a helpful ___ of feedback after the interview.",
+      "a": "piece",
+      "w": [
+        "loaf",
+        "slice",
+        "bit"
+      ],
+      "why": "✔ <b>piece</b>: the standard measure word for a single item of feedback, advice, or news.<br>✘ <b>loaf</b>: the specific measure word for bread, not feedback. <i>She gave a loaf of feedback. (ungrammatical)</i><br>✘ <b>slice</b>: the specific measure word for a cut portion, like cake or bread, not feedback. <i>She gave a slice of feedback. (unnatural here)</i><br>✘ <b>bit</b>: possible informally, but piece is the standard, more natural measure word in this context. <i>She gave a bit of feedback. (less natural in formal writing)</i>"
+    }
   ]
 }

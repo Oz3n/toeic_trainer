@@ -1,0 +1,557 @@
+{
+  "id": "there-is-and-it-is",
+  "type": "full",
+  "rule": "There is / There are & It is",
+  "tip": "<b>There is / There are</b> states existence (agree with the real noun after it; works in all tenses & with modals). <b>It is + distance/time</b> expresses distance or travel duration (<i>It is 10 km from A to B</i>).",
+  "full": "<h3>There is / There are (existence across tenses & modals)</h3>\n<p>Use <b>there is</b> with singular or uncountable nouns, and <b>there are</b> with plural nouns. Conjugate <b>be</b> for the tense or modal required:</p>\n<ul><li>Present: <i>There is a delay.</i> / <i>There are several delays.</i></li><li>Past: <i>There was a meeting yesterday.</i> / <i>There were two errors.</i></li><li>Present Perfect: <i>There has been a lot of rain.</i> / <i>There have been many changes.</i></li><li>Future &amp; modals: <i>There will be a briefing.</i> / <i>There might be delays.</i></li></ul>\n<h3>It is + distance / travel time</h3>\n<p>Use <b>It is</b> (never <i>There is</i>) to state a distance or travel time between two places: <i>It is 100 miles from A to B.</i> / <i>How far is it from the hotel to the station?</i></p>",
+  "blocks": [
+    "There is / There are (all tenses & modals)",
+    "It is + distance & mixed traps"
+  ],
+  "parts": [
+    "1. There is / There are (all tenses & modals)",
+    "2. It is + distance & mixed traps"
+  ],
+  "questions": [
+    {
+      "id": "there-is-and-it-is_0001",
+      "block": 0,
+      "q": "___ enough milk in the fridge for tomorrow's breakfast, so we don't need to buy any.",
+      "a": "There is",
+      "w": [
+        "It is",
+        "There are",
+        "They are"
+      ],
+      "why": "✔ <b>There is</b>: translates 'il y a' + uncountable singular noun ('milk').<br>✘ <b>It is</b>: used for time, weather, or distance, not to state that something exists in a place. <i>It is cold in the fridge. (weather/temperature)</i><br>✘ <b>There are</b>: used with plural countable nouns, whereas milk is uncountable singular. <i>There are two cartons of milk in the fridge. (plural noun)</i><br>✘ <b>They are</b>: refers back to specific plural things already mentioned, not introducing existence. <i>They are on the top shelf. (referring to cartons)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0002",
+      "block": 0,
+      "q": "___ several errors in the preliminary financial report that need immediate correction.",
+      "a": "There are",
+      "w": [
+        "There is",
+        "It is",
+        "They are"
+      ],
+      "why": "✔ <b>There are</b>: translates 'il y a' + plural countable noun ('several errors').<br>✘ <b>There is</b>: singular verb form, which does not agree with the plural noun 'several errors'. <i>There is an error in the report. (singular noun)</i><br>✘ <b>It is</b>: does not translate 'il y a' + noun; used for distance, time, or weather. <i>It is necessary to fix the errors. (impersonal subject)</i><br>✘ <b>They are</b>: pronoun referring to known items rather than introducing their existence. <i>They are easy to fix. (referring to errors)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0003",
+      "block": 0,
+      "q": "___ some bread on the counter too, if anyone wants to make a sandwich.",
+      "a": "There should be",
+      "w": [
+        "It should be",
+        "There should have",
+        "They should be"
+      ],
+      "why": "✔ <b>There should be</b>: combines 'there' + modal 'should' + 'be' to translate 'il devrait aussi y avoir' + uncountable noun.<br>✘ <b>It should be</b>: does not express existence of a noun; 'it' is used for distance or impersonal statements. <i>It should be ready soon. (impersonal adjective)</i><br>✘ <b>There should have</b>: ungrammatical without a noun object after have (e.g., we should have). <i>We should have some bread in the kitchen. (personal subject 'we')</i><br>✘ <b>They should be</b>: refers to specific plural objects already identified, not introducing existence. <i>They should be in the pantry. (plural pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0004",
+      "block": 0,
+      "q": "___ a significant increase in online orders over the past two quarters.",
+      "a": "There has been",
+      "w": [
+        "There have been",
+        "It has been",
+        "There was been"
+      ],
+      "why": "✔ <b>There has been</b>: translates 'il y a eu' (present perfect) + singular noun phrase ('a significant increase').<br>✘ <b>There have been</b>: plural verb 'have been', which disagrees with singular 'a significant increase'. <i>There have been several increases recently. (plural noun)</i><br>✘ <b>It has been</b>: used for elapsed time (e.g., It has been two years since...), not existence of an increase. <i>It has been a busy quarter. (impersonal description)</i><br>✘ <b>There was been</b>: ungrammatical passive/perfect mix ('was been' does not exist). <i>There was a sharp increase last year. (past simple)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0005",
+      "block": 0,
+      "q": "___ no vacant seats left when we arrived at the auditorium.",
+      "a": "There were",
+      "w": [
+        "There was",
+        "It was",
+        "They were"
+      ],
+      "why": "✔ <b>There were</b>: translates 'il n'y avait' (past simple) + plural noun ('no vacant seats').<br>✘ <b>There was</b>: singular past verb, which disagrees with plural 'seats'. <i>There was no vacant seat left. (singular noun)</i><br>✘ <b>It was</b>: does not translate 'il y avait' + noun. <i>It was too late to find a seat. (impersonal adjective)</i><br>✘ <b>They were</b>: pronoun referring back to specific people or things, not introducing existence. <i>They were all reserved for VIP guests. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0006",
+      "block": 0,
+      "q": "___ a brief Q&A session immediately following the keynote presentation tomorrow.",
+      "a": "There will be",
+      "w": [
+        "It will be",
+        "There is going",
+        "There would have"
+      ],
+      "why": "✔ <b>There will be</b>: translates 'il y aura' (future simple) + singular noun ('a brief Q&A session').<br>✘ <b>It will be</b>: used for time, distance, or weather, not to announce an upcoming event's existence. <i>It will be an informative session. (impersonal 'it' + noun)</i><br>✘ <b>There is going</b>: incomplete verb phrase (missing 'to be'). <i>There is going to be a Q&A session. (complete form)</i><br>✘ <b>There would have</b>: incomplete conditional form (missing 'been'). <i>There would have been a Q&A session if time had permitted. (past conditional)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0007",
+      "block": 0,
+      "q": "___ a serious misunderstanding between the two departments regarding the deadline.",
+      "a": "There must have been",
+      "w": [
+        "It must have been",
+        "There must had been",
+        "There must be have"
+      ],
+      "why": "✔ <b>There must have been</b>: combines 'there' + modal perfect ('must have been') to translate 'il a dû y avoir'.<br>✘ <b>It must have been</b>: does not introduce the existence of a noun; used for identification or weather. <i>It must have been difficult to coordinate. (impersonal adjective)</i><br>✘ <b>There must had been</b>: ungrammatical because modal verbs are followed by bare infinitive 'have', never 'had'. <i>There had been a misunderstanding earlier. (past perfect)</i><br>✘ <b>There must be have</b>: ungrammatical word order. <i>There must be a misunderstanding right now. (present modal)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0008",
+      "block": 0,
+      "q": "___ two major updates to the software since its initial release in January.",
+      "a": "There have been",
+      "w": [
+        "There has been",
+        "It has been",
+        "There were been"
+      ],
+      "why": "✔ <b>There have been</b>: translates 'il y a eu' (present perfect) + plural noun ('two major updates').<br>✘ <b>There has been</b>: singular 'has been', which disagrees with plural 'two major updates'. <i>There has been one major update since January. (singular noun)</i><br>✘ <b>It has been</b>: used for time elapsed rather than counting existing items. <i>It has been ten months since the release. (time elapsed)</i><br>✘ <b>There were been</b>: ungrammatical verb construction. <i>There were two updates last year. (past simple)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0009",
+      "block": 0,
+      "q": "___ enough chairs in the conference room for all twenty-five attendees?",
+      "a": "Are there",
+      "w": [
+        "Is there",
+        "Are they",
+        "Is it"
+      ],
+      "why": "✔ <b>Are there</b>: question form of 'there are' agreeing with the plural countable noun 'chairs'.<br>✘ <b>Is there</b>: singular verb form, which does not agree with plural 'chairs'. <i>Is there enough space in the room? (uncountable singular noun)</i><br>✘ <b>Are they</b>: refers to specific known items rather than asking if chairs exist there. <i>Are they comfortable? (referring to chairs)</i><br>✘ <b>Is it</b>: impersonal subject 'it' cannot ask about the existence of plural objects. <i>Is it cold in the conference room? (temperature)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0010",
+      "block": 0,
+      "q": "___ any delays on the regional train line this morning due to the heavy rain?",
+      "a": "Were there",
+      "w": [
+        "Was there",
+        "Were they",
+        "Was it"
+      ],
+      "why": "✔ <b>Were there</b>: past simple question form of 'there were' agreeing with plural 'any delays'.<br>✘ <b>Was there</b>: singular past verb, which disagrees with plural 'delays'. <i>Was there any delay on the line? (singular noun)</i><br>✘ <b>Were they</b>: pronoun referring to specific trains/items rather than existence of delays. <i>Were they running on schedule? (referring to trains)</i><br>✘ <b>Was it</b>: impersonal subject 'it' is not used with plural nouns to express 'y avait-il'. <i>Was it raining heavily this morning? (weather)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0011",
+      "block": 0,
+      "q": "___ a sharp drop in manufacturing costs once the new automated line is operational.",
+      "a": "There should be",
+      "w": [
+        "It should be",
+        "There should have",
+        "They should be"
+      ],
+      "why": "✔ <b>There should be</b>: translates 'il devrait y avoir' + singular noun ('a sharp drop').<br>✘ <b>It should be</b>: does not express existence of a noun; used for weather, time, or distance. <i>It should be cheaper to produce next year. (impersonal adjective)</i><br>✘ <b>There should have</b>: incomplete verb phrase (missing 'been' or an object). <i>We should have lower costs soon. (personal subject)</i><br>✘ <b>They should be</b>: refers to specific plural items rather than introducing an abstract noun. <i>They should be operational next month. (plural pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0012",
+      "block": 0,
+      "q": "___ plenty of parking spaces behind the main office building.",
+      "a": "There are",
+      "w": [
+        "There is",
+        "It is",
+        "They are"
+      ],
+      "why": "✔ <b>There are</b>: agrees with the plural countable noun 'parking spaces'.<br>✘ <b>There is</b>: singular verb form, which disagrees with plural 'parking spaces'. <i>There is plenty of parking behind the building. (uncountable 'parking')</i><br>✘ <b>It is</b>: impersonal 'it' does not translate 'il y a' + noun. <i>It is easy to park behind the building. (impersonal adjective)</i><br>✘ <b>They are</b>: pronoun referring back to previously mentioned spaces rather than introducing them. <i>They are reserved for visitors. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0013",
+      "block": 0,
+      "q": "___ a power failure in the building last night, which reset all the servers.",
+      "a": "There was",
+      "w": [
+        "There were",
+        "It was",
+        "There has been"
+      ],
+      "why": "✔ <b>There was</b>: translates 'il y a eu' with a finished past time marker ('last night') + singular noun ('a power failure').<br>✘ <b>There were</b>: plural past verb, which disagrees with singular 'a power failure'. <i>There were two power failures last night. (plural noun)</i><br>✘ <b>It was</b>: does not translate 'il y a eu' + noun. <i>It was dark during the power failure. (weather/light)</i><br>✘ <b>There has been</b>: present perfect cannot be used with a finished past time expression like 'last night'. <i>There has been a power failure this morning. (unfinished period)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0014",
+      "block": 0,
+      "q": "___ any doubt that the new marketing strategy will boost brand awareness.",
+      "a": "There isn't",
+      "w": [
+        "It isn't",
+        "There aren't",
+        "They aren't"
+      ],
+      "why": "✔ <b>There isn't</b>: translates 'il n'y a pas' + uncountable singular noun ('any doubt').<br>✘ <b>It isn't</b>: impersonal 'it' is not used to state the non-existence of a noun. <i>It isn't doubtful that sales will grow. (impersonal adjective)</i><br>✘ <b>There aren't</b>: plural verb form, which disagrees with uncountable singular 'doubt'. <i>There aren't any doubts left. (plural 'doubts')</i><br>✘ <b>They aren't</b>: refers to specific plural things rather than introducing non-existence. <i>They aren't ready yet. (plural pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0015",
+      "block": 0,
+      "q": "___ several possible solutions to this bottleneck if we reorganize the workflow.",
+      "a": "There could be",
+      "w": [
+        "It could be",
+        "There could have",
+        "They could be"
+      ],
+      "why": "✔ <b>There could be</b>: combines 'there' + modal 'could' + 'be' to translate 'il pourrait y avoir' + plural noun.<br>✘ <b>It could be</b>: does not introduce the existence of plural nouns. <i>It could be difficult to reorganize. (impersonal adjective)</i><br>✘ <b>There could have</b>: incomplete verb phrase (missing 'been'). <i>There could have been a solution if we had acted sooner. (past modal)</i><br>✘ <b>They could be</b>: pronoun referring to known items rather than introducing existence. <i>They could be implemented next week. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0016",
+      "block": 0,
+      "q": "Before the renovation, ___ only one small meeting room on the entire floor.",
+      "a": "there was",
+      "w": [
+        "there were",
+        "it was",
+        "there is"
+      ],
+      "why": "✔ <b>there was</b>: past simple singular 'there was' matching 'Before the renovation' and 'only one small meeting room'.<br>✘ <b>there were</b>: plural past verb, which disagrees with singular 'one small meeting room'. <i>There were only two small rooms before. (plural noun)</i><br>✘ <b>it was</b>: impersonal 'it' does not express existence in a location. <i>It was a very cramped floor. (impersonal description)</i><br>✘ <b>there is</b>: present tense contradicts the past time phrase 'Before the renovation'. <i>There is currently one large boardroom on the floor. (present state)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0017",
+      "block": 0,
+      "q": "___ a lot of traffic on the ring road at this time of day, so leave early.",
+      "a": "There is",
+      "w": [
+        "There are",
+        "It is",
+        "They are"
+      ],
+      "why": "✔ <b>There is</b>: agrees with the uncountable singular noun 'traffic'.<br>✘ <b>There are</b>: plural verb form, whereas 'traffic' is uncountable and always takes a singular verb. <i>There are a lot of cars on the ring road. (plural countable noun)</i><br>✘ <b>It is</b>: impersonal 'it' is not used to express 'il y a' + noun. <i>It is busy on the ring road right now. (impersonal adjective)</i><br>✘ <b>They are</b>: refers to plural countable items rather than uncountable traffic. <i>They are stuck in traffic. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0018",
+      "block": 0,
+      "q": "___ enough time to review all the applications if we start at 9:00 AM sharp.",
+      "a": "There will be",
+      "w": [
+        "It will be",
+        "There will have",
+        "They will be"
+      ],
+      "why": "✔ <b>There will be</b>: translates 'il y aura' + uncountable noun ('enough time').<br>✘ <b>It will be</b>: impersonal 'it' does not translate 'il y aura' + noun. <i>It will be hard to finish before noon. (impersonal adjective)</i><br>✘ <b>There will have</b>: ungrammatical without a personal subject. <i>We will have enough time if we start early. (personal subject 'we')</i><br>✘ <b>They will be</b>: refers to plural countable items rather than uncountable time. <i>They will be reviewed by noon. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0019",
+      "block": 0,
+      "q": "___ any technical issues during the live product demonstration yesterday?",
+      "a": "Were there",
+      "w": [
+        "Was there",
+        "Did there",
+        "It was"
+      ],
+      "why": "✔ <b>Were there</b>: past simple question form of 'there were' agreeing with plural 'any technical issues'.<br>✘ <b>Was there</b>: singular past verb, which disagrees with plural 'technical issues'. <i>Was there any technical issue during the demo? (singular noun)</i><br>✘ <b>Did there</b>: ungrammatical auxiliary ('did' cannot precede 'there' without a main verb like 'exist'). <i>Did any issues arise during the demo? (main verb 'arise')</i><br>✘ <b>It was</b>: statement word order with impersonal 'it', not a question about existence. <i>It was a smooth demonstration yesterday. (statement)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0020",
+      "block": 0,
+      "q": "___ a noticeable improvement in air quality since the new filtration system was installed.",
+      "a": "There has been",
+      "w": [
+        "There have been",
+        "It has been",
+        "There was"
+      ],
+      "why": "✔ <b>There has been</b>: present perfect singular 'there has been' matching 'since...' and singular 'a noticeable improvement'.<br>✘ <b>There have been</b>: plural 'have been', which disagrees with singular 'a noticeable improvement'. <i>There have been noticeable improvements in air quality. (plural noun)</i><br>✘ <b>It has been</b>: used for time elapsed rather than the existence of an improvement. <i>It has been three months since installation. (time elapsed)</i><br>✘ <b>There was</b>: past simple does not pair naturally with 'since + past event' for a result continuing to now. <i>There was an improvement last year. (finished past)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0021",
+      "block": 0,
+      "q": "___ a mistake in the shipping address; otherwise, the parcel would have arrived by now.",
+      "a": "There must have been",
+      "w": [
+        "It must have been",
+        "There must be",
+        "There had been"
+      ],
+      "why": "✔ <b>There must have been</b>: modal perfect 'there must have been' expresses a logical deduction about a past existence ('il a dû y avoir').<br>✘ <b>It must have been</b>: impersonal 'it' is not used to introduce a noun like 'a mistake'. <i>It must have been sent to the wrong address. (passive pronoun)</i><br>✘ <b>There must be</b>: present modal refers to the present rather than explaining why a past delivery failed. <i>There must be a mistake on this current invoice. (present deduction)</i><br>✘ <b>There had been</b>: past perfect states a fact rather than a logical deduction ('must have been'). <i>There had been a mistake, so we corrected it. (stated past fact)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0022",
+      "block": 0,
+      "q": "___ more than fifty participants registered for tomorrow's online workshop.",
+      "a": "There are",
+      "w": [
+        "There is",
+        "It is",
+        "They are"
+      ],
+      "why": "✔ <b>There are</b>: plural 'there are' agrees with 'more than fifty participants'.<br>✘ <b>There is</b>: singular verb form, which disagrees with plural 'participants'. <i>There is one spot left in the workshop. (singular noun)</i><br>✘ <b>It is</b>: impersonal 'it' does not translate 'il y a' + plural noun. <i>It is exciting to see so many participants. (impersonal adjective)</i><br>✘ <b>They are</b>: pronoun referring back to known people rather than introducing their number. <i>They are logging in from twelve countries. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0023",
+      "block": 0,
+      "q": "___ any need to print physical copies of the agenda; everyone has the PDF.",
+      "a": "There isn't",
+      "w": [
+        "It isn't",
+        "There aren't",
+        "There doesn't"
+      ],
+      "why": "✔ <b>There isn't</b>: translates 'il n'y a pas' + singular noun phrase ('any need').<br>✘ <b>It isn't</b>: impersonal 'it' is not used with 'any need' to translate 'il n'y a pas besoin'. <i>It isn't necessary to print copies. (impersonal adjective)</i><br>✘ <b>There aren't</b>: plural verb form, which disagrees with singular 'need'. <i>There aren't any printed copies on the table. (plural 'copies')</i><br>✘ <b>There doesn't</b>: ungrammatical auxiliary ('doesn't' requires a main verb). <i>We don't need to print physical copies. (personal subject)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0024",
+      "block": 0,
+      "q": "If the strike continues, ___ severe disruptions to international freight next week.",
+      "a": "there may be",
+      "w": [
+        "it may be",
+        "there may have",
+        "they may be"
+      ],
+      "why": "✔ <b>there may be</b>: combines 'there' + modal 'may' + 'be' to translate 'il pourrait y avoir' + plural noun ('severe disruptions').<br>✘ <b>it may be</b>: impersonal 'it' cannot introduce the existence of plural nouns. <i>It may be difficult to ship goods next week. (impersonal adjective)</i><br>✘ <b>there may have</b>: incomplete verb phrase (missing 'been'). <i>There may have been delays yesterday. (past modal)</i><br>✘ <b>they may be</b>: refers to specific plural items already named rather than introducing disruptions. <i>They may be delayed by several days. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0025",
+      "block": 0,
+      "q": "___ a lot of useful advice in that career guide you lent me.",
+      "a": "There was",
+      "w": [
+        "There were",
+        "It was",
+        "They were"
+      ],
+      "why": "✔ <b>There was</b>: singular past 'there was' agrees with the uncountable singular noun 'advice'.<br>✘ <b>There were</b>: plural past verb, whereas 'advice' is uncountable and always singular. <i>There were many useful tips in that guide. (plural countable 'tips')</i><br>✘ <b>It was</b>: impersonal 'it' does not translate 'il y avait' + noun. <i>It was a very helpful career guide. (impersonal 'it' + noun)</i><br>✘ <b>They were</b>: plural pronoun, which cannot refer to uncountable singular 'advice'. <i>It was very helpful. (singular pronoun for advice)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0026",
+      "block": 0,
+      "q": "___ any objections to moving the weekly sync meeting to Thursday afternoon?",
+      "a": "Are there",
+      "w": [
+        "Is there",
+        "Are they",
+        "Do there"
+      ],
+      "why": "✔ <b>Are there</b>: plural question form 'Are there' agrees with 'any objections'.<br>✘ <b>Is there</b>: singular verb form, which disagrees with plural 'objections'. <i>Is there any objection to this proposal? (singular noun)</i><br>✘ <b>Are they</b>: refers to known items rather than asking if objections exist. <i>Are they valid concerns? (pronoun)</i><br>✘ <b>Do there</b>: ungrammatical auxiliary ('Do' cannot precede 'there' without a main verb). <i>Do you have any objections? (personal subject)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0027",
+      "block": 0,
+      "q": "___ a dramatic shift toward renewable energy across European industries in recent years.",
+      "a": "There has been",
+      "w": [
+        "There have been",
+        "It has been",
+        "There will be"
+      ],
+      "why": "✔ <b>There has been</b>: present perfect singular 'there has been' matches 'in recent years' and singular 'a dramatic shift'.<br>✘ <b>There have been</b>: plural 'have been', which disagrees with singular 'a dramatic shift'. <i>There have been dramatic shifts in the energy sector. (plural noun)</i><br>✘ <b>It has been</b>: used for time elapsed rather than the existence of a shift. <i>It has been several years since the policy changed. (time elapsed)</i><br>✘ <b>There will be</b>: future tense contradicts the past-to-present marker 'in recent years'. <i>There will be further changes next year. (future)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0028",
+      "block": 0,
+      "q": "___ no alternative routes available because the mountain pass was blocked by snow.",
+      "a": "There were",
+      "w": [
+        "There was",
+        "It was",
+        "They were"
+      ],
+      "why": "✔ <b>There were</b>: past simple plural 'there were' agrees with 'no alternative routes'.<br>✘ <b>There was</b>: singular past verb, which disagrees with plural 'routes'. <i>There was no alternative route available. (singular noun)</i><br>✘ <b>It was</b>: impersonal 'it' does not express existence of plural nouns. <i>It was impossible to cross the pass. (impersonal adjective)</i><br>✘ <b>They were</b>: pronoun referring back to previously mentioned routes rather than introducing them. <i>They were all closed due to snow. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0029",
+      "block": 0,
+      "q": "___ a spare HDMI cable in the supply cabinet if you need one for the projector.",
+      "a": "There might be",
+      "w": [
+        "It might be",
+        "There might have",
+        "They might be"
+      ],
+      "why": "✔ <b>There might be</b>: combines 'there' + modal 'might' + 'be' to translate 'il y a peut-être' + singular noun.<br>✘ <b>It might be</b>: impersonal 'it' does not express the existence of an object in a cabinet. <i>It might be in the top drawer. (referring to a known cable)</i><br>✘ <b>There might have</b>: incomplete verb phrase (missing 'been'). <i>There might have been one there earlier. (past modal)</i><br>✘ <b>They might be</b>: plural pronoun, which disagrees with singular 'a spare HDMI cable'. <i>It might be broken. (singular pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0030",
+      "block": 0,
+      "q": "___ a huge amount of paperwork to complete before the exchange semester begins.",
+      "a": "There is",
+      "w": [
+        "There are",
+        "It is",
+        "They are"
+      ],
+      "why": "✔ <b>There is</b>: singular 'there is' agrees with 'a huge amount of paperwork' (uncountable).<br>✘ <b>There are</b>: plural verb form, which disagrees with singular 'amount' and uncountable 'paperwork'. <i>There are many forms to complete. (plural countable 'forms')</i><br>✘ <b>It is</b>: impersonal 'it' does not translate 'il y a' + noun. <i>It is tedious to complete all the paperwork. (impersonal adjective)</i><br>✘ <b>They are</b>: plural pronoun, which cannot refer to uncountable singular 'paperwork'. <i>It is due next Friday. (singular pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0031",
+      "block": 1,
+      "q": "___ roughly 100 miles from our regional warehouse to the port of Rotterdam.",
+      "a": "It is",
+      "w": [
+        "There is",
+        "There are",
+        "They are"
+      ],
+      "why": "✔ <b>It is</b>: translates 'il y a + une distance' using impersonal 'It is' (never 'There is').<br>✘ <b>There is</b>: classic French-to-English interference error; 'There is' expresses existence, not distance. <i>There is a warehouse near the port. (existence of a building)</i><br>✘ <b>There are</b>: plural verb form used for existence of plural items, never for distance. <i>There are two ports along that coast. (existence of plural items)</i><br>✘ <b>They are</b>: plural pronoun, not used as an impersonal subject for distance. <i>They are located near the coast. (referring to warehouses)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0032",
+      "block": 1,
+      "q": "How far ___ from Vienna city center to the international airport?",
+      "a": "is it",
+      "w": [
+        "is there",
+        "are there",
+        "does it"
+      ],
+      "why": "✔ <b>is it</b>: uses 'it' with 'How far' to ask about distance ('À quelle distance se trouve...').<br>✘ <b>is there</b>: incorrectly uses 'there' for distance instead of 'it'. <i>Is there a direct train to the airport? (existence of a train)</i><br>✘ <b>are there</b>: plural existence form, never used for asking distance. <i>Are there many flights to Vienna? (existence of flights)</i><br>✘ <b>does it</b>: ungrammatical auxiliary without a main verb. <i>How long does it take to reach the airport? (main verb 'take')</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0033",
+      "block": 1,
+      "q": "___ only a ten-minute walk from the metro station to the conference venue.",
+      "a": "It is",
+      "w": [
+        "There is",
+        "There are",
+        "This has"
+      ],
+      "why": "✔ <b>It is</b>: uses impersonal 'It is' to express distance or travel time between two points.<br>✘ <b>There is</b>: incorrectly uses 'There is' to measure distance/travel duration. <i>There is a metro station right outside the venue. (existence)</i><br>✘ <b>There are</b>: plural existence form, incorrect for distance. <i>There are three metro stops between here and the venue. (count of stops)</i><br>✘ <b>This has</b>: ungrammatical structure for stating distance. <i>This route takes ten minutes. (personal subject)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0034",
+      "block": 1,
+      "q": "___ nearly 800 kilometers from Marseille to Paris by high-speed train.",
+      "a": "It is",
+      "w": [
+        "There is",
+        "There are",
+        "They are"
+      ],
+      "why": "✔ <b>It is</b>: translates 'Il y a près de 800 kilomètres...' using 'It is' + distance.<br>✘ <b>There is</b>: false friend translation of 'il y a'; 'There is' is not used for geographical distance. <i>There is a high-speed train every hour. (existence)</i><br>✘ <b>There are</b>: plural existence verb, never used with distances. <i>There are several trains to Paris today. (count of trains)</i><br>✘ <b>They are</b>: plural pronoun, incorrect as an impersonal distance subject. <i>They are very fast trains. (referring to trains)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0035",
+      "block": 1,
+      "q": "___ about five kilometers from the campus to the train station.",
+      "a": "It's",
+      "w": [
+        "There's",
+        "There are",
+        "They're"
+      ],
+      "why": "✔ <b>It's</b>: contraction of 'It is', required when stating distance ('il y a 5 kilomètres').<br>✘ <b>There's</b>: contraction of 'There is', which is incorrect for stating distance. <i>There's a bus stop right in front of the campus. (existence)</i><br>✘ <b>There are</b>: plural existence form, incorrect for distance. <i>There are five kilometers left to run. (remaining countable units in a race, different structure)</i><br>✘ <b>They're</b>: contraction of 'They are', incorrect as an impersonal subject. <i>They're five kilometers away from the station. (referring to specific people/places)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0036",
+      "block": 1,
+      "q": "___ a significant number of defects found during the final quality inspection.",
+      "a": "There were",
+      "w": [
+        "There was",
+        "It was",
+        "They were"
+      ],
+      "why": "✔ <b>There were</b>: 'a number of + plural noun (defects)' takes a plural verb ('There were').<br>✘ <b>There was</b>: singular verb trap: 'a number of defects' is plural in meaning, unlike 'the number of'. <i>There was a large number of defects? (less standard than plural 'were' with 'a number of')</i><br>✘ <b>It was</b>: impersonal 'it' does not translate 'il y a eu' + plural noun. <i>It was disappointing to find so many defects. (impersonal adjective)</i><br>✘ <b>They were</b>: pronoun referring back to previously named items rather than introducing them. <i>They were removed from the assembly line. (pronoun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0037",
+      "block": 1,
+      "q": "___ at least a two-hour drive from Lyon to Geneva depending on border traffic.",
+      "a": "It is",
+      "w": [
+        "There is",
+        "There are",
+        "It has"
+      ],
+      "why": "✔ <b>It is</b>: uses impersonal 'It is' to state distance expressed as driving time.<br>✘ <b>There is</b>: incorrectly uses 'There is' for distance/travel time. <i>There is heavy traffic at the border today. (existence of traffic)</i><br>✘ <b>There are</b>: plural existence form, incorrect for distance. <i>There are two main highways between Lyon and Geneva. (existence of roads)</i><br>✘ <b>It has</b>: ungrammatical in English to express distance with 'It has' (French 'Il a' interference). <i>The drive takes two hours. (verb 'takes')</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0038",
+      "block": 1,
+      "q": "___ a lot of noise coming from the construction site next door all morning.",
+      "a": "There has been",
+      "w": [
+        "There have been",
+        "It has been",
+        "There were"
+      ],
+      "why": "✔ <b>There has been</b>: 'noise' is an uncountable singular noun, requiring singular 'There has been' with 'all morning'.<br>✘ <b>There have been</b>: plural 'have been', which disagrees with uncountable singular 'noise'. <i>There have been loud noises all morning. (plural countable 'noises')</i><br>✘ <b>It has been</b>: impersonal 'it' is not used to express 'il y a eu' + noun. <i>It has been very noisy all morning. (impersonal adjective)</i><br>✘ <b>There were</b>: plural past verb, which disagrees with singular 'noise' and unfinished 'all morning'. <i>There was a loud bang an hour ago. (finished past singular)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0039",
+      "block": 1,
+      "q": "How far ___ from the hotel to the exhibition center?",
+      "a": "is it",
+      "w": [
+        "is there",
+        "are there",
+        "has it"
+      ],
+      "why": "✔ <b>is it</b>: uses 'it' in 'How far is it...' to ask about distance.<br>✘ <b>is there</b>: incorrectly uses 'there' instead of 'it' when asking about distance. <i>Is there a shuttle bus from the hotel to the center? (existence)</i><br>✘ <b>are there</b>: plural existence form, never used for asking distance. <i>Are there any hotels near the exhibition center? (existence)</i><br>✘ <b>has it</b>: ungrammatical auxiliary choice for asking distance. <i>How long has it taken to get there? (elapsed time)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0040",
+      "block": 1,
+      "q": "___ no reason to believe that the shipment will be delayed.",
+      "a": "There is",
+      "w": [
+        "It is",
+        "There are",
+        "They are"
+      ],
+      "why": "✔ <b>There is</b>: translates 'il n'y a aucune raison' using 'There is' + singular 'no reason'.<br>✘ <b>It is</b>: impersonal 'it' does not translate 'il n'y a' + noun. <i>It is unreasonable to expect a delay. (impersonal adjective)</i><br>✘ <b>There are</b>: plural verb form, which disagrees with singular 'no reason'. <i>There are no reasons to worry. (plural noun)</i><br>✘ <b>They are</b>: plural pronoun, incorrect here. <i>They are on schedule. (referring to shipments)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0041",
+      "block": 1,
+      "q": "___ only three miles from the airport to our downtown office.",
+      "a": "It is",
+      "w": [
+        "There is",
+        "There are",
+        "They are"
+      ],
+      "why": "✔ <b>It is</b>: uses impersonal 'It is' to state distance ('It is only three miles...').<br>✘ <b>There is</b>: incorrectly uses 'There is' for distance. <i>There is a taxi stand outside the airport. (existence)</i><br>✘ <b>There are</b>: plural existence verb, not used for distance between two points. <i>There are three miles left on the trail. (different construction)</i><br>✘ <b>They are</b>: plural pronoun, not used as an impersonal distance subject. <i>They are close to the airport. (referring to offices)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0042",
+      "block": 1,
+      "q": "___ a major restructuring of the logistics division two years ago.",
+      "a": "There was",
+      "w": [
+        "There has been",
+        "It was",
+        "There were"
+      ],
+      "why": "✔ <b>There was</b>: past simple 'There was' is required because of the finished time marker 'two years ago' and singular 'a major restructuring'.<br>✘ <b>There has been</b>: present perfect cannot be paired with 'ago'. <i>There has been a restructuring recently. (unfinished period)</i><br>✘ <b>It was</b>: impersonal 'it' does not translate 'il y a eu' + noun. <i>It was a difficult restructuring. (impersonal 'it' + noun)</i><br>✘ <b>There were</b>: plural past verb, which disagrees with singular 'a major restructuring'. <i>There were several changes two years ago. (plural noun)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0043",
+      "block": 1,
+      "q": "___ a pharmacy anywhere near the train station? I need to buy some aspirin.",
+      "a": "Is there",
+      "w": [
+        "Is it",
+        "Are there",
+        "Does there"
+      ],
+      "why": "✔ <b>Is there</b>: question form of 'there is' asking about the existence of a singular noun ('a pharmacy').<br>✘ <b>Is it</b>: impersonal 'it' asks about distance or identity, not whether a place exists. <i>Is it far from the train station? (distance)</i><br>✘ <b>Are there</b>: plural verb form, which disagrees with singular 'a pharmacy'. <i>Are there any pharmacies near the station? (plural noun)</i><br>✘ <b>Does there</b>: ungrammatical auxiliary ('Does' cannot precede 'there' without a main verb). <i>Does a pharmacy exist near here? (awkward compared to Is there)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0044",
+      "block": 1,
+      "q": "___ a sudden drop in temperature while we were camping in the mountains.",
+      "a": "There was",
+      "w": [
+        "It was",
+        "There were",
+        "There has been"
+      ],
+      "why": "✔ <b>There was</b>: translates 'il y a eu' + singular noun ('a sudden drop') in a finished past context.<br>✘ <b>It was</b>: impersonal 'it' is used with adjectives (e.g., It was cold), not with 'a drop' to express occurrence. <i>It was freezing cold in the mountains. (impersonal adjective)</i><br>✘ <b>There were</b>: plural past verb, which disagrees with singular 'a sudden drop'. <i>There were sudden drops in temperature every night. (plural noun)</i><br>✘ <b>There has been</b>: present perfect does not match the finished past clause 'while we were camping'. <i>There has been a drop in temperature today. (unfinished today)</i>"
+    },
+    {
+      "id": "there-is-and-it-is_0045",
+      "block": 1,
+      "q": "___ about 450 kilometers from Vienna to Prague by car.",
+      "a": "It is",
+      "w": [
+        "There is",
+        "There are",
+        "They are"
+      ],
+      "why": "✔ <b>It is</b>: translates 'il y a + distance' using 'It is'.<br>✘ <b>There is</b>: incorrectly uses 'There is' for geographical distance. <i>There is a direct highway from Vienna to Prague. (existence)</i><br>✘ <b>There are</b>: plural existence verb, never used for distance. <i>There are several rest stops along the highway. (existence of plural items)</i><br>✘ <b>They are</b>: plural pronoun, not used as an impersonal distance subject. <i>They are neighboring capitals. (referring to cities)</i>"
+    }
+  ]
+}

@@ -1,18 +1,18 @@
-{"files": [
-  "data/rules/as-as-if-as-though-like.json",
-  "data/rules/be-and-have-present-and-past.json",
-  "data/rules/conditional-if-clauses-imperative.json",
-  "data/rules/could-couldnt-could-have-was-able-to.json",
-  "data/rules/countable-and-uncountable-nouns.json",
-  "data/rules/depuis-for-since.json",
-  "data/rules/expressing-the-future.json",
-  "data/rules/for-during-while-ago-since-there-is.json",
-  "data/rules/linking-verbs.json",
-  "data/rules/modal-verbs.json",
-  "data/rules/modals-can-cant-cant-have-be-able-to.json",
-  "data/rules/passives-be-done-been-done-being-done.json",
-  "data/rules/past-simple-continuous-present-perfect-past-perfect.json",
-  "data/rules/present-simple-and-present-continuous.json",
-  "data/rules/tenses-after-when.json",
-  "data/rules/time-markers.json"
-]}
+{
+  "files": [
+    "data/rules/as-as-if-as-though-like.json",
+    "data/rules/be-and-have-present-and-past.json",
+    "data/rules/can-could-be-able-to.json",
+    "data/rules/conditional-if-clauses-imperative.json",
+    "data/rules/countable-and-uncountable-nouns.json",
+    "data/rules/expressing-the-future.json",
+    "data/rules/linking-verbs.json",
+    "data/rules/modal-verbs.json",
+    "data/rules/passives-be-done-been-done-being-done.json",
+    "data/rules/past-simple-continuous-present-perfect-past-perfect.json",
+    "data/rules/present-simple-and-present-continuous.json",
+    "data/rules/tenses-after-when.json",
+    "data/rules/there-is-and-it-is.json",
+    "data/rules/time-markers-and-duration.json"
+  ]
+}

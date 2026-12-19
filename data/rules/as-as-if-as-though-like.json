@@ -1,7 +1,9 @@
 {
+  "id": "as-as-if-as-though-like",
   "type": "full",
   "rule": "As, as if, as though, like",
   "tip": "As = a real role, function, or reason (As manager, I approved it. / As the deadline was near...). Like = comparison between two different things (She sings like a professional). As if / as though = a hypothetical, often unreal comparison, usually with a past tense for present unreality (He talks as if he were in charge). Such as / including introduce real examples in a list.",
+  "full": "<h3>As, as if, as though, like: the full rule</h3>\n<p><b>1. as vs like</b></p>\n<ul><li><i>as</i> + role or function: <i>As the manager, I approve all expenses.</i></li><li><i>like</i> + comparison: <i>She sings like a professional</i> (she isn't one).</li></ul>\n<p><b>2. as if / as though</b></p>\n<ul><li>Introduce a hypothetical comparison, often with a past tense for something unreal in the present: <i>He talks as if he were the boss.</i></li><li>In careful written English, a full clause after a comparison usually takes as if/as though rather than like.</li></ul>\n<p><b>3. as (reason, time, manner)</b></p>\n<ul><li><i>as</i> can mean because: <i>As the flight was delayed, we had dinner.</i></li><li><i>as</i> can mean while: <i>As she was finishing the report, he called.</i></li><li><i>as</i> can mean in the way that: <i>Do it as I showed you.</i></li><li>because of + noun phrase, not a full clause: <i>Because of the delay...</i></li></ul>\n<p><b>4. Business traps: like / such as / including</b></p>\n<ul><li><i>such as</i> and <i>including</i> introduce real examples in formal writing: <i>regions such as Europe and Asia.</i></li><li><i>like</i> can also introduce examples, but is less formal.</li></ul>",
   "blocks": [
     "as vs like: role or function vs comparison",
     "as if / as though: unreal comparisons",
@@ -9,575 +11,851 @@
     "Business traps: like / such as / including / as"
   ],
   "parts": [
-    "1. as vs like: role/function vs comparison",
+    "1. as vs like: role or function vs comparison",
     "2. as if / as though: unreal comparisons",
     "3. as (reason, time, manner) vs because of / like",
     "4. Business traps: like / such as / including / as"
   ],
-  "map": "0000000000000000001111111111111111112222222222222222233333333333333333",
-  "why": [
-    "✔ <b>As</b>: introduces a real role or function the speaker has.<br>✘ <b>Like</b>: used for comparison, which would wrongly suggest the speaker isn't really the manager. <i>Like the manager, I am responsible for the budget. (implies the speaker is not the manager)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a real role. <i>As if the manager, I am responsible. (ungrammatical/unreal)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not a real role. <i>As though the manager, I am responsible. (ungrammatical/unreal)</i>",
-    "✔ <b>as</b>: introduces his real job or function.<br>✘ <b>like</b>: used for comparison, which would wrongly suggest he only resembles a consultant without being one. <i>He works like a consultant. (suggests he only resembles one, a weaker claim)</i><br>✘ <b>as if</b>: introduces an unreal or imagined comparison, not a real job. <i>He works as if a consultant. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real job. <i>He works as though a consultant. (ungrammatical)</i>",
-    "✔ <b>Like</b>: introduces a comparison with other start-ups, not a role.<br>✘ <b>As</b>: would wrongly suggest the company's real function is being a start-up in general, which doesn't fit this comparative sense. <i>As most start-ups, this company struggled. (less natural; as suits a role, not a general comparison)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>As if most start-ups, this company struggled. (ungrammatical)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>As though most start-ups, this company struggled. (ungrammatical)</i>",
-    "✔ <b>as</b>: here describes the real role or status given to the intern.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the intern genuinely has this status. <i>The intern is treated like a full member. (suggests only similarity, not real status)</i><br>✘ <b>as if</b>: introduces an unreal or imagined comparison, which doesn't fit a real, stated status. <i>The intern is treated as if a full member. (ungrammatical/unreal)</i><br>✘ <b>as though</b>: introduces an unreal comparison, which doesn't fit a real, stated status. <i>The intern is treated as though a full member. (ungrammatical/unreal)</i>",
-    "✔ <b>like</b>: compares her singing to that of a professional, without her actually being one.<br>✘ <b>as</b>: would wrongly suggest she genuinely works as a professional singer. <i>She sings as a professional. (implies she really is a professional singer)</i><br>✘ <b>as if</b>: introduces an unreal comparison, which is too strong here; the sentence is a straightforward comparison, not a guess about an unreal situation. <i>She sings as if a professional. (ungrammatical as written)</i><br>✘ <b>as though</b>: introduces an unreal comparison, too strong for this simple comparative statement. <i>She sings as though a professional. (ungrammatical as written)</i>",
-    "✔ <b>as</b>: describes the real function the warehouse was given.<br>✘ <b>like</b>: would describe only a resemblance, when in fact it was genuinely used that way. <i>The company used the warehouse like a storage facility. (suggests only similarity, not its real function)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated function. <i>The company used the warehouse as if a storage facility. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated function. <i>The company used the warehouse as though a storage facility. (ungrammatical)</i>",
-    "✔ <b>Like</b>: introduces a comparison with other retailers, not a role.<br>✘ <b>As</b>: would wrongly suggest the chain's real function is being other retailers, which doesn't fit this general comparison. <i>As many other retailers, this chain has struggled. (less natural; as suits a role, not this kind of comparison)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>As if many other retailers, this chain has struggled. (ungrammatical)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>As though many other retailers, this chain has struggled. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real role he took on.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he genuinely held that role. <i>He acted like the spokesperson. (suggests only similarity, not his real role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>He acted as if the spokesperson. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>He acted as though the spokesperson. (ungrammatical)</i>",
-    "✔ <b>like</b>: compares his behaviour to that of a dictator, without him actually being one.<br>✘ <b>as</b>: would wrongly suggest he genuinely holds the role of dictator. <i>Her manager behaves as a dictator. (implies he genuinely holds that role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, which is a valid structure but less direct than the simple comparison intended here. <i>Her manager behaves as if a dictator. (ungrammatical as written, missing a verb)</i><br>✘ <b>as though</b>: introduces an unreal comparison, which doesn't fit this simple, direct comparative statement. <i>Her manager behaves as though a dictator. (ungrammatical as written, missing a verb)</i>",
-    "✔ <b>as</b>: describes the real positioning given to the product.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the product was genuinely positioned this way. <i>The product was marketed like an affordable alternative. (suggests only similarity, not its stated positioning)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated positioning. <i>The product was marketed as if an affordable alternative. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated positioning. <i>The product was marketed as though an affordable alternative. (ungrammatical)</i>",
-    "✔ <b>like</b>: introduces a comparison with other cities, not a role.<br>✘ <b>as</b>: would wrongly suggest the city's real function is being other cities, which doesn't fit this general comparison. <i>This city, as many others, depends on tourism. (less natural; as suits a role, not this kind of comparison)</i><br>✘ <b>as if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>This city, as if many others, depends on tourism. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>This city, as though many others, depends on tourism. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real, temporary role she held.<br>✘ <b>like</b>: would describe only a resemblance, when in fact she genuinely held the role. <i>She served like interim director. (suggests only similarity, not her real role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>She served as if interim director. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>She served as though interim director. (ungrammatical)</i>",
-    "✔ <b>like</b>: compares the speech to a sales pitch, without it actually being one.<br>✘ <b>as</b>: would wrongly suggest the speech genuinely was presented in the function of a sales pitch. <i>The speech sounded as a sales pitch. (less natural; as suits a role or function, not this kind of comparison)</i><br>✘ <b>as if</b>: introduces an unreal comparison, which is too strong for this straightforward comparative statement. <i>The speech sounded as if a sales pitch. (ungrammatical as written)</i><br>✘ <b>as though</b>: introduces an unreal comparison, too strong for this straightforward comparative statement. <i>The speech sounded as though a sales pitch. (ungrammatical as written)</i>",
-    "✔ <b>as</b>: describes the real role or job he was hired for.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he was genuinely hired for this role. <i>The firm hired him like a translator. (suggests only similarity, not the actual job)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>The firm hired him as if a translator. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>The firm hired him as though a translator. (ungrammatical)</i>",
-    "✔ <b>Like</b>: introduces a comparison with her colleagues, not a role.<br>✘ <b>As</b>: would wrongly suggest her real function is being her colleagues, which doesn't fit this general comparison. <i>As her colleagues, she prefers early mornings. (less natural; as suits a role, not this kind of comparison)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>As if her colleagues, she prefers early mornings. (ungrammatical)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>As though her colleagues, she prefers early mornings. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real role for which he was recruited.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he was genuinely recruited for this role. <i>He was recruited like a specialist. (suggests only similarity, not the real role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>He was recruited as if a specialist. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>He was recruited as though a specialist. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real, current function of the building.<br>✘ <b>like</b>: would describe only a resemblance, when in fact it genuinely serves this function. <i>The factory now functions like an arts centre. (suggests only similarity, not its actual use)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated function. <i>The factory now functions as if an arts centre. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated function. <i>The factory now functions as though an arts centre. (ungrammatical)</i>",
-    "✔ <b>like</b>: compares his driving to that of a racer, without him actually being one.<br>✘ <b>as</b>: would wrongly suggest he genuinely works as a professional racer. <i>This colleague drives as a professional racer. (implies he really is one)</i><br>✘ <b>as if</b>: introduces an unreal comparison, too strong for this simple comparative statement. <i>This colleague drives as if a professional racer. (ungrammatical as written)</i><br>✘ <b>as though</b>: introduces an unreal comparison, too strong for this simple comparative statement. <i>This colleague drives as though a professional racer. (ungrammatical as written)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical, unreal comparison, often followed by a past tense for present unreality.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He talks as he were the only one. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this, though common informally. <i>He talks like he were the only one. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He talks than he were the only one. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about her appearance.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The manager looked as she hadn't slept. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The manager looked like she hadn't slept. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>The manager looked than she hadn't slept. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting an unreal urgency.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He spent the bonus as it were disappearing. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He spent the bonus like it were disappearing. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>He spent the bonus so it were disappearing. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about her calm reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She reacted as nothing had happened. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She reacted like nothing had happened. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>She reacted so nothing had happened. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical, overconfident comparison.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He described the project as it were a success. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He described it like it were a success. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He described it than it were a success. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about an endless feeling.<br>✘ <b>as</b>: describes a real role or function, not an imagined feeling. <i>The negotiations felt as they would never end. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The negotiations felt like they would never end. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The negotiations felt so they would never end. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting he took blame beyond what was real.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He apologized as the mistake had been his. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He apologized like the mistake had been his. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He apologized than the mistake had been his. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about an unreal certainty.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The director spoke as the deal were signed. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The director spoke like the deal were signed. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The director spoke so the deal were signed. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical, exaggerated comparison about his confidence.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He walked in as he owned the building. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He walked in like he owned the building. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He walked in than he owned the building. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison, suggesting the complaint was exaggerated.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The client complained as he had never received support. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The client complained like he had never received support. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The client complained so he had never received support. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical, exaggerated comparison.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He treated the delay as it were a crisis. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He treated the delay like it were a crisis. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He treated the delay than it were a crisis. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about her familiar, unimpressed reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She looked at it as she had seen it before. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She looked at it like she had seen it before. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>She looked at it so she had seen it before. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical, unrealistic comparison about the audience.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He explained the figures as everyone were an expert. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He explained the figures like everyone were an expert. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He explained the figures than everyone were an expert. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about the team's unrealistic pace.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The team worked as the deadline were weeks away. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The team worked like the deadline were weeks away. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The team worked so the deadline were weeks away. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting her role was exaggerated.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She presented the findings as she had led the study. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She presented the findings like she had led the study. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>She presented the findings than she had led the study. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about a premature reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The board reacted as the proposal had been rejected. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The board reacted like the proposal had been rejected. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The board reacted so the proposal had been rejected. (ungrammatical)</i>",
-    "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting a false impression of thoroughness.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He signed off as he had reviewed every detail. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He signed off like he had reviewed every detail. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He signed off than he had reviewed every detail. (ungrammatical)</i>",
-    "✔ <b>as though</b>: introduces a hypothetical comparison about her composed, perhaps unreal, reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She handled it as it hadn't affected her. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She handled it like it hadn't affected her. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>She handled it so it hadn't affected her. (ungrammatical)</i>",
-    "✔ <b>As</b>: introduces a reason, meaning because, common in formal writing.<br>✘ <b>Like</b>: does not introduce a reason or cause. <i>Like the flight was delayed, we decided to grab dinner. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real reason. <i>As if the flight was delayed, we decided to grab dinner. (changes the meaning entirely)</i><br>✘ <b>So</b>: introduces a result, not a reason; the sentence would need restructuring. <i>So the flight was delayed, we decided to grab dinner. (wrong logical connector for this order)</i>",
-    "✔ <b>As</b>: introduces simultaneous actions in time, meaning while.<br>✘ <b>Like</b>: does not introduce a time relationship between two clauses. <i>Like she was finishing the report, her colleague called. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real time relationship. <i>As if she was finishing the report, her colleague called. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of she was finishing the report, her colleague called. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces the manner in which something should be done, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns or noun phrases, not to introduce a manner clause like this. <i>Please complete the form like instructed. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not real instructions to follow. <i>Please complete the form as if instructed. (changes the meaning, suggesting it's not real)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>Please complete the form so instructed. (ungrammatical)</i>",
-    "✔ <b>As</b>: introduces simultaneous development over time, meaning while or during the time that.<br>✘ <b>Like</b>: does not introduce this kind of time relationship between two clauses. <i>Like the project grew in scope, the budget had to be revised. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if the project grew in scope, the budget had to be revised. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of the project grew, the budget had to be revised. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces a reason, meaning because, in this formal context.<br>✘ <b>like</b>: does not introduce a reason or cause. <i>He left early, like he had another appointment. (ungrammatical use of like for reason)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real reason. <i>He left early, as if he had another appointment. (changes the meaning, suggesting it wasn't true)</i><br>✘ <b>so</b>: introduces a result, which reverses the logical order needed here. <i>He left early, so he had another appointment. (wrong logical connector for this order)</i>",
-    "✔ <b>as</b>: introduces the manner specified by the guide, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>Format the report like the style guide specifies. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not real, existing instructions. <i>Format the report as if the style guide specifies. (changes the meaning, suggesting it's not real)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>Format the report so the style guide specifies. (ungrammatical)</i>",
-    "✔ <b>As</b>: introduces simultaneous development over time, meaning while or because.<br>✘ <b>Like</b>: does not introduce this kind of time or reason relationship between two clauses. <i>Like demand increased, the factory began running shifts. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if demand increased, the factory began running shifts. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of demand increased, the factory began running shifts. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces the manner in which she acted, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>She handled it like she had been trained to. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the training wasn't real. <i>She handled it as if she had been trained to. (changes the meaning, suggesting it's not true)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>She handled it so she had been trained to. (ungrammatical)</i>",
-    "✔ <b>As</b>: introduces a reason, meaning because, here linking the rise in costs to the decision.<br>✘ <b>Like</b>: does not introduce a reason or cause between two clauses. <i>Like costs rose sharply, management froze hiring. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real reason. <i>As if costs rose sharply, management froze hiring. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of costs rose sharply, management froze hiring. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces the manner explained on the website, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>He filled it in like the website explained. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the explanation wasn't real. <i>He filled it in as if the website explained. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>He filled it in so the website explained. (ungrammatical)</i>",
-    "✔ <b>As</b>: introduces simultaneous time and reason, meaning because or while.<br>✘ <b>Like</b>: does not introduce this kind of time or reason relationship between two clauses. <i>Like the meeting ran long, attendees left early. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if the meeting ran long, attendees left early. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of the meeting ran long, attendees left early. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces the manner outlined in the document, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>Process the refund like outlined in section four. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the policy isn't real. <i>Process the refund as if outlined in section four. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>Process the refund so outlined in section four. (ungrammatical)</i>",
-    "✔ <b>As</b>: introduces simultaneous development over time, meaning while.<br>✘ <b>Like</b>: does not introduce this kind of time relationship between two clauses. <i>Like she gained more experience, her confidence grew. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if she gained more experience, her confidence grew. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of she gained more experience, her confidence grew. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces the manner in which he acted, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>He signed it like his lawyer had advised. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the advice wasn't real. <i>He signed it as if his lawyer had advised. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>He signed it so his lawyer had advised. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces the manner required by the finance team, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>He submitted the claim like the finance team required. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the requirement wasn't real. <i>He submitted the claim as if the finance team required. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>He submitted the claim so the finance team required. (ungrammatical)</i>",
-    "✔ <b>As</b>: introduces simultaneous development and reason, meaning while or because.<br>✘ <b>Like</b>: does not introduce this kind of time or reason relationship between two clauses. <i>Like competition intensified, the company invested. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if competition intensified, the company invested. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of competition intensified, the company invested. (ungrammatical)</i>",
-    "✔ <b>as</b>: introduces the manner described in the instructions, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>She organised the files like her predecessor had left instructions. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the instructions weren't real. <i>She organised the files as if her predecessor had left instructions. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>She organised the files so her predecessor had left instructions. (ungrammatical)</i>",
-    "✔ <b>such as</b>: introduces specific examples, the standard formal choice before a list.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The report covers several regions, as Europe, Asia. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice for a written business report. <i>The report covers several regions, like Europe, Asia. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The report covers several regions, as if Europe, Asia. (ungrammatical)</i>",
-    "✔ <b>like</b>: here introduces a comparable example, suggesting Excel or something similar.<br>✘ <b>such as</b>: also introduces examples, but like is more natural when suggesting alternatives of the same kind, not necessarily Excel itself. <i>We need software such as Excel. (also correct, but implies Excel specifically as an example, with a slightly more formal tone)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a comparison of this kind. <i>We need software as Excel. (ungrammatical)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real suggestion of software. <i>We need software as if Excel. (ungrammatical)</i>",
-    "✔ <b>such as</b>: introduces specific examples in a formal, written list, the standard choice in business documents.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The budget covers essential costs, as rent, utilities. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but is less standard than such as in this formal, written list. <i>The budget covers essential costs, like rent, utilities. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The budget covers essential costs, as if rent, utilities. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real priority status the matter should be given.<br>✘ <b>like</b>: would describe only a resemblance, when the instruction is to genuinely treat it this way. <i>Please treat this matter like a top priority. (suggests only similarity, weaker than the intended instruction)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, direct instruction. <i>Please treat this matter as if a top priority. (ungrammatical as written)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role or status. <i>Please treat this matter such as a top priority. (ungrammatical)</i>",
-    "✔ <b>including</b>: introduces specific examples within a larger group, a precise and formal choice.<br>✘ <b>like</b>: can introduce examples informally, but including is more precise here, since the examples are explicitly part of the whole group. <i>The policy applies to all departments, like sales, marketing. (acceptable informally, less precise than including)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The policy applies to all departments, as sales, marketing. (ungrammatical use of as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The policy applies to all departments, as if sales, marketing. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real role he functions in, despite lacking the formal title.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he genuinely performs this role. <i>He functions like the de facto leader. (suggests only similarity, not his real functional role)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated role. <i>He functions as if the de facto leader. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role. <i>He functions such as the de facto leader. (ungrammatical)</i>",
-    "✔ <b>such as</b>: introduces specific examples in a formal list of training materials.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>They will receive materials, as handbooks and guides. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is more standard in this formal business sentence. <i>They will receive materials, like handbooks and guides. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>They will receive materials, as if handbooks and guides. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real, official role given to her during the transition.<br>✘ <b>like</b>: would describe only a resemblance, when in fact she genuinely held this appointed role. <i>She was appointed like acting head. (suggests only similarity, not her real appointed role)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated appointment. <i>She was appointed as if acting head. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role. <i>She was appointed such as acting head. (ungrammatical)</i>",
-    "✔ <b>such as</b>: introduces specific examples in a formal, written request.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>Please bring documents, as receipts and statements. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice here. <i>Please bring documents, like receipts and statements. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>Please bring documents, as if receipts and statements. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real reputation the firm holds.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the firm genuinely has this reputation. <i>The firm is known like a reliable partner. (ungrammatical with this verb pattern)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated reputation. <i>The firm is known as if a reliable partner. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a described reputation. <i>The firm is known such as a reliable partner. (ungrammatical)</i>",
-    "✔ <b>including</b>: introduces a specific example within the larger group of competitors, a precise formal choice.<br>✘ <b>like</b>: can introduce an example informally, but including is more precise here, showing the market leader is part of the group. <i>Several competitors, like the market leader, have cut prices. (acceptable informally, less precise than including)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>Several competitors, as the market leader, have cut prices. (ungrammatical use of as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real example. <i>Several competitors, as if the market leader, have cut prices. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real role for which the consultant was brought in.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the consultant genuinely held this role. <i>The consultant was brought in like an outside expert. (suggests only similarity, not the real role)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated role. <i>The consultant was brought in as if an outside expert. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role. <i>The consultant was brought in such as an outside expert. (ungrammatical)</i>",
-    "✔ <b>such as</b>: introduces specific examples in a formal, written description.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The survey targets groups, as frequent travellers. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is more standard in this formal business sentence. <i>The survey targets groups, like frequent travellers. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The survey targets groups, as if frequent travellers. (ungrammatical)</i>",
-    "✔ <b>such as</b>: introduces specific examples in a formal, written warranty clause.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The warranty excludes items, as accessories and consumables. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice here. <i>The warranty excludes items, like accessories and consumables. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The warranty excludes items, as if accessories and consumables. (ungrammatical)</i>",
-    "✔ <b>as</b>: describes the real, official title he now holds.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he genuinely holds this title. <i>He now serves like regional sales director. (suggests only similarity, not his real title)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated title. <i>He now serves as if regional sales director. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a title. <i>He now serves such as regional sales director. (ungrammatical)</i>",
-    "✔ <b>including</b>: introduces specific examples within the larger group of departments, a precise formal choice.<br>✘ <b>like</b>: can introduce examples informally, but including is more precise here, showing HR and legal are part of the group. <i>Several departments, like HR and legal, were consulted. (acceptable informally, less precise than including)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>Several departments, as HR and legal, were consulted. (ungrammatical use of as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real example. <i>Several departments, as if HR and legal, were consulted. (ungrammatical)</i>",
-    "✔ <b>such as</b>: introduces specific examples in a formal, written description of services.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The venue offers add-ons, as catering and support. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice here. <i>The venue offers add-ons, like catering and support. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The venue offers add-ons, as if catering and support. (ungrammatical)</i>"
-  ],
-  "full": "<h3>As, as if, as though, like: the full rule</h3>\n<p><b>1. as vs like</b></p>\n<ul><li><i>as</i> + role or function: <i>As the manager, I approve all expenses.</i></li><li><i>like</i> + comparison: <i>She sings like a professional</i> (she isn't one).</li></ul>\n<p><b>2. as if / as though</b></p>\n<ul><li>Introduce a hypothetical comparison, often with a past tense for something unreal in the present: <i>He talks as if he were the boss.</i></li><li>In careful written English, a full clause after a comparison usually takes as if/as though rather than like.</li></ul>\n<p><b>3. as (reason, time, manner)</b></p>\n<ul><li><i>as</i> can mean because: <i>As the flight was delayed, we had dinner.</i></li><li><i>as</i> can mean while: <i>As she was finishing the report, he called.</i></li><li><i>as</i> can mean in the way that: <i>Do it as I showed you.</i></li><li>because of + noun phrase, not a full clause: <i>Because of the delay...</i></li></ul>\n<p><b>4. Business traps: like / such as / including</b></p>\n<ul><li><i>such as</i> and <i>including</i> introduce real examples in formal writing: <i>regions such as Europe and Asia.</i></li><li><i>like</i> can also introduce examples, but is less formal.</li></ul>",
-  "q": [
-    [
-      "___ the manager of this department, I am responsible for the budget.",
-      "As",
-      "Like",
-      "As if",
-      "As though"
-    ],
-    [
-      "He works ___ a consultant for several international firms.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "___ most start-ups, this company struggled in its first year.",
-      "Like",
-      "As",
-      "As if",
-      "As though"
-    ],
-    [
-      "The new intern is being treated ___ a full member of the team.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "She sings ___ a professional, even though she has never had lessons.",
-      "like",
-      "as",
-      "as if",
-      "as though"
-    ],
-    [
-      "The company used the old warehouse ___ a temporary storage facility.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "___ many other retailers, this chain has struggled with online competition.",
-      "Like",
-      "As",
-      "As if",
-      "As though"
-    ],
-    [
-      "He acted ___ the spokesperson for the entire department during the crisis.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "Her new manager behaves ___ a dictator, controlling every small detail.",
-      "like",
-      "as",
-      "as if",
-      "as though"
-    ],
-    [
-      "The product was marketed ___ an affordable alternative to premium brands.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "This city, ___ many others in the region, depends heavily on tourism.",
-      "like",
-      "as",
-      "as if",
-      "as though"
-    ],
-    [
-      "She served ___ interim director while the board searched for a replacement.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "The CEO's speech sounded ___ a carefully rehearsed sales pitch.",
-      "like",
-      "as",
-      "as if",
-      "as though"
-    ],
-    [
-      "The firm hired him ___ a translator for the Tokyo negotiations.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "___ her colleagues, she prefers to work early in the morning.",
-      "Like",
-      "As",
-      "As if",
-      "As though"
-    ],
-    [
-      "He was recruited ___ a specialist in cybersecurity last spring.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "The old factory now functions ___ a community arts centre.",
-      "as",
-      "like",
-      "as if",
-      "as though"
-    ],
-    [
-      "This colleague of mine drives ___ a professional racer, even on quiet streets.",
-      "like",
-      "as",
-      "as if",
-      "as though"
-    ],
-    [
-      "He talks ___ he were the only person who understood the project.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "The manager looked ___ she hadn't slept in days.",
-      "as though",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "He spent the bonus ___ it were going to disappear tomorrow.",
-      "as if",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "She reacted ___ nothing unusual had happened at all.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "He described the project ___ it were already a guaranteed success.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "The negotiations felt ___ they would never end.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "He apologized ___ the mistake had been entirely his fault, even though it wasn't.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "The director spoke ___ the deal were already signed, though it wasn't.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "He walked into the meeting ___ he owned the entire building.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "The client complained ___ he had never received any support at all.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "He treated the minor delay ___ it were a full-blown crisis.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "She looked at the proposal ___ she had seen it a hundred times before.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "He explained the figures ___ everyone in the room were a financial expert.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "The team worked ___ the deadline were still weeks away, not days.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "The intern presented the findings ___ she had led the entire study herself.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "The board reacted ___ the proposal had already been rejected, though no decision had been made.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "He signed off on the design ___ he had reviewed every detail, though he clearly hadn't.",
-      "as if",
-      "as",
-      "like",
-      "than"
-    ],
-    [
-      "She handled the criticism ___ it hadn't affected her at all.",
-      "as though",
-      "as",
-      "like",
-      "so"
-    ],
-    [
-      "___ the flight was delayed, we decided to grab dinner at the airport.",
-      "As",
-      "Like",
-      "As if",
-      "So"
-    ],
-    [
-      "___ she was finishing the report, her colleague called with urgent news.",
-      "As",
-      "Like",
-      "As if",
-      "Because of"
-    ],
-    [
-      "Please complete the form ___ instructed in the training manual.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "___ the project grew in scope, the budget had to be revised twice.",
-      "As",
-      "Like",
-      "As if",
-      "Because of"
-    ],
-    [
-      "He left the meeting early, ___ he had another appointment to attend.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "You should format the report ___ the style guide specifies.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "___ demand increased, the factory began running three shifts a day.",
-      "As",
-      "Like",
-      "As if",
-      "Because of"
-    ],
-    [
-      "She handled the complaint exactly ___ she had been trained to.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "___ costs rose sharply, management decided to freeze all new hiring.",
-      "As",
-      "Like",
-      "As if",
-      "Because of"
-    ],
-    [
-      "He filled in the application exactly ___ the website explained.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "___ the meeting ran long, several attendees had to leave early.",
-      "As",
-      "Like",
-      "As if",
-      "Because of"
-    ],
-    [
-      "Please process the refund ___ outlined in section four of the policy.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "___ she gained more experience, her confidence in client meetings grew.",
-      "As",
-      "Like",
-      "As if",
-      "Because of"
-    ],
-    [
-      "He signed the contract ___ his lawyer had advised him to.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "He submitted the expense claim ___ the finance team required.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "___ competition intensified, the company invested heavily in research.",
-      "As",
-      "Like",
-      "As if",
-      "Because of"
-    ],
-    [
-      "She organised the files exactly ___ her predecessor had left instructions.",
-      "as",
-      "like",
-      "as if",
-      "so"
-    ],
-    [
-      "The report covers several regions, ___ Europe, Asia, and South America.",
-      "such as",
-      "as",
-      "like",
-      "as if"
-    ],
-    [
-      "We need software ___ Excel to manage these large data sets.",
-      "like",
-      "such as",
-      "as",
-      "as if"
-    ],
-    [
-      "The budget covers essential costs ___ rent, utilities, and salaries.",
-      "such as",
-      "as",
-      "like",
-      "as if"
-    ],
-    [
-      "Please treat this matter ___ a top priority starting today.",
-      "as",
-      "like",
-      "as if",
-      "such as"
-    ],
-    [
-      "The policy applies to all departments, ___ sales, marketing, and finance.",
-      "including",
-      "like",
-      "as",
-      "as if"
-    ],
-    [
-      "He functions ___ the de facto leader of the project, even without the official title.",
-      "as",
-      "like",
-      "as if",
-      "such as"
-    ],
-    [
-      "The new hires will receive training materials ___ handbooks and video guides.",
-      "such as",
-      "as",
-      "like",
-      "as if"
-    ],
-    [
-      "She was appointed ___ acting head of the department during the transition.",
-      "as",
-      "like",
-      "as if",
-      "such as"
-    ],
-    [
-      "Please bring supporting documents, ___ receipts and bank statements.",
-      "such as",
-      "as",
-      "like",
-      "as if"
-    ],
-    [
-      "The firm is known ___ a reliable partner for small businesses.",
-      "as",
-      "like",
-      "as if",
-      "such as"
-    ],
-    [
-      "Several competitors, ___ the market leader, have cut their prices this quarter.",
-      "including",
-      "like",
-      "as",
-      "as if"
-    ],
-    [
-      "The consultant was brought in ___ an outside expert on data security.",
-      "as",
-      "like",
-      "as if",
-      "such as"
-    ],
-    [
-      "The survey targets specific groups, ___ frequent travellers and remote workers.",
-      "such as",
-      "as",
-      "like",
-      "as if"
-    ],
-    [
-      "The warranty excludes certain items, ___ accessories and consumables.",
-      "such as",
-      "as",
-      "like",
-      "as if"
-    ],
-    [
-      "He was promoted and now serves ___ regional sales director.",
-      "as",
-      "like",
-      "as if",
-      "such as"
-    ],
-    [
-      "Several departments, ___ HR and legal, were consulted before the change.",
-      "including",
-      "like",
-      "as",
-      "as if"
-    ],
-    [
-      "The venue offers several add-ons, ___ catering and audiovisual support.",
-      "such as",
-      "as",
-      "like",
-      "as if"
-    ]
+  "questions": [
+    {
+      "id": "as-as-if-as-though-like_0001",
+      "block": 0,
+      "q": "___ the manager of this department, I am responsible for the budget.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "As though"
+      ],
+      "why": "✔ <b>As</b>: introduces a real role or function the speaker has.<br>✘ <b>Like</b>: used for comparison, which would wrongly suggest the speaker isn't really the manager. <i>Like the manager, I am responsible for the budget. (implies the speaker is not the manager)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a real role. <i>As if the manager, I am responsible. (ungrammatical/unreal)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not a real role. <i>As though the manager, I am responsible. (ungrammatical/unreal)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0002",
+      "block": 0,
+      "q": "He works ___ a consultant for several international firms.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: introduces his real job or function.<br>✘ <b>like</b>: used for comparison, which would wrongly suggest he only resembles a consultant without being one. <i>He works like a consultant. (suggests he only resembles one, a weaker claim)</i><br>✘ <b>as if</b>: introduces an unreal or imagined comparison, not a real job. <i>He works as if a consultant. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real job. <i>He works as though a consultant. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0003",
+      "block": 0,
+      "q": "___ most start-ups, this company struggled in its first year.",
+      "a": "Like",
+      "w": [
+        "As",
+        "As if",
+        "As though"
+      ],
+      "why": "✔ <b>Like</b>: introduces a comparison with other start-ups, not a role.<br>✘ <b>As</b>: would wrongly suggest the company's real function is being a start-up in general, which doesn't fit this comparative sense. <i>As most start-ups, this company struggled. (less natural; as suits a role, not a general comparison)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>As if most start-ups, this company struggled. (ungrammatical)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>As though most start-ups, this company struggled. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0004",
+      "block": 0,
+      "q": "The new intern is being treated ___ a full member of the team.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: here describes the real role or status given to the intern.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the intern genuinely has this status. <i>The intern is treated like a full member. (suggests only similarity, not real status)</i><br>✘ <b>as if</b>: introduces an unreal or imagined comparison, which doesn't fit a real, stated status. <i>The intern is treated as if a full member. (ungrammatical/unreal)</i><br>✘ <b>as though</b>: introduces an unreal comparison, which doesn't fit a real, stated status. <i>The intern is treated as though a full member. (ungrammatical/unreal)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0005",
+      "block": 0,
+      "q": "She sings ___ a professional, even though she has never had lessons.",
+      "a": "like",
+      "w": [
+        "as",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>like</b>: compares her singing to that of a professional, without her actually being one.<br>✘ <b>as</b>: would wrongly suggest she genuinely works as a professional singer. <i>She sings as a professional. (implies she really is a professional singer)</i><br>✘ <b>as if</b>: introduces an unreal comparison, which is too strong here; the sentence is a straightforward comparison, not a guess about an unreal situation. <i>She sings as if a professional. (ungrammatical as written)</i><br>✘ <b>as though</b>: introduces an unreal comparison, too strong for this simple comparative statement. <i>She sings as though a professional. (ungrammatical as written)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0006",
+      "block": 0,
+      "q": "The company used the old warehouse ___ a temporary storage facility.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: describes the real function the warehouse was given.<br>✘ <b>like</b>: would describe only a resemblance, when in fact it was genuinely used that way. <i>The company used the warehouse like a storage facility. (suggests only similarity, not its real function)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated function. <i>The company used the warehouse as if a storage facility. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated function. <i>The company used the warehouse as though a storage facility. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0007",
+      "block": 0,
+      "q": "___ many other retailers, this chain has struggled with online competition.",
+      "a": "Like",
+      "w": [
+        "As",
+        "As if",
+        "As though"
+      ],
+      "why": "✔ <b>Like</b>: introduces a comparison with other retailers, not a role.<br>✘ <b>As</b>: would wrongly suggest the chain's real function is being other retailers, which doesn't fit this general comparison. <i>As many other retailers, this chain has struggled. (less natural; as suits a role, not this kind of comparison)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>As if many other retailers, this chain has struggled. (ungrammatical)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>As though many other retailers, this chain has struggled. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0008",
+      "block": 0,
+      "q": "He acted ___ the spokesperson for the entire department during the crisis.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: describes the real role he took on.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he genuinely held that role. <i>He acted like the spokesperson. (suggests only similarity, not his real role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>He acted as if the spokesperson. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>He acted as though the spokesperson. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0009",
+      "block": 0,
+      "q": "Her new manager behaves ___ a dictator, controlling every small detail.",
+      "a": "like",
+      "w": [
+        "as",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>like</b>: compares his behaviour to that of a dictator, without him actually being one.<br>✘ <b>as</b>: would wrongly suggest he genuinely holds the role of dictator. <i>Her manager behaves as a dictator. (implies he genuinely holds that role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, which is a valid structure but less direct than the simple comparison intended here. <i>Her manager behaves as if a dictator. (ungrammatical as written, missing a verb)</i><br>✘ <b>as though</b>: introduces an unreal comparison, which doesn't fit this simple, direct comparative statement. <i>Her manager behaves as though a dictator. (ungrammatical as written, missing a verb)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0010",
+      "block": 0,
+      "q": "The product was marketed ___ an affordable alternative to premium brands.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: describes the real positioning given to the product.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the product was genuinely positioned this way. <i>The product was marketed like an affordable alternative. (suggests only similarity, not its stated positioning)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated positioning. <i>The product was marketed as if an affordable alternative. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated positioning. <i>The product was marketed as though an affordable alternative. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0011",
+      "block": 0,
+      "q": "This city, ___ many others in the region, depends heavily on tourism.",
+      "a": "like",
+      "w": [
+        "as",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>like</b>: introduces a comparison with other cities, not a role.<br>✘ <b>as</b>: would wrongly suggest the city's real function is being other cities, which doesn't fit this general comparison. <i>This city, as many others, depends on tourism. (less natural; as suits a role, not this kind of comparison)</i><br>✘ <b>as if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>This city, as if many others, depends on tourism. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>This city, as though many others, depends on tourism. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0012",
+      "block": 0,
+      "q": "She served ___ interim director while the board searched for a replacement.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: describes the real, temporary role she held.<br>✘ <b>like</b>: would describe only a resemblance, when in fact she genuinely held the role. <i>She served like interim director. (suggests only similarity, not her real role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>She served as if interim director. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>She served as though interim director. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0013",
+      "block": 0,
+      "q": "The CEO's speech sounded ___ a carefully rehearsed sales pitch.",
+      "a": "like",
+      "w": [
+        "as",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>like</b>: compares the speech to a sales pitch, without it actually being one.<br>✘ <b>as</b>: would wrongly suggest the speech genuinely was presented in the function of a sales pitch. <i>The speech sounded as a sales pitch. (less natural; as suits a role or function, not this kind of comparison)</i><br>✘ <b>as if</b>: introduces an unreal comparison, which is too strong for this straightforward comparative statement. <i>The speech sounded as if a sales pitch. (ungrammatical as written)</i><br>✘ <b>as though</b>: introduces an unreal comparison, too strong for this straightforward comparative statement. <i>The speech sounded as though a sales pitch. (ungrammatical as written)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0014",
+      "block": 0,
+      "q": "The firm hired him ___ a translator for the Tokyo negotiations.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: describes the real role or job he was hired for.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he was genuinely hired for this role. <i>The firm hired him like a translator. (suggests only similarity, not the actual job)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>The firm hired him as if a translator. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>The firm hired him as though a translator. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0015",
+      "block": 0,
+      "q": "___ her colleagues, she prefers to work early in the morning.",
+      "a": "Like",
+      "w": [
+        "As",
+        "As if",
+        "As though"
+      ],
+      "why": "✔ <b>Like</b>: introduces a comparison with her colleagues, not a role.<br>✘ <b>As</b>: would wrongly suggest her real function is being her colleagues, which doesn't fit this general comparison. <i>As her colleagues, she prefers early mornings. (less natural; as suits a role, not this kind of comparison)</i><br>✘ <b>As if</b>: introduces an unreal or imagined comparison, not a straightforward comparison between similar things. <i>As if her colleagues, she prefers early mornings. (ungrammatical)</i><br>✘ <b>As though</b>: introduces an unreal comparison, not this kind of straightforward comparison. <i>As though her colleagues, she prefers early mornings. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0016",
+      "block": 0,
+      "q": "He was recruited ___ a specialist in cybersecurity last spring.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: describes the real role for which he was recruited.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he was genuinely recruited for this role. <i>He was recruited like a specialist. (suggests only similarity, not the real role)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated role. <i>He was recruited as if a specialist. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated role. <i>He was recruited as though a specialist. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0017",
+      "block": 0,
+      "q": "The old factory now functions ___ a community arts centre.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>as</b>: describes the real, current function of the building.<br>✘ <b>like</b>: would describe only a resemblance, when in fact it genuinely serves this function. <i>The factory now functions like an arts centre. (suggests only similarity, not its actual use)</i><br>✘ <b>as if</b>: introduces an unreal comparison, not a real, stated function. <i>The factory now functions as if an arts centre. (ungrammatical)</i><br>✘ <b>as though</b>: introduces an unreal comparison, not a real, stated function. <i>The factory now functions as though an arts centre. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0018",
+      "block": 0,
+      "q": "This colleague of mine drives ___ a professional racer, even on quiet streets.",
+      "a": "like",
+      "w": [
+        "as",
+        "as if",
+        "as though"
+      ],
+      "why": "✔ <b>like</b>: compares his driving to that of a racer, without him actually being one.<br>✘ <b>as</b>: would wrongly suggest he genuinely works as a professional racer. <i>This colleague drives as a professional racer. (implies he really is one)</i><br>✘ <b>as if</b>: introduces an unreal comparison, too strong for this simple comparative statement. <i>This colleague drives as if a professional racer. (ungrammatical as written)</i><br>✘ <b>as though</b>: introduces an unreal comparison, too strong for this simple comparative statement. <i>This colleague drives as though a professional racer. (ungrammatical as written)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0019",
+      "block": 1,
+      "q": "He talks ___ he were the only person who understood the project.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical, unreal comparison, often followed by a past tense for present unreality.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He talks as he were the only one. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this, though common informally. <i>He talks like he were the only one. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He talks than he were the only one. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0020",
+      "block": 1,
+      "q": "The manager looked ___ she hadn't slept in days.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about her appearance.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The manager looked as she hadn't slept. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The manager looked like she hadn't slept. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>The manager looked than she hadn't slept. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0021",
+      "block": 1,
+      "q": "He spent the bonus ___ it were going to disappear tomorrow.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting an unreal urgency.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He spent the bonus as it were disappearing. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He spent the bonus like it were disappearing. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>He spent the bonus so it were disappearing. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0022",
+      "block": 1,
+      "q": "She reacted ___ nothing unusual had happened at all.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about her calm reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She reacted as nothing had happened. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She reacted like nothing had happened. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>She reacted so nothing had happened. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0023",
+      "block": 1,
+      "q": "He described the project ___ it were already a guaranteed success.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical, overconfident comparison.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He described the project as it were a success. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He described it like it were a success. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He described it than it were a success. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0024",
+      "block": 1,
+      "q": "The negotiations felt ___ they would never end.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about an endless feeling.<br>✘ <b>as</b>: describes a real role or function, not an imagined feeling. <i>The negotiations felt as they would never end. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The negotiations felt like they would never end. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The negotiations felt so they would never end. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0025",
+      "block": 1,
+      "q": "He apologized ___ the mistake had been entirely his fault, even though it wasn't.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting he took blame beyond what was real.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He apologized as the mistake had been his. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He apologized like the mistake had been his. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He apologized than the mistake had been his. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0026",
+      "block": 1,
+      "q": "The director spoke ___ the deal were already signed, though it wasn't.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about an unreal certainty.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The director spoke as the deal were signed. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The director spoke like the deal were signed. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The director spoke so the deal were signed. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0027",
+      "block": 1,
+      "q": "He walked into the meeting ___ he owned the entire building.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical, exaggerated comparison about his confidence.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He walked in as he owned the building. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He walked in like he owned the building. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He walked in than he owned the building. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0028",
+      "block": 1,
+      "q": "The client complained ___ he had never received any support at all.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison, suggesting the complaint was exaggerated.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The client complained as he had never received support. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The client complained like he had never received support. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The client complained so he had never received support. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0029",
+      "block": 1,
+      "q": "He treated the minor delay ___ it were a full-blown crisis.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical, exaggerated comparison.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He treated the delay as it were a crisis. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He treated the delay like it were a crisis. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He treated the delay than it were a crisis. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0030",
+      "block": 1,
+      "q": "She looked at the proposal ___ she had seen it a hundred times before.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about her familiar, unimpressed reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She looked at it as she had seen it before. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She looked at it like she had seen it before. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>She looked at it so she had seen it before. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0031",
+      "block": 1,
+      "q": "He explained the figures ___ everyone in the room were a financial expert.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical, unrealistic comparison about the audience.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He explained the figures as everyone were an expert. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He explained the figures like everyone were an expert. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He explained the figures than everyone were an expert. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0032",
+      "block": 1,
+      "q": "The team worked ___ the deadline were still weeks away, not days.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about the team's unrealistic pace.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The team worked as the deadline were weeks away. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The team worked like the deadline were weeks away. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The team worked so the deadline were weeks away. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0033",
+      "block": 1,
+      "q": "The intern presented the findings ___ she had led the entire study herself.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting her role was exaggerated.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She presented the findings as she had led the study. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She presented the findings like she had led the study. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>She presented the findings than she had led the study. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0034",
+      "block": 1,
+      "q": "The board reacted ___ the proposal had already been rejected, though no decision had been made.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about a premature reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>The board reacted as the proposal had been rejected. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>The board reacted like the proposal had been rejected. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>The board reacted so the proposal had been rejected. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0035",
+      "block": 1,
+      "q": "He signed off on the design ___ he had reviewed every detail, though he clearly hadn't.",
+      "a": "as if",
+      "w": [
+        "as",
+        "like",
+        "than"
+      ],
+      "why": "✔ <b>as if</b>: introduces a hypothetical comparison, suggesting a false impression of thoroughness.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>He signed off as he had reviewed every detail. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>He signed off like he had reviewed every detail. (informal, often avoided on TOEIC)</i><br>✘ <b>than</b>: used in comparisons of degree, not to introduce a hypothetical clause. <i>He signed off than he had reviewed every detail. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0036",
+      "block": 1,
+      "q": "She handled the criticism ___ it hadn't affected her at all.",
+      "a": "as though",
+      "w": [
+        "as",
+        "like",
+        "so"
+      ],
+      "why": "✔ <b>as though</b>: introduces a hypothetical comparison about her composed, perhaps unreal, reaction.<br>✘ <b>as</b>: describes a real role or function, not an imagined situation. <i>She handled it as it hadn't affected her. (ungrammatical; as doesn't take this structure)</i><br>✘ <b>like</b>: in careful, formal English it is considered less correct before a full clause like this. <i>She handled it like it hadn't affected her. (informal, often avoided on TOEIC)</i><br>✘ <b>so</b>: used to show result, not to introduce a hypothetical clause. <i>She handled it so it hadn't affected her. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0037",
+      "block": 2,
+      "q": "___ the flight was delayed, we decided to grab dinner at the airport.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "So"
+      ],
+      "why": "✔ <b>As</b>: introduces a reason, meaning because, common in formal writing.<br>✘ <b>Like</b>: does not introduce a reason or cause. <i>Like the flight was delayed, we decided to grab dinner. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real reason. <i>As if the flight was delayed, we decided to grab dinner. (changes the meaning entirely)</i><br>✘ <b>So</b>: introduces a result, not a reason; the sentence would need restructuring. <i>So the flight was delayed, we decided to grab dinner. (wrong logical connector for this order)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0038",
+      "block": 2,
+      "q": "___ she was finishing the report, her colleague called with urgent news.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "Because of"
+      ],
+      "why": "✔ <b>As</b>: introduces simultaneous actions in time, meaning while.<br>✘ <b>Like</b>: does not introduce a time relationship between two clauses. <i>Like she was finishing the report, her colleague called. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real time relationship. <i>As if she was finishing the report, her colleague called. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of she was finishing the report, her colleague called. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0039",
+      "block": 2,
+      "q": "Please complete the form ___ instructed in the training manual.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner in which something should be done, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns or noun phrases, not to introduce a manner clause like this. <i>Please complete the form like instructed. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not real instructions to follow. <i>Please complete the form as if instructed. (changes the meaning, suggesting it's not real)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>Please complete the form so instructed. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0040",
+      "block": 2,
+      "q": "___ the project grew in scope, the budget had to be revised twice.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "Because of"
+      ],
+      "why": "✔ <b>As</b>: introduces simultaneous development over time, meaning while or during the time that.<br>✘ <b>Like</b>: does not introduce this kind of time relationship between two clauses. <i>Like the project grew in scope, the budget had to be revised. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if the project grew in scope, the budget had to be revised. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of the project grew, the budget had to be revised. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0041",
+      "block": 2,
+      "q": "He left the meeting early, ___ he had another appointment to attend.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces a reason, meaning because, in this formal context.<br>✘ <b>like</b>: does not introduce a reason or cause. <i>He left early, like he had another appointment. (ungrammatical use of like for reason)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real reason. <i>He left early, as if he had another appointment. (changes the meaning, suggesting it wasn't true)</i><br>✘ <b>so</b>: introduces a result, which reverses the logical order needed here. <i>He left early, so he had another appointment. (wrong logical connector for this order)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0042",
+      "block": 2,
+      "q": "You should format the report ___ the style guide specifies.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner specified by the guide, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>Format the report like the style guide specifies. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not real, existing instructions. <i>Format the report as if the style guide specifies. (changes the meaning, suggesting it's not real)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>Format the report so the style guide specifies. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0043",
+      "block": 2,
+      "q": "___ demand increased, the factory began running three shifts a day.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "Because of"
+      ],
+      "why": "✔ <b>As</b>: introduces simultaneous development over time, meaning while or because.<br>✘ <b>Like</b>: does not introduce this kind of time or reason relationship between two clauses. <i>Like demand increased, the factory began running shifts. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if demand increased, the factory began running shifts. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of demand increased, the factory began running shifts. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0044",
+      "block": 2,
+      "q": "She handled the complaint exactly ___ she had been trained to.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner in which she acted, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>She handled it like she had been trained to. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the training wasn't real. <i>She handled it as if she had been trained to. (changes the meaning, suggesting it's not true)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>She handled it so she had been trained to. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0045",
+      "block": 2,
+      "q": "___ costs rose sharply, management decided to freeze all new hiring.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "Because of"
+      ],
+      "why": "✔ <b>As</b>: introduces a reason, meaning because, here linking the rise in costs to the decision.<br>✘ <b>Like</b>: does not introduce a reason or cause between two clauses. <i>Like costs rose sharply, management froze hiring. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real reason. <i>As if costs rose sharply, management froze hiring. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of costs rose sharply, management froze hiring. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0046",
+      "block": 2,
+      "q": "He filled in the application exactly ___ the website explained.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner explained on the website, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>He filled it in like the website explained. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the explanation wasn't real. <i>He filled it in as if the website explained. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>He filled it in so the website explained. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0047",
+      "block": 2,
+      "q": "___ the meeting ran long, several attendees had to leave early.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "Because of"
+      ],
+      "why": "✔ <b>As</b>: introduces simultaneous time and reason, meaning because or while.<br>✘ <b>Like</b>: does not introduce this kind of time or reason relationship between two clauses. <i>Like the meeting ran long, attendees left early. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if the meeting ran long, attendees left early. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of the meeting ran long, attendees left early. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0048",
+      "block": 2,
+      "q": "Please process the refund ___ outlined in section four of the policy.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner outlined in the document, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>Process the refund like outlined in section four. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the policy isn't real. <i>Process the refund as if outlined in section four. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>Process the refund so outlined in section four. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0049",
+      "block": 2,
+      "q": "___ she gained more experience, her confidence in client meetings grew.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "Because of"
+      ],
+      "why": "✔ <b>As</b>: introduces simultaneous development over time, meaning while.<br>✘ <b>Like</b>: does not introduce this kind of time relationship between two clauses. <i>Like she gained more experience, her confidence grew. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if she gained more experience, her confidence grew. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of she gained more experience, her confidence grew. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0050",
+      "block": 2,
+      "q": "He signed the contract ___ his lawyer had advised him to.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner in which he acted, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>He signed it like his lawyer had advised. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the advice wasn't real. <i>He signed it as if his lawyer had advised. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>He signed it so his lawyer had advised. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0051",
+      "block": 2,
+      "q": "He submitted the expense claim ___ the finance team required.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner required by the finance team, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>He submitted the claim like the finance team required. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the requirement wasn't real. <i>He submitted the claim as if the finance team required. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>He submitted the claim so the finance team required. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0052",
+      "block": 2,
+      "q": "___ competition intensified, the company invested heavily in research.",
+      "a": "As",
+      "w": [
+        "Like",
+        "As if",
+        "Because of"
+      ],
+      "why": "✔ <b>As</b>: introduces simultaneous development and reason, meaning while or because.<br>✘ <b>Like</b>: does not introduce this kind of time or reason relationship between two clauses. <i>Like competition intensified, the company invested. (ungrammatical use of like)</i><br>✘ <b>As if</b>: introduces a hypothetical comparison, not a real sequence of events. <i>As if competition intensified, the company invested. (changes the meaning entirely)</i><br>✘ <b>Because of</b>: is followed by a noun phrase, not a full clause with a subject and verb. <i>Because of competition intensified, the company invested. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0053",
+      "block": 2,
+      "q": "She organised the files exactly ___ her predecessor had left instructions.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "so"
+      ],
+      "why": "✔ <b>as</b>: introduces the manner described in the instructions, meaning in the way that.<br>✘ <b>like</b>: used for comparison between nouns, not to introduce a manner clause like this. <i>She organised the files like her predecessor had left instructions. (less standard in formal written English)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, suggesting the instructions weren't real. <i>She organised the files as if her predecessor had left instructions. (changes the meaning)</i><br>✘ <b>so</b>: introduces a result, not the manner of doing something. <i>She organised the files so her predecessor had left instructions. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0054",
+      "block": 3,
+      "q": "The report covers several regions, ___ Europe, Asia, and South America.",
+      "a": "such as",
+      "w": [
+        "as",
+        "like",
+        "as if"
+      ],
+      "why": "✔ <b>such as</b>: introduces specific examples, the standard formal choice before a list.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The report covers several regions, as Europe, Asia. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice for a written business report. <i>The report covers several regions, like Europe, Asia. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The report covers several regions, as if Europe, Asia. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0055",
+      "block": 3,
+      "q": "We need software ___ Excel to manage these large data sets.",
+      "a": "like",
+      "w": [
+        "such as",
+        "as",
+        "as if"
+      ],
+      "why": "✔ <b>like</b>: here introduces a comparable example, suggesting Excel or something similar.<br>✘ <b>such as</b>: also introduces examples, but like is more natural when suggesting alternatives of the same kind, not necessarily Excel itself. <i>We need software such as Excel. (also correct, but implies Excel specifically as an example, with a slightly more formal tone)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a comparison of this kind. <i>We need software as Excel. (ungrammatical)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real suggestion of software. <i>We need software as if Excel. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0056",
+      "block": 3,
+      "q": "The budget covers essential costs ___ rent, utilities, and salaries.",
+      "a": "such as",
+      "w": [
+        "as",
+        "like",
+        "as if"
+      ],
+      "why": "✔ <b>such as</b>: introduces specific examples in a formal, written list, the standard choice in business documents.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The budget covers essential costs, as rent, utilities. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but is less standard than such as in this formal, written list. <i>The budget covers essential costs, like rent, utilities. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The budget covers essential costs, as if rent, utilities. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0057",
+      "block": 3,
+      "q": "Please treat this matter ___ a top priority starting today.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "such as"
+      ],
+      "why": "✔ <b>as</b>: describes the real priority status the matter should be given.<br>✘ <b>like</b>: would describe only a resemblance, when the instruction is to genuinely treat it this way. <i>Please treat this matter like a top priority. (suggests only similarity, weaker than the intended instruction)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, direct instruction. <i>Please treat this matter as if a top priority. (ungrammatical as written)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role or status. <i>Please treat this matter such as a top priority. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0058",
+      "block": 3,
+      "q": "The policy applies to all departments, ___ sales, marketing, and finance.",
+      "a": "including",
+      "w": [
+        "like",
+        "as",
+        "as if"
+      ],
+      "why": "✔ <b>including</b>: introduces specific examples within a larger group, a precise and formal choice.<br>✘ <b>like</b>: can introduce examples informally, but including is more precise here, since the examples are explicitly part of the whole group. <i>The policy applies to all departments, like sales, marketing. (acceptable informally, less precise than including)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The policy applies to all departments, as sales, marketing. (ungrammatical use of as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The policy applies to all departments, as if sales, marketing. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0059",
+      "block": 3,
+      "q": "He functions ___ the de facto leader of the project, even without the official title.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "such as"
+      ],
+      "why": "✔ <b>as</b>: describes the real role he functions in, despite lacking the formal title.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he genuinely performs this role. <i>He functions like the de facto leader. (suggests only similarity, not his real functional role)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated role. <i>He functions as if the de facto leader. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role. <i>He functions such as the de facto leader. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0060",
+      "block": 3,
+      "q": "The new hires will receive training materials ___ handbooks and video guides.",
+      "a": "such as",
+      "w": [
+        "as",
+        "like",
+        "as if"
+      ],
+      "why": "✔ <b>such as</b>: introduces specific examples in a formal list of training materials.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>They will receive materials, as handbooks and guides. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is more standard in this formal business sentence. <i>They will receive materials, like handbooks and guides. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>They will receive materials, as if handbooks and guides. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0061",
+      "block": 3,
+      "q": "She was appointed ___ acting head of the department during the transition.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "such as"
+      ],
+      "why": "✔ <b>as</b>: describes the real, official role given to her during the transition.<br>✘ <b>like</b>: would describe only a resemblance, when in fact she genuinely held this appointed role. <i>She was appointed like acting head. (suggests only similarity, not her real appointed role)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated appointment. <i>She was appointed as if acting head. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role. <i>She was appointed such as acting head. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0062",
+      "block": 3,
+      "q": "Please bring supporting documents, ___ receipts and bank statements.",
+      "a": "such as",
+      "w": [
+        "as",
+        "like",
+        "as if"
+      ],
+      "why": "✔ <b>such as</b>: introduces specific examples in a formal, written request.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>Please bring documents, as receipts and statements. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice here. <i>Please bring documents, like receipts and statements. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>Please bring documents, as if receipts and statements. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0063",
+      "block": 3,
+      "q": "The firm is known ___ a reliable partner for small businesses.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "such as"
+      ],
+      "why": "✔ <b>as</b>: describes the real reputation the firm holds.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the firm genuinely has this reputation. <i>The firm is known like a reliable partner. (ungrammatical with this verb pattern)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated reputation. <i>The firm is known as if a reliable partner. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a described reputation. <i>The firm is known such as a reliable partner. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0064",
+      "block": 3,
+      "q": "Several competitors, ___ the market leader, have cut their prices this quarter.",
+      "a": "including",
+      "w": [
+        "like",
+        "as",
+        "as if"
+      ],
+      "why": "✔ <b>including</b>: introduces a specific example within the larger group of competitors, a precise formal choice.<br>✘ <b>like</b>: can introduce an example informally, but including is more precise here, showing the market leader is part of the group. <i>Several competitors, like the market leader, have cut prices. (acceptable informally, less precise than including)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>Several competitors, as the market leader, have cut prices. (ungrammatical use of as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real example. <i>Several competitors, as if the market leader, have cut prices. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0065",
+      "block": 3,
+      "q": "The consultant was brought in ___ an outside expert on data security.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "such as"
+      ],
+      "why": "✔ <b>as</b>: describes the real role for which the consultant was brought in.<br>✘ <b>like</b>: would describe only a resemblance, when in fact the consultant genuinely held this role. <i>The consultant was brought in like an outside expert. (suggests only similarity, not the real role)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated role. <i>The consultant was brought in as if an outside expert. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a role. <i>The consultant was brought in such as an outside expert. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0066",
+      "block": 3,
+      "q": "The survey targets specific groups, ___ frequent travellers and remote workers.",
+      "a": "such as",
+      "w": [
+        "as",
+        "like",
+        "as if"
+      ],
+      "why": "✔ <b>such as</b>: introduces specific examples in a formal, written description.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The survey targets groups, as frequent travellers. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is more standard in this formal business sentence. <i>The survey targets groups, like frequent travellers. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The survey targets groups, as if frequent travellers. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0067",
+      "block": 3,
+      "q": "The warranty excludes certain items, ___ accessories and consumables.",
+      "a": "such as",
+      "w": [
+        "as",
+        "like",
+        "as if"
+      ],
+      "why": "✔ <b>such as</b>: introduces specific examples in a formal, written warranty clause.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The warranty excludes items, as accessories and consumables. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice here. <i>The warranty excludes items, like accessories and consumables. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The warranty excludes items, as if accessories and consumables. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0068",
+      "block": 3,
+      "q": "He was promoted and now serves ___ regional sales director.",
+      "a": "as",
+      "w": [
+        "like",
+        "as if",
+        "such as"
+      ],
+      "why": "✔ <b>as</b>: describes the real, official title he now holds.<br>✘ <b>like</b>: would describe only a resemblance, when in fact he genuinely holds this title. <i>He now serves like regional sales director. (suggests only similarity, not his real title)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real, stated title. <i>He now serves as if regional sales director. (ungrammatical)</i><br>✘ <b>such as</b>: introduces examples in a list, not a title. <i>He now serves such as regional sales director. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0069",
+      "block": 3,
+      "q": "Several departments, ___ HR and legal, were consulted before the change.",
+      "a": "including",
+      "w": [
+        "like",
+        "as",
+        "as if"
+      ],
+      "why": "✔ <b>including</b>: introduces specific examples within the larger group of departments, a precise formal choice.<br>✘ <b>like</b>: can introduce examples informally, but including is more precise here, showing HR and legal are part of the group. <i>Several departments, like HR and legal, were consulted. (acceptable informally, less precise than including)</i><br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>Several departments, as HR and legal, were consulted. (ungrammatical use of as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a real example. <i>Several departments, as if HR and legal, were consulted. (ungrammatical)</i>"
+    },
+    {
+      "id": "as-as-if-as-though-like_0070",
+      "block": 3,
+      "q": "The venue offers several add-ons, ___ catering and audiovisual support.",
+      "a": "such as",
+      "w": [
+        "as",
+        "like",
+        "as if"
+      ],
+      "why": "✔ <b>such as</b>: introduces specific examples in a formal, written description of services.<br>✘ <b>as</b>: does not introduce examples; it describes a role or reason, not a list. <i>The venue offers add-ons, as catering and support. (ungrammatical use of as)</i><br>✘ <b>like</b>: can introduce examples informally, but such as is the more standard, formal choice here. <i>The venue offers add-ons, like catering and support. (acceptable informally, less formal than such as)</i><br>✘ <b>as if</b>: introduces a hypothetical comparison, not a list of real examples. <i>The venue offers add-ons, as if catering and support. (ungrammatical)</i>"
+    }
   ]
 }
