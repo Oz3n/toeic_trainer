@@ -29,7 +29,7 @@
         "submitting",
         "submits"
       ],
-      "why": "✔ <b>submit</b>: after the past auxiliary 'Did', the main verb must return to its bare infinitive 'submit'.<br>✘ <b>submitted</b>: a classic double-past error after 'Did'. <i>Did the coordinator submitted the form? (double past; use base 'submit' after 'Did')</i><br>✘ <b>submitting</b>: the '-ing' participle, which cannot follow 'Did'. <i>Did the coordinator submitting the form? (ungrammatical; 'Did' requires a bare infinitive)</i><br>✘ <b>submits</b>: third-person singular present form, impossible after past 'Did'. <i>Did the coordinator submits the form? (wrong tense and person after 'Did')</i>"
+      "why": "✔ <b>submit</b>: after the past auxiliary 'Did', the main verb must return to its bare infinitive 'submit'.<br>✘ <b>submitted</b>: past simple form used in affirmative statements, which cannot follow 'Did' (double past). <i>The logistics coordinator submitted the signed customs declaration before the truck departed.</i><br>✘ <b>submitting</b>: '-ing' participle used with 'be' for continuous tenses, which cannot follow 'Did'. <i>The logistics coordinator was submitting the signed customs declaration when the truck arrived.</i><br>✘ <b>submits</b>: third-person singular present simple form, which cannot follow past 'Did'. <i>The logistics coordinator submits the signed customs declaration every morning.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0002",
@@ -41,7 +41,7 @@
         "have",
         "had"
       ],
-      "why": "✔ <b>did</b>: the past simple auxiliary ('did') required before 'not find' for a negative past statement.<br>✘ <b>were</b>: the past form of 'be', which cannot precede the bare infinitive 'find'. <i>The auditors were not find any discrepancies. (wrong auxiliary; base verbs take 'did', not 'were')</i><br>✘ <b>have</b>: the present perfect auxiliary, which would require the past participle 'found', not bare 'find'. <i>The auditors have not find any discrepancies. (ungrammatical; 'have' takes 'found')</i><br>✘ <b>had</b>: the past perfect auxiliary, which would require 'found', not bare 'find'. <i>The auditors had not find any discrepancies. (ungrammatical; 'had' takes 'found')</i>"
+      "why": "✔ <b>did</b>: the past simple auxiliary ('did') required before 'not find' for a negative past statement.<br>✘ <b>were</b>: plural past form of 'be' used with '-ing' participles or adjectives, not bare infinitives like 'find'. <i>The external auditors were not looking at the quarterly inventory logs.</i><br>✘ <b>have</b>: present perfect auxiliary used with a past participle ('found'), not bare 'find'. <i>The external auditors have not found any discrepancies in our quarterly inventory logs.</i><br>✘ <b>had</b>: past perfect auxiliary used with a past participle ('found'), not bare 'find'. <i>The external auditors had not found any discrepancies before the meeting started.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0003",
@@ -53,7 +53,7 @@
         "send",
         "sending"
       ],
-      "why": "✔ <b>sent</b>: irregular past simple of 'send' ('sent') required for a finished action dated 'last Friday'.<br>✘ <b>sended</b>: non-existent regularized past form; 'send' is irregular ('sent'). <i>Our engineer sended the blueprints last Friday. (incorrect regularization of irregular 'send')</i><br>✘ <b>send</b>: the base present form, which disagrees with past marker 'last Friday' and singular 'engineer'. <i>Our engineer send the blueprints last Friday. (wrong tense for 'last Friday')</i><br>✘ <b>sending</b>: a bare participle without a finite auxiliary verb. <i>Our engineer sending the blueprints last Friday. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>sent</b>: irregular past simple of 'send' ('sent') required for a finished action dated 'last Friday'.<br>✘ <b>sended</b>: non-existent regularized past form; 'send' is irregular ('sent'). <i>Our lead structural engineer sent the revised bridge blueprints to the client last Friday.</i><br>✘ <b>send</b>: base form used with plural subjects or after 'did', which disagrees with singular 'engineer' and 'last Friday'. <i>Our lead structural engineer did not send the revised bridge blueprints last Friday.</i><br>✘ <b>sending</b>: '-ing' participle requiring an auxiliary like 'was' for continuous tenses. <i>Our lead structural engineer was sending the revised bridge blueprints when the client called.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0004",
@@ -65,7 +65,7 @@
         "Was",
         "Have"
       ],
-      "why": "✔ <b>Were</b>: inverted plural past continuous auxiliary ('Were + subject + -ing') matching plural 'technicians' and a specific past time.<br>✘ <b>Did</b>: the past simple auxiliary, which cannot precede the '-ing' participle 'testing'. <i>Did the technicians testing the sensors? (wrong auxiliary; '-ing' requires 'Were', not 'Did')</i><br>✘ <b>Was</b>: the singular past continuous auxiliary, which disagrees with plural 'technicians'. <i>Was the technicians testing the sensors? (singular auxiliary with plural subject)</i><br>✘ <b>Have</b>: the present perfect auxiliary, which cannot precede bare 'testing' without 'been'. <i>Have the technicians testing the sensors? (missing 'been' and wrong tense for 'at 10:00 a.m.')</i>"
+      "why": "✔ <b>Were</b>: inverted plural past continuous auxiliary ('Were + subject + -ing') matching plural 'technicians' and a specific past time.<br>✘ <b>Did</b>: past simple auxiliary used with a bare infinitive ('test'), not '-ing' ('testing'). <i>Did the calibration technicians test the optical sensors in Lab 3 at 10:00 a.m.?</i><br>✘ <b>Was</b>: singular past continuous auxiliary, which disagrees with plural 'technicians'. <i>Was the calibration technician testing the optical sensors in Lab 3 at 10:00 a.m.?</i><br>✘ <b>Have</b>: present perfect auxiliary requiring 'been' before '-ing' and clashing with 'at 10:00 a.m.'. <i>Have the calibration technicians been testing the optical sensors all morning?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0005",
@@ -77,7 +77,7 @@
         "did",
         "am"
       ],
-      "why": "✔ <b>was</b>: first-person singular past continuous auxiliary ('was') required with 'I' before 'working'.<br>✘ <b>were</b>: plural/second-person past continuous auxiliary, which does not pair with 'I' in indicative statements. <i>I were working on the model yesterday. (wrong auxiliary; 'I' takes 'was')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'working'. <i>I did working on the model yesterday. (wrong auxiliary; '-ing' requires 'was', not 'did')</i><br>✘ <b>am</b>: present continuous auxiliary, which clashes with past time marker 'yesterday afternoon'. <i>I am working on the model yesterday. (present tense clashes with 'yesterday')</i>"
+      "why": "✔ <b>was</b>: first-person singular past continuous auxiliary ('was') required with 'I' before 'working'.<br>✘ <b>were</b>: plural/second-person past continuous auxiliary, which does not pair with 'I' in indicative statements. <i>We were working on the thermal simulation model yesterday afternoon when the power flickered.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('work'), not '-ing' ('working'). <i>I did not work on the thermal simulation model yesterday afternoon.</i><br>✘ <b>am</b>: present continuous auxiliary, which clashes with past time marker 'yesterday afternoon'. <i>I am working on the thermal simulation model right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0006",
@@ -89,7 +89,7 @@
         "hasn't",
         "hadn't"
       ],
-      "why": "✔ <b>didn't</b>: contracted past simple negative ('did not') required before the bare infinitive 'notify'.<br>✘ <b>wasn't</b>: negative past form of 'be', which cannot precede the bare infinitive 'notify'. <i>The supplier wasn't notify us of the delay. (wrong auxiliary; base verbs take 'didn't', not 'wasn't')</i><br>✘ <b>hasn't</b>: present perfect negative auxiliary, which would require 'notified' and clash with 'until Monday morning'. <i>The supplier hasn't notify us yet. (ungrammatical; 'hasn't' takes 'notified')</i><br>✘ <b>hadn't</b>: past perfect negative auxiliary, which would require 'notified', not bare 'notify'. <i>The supplier hadn't notify us before Monday. (ungrammatical; 'hadn't' takes 'notified')</i>"
+      "why": "✔ <b>didn't</b>: contracted past simple negative ('did not') required before the bare infinitive 'notify'.<br>✘ <b>wasn't</b>: negative past form of 'be' used with '-ing' participles or adjectives, not bare 'notify'. <i>The supplier wasn't notifying us about the shipping delay at the time.</i><br>✘ <b>hasn't</b>: present perfect negative auxiliary requiring 'notified' and clashing with 'until Monday morning'. <i>The supplier hasn't notified us about the shipping delay yet.</i><br>✘ <b>hadn't</b>: past perfect negative auxiliary requiring 'notified', not bare 'notify'. <i>The supplier hadn't notified us about the shipping delay before Monday morning.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0007",
@@ -101,7 +101,7 @@
         "has",
         "were"
       ],
-      "why": "✔ <b>did</b>: past simple auxiliary ('did') required in a wh-question with bare infinitive 'hold' and past marker 'last autumn'.<br>✘ <b>was</b>: past form of 'be', which cannot precede the bare infinitive 'hold'. <i>Where was the team hold the summit? (wrong auxiliary; bare verbs take 'did', not 'was')</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'hold' or pair with 'last autumn'. <i>Where has the team hold the summit? (ungrammatical form and tense)</i><br>✘ <b>were</b>: plural past form of 'be', wrong in both auxiliary choice and number. <i>Where were the team hold the summit? (ungrammatical auxiliary before bare 'hold')</i>"
+      "why": "✔ <b>did</b>: past simple auxiliary ('did') required in a wh-question with bare infinitive 'hold' and past marker 'last autumn'.<br>✘ <b>was</b>: singular past form of 'be' used with '-ing' participles, not bare 'hold'. <i>Where was the regional procurement team holding the annual vendor summit?</i><br>✘ <b>has</b>: present perfect auxiliary requiring 'held' and clashing with 'last autumn'. <i>Where has the regional procurement team held the summit in recent years?</i><br>✘ <b>were</b>: plural past form of 'be' used with plural subjects and '-ing' participles, not bare 'hold'. <i>Where were the procurement managers holding the annual vendor summit?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0008",
@@ -113,7 +113,7 @@
         "did",
         "are"
       ],
-      "why": "✔ <b>were</b>: plural past continuous auxiliary ('were') matching plural 'Two senior architects' before 'reviewing'.<br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'architects'. <i>Two architects was reviewing the plans. (singular auxiliary with plural subject)</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'reviewing'. <i>Two architects did reviewing the plans. (wrong auxiliary; '-ing' requires 'were', not 'did')</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past context 'when I walked past'. <i>Two architects are reviewing the plans when I walked past. (present tense in past narrative)</i>"
+      "why": "✔ <b>were</b>: plural past continuous auxiliary ('were') matching plural 'Two senior architects' before 'reviewing'.<br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'architects'. <i>One senior architect was reviewing the Vienna studio floor plans when I walked past.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('review'), not '-ing' ('reviewing'). <i>Two senior architects did not review the Vienna studio floor plans yesterday.</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past context 'when I walked past'. <i>Two senior architects are reviewing the Vienna studio floor plans right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0009",
@@ -125,7 +125,7 @@
         "consume",
         "consuming"
       ],
-      "why": "✔ <b>consumed</b>: regular past simple ('consumed') describing a finished past state ('Our previous server cluster').<br>✘ <b>was consume</b>: ungrammatical combination of 'was' and bare 'consume'. <i>Our previous cluster was consume twice as much power. (invalid verb combination)</i><br>✘ <b>consume</b>: base present form, which clashes with 'Our previous server cluster'. <i>Our previous cluster consume twice as much power. (wrong tense and missing '-s')</i><br>✘ <b>consuming</b>: a bare participle without a finite auxiliary verb. <i>Our previous cluster consuming twice as much power. (sentence fragment without a finite verb)</i>"
+      "why": "✔ <b>consumed</b>: regular past simple ('consumed') describing a finished past state ('Our previous server cluster').<br>✘ <b>was consume</b>: invalid combination of 'was' and bare 'consume'; use 'was consuming' for past continuous or 'consumed' for past simple. <i>Our previous server cluster was consuming nearly twice as much electricity.</i><br>✘ <b>consume</b>: base present form used with plural subjects, clashing with 'Our previous server cluster'. <i>Modern server clusters consume much less electricity than older nodes.</i><br>✘ <b>consuming</b>: '-ing' participle requiring an auxiliary like 'was' to form a finite verb. <i>Our previous server cluster was consuming nearly twice as much electricity.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0010",
@@ -137,7 +137,7 @@
         "haven't",
         "don't"
       ],
-      "why": "✔ <b>didn't</b>: contracted past simple negative ('did not') required before bare 'answer' for a past question ('yesterday's').<br>✘ <b>weren't</b>: negative past form of 'be', which cannot precede bare 'answer'. <i>Why weren't you answer your phone? (wrong auxiliary; bare verbs take 'didn't', not 'weren't')</i><br>✘ <b>haven't</b>: present perfect negative auxiliary, which would require 'answered' and clash with 'yesterday's'. <i>Why haven't you answer your phone yesterday? (ungrammatical form and tense)</i><br>✘ <b>don't</b>: present simple negative auxiliary, which clashes with 'yesterday's safety briefing'. <i>Why don't you answer your phone yesterday? (present tense clashes with 'yesterday's')</i>"
+      "why": "✔ <b>didn't</b>: contracted past simple negative ('did not') required before bare 'answer' for a past question ('yesterday's').<br>✘ <b>weren't</b>: negative past form of 'be' used with '-ing' participles, not bare 'answer'. <i>Why weren't you answering your mobile phone during the briefing?</i><br>✘ <b>haven't</b>: present perfect negative auxiliary requiring 'answered' and clashing with 'yesterday's'. <i>Why haven't you answered my emails this week?</i><br>✘ <b>don't</b>: present simple negative auxiliary, which clashes with 'yesterday's safety briefing'. <i>Why don't you answer your mobile phone during normal office hours?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0011",
@@ -149,7 +149,7 @@
         "written",
         "writing"
       ],
-      "why": "✔ <b>wrote</b>: irregular past simple of 'write' ('wrote') for a completed past event.<br>✘ <b>writed</b>: non-existent regularized past form; 'write' is irregular ('wrote' / 'written'). <i>The inspector writed a checklist. (incorrect regularization of irregular 'write')</i><br>✘ <b>written</b>: the past participle, which cannot stand alone as the main verb without 'has/had'. <i>The inspector written a checklist. (past participle cannot function without an auxiliary)</i><br>✘ <b>writing</b>: a bare '-ing' participle without a finite auxiliary verb. <i>The inspector writing a checklist. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>wrote</b>: irregular past simple of 'write' ('wrote') for a completed past event.<br>✘ <b>writed</b>: non-existent regularized past form; 'write' is irregular ('wrote' / 'written'). <i>The new quality inspector wrote a comprehensive checklist during her first walk-through.</i><br>✘ <b>written</b>: past participle used with 'has/have/had', not alone as a main verb. <i>The new quality inspector has written a comprehensive checklist for the team.</i><br>✘ <b>writing</b>: '-ing' participle requiring an auxiliary like 'was' to form a finite verb. <i>The new quality inspector was writing a comprehensive checklist during her walk-through.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0012",
@@ -161,7 +161,7 @@
         "weren't",
         "am not"
       ],
-      "why": "✔ <b>wasn't</b>: contracted first-person singular past continuous negative ('was not') matching 'I' and 'paying'.<br>✘ <b>didn't</b>: past simple negative auxiliary, which cannot precede the '-ing' participle 'paying'. <i>I didn't paying attention to the announcement. (wrong auxiliary; '-ing' takes 'wasn't', not 'didn't')</i><br>✘ <b>weren't</b>: plural/second-person past negative of 'be', which disagrees with 'I'. <i>I weren't paying attention to the announcement. (plural auxiliary with 'I')</i><br>✘ <b>am not</b>: present continuous negative, which clashes with past 'because I was checking'. <i>I am not paying attention because I was checking. (present tense in a past clause)</i>"
+      "why": "✔ <b>wasn't</b>: contracted first-person singular past continuous negative ('was not') matching 'I' and 'paying'.<br>✘ <b>didn't</b>: past simple negative auxiliary used with a bare infinitive ('pay'), not '-ing' ('paying'). <i>I didn't pay attention to the announcement because I was checking my watch.</i><br>✘ <b>weren't</b>: plural/second-person past negative of 'be', which disagrees with 'I'. <i>We weren't paying attention to the announcement because we were checking the schedule.</i><br>✘ <b>am not</b>: present continuous negative, which clashes with past 'because I was checking'. <i>I am not paying attention to the radio right now because I am driving.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0013",
@@ -173,7 +173,7 @@
         "Has",
         "Had"
       ],
-      "why": "✔ <b>Did</b>: inverted past simple auxiliary ('Did') required before subject + bare infinitive 'approve'.<br>✘ <b>Was</b>: past form of 'be', which cannot precede the bare infinitive 'approve'. <i>Was the finance director approve the claim? (wrong auxiliary; bare verbs take 'Did', not 'Was')</i><br>✘ <b>Has</b>: present perfect auxiliary, which would require 'approved', not bare 'approve'. <i>Has the finance director approve the claim? (ungrammatical; 'Has' takes 'approved')</i><br>✘ <b>Had</b>: past perfect auxiliary, which would require 'approved', not bare 'approve'. <i>Had the finance director approve the claim? (ungrammatical; 'Had' takes 'approved')</i>"
+      "why": "✔ <b>Did</b>: inverted past simple auxiliary ('Did') required before subject + bare infinitive 'approve'.<br>✘ <b>Was</b>: past form of 'be' used with '-ing' participles or adjectives, not bare 'approve'. <i>Was the finance director approving the travel claims before leaving for Munich?</i><br>✘ <b>Has</b>: present perfect auxiliary requiring 'approved', not bare 'approve'. <i>Has the finance director approved the travel reimbursement yet?</i><br>✘ <b>Had</b>: past perfect auxiliary requiring 'approved', not bare 'approve'. <i>Had the finance director approved the travel reimbursement before leaving for Munich?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0014",
@@ -185,7 +185,7 @@
         "did",
         "have"
       ],
-      "why": "✔ <b>were</b>: plural past continuous auxiliary ('were') agreeing with plural 'The interns' before 'setting up'.<br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'The interns'. <i>The interns was setting up the tripods. (singular auxiliary with plural subject)</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'setting up'. <i>The interns did setting up the tripods. (wrong auxiliary; '-ing' takes 'were', not 'did')</i><br>✘ <b>have</b>: present perfect auxiliary, which cannot precede bare 'setting up' or match past 'tested'. <i>The interns have setting up the tripods. (ungrammatical auxiliary and tense)</i>"
+      "why": "✔ <b>were</b>: plural past continuous auxiliary ('were') agreeing with plural 'The interns' before 'setting up'.<br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'The interns'. <i>One intern was setting up the camera tripods while the lighting crew tested the strobes.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('set up'), not '-ing' ('setting up'). <i>The interns did not set up the camera tripods until the lighting crew arrived.</i><br>✘ <b>have</b>: present perfect auxiliary requiring 'been' before '-ing' and clashing with past 'tested'. <i>The interns have been setting up the camera tripods all morning.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0015",
@@ -197,7 +197,7 @@
         "build",
         "building"
       ],
-      "why": "✔ <b>built</b>: irregular past simple of 'build' ('built') for a finished action dated 'last night'.<br>✘ <b>builded</b>: non-existent regularized past form; 'build' is irregular ('built'). <i>She builded the entire script last night. (incorrect regularization of irregular 'build')</i><br>✘ <b>build</b>: base present form, which disagrees with singular 'She' and past 'last night'. <i>She build the script last night. (wrong tense for 'last night')</i><br>✘ <b>building</b>: a bare participle without a finite auxiliary verb. <i>She building the script last night. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>built</b>: irregular past simple of 'build' ('built') for a finished action dated 'last night'.<br>✘ <b>builded</b>: non-existent regularized past form; 'build' is irregular ('built'). <i>She built the entire Python data-parsing script in under two hours last night.</i><br>✘ <b>build</b>: base form used with plural subjects or after 'did', disagreeing with 'She' and 'last night'. <i>She did not build the Python data-parsing script last night.</i><br>✘ <b>building</b>: '-ing' participle requiring an auxiliary like 'was' to form a finite verb. <i>She was building the Python data-parsing script when the server rebooted.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0016",
@@ -209,7 +209,7 @@
         "were",
         "has"
       ],
-      "why": "✔ <b>was</b>: inverted singular past continuous auxiliary ('was') matching singular 'the backup generator' before 'running'.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'running'. <i>Why did the generator running during the check? (wrong auxiliary; '-ing' requires 'was', not 'did')</i><br>✘ <b>were</b>: plural past continuous auxiliary, which disagrees with singular 'the backup generator'. <i>Why were the backup generator running? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: present perfect auxiliary, which cannot precede bare 'running' without 'been'. <i>Why has the generator running? (missing 'been'; use 'was')</i>"
+      "why": "✔ <b>was</b>: inverted singular past continuous auxiliary ('was') matching singular 'the backup generator' before 'running'.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('run'), not '-ing' ('running'). <i>Why did the backup generator run during the midday routine inspection?</i><br>✘ <b>were</b>: plural past continuous auxiliary, which disagrees with singular 'the backup generator'. <i>Why were the backup generators running during the midday routine inspection?</i><br>✘ <b>has</b>: present perfect auxiliary requiring 'been' before '-ing'. <i>Why has the backup generator been running all afternoon?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0017",
@@ -221,7 +221,7 @@
         "have",
         "are"
       ],
-      "why": "✔ <b>did</b>: past simple auxiliary ('did') required before 'not realize' in a past narrative ('until... sounded').<br>✘ <b>were</b>: past form of 'be', which cannot precede bare 'realize' (and stative 'realize' refuses '-ing'). <i>We were not realize how humid it was. (wrong auxiliary; bare verbs take 'did', not 'were')</i><br>✘ <b>have</b>: present perfect auxiliary, which would require 'realized' and clash with 'until... sounded'. <i>We have not realize how humid it was. (ungrammatical form and tense)</i><br>✘ <b>are</b>: present form of 'be', wrong in both auxiliary choice and tense. <i>We are not realize how humid it was. (ungrammatical auxiliary and tense)</i>"
+      "why": "✔ <b>did</b>: past simple auxiliary ('did') required before 'not realize' in a past narrative ('until... sounded').<br>✘ <b>were</b>: plural past form of 'be', which cannot precede bare 'realize'. <i>We were not aware of how humid the storage room had become until the alarm sounded.</i><br>✘ <b>have</b>: present perfect auxiliary requiring 'realized' and clashing with 'until... sounded'. <i>We have not realized the full extent of the problem yet.</i><br>✘ <b>are</b>: present form of 'be', wrong in both auxiliary choice and tense. <i>We are not sure how humid the storage room is right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0018",
@@ -233,7 +233,7 @@
         "has",
         "does"
       ],
-      "why": "✔ <b>did</b>: past simple auxiliary ('did') required in a wh-question with bare infinitive 'produce' and 'yesterday's'.<br>✘ <b>was</b>: past form of 'be', which cannot precede bare 'produce'. <i>How many brackets was the machine produce? (wrong auxiliary; bare verbs take 'did', not 'was')</i><br>✘ <b>has</b>: present perfect auxiliary, which would require 'produced' and clash with 'yesterday's'. <i>How many brackets has the machine produce yesterday? (ungrammatical form and tense)</i><br>✘ <b>does</b>: present simple auxiliary, which clashes with 'yesterday's test run'. <i>How many brackets does the machine produce yesterday? (present tense clashes with 'yesterday's')</i>"
+      "why": "✔ <b>did</b>: past simple auxiliary ('did') required in a wh-question with bare infinitive 'produce' and 'yesterday's'.<br>✘ <b>was</b>: singular past form of 'be' used with '-ing' participles, not bare 'produce'. <i>How many sample brackets was the CNC milling machine producing per hour?</i><br>✘ <b>has</b>: present perfect auxiliary requiring 'produced' and clashing with 'yesterday's'. <i>How many sample brackets has the CNC milling machine produced so far today?</i><br>✘ <b>does</b>: present simple auxiliary, which clashes with 'yesterday's test run'. <i>How many sample brackets does the CNC milling machine produce during a standard shift?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0019",
@@ -245,7 +245,7 @@
         "did",
         "are"
       ],
-      "why": "✔ <b>were</b>: plural past continuous auxiliary ('were') matching 'They' before 'having' for an activity in progress.<br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'They'. <i>They was having a coffee break when he arrived. (singular auxiliary with plural 'They')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'having'. <i>They did having a coffee break. (wrong auxiliary; '-ing' requires 'were', not 'did')</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past 'when the courier arrived'. <i>They are having a break when he arrived. (present tense in past narrative)</i>"
+      "why": "✔ <b>were</b>: plural past continuous auxiliary ('were') matching 'They' before 'having' for an activity in progress.<br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'They'. <i>He was having a quick coffee break in the courtyard when the courier arrived.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('have'), not '-ing' ('having'). <i>They did not have a coffee break before the courier arrived.</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past 'when the courier arrived'. <i>They are having a quick coffee break in the courtyard right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0020",
@@ -257,7 +257,7 @@
         "do",
         "doing"
       ],
-      "why": "✔ <b>did</b>: irregular past simple of 'do' ('did' = carried out/performed) for a completed past action.<br>✘ <b>done</b>: past participle, which cannot stand alone without 'has/had'. <i>Our project lead done a risk assessment. (past participle used without auxiliary)</i><br>✘ <b>do</b>: base present form, which disagrees with singular 'Our project lead' in a past context. <i>Our project lead do a risk assessment before approving. (missing '-s' and wrong tense)</i><br>✘ <b>doing</b>: a bare participle without a finite auxiliary verb. <i>Our project lead doing a risk assessment. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>did</b>: irregular past simple of 'do' ('did' = carried out/performed) for a completed past action.<br>✘ <b>done</b>: past participle used with 'has/have/had', not alone as a main verb. <i>Our project lead has done a thorough risk assessment for the vendor change.</i><br>✘ <b>do</b>: base form used with plural subjects or after 'did', disagreeing with singular 'Our project lead' in a past context. <i>Our project leads do a thorough risk assessment before every vendor change.</i><br>✘ <b>doing</b>: '-ing' participle requiring an auxiliary like 'was' to form a finite verb. <i>Our project lead was doing a thorough risk assessment when we called.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0021",
@@ -269,7 +269,7 @@
         "weren't",
         "isn't"
       ],
-      "why": "✔ <b>wasn't</b>: contracted singular past continuous negative ('was not') matching singular 'conveyor' and 'moving'.<br>✘ <b>didn't</b>: past simple negative auxiliary, which cannot precede the '-ing' participle 'moving'. <i>The conveyor didn't moving properly. (wrong auxiliary; '-ing' takes 'wasn't', not 'didn't')</i><br>✘ <b>weren't</b>: plural past negative of 'be', which disagrees with singular 'The packaging conveyor'. <i>The packaging conveyor weren't moving properly. (plural auxiliary with singular subject)</i><br>✘ <b>isn't</b>: present continuous negative, which clashes with past 'so the operator hit'. <i>The conveyor isn't moving, so the operator hit stop. (present tense in past sequence)</i>"
+      "why": "✔ <b>wasn't</b>: contracted singular past continuous negative ('was not') matching singular 'conveyor' and 'moving'.<br>✘ <b>didn't</b>: past simple negative auxiliary used with a bare infinitive ('move'), not '-ing' ('moving'). <i>The packaging conveyor didn't move properly, so the operator hit the emergency stop.</i><br>✘ <b>weren't</b>: plural past negative of 'be', which disagrees with singular 'The packaging conveyor'. <i>The packaging conveyors weren't moving properly, so the operator stopped the line.</i><br>✘ <b>isn't</b>: present continuous negative, which clashes with past 'so the operator hit'. <i>The packaging conveyor isn't moving properly right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0022",
@@ -281,7 +281,7 @@
         "Have",
         "Had"
       ],
-      "why": "✔ <b>Did</b>: inverted past simple auxiliary ('Did') required before 'you' and bare infinitive 'speak'.<br>✘ <b>Were</b>: past form of 'be', which cannot precede bare 'speak'. <i>Were you speak directly with the officer? (wrong auxiliary; bare verbs take 'Did', not 'Were')</i><br>✘ <b>Have</b>: present perfect auxiliary, which would require 'spoken', not bare 'speak'. <i>Have you speak directly with the officer? (ungrammatical; 'Have' takes 'spoken')</i><br>✘ <b>Had</b>: past perfect auxiliary, which would require 'spoken', not bare 'speak'. <i>Had you speak directly with the officer? (ungrammatical; 'Had' takes 'spoken')</i>"
+      "why": "✔ <b>Did</b>: inverted past simple auxiliary ('Did') required before 'you' and bare infinitive 'speak'.<br>✘ <b>Were</b>: past form of 'be' used with '-ing' participles, not bare 'speak'. <i>Were you speaking directly with the Austrian customs officer at the border checkpoint?</i><br>✘ <b>Have</b>: present perfect auxiliary requiring 'spoken', not bare 'speak'. <i>Have you spoken directly with the Austrian customs officer about the shipment?</i><br>✘ <b>Had</b>: past perfect auxiliary requiring 'spoken', not bare 'speak'. <i>Had you spoken directly with the Austrian customs officer before the truck arrived?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0023",
@@ -293,7 +293,7 @@
         "tidy",
         "tidying"
       ],
-      "why": "✔ <b>tidied</b>: regular past simple ('tidied', changing -y to -ied) for a completed past action.<br>✘ <b>tidyed</b>: misspelled past form; consonant + -y changes to -ied ('tidied'). <i>The interns tidyed all the cables. (spelling error: consonant + y becomes -ied)</i><br>✘ <b>tidy</b>: base present form, which clashes with the past context. <i>The interns tidy all the cables before they left. (wrong tense)</i><br>✘ <b>tidying</b>: a bare participle without a finite auxiliary verb. <i>The interns tidying all the cables. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>tidied</b>: regular past simple ('tidied', changing -y to -ied) for a completed past action.<br>✘ <b>tidyed</b>: misspelled past form; consonant + -y changes to -ied ('tidied'). <i>The two interns tidied all the spare Ethernet cables neatly before leaving.</i><br>✘ <b>tidy</b>: base present form used for habits or plural present, clashing with the past context. <i>The two interns tidy all the spare Ethernet cables before leaving every Friday.</i><br>✘ <b>tidying</b>: '-ing' participle requiring an auxiliary like 'were' to form a finite verb. <i>The two interns were tidying all the spare Ethernet cables when the manager walked in.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0024",
@@ -305,7 +305,7 @@
         "were",
         "is"
       ],
-      "why": "✔ <b>was</b>: inverted singular past continuous auxiliary ('was') matching singular 'supervisor' before 'doing'.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'doing'. <i>What did the supervisor doing when it triggered? (wrong auxiliary; '-ing' requires 'was', not 'did')</i><br>✘ <b>were</b>: plural past continuous auxiliary, which disagrees with singular 'supervisor'. <i>What were the supervisor doing when it triggered? (plural auxiliary with singular subject)</i><br>✘ <b>is</b>: present continuous auxiliary, which clashes with past 'when the pressure valve triggered'. <i>What is the supervisor doing when it triggered? (present tense in past narrative)</i>"
+      "why": "✔ <b>was</b>: inverted singular past continuous auxiliary ('was') matching singular 'supervisor' before 'doing'.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('do'), not '-ing' ('doing'). <i>What did the night-shift supervisor do when the pressure valve triggered?</i><br>✘ <b>were</b>: plural past continuous auxiliary, which disagrees with singular 'supervisor'. <i>What were the night-shift supervisors doing when the pressure valve triggered?</i><br>✘ <b>is</b>: present continuous auxiliary, which clashes with past 'when the pressure valve triggered'. <i>What is the night-shift supervisor doing right now?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0025",
@@ -317,7 +317,7 @@
         "sell",
         "selling"
       ],
-      "why": "✔ <b>sold</b>: irregular past simple of 'sell' ('sold') for a finished past event.<br>✘ <b>selled</b>: non-existent regularized past form; 'sell' is irregular ('sold'). <i>He selled his old laptop two days later. (incorrect regularization of irregular 'sell')</i><br>✘ <b>sell</b>: base present form, which disagrees with singular 'He' and past 'arrived'. <i>He sell his old laptop after the new one arrived. (wrong tense)</i><br>✘ <b>selling</b>: a bare participle without a finite auxiliary verb. <i>He selling his old laptop two days later. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>sold</b>: irregular past simple of 'sell' ('sold') for a finished past event.<br>✘ <b>selled</b>: non-existent regularized past form; 'sell' is irregular ('sold'). <i>He sold his old MacBook Air on LeBonCoin two days after his new laptop arrived.</i><br>✘ <b>sell</b>: base form used with plural subjects, disagreeing with singular 'He' and past 'arrived'. <i>Many users sell their old laptops online after buying a new one.</i><br>✘ <b>selling</b>: '-ing' participle requiring an auxiliary like 'was' to form a finite verb. <i>He was selling his old MacBook Air online when a buyer messaged him.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0026",
@@ -329,7 +329,7 @@
         "wasn't",
         "aren't"
       ],
-      "why": "✔ <b>weren't</b>: contracted plural past continuous negative ('were not') matching 'We' and 'expecting'.<br>✘ <b>didn't</b>: past simple negative auxiliary, which cannot precede the '-ing' participle 'expecting'. <i>We didn't expecting such a high turnout. (wrong auxiliary; '-ing' takes 'weren't', not 'didn't')</i><br>✘ <b>wasn't</b>: singular past negative of 'be', which disagrees with plural 'We'. <i>We wasn't expecting such a high turnout. (singular auxiliary with plural 'We')</i><br>✘ <b>aren't</b>: present continuous negative, which clashes with 'at Friday's engineering career fair'. <i>We aren't expecting a high turnout last Friday. (present tense clashes with past event)</i>"
+      "why": "✔ <b>weren't</b>: contracted plural past continuous negative ('were not') matching 'We' and 'expecting'.<br>✘ <b>didn't</b>: past simple negative auxiliary used with a bare infinitive ('expect'), not '-ing' ('expecting'). <i>We didn't expect such a high turnout at Friday's engineering career fair.</i><br>✘ <b>wasn't</b>: singular past negative of 'be', which disagrees with plural 'We'. <i>I wasn't expecting such a high turnout at Friday's engineering career fair.</i><br>✘ <b>aren't</b>: present continuous negative, which clashes with 'at Friday's engineering career fair'. <i>We aren't expecting a high turnout at next week's career fair.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0027",
@@ -341,7 +341,7 @@
         "offer",
         "offering"
       ],
-      "why": "✔ <b>offered</b>: regular past simple ('offered') in a subject question about a completed event ('last week's').<br>✘ <b>did offered</b>: ungrammatical combination of 'did' and past '-ed' ('offered'). <i>Which supplier did offered the lowest quote? (double past; never combine 'did' + '-ed')</i><br>✘ <b>offer</b>: base present form, which disagrees with singular 'Which supplier' and 'last week's'. <i>Which supplier offer the lowest quote last week? (wrong tense)</i><br>✘ <b>offering</b>: a bare participle without a finite auxiliary verb. <i>Which supplier offering the lowest quote last week? (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>offered</b>: regular past simple ('offered') in a subject question about a completed event ('last week's').<br>✘ <b>did offered</b>: invalid combination of 'did' and past '-ed' ('offered'); use 'did + offer' or 'offered'. <i>Did that supplier offer the lowest unit quote during last week's tender evaluation?</i><br>✘ <b>offer</b>: base present form used with plural subjects, disagreeing with singular 'Which supplier' and 'last week's'. <i>Several suppliers offer competitive unit quotes every quarter.</i><br>✘ <b>offering</b>: '-ing' participle requiring an auxiliary like 'was' to form a finite verb. <i>Which supplier was offering the lowest unit quote during the evaluation?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0028",
@@ -353,7 +353,7 @@
         "weren't",
         "am not"
       ],
-      "why": "✔ <b>wasn't</b>: contracted first-person singular past negative of 'be' ('was not') required before the adjective 'sure'.<br>✘ <b>didn't</b>: past simple negative auxiliary for action verbs, which cannot precede the adjective 'sure'. <i>I didn't sure whether the profile saved. (ungrammatical; adjectives take 'wasn't', not 'didn't')</i><br>✘ <b>weren't</b>: plural/second-person past negative of 'be', which disagrees with 'I'. <i>I weren't sure whether it saved. (plural auxiliary with 'I')</i><br>✘ <b>am not</b>: present negative of 'be', which clashes with past 'so I tested'. <i>I am not sure, so I tested it twice. (present tense in past narrative)</i>"
+      "why": "✔ <b>wasn't</b>: contracted first-person singular past negative of 'be' ('was not') required before the adjective 'sure'.<br>✘ <b>didn't</b>: past simple negative auxiliary for action verbs, which cannot precede the adjective 'sure'. <i>I didn't know whether the 16:9 display profile had saved properly.</i><br>✘ <b>weren't</b>: plural/second-person past negative of 'be', which disagrees with 'I'. <i>We weren't sure whether the 16:9 display profile had saved properly.</i><br>✘ <b>am not</b>: present negative of 'be', which clashes with past 'so I tested'. <i>I am not sure whether the display profile is saved right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0029",
@@ -365,7 +365,7 @@
         "did waiting",
         "waiting"
       ],
-      "why": "✔ <b>was waiting</b>: singular past continuous ('was + -ing') matching singular 'van' for an ongoing action while another occurred.<br>✘ <b>were waiting</b>: plural past continuous, which disagrees with singular 'The delivery van'. <i>The delivery van were waiting outside. (plural auxiliary with singular subject)</i><br>✘ <b>did waiting</b>: ungrammatical mix of 'did' and '-ing'. <i>The delivery van did waiting outside. (wrong auxiliary; '-ing' requires 'was')</i><br>✘ <b>waiting</b>: a bare participle without a finite auxiliary verb. <i>The delivery van waiting outside the gate. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>was waiting</b>: singular past continuous ('was + -ing') matching singular 'van' for an ongoing action while another occurred.<br>✘ <b>were waiting</b>: plural past continuous, which disagrees with singular 'The delivery van'. <i>Two delivery vans were waiting outside the warehouse gate.</i><br>✘ <b>did waiting</b>: invalid mix of 'did' and '-ing'; use 'was waiting' or 'waited'. <i>The delivery van waited outside the warehouse gate while the driver looked for the code.</i><br>✘ <b>waiting</b>: '-ing' participle requiring an auxiliary like 'was' to form a finite verb. <i>The delivery van was waiting outside the warehouse gate.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0030",
@@ -377,7 +377,7 @@
         "has",
         "does"
       ],
-      "why": "✔ <b>did</b>: past simple auxiliary ('did') required before 'it' and bare infinitive 'take' with 'yesterday'.<br>✘ <b>was</b>: past form of 'be', which cannot precede bare 'take'. <i>How long was it take to replace the breaker? (wrong auxiliary; bare verbs take 'did', not 'was')</i><br>✘ <b>has</b>: present perfect auxiliary, which would require 'taken' and clash with 'yesterday'. <i>How long has it take yesterday? (ungrammatical form and tense)</i><br>✘ <b>does</b>: present simple auxiliary, which clashes with 'yesterday'. <i>How long does it take yesterday? (present tense clashes with 'yesterday')</i>"
+      "why": "✔ <b>did</b>: past simple auxiliary ('did') required before 'it' and bare infinitive 'take' with 'yesterday'.<br>✘ <b>was</b>: singular past form of 'be' used with '-ing' participles or adjectives, not bare 'take'. <i>How long was the maintenance crew working on the faulty circuit breaker yesterday?</i><br>✘ <b>has</b>: present perfect auxiliary requiring 'taken' and clashing with 'yesterday'. <i>How long has it taken the maintenance crew to fix similar issues?</i><br>✘ <b>does</b>: present simple auxiliary, which clashes with 'yesterday'. <i>How long does it usually take the maintenance crew to replace a circuit breaker?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0031",
@@ -389,7 +389,7 @@
         "is",
         "did"
       ],
-      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') agreeing with singular 'The Austrian housing office' before past participle 'confirmed'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'housing office'. <i>The housing office have confirmed our reservation. (plural auxiliary with singular subject)</i><br>✘ <b>is</b>: auxiliary 'be', which would create a passive ('is confirmed by...') rather than active 'has confirmed'. <i>The office is confirmed our reservation. (wrong auxiliary; active present perfect takes 'has')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the past participle 'confirmed'. <i>The office did confirmed our reservation. (ungrammatical; 'did' takes bare 'confirm')</i>"
+      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') agreeing with singular 'The Austrian housing office' before past participle 'confirmed'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'housing office'. <i>The local authorities have finally confirmed our apartment reservation for February.</i><br>✘ <b>is</b>: auxiliary 'be', which creates a passive ('is confirmed') rather than active 'has confirmed'. <i>Our apartment reservation for February is finally confirmed.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('confirm'), not past participle 'confirmed'. <i>The Austrian housing office did confirm our apartment reservation yesterday.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0032",
@@ -401,7 +401,7 @@
         "Has",
         "Are"
       ],
-      "why": "✔ <b>Have</b>: inverted present perfect auxiliary ('Have + you + past participle') matching 'you' and experiential 'ever'.<br>✘ <b>Did</b>: past simple auxiliary, which cannot precede the past participle 'worked'. <i>Did you ever worked with this system? (ungrammatical; 'Did' takes bare 'work', not 'worked')</i><br>✘ <b>Has</b>: third-person singular auxiliary, which disagrees with 'you'. <i>Has you ever worked with this system? (singular auxiliary with 'you')</i><br>✘ <b>Are</b>: present form of 'be', which would create a nonsensical passive ('Are you worked'). <i>Are you ever worked with this system? (nonsensical passive construction)</i>"
+      "why": "✔ <b>Have</b>: inverted present perfect auxiliary ('Have + you + past participle') matching 'you' and experiential 'ever'.<br>✘ <b>Did</b>: past simple auxiliary used with a bare infinitive ('work'), not past participle 'worked'. <i>Did you work with an automated optical inspection system at your previous job?</i><br>✘ <b>Has</b>: third-person singular auxiliary, which disagrees with 'you'. <i>Has she ever worked with an automated optical inspection system?</i><br>✘ <b>Are</b>: present form of 'be' used with '-ing' participles or adjectives, not active 'worked'. <i>Are you familiar with an automated optical inspection system?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0033",
@@ -413,7 +413,7 @@
         "was",
         "be"
       ],
-      "why": "✔ <b>been</b>: present perfect continuous requires 'has + been + verb-ing' ('has been troubleshooting') for an action continuing 'all morning'.<br>✘ <b>being</b>: present participle of 'be', which cannot follow 'has' ('has being' is always ungrammatical). <i>She has being troubleshooting it all morning. (ungrammatical; 'has' requires past participle 'been')</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot follow auxiliary 'has'. <i>She has was troubleshooting it all morning. (double finite verb error)</i><br>✘ <b>be</b>: bare infinitive of 'be', which cannot follow 'has'. <i>She has be troubleshooting it all morning. (ungrammatical; 'has' requires 'been')</i>"
+      "why": "✔ <b>been</b>: present perfect continuous requires 'has + been + verb-ing' ('has been troubleshooting') for an action continuing 'all morning'.<br>✘ <b>being</b>: present participle of 'be' used after 'is/was' for passive continuous, not after 'has'. <i>The memory leak is being investigated by our lead developer.</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot follow auxiliary 'has'. <i>Our lead developer was troubleshooting the memory leak earlier this morning.</i><br>✘ <b>be</b>: bare infinitive of 'be' used after modals like 'will/must', not after 'has'. <i>Our lead developer will be troubleshooting the memory leak all morning.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0034",
@@ -425,7 +425,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect auxiliary ('had + past participle') showing an action completed before a past reference point ('arrived').<br>✘ <b>has</b>: present perfect auxiliary, which clashes with the past narrative timeframe ('By the time... arrived'). <i>By the time he arrived, the battery has drained. (present perfect clashes with past 'arrived')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the past participle 'drained'. <i>The battery did already drained. (ungrammatical; 'did' takes bare 'drain')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('was drained by...') rather than intransitive active 'had drained'. <i>The battery was already drained by itself. (active intransitive 'drain' takes 'had' here)</i>"
+      "why": "✔ <b>had</b>: past perfect auxiliary ('had + past participle') showing an action completed before a past reference point ('arrived').<br>✘ <b>has</b>: present perfect auxiliary, which clashes with the past narrative timeframe ('By the time... arrived'). <i>The backup battery has already drained completely.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('drain'), not past participle 'drained'. <i>The backup battery did not drain completely during the test.</i><br>✘ <b>was</b>: past form of 'be', which creates a passive ('was drained') rather than active 'had drained'. <i>The backup battery was drained by the faulty inverter before he arrived.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0035",
@@ -437,7 +437,7 @@
         "Did he finished",
         "Has he"
       ],
-      "why": "✔ <b>Had</b>: inverted past perfect auxiliary ('Had + subject + past participle'), formed without 'do/did'.<br>✘ <b>Did he had</b>: a severe grammar error highlighted on the sheet: NEVER conjugate 'had' with 'do/did' ('did he had finished' is impossible). <i>Did he had finished calibrating it? (ungrammatical; never use 'did' with past perfect 'had')</i><br>✘ <b>Did he finished</b>: ungrammatical mix of 'Did' and past participle 'finished'. <i>Did he finished calibrating it? (ungrammatical; 'Did' requires bare 'finish')</i><br>✘ <b>Has he</b>: present perfect auxiliary, which clashes with the past event 'before the client delegation walked in'. <i>Has he finished before they walked in? (present perfect clashes with past 'walked in')</i>"
+      "why": "✔ <b>Had</b>: inverted past perfect auxiliary ('Had + subject + past participle'), formed without 'do/did'.<br>✘ <b>Did he had</b>: invalid combination; never use 'did' with 'had' in past perfect. <i>Had he finished calibrating the laser interferometer before the client delegation walked in?</i><br>✘ <b>Did he finished</b>: invalid mix of 'Did' and past participle 'finished'; 'Did' requires bare 'finish'. <i>Did he finish calibrating the laser interferometer before the client delegation walked in?</i><br>✘ <b>Has he</b>: present perfect auxiliary, which clashes with the past event 'before the client delegation walked in'. <i>Has he finished calibrating the laser interferometer yet?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0036",
@@ -449,7 +449,7 @@
         "has",
         "are"
       ],
-      "why": "✔ <b>have</b>: plural present perfect auxiliary ('have') matching plural 'engineers' before 'not had' (past participle of 'have').<br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'not had' ('did not had' is ungrammatical). <i>The engineers did not had any shutdowns. (ungrammatical; 'did' requires bare 'have', not 'had')</i><br>✘ <b>has</b>: singular present perfect auxiliary, which disagrees with plural 'engineers'. <i>The engineers has not had any shutdowns. (singular auxiliary with plural subject)</i><br>✘ <b>are</b>: present form of 'be', which cannot precede 'not had'. <i>The engineers are not had any shutdowns. (ungrammatical auxiliary combination)</i>"
+      "why": "✔ <b>have</b>: plural present perfect auxiliary ('have') matching plural 'engineers' before 'not had' (past participle of 'have').<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('have'), not past participle 'had'. <i>The night-shift engineers did not have a single unscheduled shutdown last month.</i><br>✘ <b>has</b>: singular present perfect auxiliary, which disagrees with plural 'engineers'. <i>The night-shift team has not had a single unscheduled shutdown since the upgrade.</i><br>✘ <b>are</b>: present form of 'be' used with '-ing' participles or adjectives, not 'not had'. <i>The night-shift engineers are happy with the firmware upgrade.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0037",
@@ -461,7 +461,7 @@
         "was",
         "did"
       ],
-      "why": "✔ <b>had</b>: past perfect continuous ('had been + -ing') explains a past state ('looked exhausted at noon') via an earlier continuous activity.<br>✘ <b>has</b>: present perfect continuous ('has been') clashes with the past anchor 'looked exhausted at noon'. <i>She looked tired because she has been working since 6:00 a.m. (present perfect clashes with past 'looked')</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot precede 'been reviewing'. <i>She was been reviewing audits since 6:00 a.m. (ungrammatical; 'was' cannot precede 'been')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'been reviewing'. <i>She did been reviewing audits. (ungrammatical auxiliary combination)</i>"
+      "why": "✔ <b>had</b>: past perfect continuous ('had been + -ing') explains a past state ('looked exhausted at noon') via an earlier continuous activity.<br>✘ <b>has</b>: present perfect continuous ('has been') clashes with the past anchor 'looked exhausted at noon'. <i>She looks exhausted now because she has been reviewing compliance audits since 6:00 a.m.</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot precede 'been reviewing'. <i>She was reviewing compliance audits from 6:00 a.m. until noon.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('review'), not 'been reviewing'. <i>She did review several compliance audits this morning.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0038",
@@ -473,7 +473,7 @@
         "are",
         "has"
       ],
-      "why": "✔ <b>have</b>: plural present perfect auxiliary ('have') matching 'We' and 'yet' before past participle 'decided'.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede the past participle 'decided'. <i>We did not decided yet. (ungrammatical; 'did' requires bare 'decide')</i><br>✘ <b>are</b>: present form of 'be', which cannot precede active 'decided'. <i>We are not decided yet. (wrong auxiliary; active present perfect takes 'have')</i><br>✘ <b>has</b>: singular present perfect auxiliary, which disagrees with plural 'We'. <i>We has not decided yet. (singular auxiliary with plural 'We')</i>"
+      "why": "✔ <b>have</b>: plural present perfect auxiliary ('have') matching 'We' and 'yet' before past participle 'decided'.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('decide'), not past participle 'decided'. <i>We did not decide whether to ship the prototypes by air freight yesterday.</i><br>✘ <b>are</b>: present form of 'be' used with '-ing' participles or adjectives, not active 'decided'. <i>We are still undecided about how to ship the prototypes.</i><br>✘ <b>has</b>: singular present perfect auxiliary, which disagrees with plural 'We'. <i>The logistics manager has not decided yet whether to ship by air freight.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0039",
@@ -497,7 +497,7 @@
         "was",
         "be"
       ],
-      "why": "✔ <b>been</b>: present perfect continuous ('have + you + been + -ing') asks about the duration of an action continuing up to now.<br>✘ <b>being</b>: present participle of 'be', which cannot follow 'have you'. <i>How long have you being waiting? (ungrammatical; 'have' requires past participle 'been')</i><br>✘ <b>was</b>: finite past simple of 'be', impossible after 'have you'. <i>How long have you was waiting? (double finite verb error)</i><br>✘ <b>be</b>: bare infinitive of 'be', impossible after 'have you'. <i>How long have you be waiting? (ungrammatical; 'have' requires 'been')</i>"
+      "why": "✔ <b>been</b>: present perfect continuous ('have + you + been + -ing') asks about the duration of an action continuing up to now.<br>✘ <b>being</b>: present participle of 'be' used after 'are/were', not after 'have'. <i>Are you being helped by the reception staff?</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot follow 'have you'. <i>I was waiting in the reception lobby for twenty minutes earlier.</i><br>✘ <b>be</b>: bare infinitive of 'be' used after modals like 'will', not after 'have you'. <i>How long will you be waiting in the reception lobby?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0041",
@@ -509,7 +509,7 @@
         "did",
         "have"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had + already + past participle') denotes an action completed prior to a second past event ('arrived').<br>✘ <b>has</b>: present perfect clashes with the past reference event 'before the shipping container arrived'. <i>The team has already inspected them before the container arrived. (present perfect clashes with past 'arrived')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'already inspected'. <i>The team did already inspected them. (ungrammatical; 'did' takes bare 'inspect')</i><br>✘ <b>have</b>: plural present perfect auxiliary, wrong in both tense and number for singular 'The quality team'. <i>The quality team have already inspected them before it arrived. (wrong number and tense)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had + already + past participle') denotes an action completed prior to a second past event ('arrived').<br>✘ <b>has</b>: present perfect clashes with the past reference event 'before the shipping container arrived'. <i>The quality team has already inspected all forty batches.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('inspect'), not 'already inspected'. <i>The quality team did inspect all forty batches yesterday.</i><br>✘ <b>have</b>: plural present perfect auxiliary, wrong in both tense and number for singular 'The quality team'. <i>The inspectors have already inspected all forty batches.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0042",
@@ -521,7 +521,7 @@
         "attend",
         "attends"
       ],
-      "why": "✔ <b>attended</b>: present perfect ('has + past participle') matching singular 'My colleague' and 'over the past two years'.<br>✘ <b>attending</b>: present participle, which cannot follow 'has' without 'been'. <i>He has attending several conferences. (missing 'been'; present perfect simple uses 'attended')</i><br>✘ <b>attend</b>: bare infinitive, impossible after 'has'. <i>He has attend several conferences. (ungrammatical; 'has' requires a past participle)</i><br>✘ <b>attends</b>: third-person singular present simple, impossible after 'has'. <i>He has attends several conferences. (ungrammatical; 'has' requires 'attended')</i>"
+      "why": "✔ <b>attended</b>: present perfect ('has + past participle') matching singular 'My colleague' and 'over the past two years'.<br>✘ <b>attending</b>: present participle requiring 'been' after 'has'. <i>My colleague has been attending conferences in Vienna and Munich this year.</i><br>✘ <b>attend</b>: bare infinitive used after modals or 'did', not after 'has'. <i>My colleague will attend several international conferences next year.</i><br>✘ <b>attends</b>: third-person singular present simple, which cannot follow 'has'. <i>My colleague attends several international conferences every year.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0043",
@@ -533,7 +533,7 @@
         "Is",
         "Did"
       ],
-      "why": "✔ <b>Has</b>: inverted singular present perfect continuous auxiliary ('Has + singular subject + been + -ing').<br>✘ <b>Have</b>: plural auxiliary, which disagrees with singular collective 'the maintenance crew'. <i>Have the maintenance crew been running it all night? (plural auxiliary with singular subject)</i><br>✘ <b>Is</b>: present continuous auxiliary, which cannot precede 'been running'. <i>Is the crew been running it all night? (ungrammatical; 'been' requires 'Has', not 'Is')</i><br>✘ <b>Did</b>: past simple auxiliary, which cannot precede 'been running'. <i>Did the crew been running it all night? (ungrammatical auxiliary before 'been')</i>"
+      "why": "✔ <b>Has</b>: inverted singular present perfect continuous auxiliary ('Has + singular subject + been + -ing').<br>✘ <b>Have</b>: plural auxiliary, which disagrees with singular collective 'the maintenance crew'. <i>Have the technicians been running the backup turbine all night?</i><br>✘ <b>Is</b>: present continuous auxiliary used with '-ing' ('running'), not 'been running'. <i>Is the maintenance crew running the backup turbine right now?</i><br>✘ <b>Did</b>: past simple auxiliary used with a bare infinitive ('run'), not 'been running'. <i>Did the maintenance crew run the backup turbine all night?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0044",
@@ -545,7 +545,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had + never + past participle') expresses an experience up to a past moment ('before last week's demo').<br>✘ <b>have</b>: present perfect expresses experience up to NOW, clashing with 'before last week's demo'. <i>They have never seen it before last week's demo. (present perfect clashes with past anchor 'before last week')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the past participle 'seen'. <i>They did never seen it before. (ungrammatical; 'did' takes bare 'see')</i><br>✘ <b>were</b>: past form of 'be', which would create a passive ('were seen') rather than active 'had seen'. <i>They were never seen a link before. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had + never + past participle') expresses an experience up to a past moment ('before last week's demo').<br>✘ <b>have</b>: present perfect expresses experience up to NOW, clashing with 'before last week's demo'. <i>They have never seen a free-space optical link operate at that bit rate.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('see'), not past participle 'seen'. <i>They did not see the free-space optical link during last week's demo.</i><br>✘ <b>were</b>: past form of 'be', which creates a passive ('were seen') rather than active 'had seen'. <i>The engineers were never seen near the optical link before the demo.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0045",
@@ -557,7 +557,7 @@
         "scanning",
         "scans"
       ],
-      "why": "✔ <b>scanned</b>: present perfect ('have + past participle') for an action completed in an unfinished period ('today') with present relevance.<br>✘ <b>scan</b>: bare infinitive, impossible after 'have'. <i>I have scan my external SSD twice today. (ungrammatical; 'have' requires past participle 'scanned')</i><br>✘ <b>scanning</b>: present participle, which cannot follow 'have' without 'been'. <i>I have scanning my drive twice today. (missing 'been'; use 'scanned')</i><br>✘ <b>scans</b>: third-person singular present simple, impossible after 'have'. <i>I have scans my drive twice today. (ungrammatical; 'have' requires 'scanned')</i>"
+      "why": "✔ <b>scanned</b>: present perfect ('have + past participle') for an action completed in an unfinished period ('today') with present relevance.<br>✘ <b>scan</b>: bare infinitive used after modals or 'did', not after 'have'. <i>I will scan my external SSD again this afternoon.</i><br>✘ <b>scanning</b>: present participle requiring 'been' after 'have'. <i>I have been scanning my external SSD for the past ten minutes.</i><br>✘ <b>scans</b>: third-person singular present simple, which cannot follow 'have'. <i>The antivirus software scans my external SSD automatically every day.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0046",
@@ -569,7 +569,7 @@
         "have",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect continuous ('had been reconciling') shows continuous duration leading up to a past point ('Before the audit began').<br>✘ <b>has</b>: present perfect continuous clashes with the past anchor 'Before the audit began'. <i>Before the audit began, they has been reconciling ledgers. (wrong tense and wrong number)</i><br>✘ <b>have</b>: plural present perfect auxiliary, which clashes with past 'Before the audit began'. <i>Before the audit began, they have been reconciling ledgers. (present perfect clashes with past 'began')</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been reconciling'. <i>They were been reconciling ledgers. (ungrammatical; 'were' cannot precede 'been')</i>"
+      "why": "✔ <b>had</b>: past perfect continuous ('had been reconciling') shows continuous duration leading up to a past point ('Before the audit began').<br>✘ <b>has</b>: present perfect continuous clashes with the past anchor 'Before the audit began' and singular/plural mismatch. <i>The accounting manager has been reconciling ledgers all morning.</i><br>✘ <b>have</b>: plural present perfect auxiliary, which clashes with past 'Before the audit began'. <i>The accountants have been reconciling ledgers for three straight weeks.</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been reconciling'. <i>The accounting department were reconciling ledgers when the audit began.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0047",
@@ -581,7 +581,7 @@
         "isn't",
         "haven't"
       ],
-      "why": "✔ <b>hasn't</b>: contracted singular present perfect negative ('has not') matching singular 'director', past participle 'signed', and 'yet'.<br>✘ <b>didn't</b>: past simple negative auxiliary, which cannot precede past participle 'signed' (and 'yet' favors present perfect). <i>Why didn't the director signed off yet? (ungrammatical; 'didn't' takes bare 'sign')</i><br>✘ <b>isn't</b>: present negative of 'be', which would create a passive ('isn't signed') rather than active 'hasn't signed'. <i>Why isn't the director signed off yet? (wrong auxiliary for an active subject)</i><br>✘ <b>haven't</b>: plural present perfect negative, which disagrees with singular 'director'. <i>Why haven't the director signed off yet? (plural auxiliary with singular subject)</i>"
+      "why": "✔ <b>hasn't</b>: contracted singular present perfect negative ('has not') matching singular 'director', past participle 'signed', and 'yet'.<br>✘ <b>didn't</b>: past simple negative auxiliary used with a bare infinitive ('sign'), not past participle 'signed'. <i>Why didn't the regional sales director sign off on the discount structure yesterday?</i><br>✘ <b>isn't</b>: present negative of 'be' used for passive ('isn't signed') or '-ing', not active 'signed off'. <i>Why isn't the revised discount structure signed yet?</i><br>✘ <b>haven't</b>: plural present perfect negative, which disagrees with singular 'director'. <i>Why haven't the regional sales directors signed off on the structure yet?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0048",
@@ -593,7 +593,7 @@
         "were",
         "be"
       ],
-      "why": "✔ <b>been</b>: present perfect continuous ('have + been + -ing') is used for recent ongoing habits.<br>✘ <b>being</b>: present participle of 'be', which cannot follow 'have'. <i>You have being drinking too much coffee. (ungrammatical; 'have' requires past participle 'been')</i><br>✘ <b>were</b>: finite past simple of 'be', impossible after 'have'. <i>You have were drinking too much coffee. (double finite verb error)</i><br>✘ <b>be</b>: bare infinitive of 'be', impossible after 'have'. <i>You have be drinking too much coffee. (ungrammatical; 'have' requires 'been')</i>"
+      "why": "✔ <b>been</b>: present perfect continuous ('have + been + -ing') is used for recent ongoing habits.<br>✘ <b>being</b>: present participle of 'be' used after 'are/were', not after 'have'. <i>You are being very productive during these late-night coding sessions.</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot follow 'have'. <i>You were drinking far too much espresso during last night's session.</i><br>✘ <b>be</b>: bare infinitive of 'be' used after modals like 'will/should', not after 'have'. <i>You will be drinking espresso all night if you keep coding.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0049",
@@ -605,7 +605,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had + already + past participle' of irregular 'begin') for an action completed before 'When we reached'.<br>✘ <b>has</b>: present perfect clashes with the past narrative verb 'reached'. <i>When we reached the hall, she has already begun. (present perfect clashes with past 'reached')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede the past participle 'begun'. <i>She did already begun her talk. (ungrammatical; 'did' takes bare 'begin')</i><br>✘ <b>was</b>: past form of 'be', which cannot precede active past participle 'begun'. <i>She was already begun her talk. (ungrammatical passive with intransitive 'begin')</i>"
+      "why": "✔ <b>had</b>: past perfect ('had + already + past participle' of irregular 'begin') for an action completed before 'When we reached'.<br>✘ <b>has</b>: present perfect clashes with the past narrative verb 'reached'. <i>The keynote speaker has already begun her presentation.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('begin'), not past participle 'begun'. <i>The keynote speaker did begin her presentation on time.</i><br>✘ <b>was</b>: past form of 'be' used with '-ing' participles, not active past participle 'begun'. <i>The keynote speaker was already beginning her presentation when we reached the hall.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0050",
@@ -617,7 +617,7 @@
         "preparing",
         "prepares"
       ],
-      "why": "✔ <b>prepared</b>: inverted present perfect ('Have + plural subject + past participle') for a completed action with present readiness.<br>✘ <b>prepare</b>: bare infinitive, impossible after 'Have'. <i>Have the brokers prepare all the documents? (ungrammatical; 'Have' requires past participle 'prepared')</i><br>✘ <b>preparing</b>: present participle, which cannot follow 'Have' without 'been'. <i>Have the brokers preparing all the documents? (missing 'been'; use 'prepared')</i><br>✘ <b>prepares</b>: third-person singular present simple, impossible after 'Have'. <i>Have the brokers prepares the documents? (ungrammatical; 'Have' requires 'prepared')</i>"
+      "why": "✔ <b>prepared</b>: inverted present perfect ('Have + plural subject + past participle') for a completed action with present readiness.<br>✘ <b>prepare</b>: bare infinitive used after 'Did' or modals, not after 'Have'. <i>Did the customs brokers prepare all the clearance documents yesterday?</i><br>✘ <b>preparing</b>: present participle requiring 'been' after 'Have'. <i>Have the customs brokers been preparing the clearance documents all morning?</i><br>✘ <b>prepares</b>: third-person singular present simple, which cannot follow 'Have'. <i>The customs broker prepares all the clearance documents before each shipment.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0051",
@@ -629,7 +629,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect passive ('had not been tested') describes an omission prior to a past event ('before the beta link went live').<br>✘ <b>has</b>: present perfect passive ('has not been tested') clashes with the past anchor 'before the beta link went live'. <i>The patch has not been tested before it went live. (present perfect clashes with past 'went live')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'not been tested'. <i>The patch did not been tested before launch. (ungrammatical; 'been' requires 'had', not 'did')</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot precede 'not been tested'. <i>The patch was not been tested. (ungrammatical; 'was' cannot precede 'been')</i>"
+      "why": "✔ <b>had</b>: past perfect passive ('had not been tested') describes an omission prior to a past event ('before the beta link went live').<br>✘ <b>has</b>: present perfect passive ('has not been tested') clashes with the past anchor 'before the beta link went live'. <i>The software patch has not been tested on macOS 27 yet.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('test'), not 'been tested'. <i>The team did not test the software patch on macOS 27 before launch.</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot precede 'not been tested'. <i>The software patch was not tested on macOS 27 before the beta link went live.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0052",
@@ -641,7 +641,7 @@
         "is",
         "did"
       ],
-      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') matching singular 'Our marketing team' and 'since the beginning of Q3'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our marketing team'. <i>Our marketing team have launched three campaigns. (plural auxiliary with singular collective subject)</i><br>✘ <b>is</b>: present form of 'be', which cannot precede active 'launched' here. <i>Our team is launched three campaigns. (wrong auxiliary; active present perfect takes 'has')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'launched' or pair with 'since'. <i>Our team did launched three campaigns since Q3. (ungrammatical form and tense)</i>"
+      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') matching singular 'Our marketing team' and 'since the beginning of Q3'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our marketing team'. <i>Our marketing specialists have launched three product campaigns since Q3.</i><br>✘ <b>is</b>: present form of 'be' used for passive ('is launched') or '-ing', not active 'launched'. <i>A new product campaign is launched every quarter.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('launch'), not past participle 'launched'. <i>Our marketing team did launch three product campaigns last quarter.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0053",
@@ -653,7 +653,7 @@
         "reads",
         "did read"
       ],
-      "why": "✔ <b>read</b>: past participle of irregular 'read' (spelled 'read', pronounced /red/) following inverted 'Had you'.<br>✘ <b>reading</b>: present participle, which cannot follow 'Had you' without 'been'. <i>Had you reading the guidelines before starting? (missing 'been'; past perfect simple uses 'read')</i><br>✘ <b>reads</b>: third-person singular present simple, impossible after 'Had you'. <i>Had you reads the guidelines? (ungrammatical; 'Had' requires a past participle)</i><br>✘ <b>did read</b>: ungrammatical combination of 'Had you' and 'did read'. <i>Had you did read the guidelines? (double auxiliary error)</i>"
+      "why": "✔ <b>read</b>: past participle of irregular 'read' (spelled 'read', pronounced /red/) following inverted 'Had you'.<br>✘ <b>reading</b>: present participle requiring 'been' after 'Had you'. <i>Had you been reading the updated safety guidelines before the training started?</i><br>✘ <b>reads</b>: third-person singular present simple, which cannot follow 'Had you'. <i>Every operator reads the updated safety guidelines before using the CNC router.</i><br>✘ <b>did read</b>: invalid combination of 'Had you' and 'did read'; use 'Had you read' or 'Did you read'. <i>Did you read the updated safety guidelines before operating the CNC router?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0054",
@@ -665,7 +665,7 @@
         "is",
         "did"
       ],
-      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') agreeing with singular 'your partner' before 'received'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'your partner'. <i>Your partner have received confirmation. (plural auxiliary with singular subject)</i><br>✘ <b>is</b>: present form of 'be', which would create a passive ('is received') rather than active 'has received'. <i>Your partner is received confirmation. (wrong auxiliary for active subject)</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'received'. <i>Your partner did received confirmation. (ungrammatical; 'did' takes bare 'receive')</i>"
+      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') agreeing with singular 'your partner' before 'received'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'your partner'. <i>Both applicants have received official confirmation from TU Wien.</i><br>✘ <b>is</b>: present form of 'be' used for passive ('is received'), not active 'has received'. <i>Official confirmation from TU Wien is usually received by email.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('receive'), not past participle 'received'. <i>Your partner did receive official confirmation from TU Wien yesterday.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0055",
@@ -677,7 +677,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had cleaned') explains a past state ('were dusty') via an earlier extended period ('for months').<br>✘ <b>has</b>: present perfect ('has cleaned') clashes with the past narrative verb 'were dusty'. <i>The racks were dusty because nobody has cleaned them. (present perfect clashes with past 'were')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'cleaned'. <i>Nobody did cleaned the vents for months. (ungrammatical; 'did' takes bare 'clean')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('nobody was cleaned') with nonsensical meaning. <i>Nobody was cleaned the vents. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had cleaned') explains a past state ('were dusty') via an earlier extended period ('for months').<br>✘ <b>has</b>: present perfect ('has cleaned') clashes with the past narrative verb 'were dusty'. <i>The server racks are spotless because the technician has just cleaned them.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('clean'), not past participle 'cleaned'. <i>Nobody did clean the filtration vents last month.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was cleaned'), not active 'nobody had cleaned'. <i>The filtration vent was cleaned by the maintenance team yesterday.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0056",
@@ -689,7 +689,7 @@
         "have",
         "is"
       ],
-      "why": "✔ <b>has</b>: inverted singular present perfect auxiliary ('has') matching singular 'script' and unfinished period 'this week'.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'failed'. <i>How many times did the script failed this week? (ungrammatical; 'did' takes bare 'fail')</i><br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'the automated backup script'. <i>How many times have the script failed? (plural auxiliary with singular subject)</i><br>✘ <b>is</b>: present form of 'be', which cannot precede active 'failed'. <i>How many times is the script failed? (wrong auxiliary; 'fail' takes 'has')</i>"
+      "why": "✔ <b>has</b>: inverted singular present perfect auxiliary ('has') matching singular 'script' and unfinished period 'this week'.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('fail'), not past participle 'failed'. <i>How many times did the automated backup script fail last week?</i><br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'the automated backup script'. <i>How many times have the automated backup scripts failed this week?</i><br>✘ <b>is</b>: present form of 'be' used for '-ing' or passive, not active 'failed'. <i>Is the automated backup script failing to connect right now?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0057",
@@ -701,7 +701,7 @@
         "was",
         "be"
       ],
-      "why": "✔ <b>been</b>: past perfect continuous ('had been negotiating') expresses a continuous action leading up to a past event ('when the landlord finally agreed').<br>✘ <b>being</b>: present participle of 'be', which cannot follow 'had'. <i>We had being negotiating for six weeks. (ungrammatical; 'had' requires past participle 'been')</i><br>✘ <b>was</b>: finite past simple of 'be', impossible after 'had'. <i>We had was negotiating for six weeks. (double finite verb error)</i><br>✘ <b>be</b>: bare infinitive of 'be', impossible after 'had'. <i>We had be negotiating for six weeks. (ungrammatical; 'had' requires 'been')</i>"
+      "why": "✔ <b>been</b>: past perfect continuous ('had been negotiating') expresses a continuous action leading up to a past event ('when the landlord finally agreed').<br>✘ <b>being</b>: present participle of 'be' used after 'are/were', not after 'had'. <i>The lease terms were being negotiated when the landlord finally agreed.</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot follow 'had'. <i>Our legal team was negotiating the lease terms for six weeks.</i><br>✘ <b>be</b>: bare infinitive of 'be' used after modals like 'will', not after 'had'. <i>We will be negotiating the lease terms next week.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0058",
@@ -713,7 +713,7 @@
         "Has",
         "Are"
       ],
-      "why": "✔ <b>Have</b>: inverted plural present perfect auxiliary ('Have + plural subject + past participle') matching 'interns' and 'yet'.<br>✘ <b>Did</b>: past simple auxiliary, which cannot precede past participle 'completed'. <i>Did the interns completed their orientation yet? (ungrammatical; 'Did' takes bare 'complete')</i><br>✘ <b>Has</b>: singular present perfect auxiliary, which disagrees with plural 'the new interns'. <i>Has the interns completed their orientation? (singular auxiliary with plural subject)</i><br>✘ <b>Are</b>: present form of 'be', which would create a passive ('Are the interns completed'). <i>Are the interns completed their orientation? (nonsensical passive construction)</i>"
+      "why": "✔ <b>Have</b>: inverted plural present perfect auxiliary ('Have + plural subject + past participle') matching 'interns' and 'yet'.<br>✘ <b>Did</b>: past simple auxiliary used with a bare infinitive ('complete'), not past participle 'completed'. <i>Did the new interns complete their mandatory workshop safety orientation yesterday?</i><br>✘ <b>Has</b>: singular present perfect auxiliary, which disagrees with plural 'the new interns'. <i>Has the new intern completed her mandatory workshop safety orientation yet?</i><br>✘ <b>Are</b>: present form of 'be' used for '-ing' or passive, not active 'completed'. <i>Are the new interns completing their workshop safety orientation today?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0059",
@@ -737,7 +737,7 @@
         "is",
         "did"
       ],
-      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') matching singular 'Our engineering division', past participle 'grown', and 'since 2022'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our engineering division'. <i>Our division have grown since 2022. (plural auxiliary with singular collective subject)</i><br>✘ <b>is</b>: present form of 'be', whereas 'grow' takes 'has' in modern active present perfect. <i>Our division is grown since 2022. (archaic/ungrammatical auxiliary; use 'has grown')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'grown' or pair with 'since 2022'. <i>Our division did grown since 2022. (ungrammatical form and tense)</i>"
+      "why": "✔ <b>has</b>: singular present perfect auxiliary ('has') matching singular 'Our engineering division', past participle 'grown', and 'since 2022'.<br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our engineering division'. <i>Our engineering teams have grown rapidly since 2022.</i><br>✘ <b>is</b>: present form of 'be', whereas 'grow' takes 'has' in active present perfect. <i>Our engineering division is growing rapidly this year.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('grow'), not past participle 'grown'. <i>Our engineering division did grow rapidly between 2022 and 2024.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0061",
@@ -749,7 +749,7 @@
         "orders",
         "is ordering"
       ],
-      "why": "✔ <b>ordered</b>: past simple ('ordered') is mandatory when a finished action is anchored to a specific past time ('yesterday').<br>✘ <b>has ordered</b>: present perfect cannot be paired with definite finished past time markers like 'yesterday'. <i>He has ordered the multimeters yesterday. (ungrammatical; never use present perfect with 'yesterday')</i><br>✘ <b>orders</b>: present simple describes a routine habit rather than a single completed purchase 'yesterday'. <i>He orders supplies every Monday. (present simple fits habits, not 'yesterday')</i><br>✘ <b>is ordering</b>: present continuous describes an action in progress now, clashing with 'yesterday'. <i>He is ordering supplies yesterday. (present tense clashes with 'yesterday')</i>"
+      "why": "✔ <b>ordered</b>: past simple ('ordered') is mandatory when a finished action is anchored to a specific past time ('yesterday').<br>✘ <b>has ordered</b>: present perfect cannot be paired with definite finished past time markers like 'yesterday'. <i>Our procurement lead has ordered a new batch of calibrated multimeters.</i><br>✘ <b>orders</b>: present simple describes a routine habit rather than a single completed purchase 'yesterday'. <i>Our procurement lead orders calibrated multimeters from the German distributor every quarter.</i><br>✘ <b>is ordering</b>: present continuous describes an action in progress now, clashing with 'yesterday'. <i>Our procurement lead is ordering a new batch of multimeters right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0062",
@@ -761,7 +761,7 @@
         "was",
         "is"
       ],
-      "why": "✔ <b>has</b>: present perfect ('has just signed') expresses a recent undated action with immediate relevance to the present ('Great news').<br>✘ <b>did</b>: past simple auxiliary, which cannot precede the past participle 'signed'. <i>Our partner did just signed the lease. (ungrammatical; 'did' takes bare 'sign')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('was signed') rather than active 'has signed'. <i>Our partner was just signed the lease. (nonsensical passive construction)</i><br>✘ <b>is</b>: present form of 'be', which cannot precede active 'signed'. <i>Our partner is just signed the lease. (wrong auxiliary; active present perfect takes 'has')</i>"
+      "why": "✔ <b>has</b>: present perfect ('has just signed') expresses a recent undated action with immediate relevance to the present ('Great news').<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('sign'), not past participle 'signed'. <i>Our Austrian logistics partner did sign the final warehouse lease agreement yesterday.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was signed'), not active 'has signed'. <i>The final warehouse lease agreement was just signed by our partner.</i><br>✘ <b>is</b>: present form of 'be' used for passive ('is signed'), not active 'has signed'. <i>The final warehouse lease agreement is now signed.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0063",
@@ -773,7 +773,7 @@
         "puts",
         "was putting"
       ],
-      "why": "✔ <b>put</b>: past simple ('put', identical in base and past forms) continues a chronological sequence of past actions ('stood up, put on..., and walked').<br>✘ <b>has put</b>: present perfect breaks the sequential storytelling chain ('stood up... and walked') — narrative sequences require past simple. <i>She stood up, has put on her coat, and left. (ungrammatical shift to present perfect in a past sequence)</i><br>✘ <b>puts</b>: present simple breaks the past narrative sequence ('stood up... and walked'). <i>She stood up, puts on her jacket, and walked out. (inconsistent present tense in a past narrative)</i><br>✘ <b>was putting</b>: past continuous describes an ongoing background action rather than a rapid sequential step ('stood up, put on..., and walked'). <i>She stood up, was putting on her jacket, and walked out. (disrupts rapid sequential actions)</i>"
+      "why": "✔ <b>put</b>: past simple ('put', identical in base and past forms) continues a chronological sequence of past actions ('stood up, put on..., and walked').<br>✘ <b>has put</b>: present perfect breaks the sequential storytelling chain ('stood up... and walked'). <i>She has put on her safety jacket and is ready to enter the cleanroom.</i><br>✘ <b>puts</b>: present simple breaks the past narrative sequence ('stood up... and walked'). <i>She always puts on her safety jacket before walking into the cleanroom.</i><br>✘ <b>was putting</b>: past continuous describes an ongoing background action rather than a rapid sequential step. <i>She was putting on her safety jacket when the cleanroom alarm rang.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0064",
@@ -797,7 +797,7 @@
         "opens",
         "had open"
       ],
-      "why": "✔ <b>opened</b>: past simple ('opened') is required for finished actions located in a specific past year ('in 2019').<br>✘ <b>has opened</b>: present perfect cannot be used with a finished past year like 'in 2019'. <i>The company has opened the plant in 2019. (ungrammatical; never use present perfect with 'in 2019')</i><br>✘ <b>opens</b>: present simple clashes with the finished past date 'in 2019'. <i>The company opens the plant in 2019. (present tense clashes with 'in 2019')</i><br>✘ <b>had open</b>: ungrammatical mix of 'had' and bare 'open' (and no second past reference point exists). <i>The company had open the plant in 2019. (invalid verb form)</i>"
+      "why": "✔ <b>opened</b>: past simple ('opened') is required for finished actions located in a specific past year ('in 2019').<br>✘ <b>has opened</b>: present perfect cannot be used with a finished past year like 'in 2019'. <i>The company has opened three new manufacturing facilities in Europe.</i><br>✘ <b>opens</b>: present simple clashes with the finished past date 'in 2019'. <i>The company opens its new Vienna showroom next month.</i><br>✘ <b>had open</b>: invalid mix of 'had' and bare 'open'; use 'had opened' before another past event or 'opened' for 2019. <i>The company had already opened the Graz facility before 2020.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0066",
@@ -809,7 +809,7 @@
         "Had",
         "Do"
       ],
-      "why": "✔ <b>Have</b>: present perfect ('Have you ever encountered... before?') asks about life/work experience up to the present moment.<br>✘ <b>Did</b>: past simple auxiliary, which cannot precede the past participle 'encountered'. <i>Did you ever encountered a drop like this? (ungrammatical; 'Did' takes bare 'encounter')</i><br>✘ <b>Had</b>: past perfect requires a past reference point ('before that test'), whereas here the question connects to the present. <i>Had you ever encountered this before yesterday's test? (past perfect needs a past anchor)</i><br>✘ <b>Do</b>: present simple auxiliary, which cannot precede 'encountered'. <i>Do you ever encountered a drop like this? (ungrammatical; 'Do' takes bare 'encounter')</i>"
+      "why": "✔ <b>Have</b>: present perfect ('Have you ever encountered... before?') asks about life/work experience up to the present moment.<br>✘ <b>Did</b>: past simple auxiliary used with a bare infinitive ('encounter'), not past participle 'encountered'. <i>Did you encounter a voltage drop during yesterday's test?</i><br>✘ <b>Had</b>: past perfect requires a past reference point ('before that test'), whereas here the question connects to the present. <i>Had you ever encountered a voltage drop like that before last week's failure?</i><br>✘ <b>Do</b>: present simple auxiliary used with a bare infinitive ('encounter'), not past participle 'encountered'. <i>Do you often encounter voltage drops on the secondary transformer rail?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0067",
@@ -821,7 +821,7 @@
         "sells",
         "has been selling"
       ],
-      "why": "✔ <b>sold</b>: past simple ('sold') is mandatory with the finished past time expression 'two weeks ago'.<br>✘ <b>has sold</b>: present perfect is ungrammatical with 'ago' expressions ('two weeks ago'). <i>He has sold his printer two weeks ago. (ungrammatical; never use present perfect with 'ago')</i><br>✘ <b>sells</b>: present simple clashes with 'two weeks ago'. <i>He sells his printer two weeks ago. (present tense clashes with 'two weeks ago')</i><br>✘ <b>has been selling</b>: present perfect continuous denotes an ongoing activity, incompatible with a completed sale 'two weeks ago'. <i>He has been selling his printer two weeks ago. (ungrammatical with 'two weeks ago')</i>"
+      "why": "✔ <b>sold</b>: past simple ('sold') is mandatory with the finished past time expression 'two weeks ago'.<br>✘ <b>has sold</b>: present perfect cannot be used with 'ago' expressions ('two weeks ago'). <i>Our senior hardware designer has sold his old 3D printer.</i><br>✘ <b>sells</b>: present simple clashes with 'two weeks ago'. <i>Our senior hardware designer sells his old equipment online whenever he upgrades.</i><br>✘ <b>has been selling</b>: present perfect continuous denotes an ongoing activity, incompatible with a completed sale 'two weeks ago'. <i>He has been selling his old lab equipment online this month.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0068",
@@ -833,7 +833,7 @@
         "is",
         "was"
       ],
-      "why": "✔ <b>has</b>: present perfect ('has already uploaded') pairs with 'already' to highlight a completed action with visible present results ('Look at the dashboard').<br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'already uploaded'. <i>Someone did already uploaded the plots. (ungrammatical; 'did' takes bare 'upload')</i><br>✘ <b>is</b>: present form of 'be', which would create a passive ('is uploaded') rather than active 'has uploaded'. <i>Someone is already uploaded the plots. (wrong auxiliary for active subject 'someone')</i><br>✘ <b>was</b>: past form of 'be', which cannot precede active 'uploaded'. <i>Someone was already uploaded the plots. (nonsensical passive construction)</i>"
+      "why": "✔ <b>has</b>: present perfect ('has already uploaded') pairs with 'already' to highlight a completed action with visible present results ('Look at the dashboard').<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('upload'), not past participle 'uploaded'. <i>Someone did upload the final optical simulation plots earlier.</i><br>✘ <b>is</b>: present form of 'be' used for passive ('is uploaded'), not active 'has uploaded'. <i>The final optical simulation plot is already uploaded to the dashboard.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was uploaded'), not active 'has uploaded'. <i>The final optical simulation plot was uploaded an hour ago.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0069",
@@ -845,7 +845,7 @@
         "complete",
         "am completing"
       ],
-      "why": "✔ <b>completed</b>: past simple ('completed') is used with finished past period markers like 'During the summer holidays'.<br>✘ <b>have completed</b>: present perfect is avoided with finished past period expressions ('During the summer holidays') when the period is over. <i>I have completed the internship during the holidays. (finished holiday periods take past simple 'completed')</i><br>✘ <b>complete</b>: present simple clashes with a finished past internship period. <i>I complete an internship during last summer's holidays. (wrong tense)</i><br>✘ <b>am completing</b>: present continuous describes an ongoing action now, clashing with 'During the summer holidays'. <i>I am completing an internship during last summer's holidays. (present tense clashes with past event)</i>"
+      "why": "✔ <b>completed</b>: past simple ('completed') is used with finished past period markers like 'During the summer holidays'.<br>✘ <b>have completed</b>: present perfect is avoided with finished past period expressions ('During the summer holidays') when the period is over. <i>I have completed three internships since starting university.</i><br>✘ <b>complete</b>: present simple clashes with a finished past internship period. <i>Many engineering students complete a three-month internship during the summer.</i><br>✘ <b>am completing</b>: present continuous describes an ongoing action now, clashing with a finished summer period. <i>I am completing a three-month execution internship this semester.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0070",
@@ -857,7 +857,7 @@
         "are",
         "were"
       ],
-      "why": "✔ <b>have</b>: present perfect ('have not received... yet') expresses an expected action that has not happened up to the present moment.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'received'. <i>We did not received any response yet. (ungrammatical; 'did' takes bare 'receive')</i><br>✘ <b>are</b>: present form of 'be', which cannot precede active 'received'. <i>We are not received any response yet. (wrong auxiliary; active present perfect takes 'have')</i><br>✘ <b>were</b>: past form of 'be', which cannot precede active 'received'. <i>We were not received any response. (nonsensical passive construction)</i>"
+      "why": "✔ <b>have</b>: present perfect ('have not received... yet') expresses an expected action that has not happened up to the present moment.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('receive'), not past participle 'received'. <i>We did not receive any response from the permitting office yesterday.</i><br>✘ <b>are</b>: present form of 'be' used for passive ('are received'), not active 'have received'. <i>Permit applications are usually received within five business days.</i><br>✘ <b>were</b>: past form of 'be' used for passive ('were received'), not active 'have received'. <i>No responses were received before the Friday deadline.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0071",
@@ -869,7 +869,7 @@
         "replaces",
         "was replacing"
       ],
-      "why": "✔ <b>replaced</b>: past simple ('replaced') fits a chronological narrative sequence ('unlocked..., replaced..., and restored').<br>✘ <b>has replaced</b>: present perfect cannot be inserted into the middle of a completed past narrative sequence. <i>He unlocked the cabinet, has replaced the relay, and restored power. (ungrammatical tense shift in past narrative)</i><br>✘ <b>replaces</b>: present simple breaks the past narrative sequence ('unlocked... and restored'). <i>He unlocked the cabinet, replaces the relay, and restored power. (inconsistent present tense)</i><br>✘ <b>was replacing</b>: past continuous describes an ongoing background state rather than a completed sequential step. <i>He unlocked the cabinet, was replacing the relay, and restored power. (breaks sequential narrative flow)</i>"
+      "why": "✔ <b>replaced</b>: past simple ('replaced') fits a chronological narrative sequence ('unlocked..., replaced..., and restored').<br>✘ <b>has replaced</b>: present perfect cannot be inserted into the middle of a completed past narrative sequence. <i>The technician has replaced the faulty relay, so the machine is running again.</i><br>✘ <b>replaces</b>: present simple breaks the past narrative sequence ('unlocked... and restored'). <i>The technician always replaces the faulty relay before restoring power.</i><br>✘ <b>was replacing</b>: past continuous describes an ongoing background state rather than a completed sequential step. <i>The technician was replacing the faulty relay when the supervisor arrived.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0072",
@@ -881,7 +881,7 @@
         "reviewing",
         "reviews"
       ],
-      "why": "✔ <b>reviewed</b>: present perfect ('Have you reviewed...') pairs naturally with 'recently' to ask about an undated action relevant now.<br>✘ <b>review</b>: bare infinitive, impossible after 'Have you'. <i>Have you review the spreadsheet recently? (ungrammatical; 'Have' requires past participle 'reviewed')</i><br>✘ <b>reviewing</b>: present participle, which cannot follow 'Have you' without 'been'. <i>Have you reviewing the spreadsheet recently? (missing 'been'; use 'reviewed')</i><br>✘ <b>reviews</b>: third-person singular present simple, impossible after 'Have you'. <i>Have you reviews the spreadsheet? (ungrammatical; 'Have' requires 'reviewed')</i>"
+      "why": "✔ <b>reviewed</b>: present perfect ('Have you reviewed...') pairs naturally with 'recently' to ask about an undated action relevant now.<br>✘ <b>review</b>: bare infinitive used after 'Did' or modals, not after 'Have you'. <i>Did you review the revised BOM spreadsheet yesterday?</i><br>✘ <b>reviewing</b>: present participle requiring 'been' after 'Have you'. <i>Have you been reviewing the revised BOM spreadsheet this morning?</i><br>✘ <b>reviews</b>: third-person singular present simple, which cannot follow 'Have you'. <i>The lead engineer reviews the BOM spreadsheet every Friday.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0073",
@@ -893,7 +893,7 @@
         "builds",
         "have built"
       ],
-      "why": "✔ <b>built</b>: past simple ('built') is mandatory because the finished action is explicitly dated 'Last year'.<br>✘ <b>has built</b>: present perfect cannot be used with finished past time expressions like 'Last year'. <i>Our team has built four prototypes last year. (ungrammatical; never use present perfect with 'last year')</i><br>✘ <b>builds</b>: present simple clashes with 'Last year'. <i>Our team builds four prototypes last year. (present tense clashes with 'Last year')</i><br>✘ <b>have built</b>: wrong in both tense ('Last year') and number (plural 'have' with singular 'our team'). <i>Our team have built four prototypes last year. (wrong tense and agreement)</i>"
+      "why": "✔ <b>built</b>: past simple ('built') is mandatory because the finished action is explicitly dated 'Last year'.<br>✘ <b>has built</b>: present perfect cannot be used with finished past time expressions like 'Last year'. <i>Our team has built four separate prototypes so far.</i><br>✘ <b>builds</b>: present simple clashes with 'Last year'. <i>Our team builds several prototypes every quarter.</i><br>✘ <b>have built</b>: plural present perfect auxiliary, wrong in both tense ('Last year') and number for singular 'our team'. <i>The engineers have built four separate prototypes since January.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0074",
@@ -905,7 +905,7 @@
         "am",
         "was"
       ],
-      "why": "✔ <b>have</b>: present perfect ('I have never seen...') expresses cumulative experience up to the present moment ('never').<br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'seen'. <i>I did never seen such clean joints. (ungrammatical; 'did' takes bare 'see')</i><br>✘ <b>am</b>: present form of 'be', which would create a nonsensical passive ('I am never seen'). <i>I am never seen such clean joints. (nonsensical passive construction)</i><br>✘ <b>was</b>: past form of 'be', which would create a nonsensical passive ('I was never seen'). <i>I was never seen such clean joints. (nonsensical passive construction)</i>"
+      "why": "✔ <b>have</b>: present perfect ('I have never seen...') expresses cumulative experience up to the present moment ('never').<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('see'), not past participle 'seen'. <i>I did not see any defects on the prototype board.</i><br>✘ <b>am</b>: present form of 'be' used for passive ('am seen') or '-ing', not active 'have seen'. <i>I am amazed by how clean those solder joints are.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was seen') or '-ing', not active 'have seen'. <i>I was impressed by the clean solder joints on the board.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0075",
@@ -917,7 +917,7 @@
         "compares",
         "is comparing"
       ],
-      "why": "✔ <b>compared</b>: past simple ('compared') matches the specific past time 'on Monday afternoon' and sequential past 'and selected'.<br>✘ <b>has compared</b>: present perfect cannot be used with a specific finished day/time like 'on Monday afternoon'. <i>He has compared the quotes on Monday afternoon. (ungrammatical; specific past days take past simple)</i><br>✘ <b>compares</b>: present simple clashes with 'on Monday afternoon' and 'selected'. <i>He compares the quotes on Monday afternoon and selected one. (present tense in past narrative)</i><br>✘ <b>is comparing</b>: present continuous describes an ongoing action now, clashing with 'on Monday afternoon'. <i>He is comparing the quotes on Monday afternoon. (present tense clashes with past time marker)</i>"
+      "why": "✔ <b>compared</b>: past simple ('compared') matches the specific past time 'on Monday afternoon' and sequential past 'and selected'.<br>✘ <b>has compared</b>: present perfect cannot be used with a specific finished day/time like 'on Monday afternoon'. <i>The project manager has compared all the supplier quotes.</i><br>✘ <b>compares</b>: present simple clashes with 'on Monday afternoon' and 'selected'. <i>The project manager compares all supplier quotes before selecting a vendor.</i><br>✘ <b>is comparing</b>: present continuous describes an ongoing action now, clashing with 'on Monday afternoon'. <i>The project manager is comparing the supplier quotes right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0076",
@@ -929,7 +929,7 @@
         "did",
         "have"
       ],
-      "why": "✔ <b>has</b>: present perfect ('has always been') pairs with 'always' to describe a continuous state from the past up to the present.<br>✘ <b>is</b>: present form of 'be', which cannot precede past participle 'been' ('is always been' is ungrammatical). <i>She is always been helpful. (ungrammatical; 'been' requires 'has', not 'is')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'been'. <i>She did always been helpful. (ungrammatical auxiliary combination)</i><br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our Vienna exchange coordinator'. <i>Our coordinator have always been helpful. (plural auxiliary with singular subject)</i>"
+      "why": "✔ <b>has</b>: present perfect ('has always been') pairs with 'always' to describe a continuous state from the past up to the present.<br>✘ <b>is</b>: present form of 'be', which cannot precede past participle 'been'. <i>Our Vienna exchange coordinator is always very helpful.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('be'), not past participle 'been'. <i>Our Vienna exchange coordinator did help us with the housing forms.</i><br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our Vienna exchange coordinator'. <i>Our exchange coordinators have always been extraordinarily helpful.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0077",
@@ -941,7 +941,7 @@
         "was",
         "have"
       ],
-      "why": "✔ <b>did</b>: questions starting with 'When...?' ask for a specific past date/time and therefore require the PAST SIMPLE ('When did... publish?'), never present perfect.<br>✘ <b>has</b>: present perfect cannot be used in 'When...?' questions asking for a specific finished past time. <i>When has the committee published the directive? (ungrammatical; 'When' questions take past simple 'did')</i><br>✘ <b>was</b>: past form of 'be', which cannot precede bare infinitive 'publish'. <i>When was the committee publish the directive? (wrong auxiliary; bare verbs take 'did', not 'was')</i><br>✘ <b>have</b>: plural present perfect auxiliary, wrong in both tense ('When...?') and number. <i>When have the committee publish it? (ungrammatical form and tense)</i>"
+      "why": "✔ <b>did</b>: questions starting with 'When...?' ask for a specific past date/time and therefore require the PAST SIMPLE ('When did... publish?'), never present perfect.<br>✘ <b>has</b>: present perfect cannot be used in 'When...?' questions asking for a specific finished past time. <i>Has the European standards committee published the updated directive yet?</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was published') or '-ing', not bare infinitive 'publish'. <i>When was the updated thermal-insulation directive published?</i><br>✘ <b>have</b>: plural present perfect auxiliary, wrong in both tense ('When...?') and number. <i>Have the European standards committees published their annual reports?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0078",
@@ -953,7 +953,7 @@
         "are",
         "has"
       ],
-      "why": "✔ <b>have</b>: present perfect ('We have already booked...') pairs with 'already' to state a completed action with a present consequence ('dates are locked in').<br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'already booked'. <i>We did already booked our flights. (ungrammatical; 'did' takes bare 'book')</i><br>✘ <b>are</b>: present form of 'be', which would create a passive ('We are booked') rather than active 'We have booked our flights'. <i>We are already booked our flights. (wrong auxiliary when followed by direct object 'our flights')</i><br>✘ <b>has</b>: singular present perfect auxiliary, which disagrees with plural 'We'. <i>We has already booked our flights. (singular auxiliary with plural 'We')</i>"
+      "why": "✔ <b>have</b>: present perfect ('We have already booked...') pairs with 'already' to state a completed action with a present consequence ('dates are locked in').<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('book'), not 'already booked'. <i>We did book our KLM flights from Lyon to Vienna yesterday.</i><br>✘ <b>are</b>: present form of 'be' used for passive ('are booked') without a direct object, not active 'have booked our flights'. <i>Our KLM flights from Lyon to Vienna are already booked.</i><br>✘ <b>has</b>: singular present perfect auxiliary, which disagrees with plural 'We'. <i>Our travel coordinator has already booked our KLM flights.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0079",
@@ -965,7 +965,7 @@
         "reattaches",
         "was reattaching"
       ],
-      "why": "✔ <b>reattached</b>: past simple ('reattached') maintains consistent tense across a sequential past narrative ('picked up..., reattached..., and tested').<br>✘ <b>has reattached</b>: present perfect cannot appear inside a completed past sequence ('picked up... and tested'). <i>He picked up the iron, has reattached the wire, and tested it. (ungrammatical tense shift in past narrative)</i><br>✘ <b>reattaches</b>: present simple breaks the past narrative sequence. <i>He picked up the iron, reattaches the wire, and tested it. (inconsistent present tense)</i><br>✘ <b>was reattaching</b>: past continuous describes an ongoing background action rather than a completed sequential action. <i>He picked up the iron, was reattaching the wire, and tested it. (breaks rapid sequential flow)</i>"
+      "why": "✔ <b>reattached</b>: past simple ('reattached') maintains consistent tense across a sequential past narrative ('picked up..., reattached..., and tested').<br>✘ <b>has reattached</b>: present perfect cannot appear inside a completed past sequence ('picked up... and tested'). <i>He has reattached the loose ground wire and is ready to test continuity.</i><br>✘ <b>reattaches</b>: present simple breaks the past narrative sequence. <i>The technician always reattaches loose ground wires before testing continuity.</i><br>✘ <b>was reattaching</b>: past continuous describes an ongoing background action rather than a completed sequential action. <i>He was reattaching the loose ground wire when the supervisor walked in.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0080",
@@ -977,7 +977,7 @@
         "Is",
         "Have"
       ],
-      "why": "✔ <b>Has</b>: present perfect ('Has the logistics team received... yet?') asks whether an expected event has occurred up to now.<br>✘ <b>Did</b>: past simple auxiliary, which cannot precede past participle 'received'. <i>Did the team received confirmation yet? (ungrammatical; 'Did' takes bare 'receive')</i><br>✘ <b>Is</b>: present form of 'be', which would create a passive ('Is the team received') rather than active 'Has... received'. <i>Is the team received confirmation yet? (nonsensical passive construction)</i><br>✘ <b>Have</b>: plural present perfect auxiliary, which disagrees with singular 'the logistics team'. <i>Have the logistics team received confirmation? (plural auxiliary with singular collective subject)</i>"
+      "why": "✔ <b>Has</b>: present perfect ('Has the logistics team received... yet?') asks whether an expected event has occurred up to now.<br>✘ <b>Did</b>: past simple auxiliary used with a bare infinitive ('receive'), not past participle 'received'. <i>Did the logistics team receive confirmation from the customs broker yesterday?</i><br>✘ <b>Is</b>: present form of 'be' used for passive ('Is confirmation received'), not active 'Has the team received'. <i>Is confirmation from the customs broker usually received by email?</i><br>✘ <b>Have</b>: plural present perfect auxiliary, which disagrees with singular 'the logistics team'. <i>Have the logistics coordinators received confirmation from the customs broker yet?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0081",
@@ -989,7 +989,7 @@
         "completes",
         "is completing"
       ],
-      "why": "✔ <b>has completed</b>: present perfect ('has completed') is required in the main clause when 'since + past simple' ('since we hired') marks the starting point up to now.<br>✘ <b>completed</b>: past simple in the main clause does not link the action up to the present moment as required by 'since we hired'. <i>We completed three migrations since we hired him. (present perfect 'has completed' is required with 'since')</i><br>✘ <b>completes</b>: present simple cannot express cumulative actions from a past starting point ('since we hired') up to now. <i>We completes three migrations since we hired him. (wrong tense and agreement)</i><br>✘ <b>is completing</b>: present continuous describes one ongoing migration, clashing with 'three major cloud migrations since...'. <i>We is completing three migrations since we hired him. (wrong number and aspect)</i>"
+      "why": "✔ <b>has completed</b>: present perfect ('has completed') is required in the main clause when 'since + past simple' ('since we hired') marks the starting point up to now.<br>✘ <b>completed</b>: past simple in the main clause does not link the action up to the present moment as required by 'since we hired'. <i>Our department completed three major cloud migrations last year.</i><br>✘ <b>completes</b>: present simple cannot express cumulative actions from a past starting point ('since we hired') up to now. <i>Our department completes at least one cloud migration every quarter.</i><br>✘ <b>is completing</b>: present continuous describes one ongoing migration, clashing with 'three major cloud migrations since...'. <i>Our department is completing a major cloud migration this week.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0082",
@@ -1001,7 +1001,7 @@
         "goes",
         "is going"
       ],
-      "why": "✔ <b>went</b>: past simple ('went') is mandatory with the finished past expression 'ten years ago'.<br>✘ <b>has gone</b>: present perfect is ungrammatical with 'ago' expressions ('ten years ago'). <i>The manual has gone out of print ten years ago. (ungrammatical; never use present perfect with 'ago')</i><br>✘ <b>goes</b>: present simple clashes with 'ten years ago'. <i>The manual goes out of print ten years ago. (present tense clashes with 'ten years ago')</i><br>✘ <b>is going</b>: present continuous clashes with 'ten years ago' and 'so we digitized'. <i>The manual is going out of print ten years ago. (present tense clashes with past narrative)</i>"
+      "why": "✔ <b>went</b>: past simple ('went') is mandatory with the finished past expression 'ten years ago'.<br>✘ <b>has gone</b>: present perfect cannot be used with 'ago' expressions ('ten years ago'). <i>The technical manual has gone out of print, so we cannot order new copies.</i><br>✘ <b>goes</b>: present simple clashes with 'ten years ago'. <i>A technical manual rarely goes out of print while the product is still supported.</i><br>✘ <b>is going</b>: present continuous clashes with 'ten years ago' and 'so we digitized'. <i>The old technical manual is going out of print next month.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0083",
@@ -1013,7 +1013,7 @@
         "am",
         "has"
       ],
-      "why": "✔ <b>have</b>: present perfect ('I have worked... for nearly a year now') expresses a situation that started in the past and continues into the present.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'worked'. <i>I did worked as an assembler for a year now. (ungrammatical; 'did' takes bare 'work')</i><br>✘ <b>am</b>: present form of 'be', which cannot precede 'worked' ('I am worked' is nonsensical). <i>I am worked as an assembler. (nonsensical passive construction)</i><br>✘ <b>has</b>: third-person singular auxiliary, which cannot pair with 'I'. <i>I has worked as an assembler. (subject-verb mismatch with 'I')</i>"
+      "why": "✔ <b>have</b>: present perfect ('I have worked... for nearly a year now') expresses a situation that started in the past and continues into the present.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('work'), not past participle 'worked'. <i>I did work as a freelance furniture assembler in Marseille last summer.</i><br>✘ <b>am</b>: present form of 'be' used with '-ing' participles or adjectives, not active 'worked'. <i>I am working as a freelance furniture assembler in Marseille right now.</i><br>✘ <b>has</b>: third-person singular auxiliary, which cannot pair with 'I'. <i>My brother has worked as a freelance furniture assembler in Marseille for a year.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0084",
@@ -1025,7 +1025,7 @@
         "works",
         "has been working"
       ],
-      "why": "✔ <b>worked</b>: past simple ('worked... for four years') describes a completed past period that ended before he transferred ('Before transferring').<br>✘ <b>has worked</b>: present perfect ('has worked') implies he STILL works in Munich, contradicting 'Before transferring to the Vienna branch'. <i>He has worked in Munich before transferring to Vienna. (present perfect implies an ongoing state, contradicting the transfer)</i><br>✘ <b>works</b>: present simple implies he currently works in Munich, contradicting 'Before transferring'. <i>Before transferring to Vienna, he works in Munich. (wrong tense for a finished past role)</i><br>✘ <b>has been working</b>: present perfect continuous implies he is still working in Munich now. <i>He has been working in Munich before transferring. (implies current continuation, contradicting the transfer)</i>"
+      "why": "✔ <b>worked</b>: past simple ('worked... for four years') describes a completed past period that ended before he transferred ('Before transferring').<br>✘ <b>has worked</b>: present perfect ('has worked') implies he STILL works in Munich, contradicting 'Before transferring to the Vienna branch'. <i>Lukas has worked in the Vienna branch for two years now.</i><br>✘ <b>works</b>: present simple implies he currently works in Munich, contradicting 'Before transferring'. <i>Lukas currently works in the Vienna branch as a senior engineer.</i><br>✘ <b>has been working</b>: present perfect continuous implies he is still working in Munich now. <i>Lukas has been working on the Vienna R&D project since September.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0085",
@@ -1037,7 +1037,7 @@
         "last week",
         "two days ago"
       ],
-      "why": "✔ <b>already</b>: adverb 'already' fits naturally inside present perfect ('Have you already spoken...?') to ask if an expected step is done.<br>✘ <b>yesterday</b>: definite past marker 'yesterday' cannot be used with present perfect ('Have you spoken... yesterday'). <i>Have you spoken to him yesterday? (ungrammatical; 'yesterday' requires past simple 'Did you speak')</i><br>✘ <b>last week</b>: definite past marker 'last week' is incompatible with present perfect. <i>Have you spoken to him last week? (ungrammatical; 'last week' requires past simple)</i><br>✘ <b>two days ago</b>: 'ago' expressions are forbidden with the present perfect. <i>Have you spoken to him two days ago? (ungrammatical; 'ago' requires past simple)</i>"
+      "why": "✔ <b>already</b>: adverb 'already' fits naturally inside present perfect ('Have you already spoken...?') to ask if an expected step is done.<br>✘ <b>yesterday</b>: definite past marker 'yesterday' cannot be used with present perfect ('Have you spoken...'). <i>Did you speak to the building manager yesterday?</i><br>✘ <b>last week</b>: definite past marker 'last week' is incompatible with present perfect. <i>Did you speak to the building manager last week?</i><br>✘ <b>two days ago</b>: 'ago' expressions are incompatible with the present perfect. <i>Did you speak to the building manager two days ago?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0086",
@@ -1049,7 +1049,7 @@
         "leaves",
         "is leaving"
       ],
-      "why": "✔ <b>left</b>: past simple ('left') is required when a specific finished clock time ('at 9:15 a.m.') is given, even earlier today.<br>✘ <b>has left</b>: present perfect cannot be paired with a specific finished clock time like 'at 9:15 a.m.'. <i>The courier has left the package at 9:15 a.m. (ungrammatical; specific clock times require past simple 'left')</i><br>✘ <b>leaves</b>: present simple clashes with a finished past event at 9:15 a.m. <i>The courier leaves the package at 9:15 a.m. this morning. (wrong tense)</i><br>✘ <b>is leaving</b>: present continuous describes an action happening right now, clashing with 'at 9:15 a.m. this morning'. <i>The courier is leaving it at 9:15 a.m. earlier today. (present tense clashes with past clock time)</i>"
+      "why": "✔ <b>left</b>: past simple ('left') is required when a specific finished clock time ('at 9:15 a.m.') is given, even earlier today.<br>✘ <b>has left</b>: present perfect cannot be paired with a specific finished clock time like 'at 9:15 a.m.'. <i>The courier has left the calibrated oscilloscope at reception.</i><br>✘ <b>leaves</b>: present simple clashes with a finished past event at 9:15 a.m. <i>The courier usually leaves deliveries at reception before 10:00 a.m.</i><br>✘ <b>is leaving</b>: present continuous describes an action happening right now, clashing with 'at 9:15 a.m. this morning'. <i>The courier is leaving the calibrated oscilloscope at reception right now.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0087",
@@ -1061,7 +1061,7 @@
         "is",
         "have"
       ],
-      "why": "✔ <b>has</b>: present perfect ('has gained') connects past growth up to the present moment ('since we started...').<br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'gained'. <i>Our channel did gained two thousand subscribers. (ungrammatical; 'did' takes bare 'gain')</i><br>✘ <b>is</b>: present form of 'be', which cannot precede active 'gained'. <i>Our channel is gained subscribers. (wrong auxiliary; active present perfect takes 'has')</i><br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our YouTube channel'. <i>Our YouTube channel have gained subscribers. (plural auxiliary with singular subject)</i>"
+      "why": "✔ <b>has</b>: present perfect ('has gained') connects past growth up to the present moment ('since we started...').<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('gain'), not past participle 'gained'. <i>Our YouTube channel did gain over two thousand subscribers last month.</i><br>✘ <b>is</b>: present form of 'be' used for '-ing' or passive, not active 'gained'. <i>Our YouTube channel is gaining new subscribers every week.</i><br>✘ <b>have</b>: plural present perfect auxiliary, which disagrees with singular 'Our YouTube channel'. <i>Our social media channels have gained thousands of new subscribers.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0088",
@@ -1073,7 +1073,7 @@
         "locks",
         "was locking"
       ],
-      "why": "✔ <b>locked</b>: past simple ('locked') maintains consistent past narrative tense ('locked..., checked..., and headed').<br>✘ <b>has locked</b>: present perfect cannot appear inside a completed past sequence ('checked... and headed'). <i>She has locked the door, checked the panel, and headed out. (ungrammatical tense shift in past narrative)</i><br>✘ <b>locks</b>: present simple breaks the past narrative sequence. <i>She locks the door, checked the panel, and headed out. (inconsistent present tense)</i><br>✘ <b>was locking</b>: past continuous describes an ongoing background action rather than a completed sequential step. <i>She was locking the door, checked the panel, and headed out. (disrupts sequential narrative actions)</i>"
+      "why": "✔ <b>locked</b>: past simple ('locked') maintains consistent past narrative tense ('locked..., checked..., and headed').<br>✘ <b>has locked</b>: present perfect cannot appear inside a completed past sequence ('checked... and headed'). <i>She has locked the door and is heading down to the metro now.</i><br>✘ <b>locks</b>: present simple breaks the past narrative sequence. <i>She always locks the door and checks the alarm panel before leaving.</i><br>✘ <b>was locking</b>: past continuous describes an ongoing background action rather than a completed sequential step. <i>She was locking the door when her phone rang.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0089",
@@ -1085,7 +1085,7 @@
         "are",
         "had"
       ],
-      "why": "✔ <b>have</b>: present perfect ('We have never encountered... so far') pairs with both 'never' and 'so far' to describe experience up to now.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'encountered'. <i>We did never encountered any issues. (ungrammatical; 'did' takes bare 'encounter')</i><br>✘ <b>are</b>: present form of 'be', which cannot precede active 'encountered'. <i>We are never encountered any issues. (wrong auxiliary; active present perfect takes 'have')</i><br>✘ <b>had</b>: past perfect requires a past reference point, whereas 'so far' anchors the statement to the present. <i>We had never encountered issues so far. (past perfect clashes with 'so far')</i>"
+      "why": "✔ <b>have</b>: present perfect ('We have never encountered... so far') pairs with both 'never' and 'so far' to describe experience up to now.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('encounter'), not past participle 'encountered'. <i>We did not encounter any compatibility issues during yesterday's test.</i><br>✘ <b>are</b>: present form of 'be' used for passive ('are encountered') or '-ing', not active 'have encountered'. <i>Compatibility issues are rarely encountered with that open-source firmware.</i><br>✘ <b>had</b>: past perfect requires a past reference point, whereas 'so far' anchors the statement to the present. <i>We had never encountered any compatibility issues before the last update.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0090",
@@ -1097,7 +1097,7 @@
         "praises",
         "was praise"
       ],
-      "why": "✔ <b>praised</b>: past simple ('praised') matches the specific finished past occasion ('during Tuesday's lab seminar').<br>✘ <b>has praised</b>: present perfect cannot be paired with a finished past event marker like 'during Tuesday's lab seminar'. <i>The professor has praised our code during Tuesday's seminar. (finished past events take past simple 'praised')</i><br>✘ <b>praises</b>: present simple clashes with 'during Tuesday's lab seminar'. <i>The professor praises our code during last Tuesday's seminar. (wrong tense)</i><br>✘ <b>was praise</b>: ungrammatical mix of 'was' and bare 'praise'. <i>The professor was praise our code. (invalid verb combination)</i>"
+      "why": "✔ <b>praised</b>: past simple ('praised') matches the specific finished past occasion ('during Tuesday's lab seminar').<br>✘ <b>has praised</b>: present perfect cannot be paired with a finished past event marker like 'during Tuesday's lab seminar'. <i>The optics professor has praised our Python turbulence simulation code.</i><br>✘ <b>praises</b>: present simple clashes with 'during Tuesday's lab seminar'. <i>The optics professor often praises well-documented simulation code.</i><br>✘ <b>was praise</b>: invalid mix of 'was' and bare 'praise'; use 'praised' or 'was praising'. <i>The optics professor was praising our Python code during the seminar.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0091",
@@ -1145,7 +1145,7 @@
         "was",
         "are"
       ],
-      "why": "✔ <b>were</b>: past continuous ('What were you doing...?') asks about an ongoing activity in progress at a specific past moment ('at 3:00 p.m. yesterday').<br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'doing'. <i>What did you doing at 3:00 p.m.? (wrong auxiliary; '-ing' requires 'were', not 'did')</i><br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with 'you'. <i>What was you doing at 3:00 p.m.? (singular auxiliary with 'you')</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with 'yesterday'. <i>What are you doing at 3:00 p.m. yesterday? (present tense clashes with 'yesterday')</i>"
+      "why": "✔ <b>were</b>: past continuous ('What were you doing...?') asks about an ongoing activity in progress at a specific past moment ('at 3:00 p.m. yesterday').<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('do'), not '-ing' ('doing'). <i>What did you do at 3:00 p.m. yesterday when the database went offline?</i><br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with 'you'. <i>What was she doing at 3:00 p.m. yesterday when the database went offline?</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with 'yesterday'. <i>What are you doing right now?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0095",
@@ -1169,7 +1169,7 @@
         "unloads",
         "has unloaded"
       ],
-      "why": "✔ <b>unloaded</b>: past simple ('unloaded') expresses a completed punctual action taking place during an ongoing background activity ('while we were signing').<br>✘ <b>was unload</b>: ungrammatical mix of 'was' and bare 'unload'. <i>The courier was unload the lenses. (invalid verb combination)</i><br>✘ <b>unloads</b>: present simple clashes with past 'while we were signing'. <i>The courier unloads the lenses while we were signing. (present tense in past narrative)</i><br>✘ <b>has unloaded</b>: present perfect clashes with the past narrative clause 'while we were signing'. <i>The courier has unloaded them while we were signing. (present perfect in past narrative)</i>"
+      "why": "✔ <b>unloaded</b>: past simple ('unloaded') expresses a completed punctual action taking place during an ongoing background activity ('while we were signing').<br>✘ <b>was unload</b>: invalid mix of 'was' and bare 'unload'; use 'unloaded' or 'was unloading'. <i>The courier was unloading the optical lenses while we were signing the manifest.</i><br>✘ <b>unloads</b>: present simple clashes with past 'while we were signing'. <i>The courier unloads fragile deliveries at the loading dock every morning.</i><br>✘ <b>has unloaded</b>: present perfect clashes with the past narrative clause 'while we were signing'. <i>The courier has unloaded the fragile optical lenses on the loading dock.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0097",
@@ -1241,7 +1241,7 @@
         "am assembling",
         "were assembling"
       ],
-      "why": "✔ <b>was assembling</b>: two simultaneous ongoing past actions connected by 'while' both take the PAST CONTINUOUS ('was editing... while I was assembling').<br>✘ <b>assemble</b>: base present form, which clashes with past 'was editing'. <i>She was editing while I assemble the shelves. (wrong tense)</i><br>✘ <b>am assembling</b>: present continuous clashes with past 'was editing'. <i>She was editing while I am assembling the shelves. (present tense in past narrative)</i><br>✘ <b>were assembling</b>: plural past continuous, which disagrees with singular 'I'. <i>While I were assembling the shelves... (plural auxiliary with 'I')</i>"
+      "why": "✔ <b>was assembling</b>: two simultaneous ongoing past actions connected by 'while' both take the PAST CONTINUOUS ('was editing... while I was assembling').<br>✘ <b>assemble</b>: base present form, which clashes with past 'was editing'. <i>I usually assemble flat-pack furniture on weekends.</i><br>✘ <b>am assembling</b>: present continuous clashes with past 'was editing'. <i>I am assembling the kitchen shelves right now.</i><br>✘ <b>were assembling</b>: plural past continuous, which disagrees with singular 'I'. <i>We were assembling the kitchen shelves while she was editing her portfolio.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0103",
@@ -1313,7 +1313,7 @@
         "was",
         "are"
       ],
-      "why": "✔ <b>were</b>: past continuous ('What were the interns discussing...?') asks about an ongoing conversation in progress at the past moment 'when you stepped in'.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'discussing'. <i>What did the interns discussing when you stepped in? (wrong auxiliary; '-ing' requires 'were', not 'did')</i><br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'the interns'. <i>What was the interns discussing? (singular auxiliary with plural subject)</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past 'when you stepped in'. <i>What are the interns discussing when you stepped in? (present tense in past narrative)</i>"
+      "why": "✔ <b>were</b>: past continuous ('What were the interns discussing...?') asks about an ongoing conversation in progress at the past moment 'when you stepped in'.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('discuss'), not '-ing' ('discussing'). <i>What did the interns discuss during yesterday's meeting?</i><br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with plural 'the interns'. <i>What was the intern discussing when you stepped into the conference room?</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past 'when you stepped in'. <i>What are the interns discussing in the conference room right now?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0109",
@@ -1337,7 +1337,7 @@
         "arrive",
         "have arrived"
       ],
-      "why": "✔ <b>arrived</b>: past simple ('arrived') expresses a punctual completed event cutting into an already ongoing situation ('was already waiting').<br>✘ <b>was arriving</b>: point-in-time arrival ('When I arrived') takes past simple, contrasting with the ongoing background 'was already waiting'. <i>When I was arriving, she was waiting. (punctual arrival uses past simple 'arrived')</i><br>✘ <b>arrive</b>: present simple clashes with 'yesterday morning' and 'was already waiting'. <i>When I arrive yesterday morning, she was waiting. (present tense in past narrative)</i><br>✘ <b>have arrived</b>: present perfect cannot be paired with 'yesterday morning'. <i>When I have arrived yesterday morning... (ungrammatical; 'yesterday' requires past simple)</i>"
+      "why": "✔ <b>arrived</b>: past simple ('arrived') expresses a punctual completed event cutting into an already ongoing situation ('was already waiting').<br>✘ <b>was arriving</b>: point-in-time arrival ('When I arrived') takes past simple, contrasting with the ongoing background 'was already waiting'. <i>While I was arriving at the station, my train pulled into the platform.</i><br>✘ <b>arrive</b>: present simple clashes with 'yesterday morning' and 'was already waiting'. <i>Whenever I arrive early, Alexia is usually waiting by the ticket machines.</i><br>✘ <b>have arrived</b>: present perfect cannot be paired with 'yesterday morning'. <i>I have just arrived at the Marseille train station.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0111",
@@ -1385,7 +1385,7 @@
         "am trying",
         "were trying"
       ],
-      "why": "✔ <b>was trying</b>: past continuous ('was trying') expresses a continuous repeated effort in the past before a single resolution ('finally picked up').<br>✘ <b>try</b>: base present form, which clashes with past 'picked up'. <i>I try to reach them before someone picked up. (wrong tense)</i><br>✘ <b>am trying</b>: present continuous clashes with past 'picked up'. <i>I am trying to reach them before someone picked up. (present tense in past narrative)</i><br>✘ <b>were trying</b>: plural past continuous, which disagrees with singular 'I'. <i>I were trying to reach them. (plural auxiliary with 'I')</i>"
+      "why": "✔ <b>was trying</b>: past continuous ('was trying') expresses a continuous repeated effort in the past before a single resolution ('finally picked up').<br>✘ <b>try</b>: base present form, which clashes with past 'picked up'. <i>I try to reach the IT helpdesk by email whenever the phone lines are busy.</i><br>✘ <b>am trying</b>: present continuous clashes with past 'picked up'. <i>I am trying to reach the IT helpdesk by phone right now.</i><br>✘ <b>were trying</b>: plural past continuous, which disagrees with singular 'I'. <i>We were trying to reach the IT helpdesk for twenty minutes before someone picked up.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0115",
@@ -1409,7 +1409,7 @@
         "was",
         "are"
       ],
-      "why": "✔ <b>were</b>: past continuous ('Where were you living...?') asks about a temporary/ongoing past living situation prior to moving.<br>✘ <b>did</b>: past simple auxiliary, which cannot precede the '-ing' participle 'living'. <i>Where did you living before you moved? (wrong auxiliary; '-ing' requires 'were', not 'did')</i><br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with 'you'. <i>Where was you living before you moved? (singular auxiliary with 'you')</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past 'before you moved'. <i>Where are you living before you moved? (present tense in past narrative)</i>"
+      "why": "✔ <b>were</b>: past continuous ('Where were you living...?') asks about a temporary/ongoing past living situation prior to moving.<br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('live'), not '-ing' ('living'). <i>Where did you live before you moved to Marseille?</i><br>✘ <b>was</b>: singular past continuous auxiliary, which disagrees with 'you'. <i>Where was he living before he moved to Marseille?</i><br>✘ <b>are</b>: present continuous auxiliary, which clashes with past 'before you moved'. <i>Where are you living right now?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0117",
@@ -1421,7 +1421,7 @@
         "flashes",
         "has flashed"
       ],
-      "why": "✔ <b>flashed</b>: past simple ('flashed') expresses a sudden punctual visual event occurring during an ongoing background action ('while... was rebooting').<br>✘ <b>was flash</b>: ungrammatical mix of 'was' and bare 'flash'. <i>A warning banner was flash on the monitor. (invalid verb combination)</i><br>✘ <b>flashes</b>: present simple clashes with past 'while... was rebooting'. <i>A banner flashes while he was rebooting it. (present tense in past narrative)</i><br>✘ <b>has flashed</b>: present perfect clashes with the past clause 'while... was rebooting'. <i>A banner has flashed while he was rebooting it. (present perfect in past narrative)</i>"
+      "why": "✔ <b>flashed</b>: past simple ('flashed') expresses a sudden punctual visual event occurring during an ongoing background action ('while... was rebooting').<br>✘ <b>was flash</b>: invalid mix of 'was' and bare 'flash'; use 'flashed' or 'was flashing'. <i>A warning banner was flashing on the control monitor during the reboot.</i><br>✘ <b>flashes</b>: present simple clashes with past 'while... was rebooting'. <i>A warning banner flashes on the control monitor whenever a sensor disconnects.</i><br>✘ <b>has flashed</b>: present perfect clashes with the past clause 'while... was rebooting'. <i>A warning banner has flashed on the control monitor twice this morning.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0118",
@@ -1457,7 +1457,7 @@
         "isn't paying",
         "weren't paying"
       ],
-      "why": "✔ <b>wasn't paying</b>: past continuous negative ('wasn't paying') describes an ongoing lack of attention simultaneous with 'was adjusting'.<br>✘ <b>didn't paying</b>: ungrammatical mix of 'didn't' and '-ing'. <i>He didn't paying attention to the signs. (wrong auxiliary; '-ing' takes 'wasn't', not 'didn't')</i><br>✘ <b>isn't paying</b>: present continuous negative, which clashes with past 'because he was adjusting'. <i>He isn't paying attention because he was adjusting the GPS. (present tense in past narrative)</i><br>✘ <b>weren't paying</b>: plural past negative, which disagrees with singular 'He'. <i>He weren't paying attention to the signs. (plural auxiliary with singular 'He')</i>"
+      "why": "✔ <b>wasn't paying</b>: past continuous negative ('wasn't paying') describes an ongoing lack of attention simultaneous with 'was adjusting'.<br>✘ <b>didn't paying</b>: invalid mix of 'didn't' and '-ing'; 'didn't' takes bare 'pay'. <i>He didn't pay attention to the road signs because he was adjusting the GPS.</i><br>✘ <b>isn't paying</b>: present continuous negative, which clashes with past 'because he was adjusting'. <i>He isn't paying attention to the road right now.</i><br>✘ <b>weren't paying</b>: plural past negative, which disagrees with singular 'He'. <i>They weren't paying attention to the road signs.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0121",
@@ -1469,7 +1469,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had left') expresses an action that happened BEFORE another past action ('realized').<br>✘ <b>have</b>: present perfect clashes with the past narrative verbs 'asked' and 'realized'. <i>We realized we have left it in the office. (present perfect clashes with past 'realized')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'left'. <i>We realized we did left it in the office. (ungrammatical; 'did' takes bare 'leave')</i><br>✘ <b>were</b>: past form of 'be', which would create a nonsensical passive ('we were left it'). <i>We realized we were left it there. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had left') expresses an action that happened BEFORE another past action ('realized').<br>✘ <b>have</b>: present perfect clashes with the past narrative verbs 'asked' and 'realized'. <i>We have left the signed calibration log in the main office.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('leave'), not past participle 'left'. <i>We did leave the signed calibration log in the main office yesterday.</i><br>✘ <b>were</b>: past form of 'be' used for passive ('were left'), not active 'had left'. <i>The calibration logs were left in the main office by mistake.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0122",
@@ -1481,7 +1481,7 @@
         "Did the logistics manager approved",
         "Has the logistics manager"
       ],
-      "why": "✔ <b>Had</b>: inverted past perfect auxiliary ('Had + subject + past participle'), correctly formed without 'did'.<br>✘ <b>Did the logistics manager had</b>: classic auxiliary error: NEVER combine 'Did' with 'had'. <i>Did the manager had approved the quote? (ungrammatical; never use 'Did' with past perfect 'had')</i><br>✘ <b>Did the logistics manager approved</b>: ungrammatical combination of 'Did' and past participle 'approved'. <i>Did the manager approved the quote? (ungrammatical; 'Did' requires bare 'approve')</i><br>✘ <b>Has the logistics manager</b>: present perfect clashes with the past event 'before the carrier canceled'. <i>Has the manager approved it before they canceled? (present perfect clashes with past 'canceled')</i>"
+      "why": "✔ <b>Had</b>: inverted past perfect auxiliary ('Had + subject + past participle'), correctly formed without 'did'.<br>✘ <b>Did the logistics manager had</b>: invalid auxiliary combination; never combine 'Did' with 'had'. <i>Had the logistics manager approved the freight quote before the carrier canceled?</i><br>✘ <b>Did the logistics manager approved</b>: invalid combination of 'Did' and past participle 'approved'; 'Did' requires bare 'approve'. <i>Did the logistics manager approve the freight quote yesterday?</i><br>✘ <b>Has the logistics manager</b>: present perfect clashes with the past event 'before the carrier canceled'. <i>Has the logistics manager approved the freight quote yet?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0123",
@@ -1493,7 +1493,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had already departed') marks an earlier past event completed prior to 'landed'.<br>✘ <b>has</b>: present perfect ('has already departed') clashes with the past anchor 'By the time our flight landed'. <i>By the time we landed, the bus has departed. (present perfect clashes with past 'landed')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'already departed'. <i>The bus did already departed. (ungrammatical; 'did' takes bare 'depart')</i><br>✘ <b>was</b>: past form of 'be', whereas modern English uses 'had departed' for active past perfect. <i>The bus was already departed. (archaic/ungrammatical auxiliary; use 'had departed')</i>"
+      "why": "✔ <b>had</b>: past perfect ('had already departed') marks an earlier past event completed prior to 'landed'.<br>✘ <b>has</b>: present perfect ('has already departed') clashes with the past anchor 'By the time our flight landed'. <i>The evening shuttle bus has already departed.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('depart'), not 'already departed'. <i>The evening shuttle bus did depart on schedule last night.</i><br>✘ <b>was</b>: past form of 'be', whereas modern English uses 'had departed' for active past perfect. <i>The evening shuttle bus was already gone when our flight landed.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0124",
@@ -1505,7 +1505,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had never operated') expresses lack of experience prior to a specific past milestone ('before she started').<br>✘ <b>has</b>: present perfect expresses experience up to NOW, clashing with 'before she started her internship'. <i>She has never operated one before she started. (present perfect clashes with past 'before she started')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'operated'. <i>She did never operated a CNC mill. (ungrammatical; 'did' takes bare 'operate')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('She was never operated') with absurd meaning. <i>She was never operated a CNC mill. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had never operated') expresses lack of experience prior to a specific past milestone ('before she started').<br>✘ <b>has</b>: present perfect expresses experience up to NOW, clashing with 'before she started her summer internship'. <i>She has never operated a five-axis CNC mill before.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('operate'), not past participle 'operated'. <i>She did not operate a five-axis CNC mill during her first week.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was operated'), not active 'had operated'. <i>That five-axis CNC mill was operated by a senior technician.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0125",
@@ -1529,7 +1529,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect continuous ('had you been studying') asks about duration leading up to a past event ('before you applied').<br>✘ <b>have</b>: present perfect continuous ('have you been studying') connects to NOW, clashing with 'before you applied'. <i>How long have you been studying before you applied? (present perfect clashes with past 'applied')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'been studying'. <i>How long did you been studying? (ungrammatical; 'been' requires 'had', not 'did')</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been studying'. <i>How long were you been studying? (ungrammatical; 'were' cannot precede 'been')</i>"
+      "why": "✔ <b>had</b>: past perfect continuous ('had you been studying') asks about duration leading up to a past event ('before you applied').<br>✘ <b>have</b>: present perfect continuous ('have you been studying') connects to NOW, clashing with 'before you applied'. <i>How long have you been studying German?</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('study'), not 'been studying'. <i>Did you study German before you applied for the exchange semester?</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been studying'. <i>Were you studying German when you applied for the exchange semester?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0127",
@@ -1541,7 +1541,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect ('After... had replaced') clearly sequences the earlier repair before the subsequent past result ('stabilized').<br>✘ <b>have</b>: present perfect clashes with the past narrative verb 'stabilized'. <i>After they have replaced it, the supply stabilized. (present perfect clashes with past 'stabilized')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'replaced'. <i>After they did replaced the capacitor... (ungrammatical; 'did' takes bare 'replace')</i><br>✘ <b>were</b>: past form of 'be', which would create a passive ('they were replaced') with nonsensical meaning. <i>After the technicians were replaced the capacitor... (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('After... had replaced') clearly sequences the earlier repair before the subsequent past result ('stabilized').<br>✘ <b>have</b>: present perfect clashes with the past narrative verb 'stabilized'. <i>The technicians have replaced the burnt capacitor, so the power supply is stable now.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('replace'), not past participle 'replaced'. <i>The technicians did replace the burnt capacitor yesterday afternoon.</i><br>✘ <b>were</b>: past form of 'be' used for passive ('were replaced'), not active 'had replaced'. <i>The burnt capacitors were replaced by the technicians yesterday.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0128",
@@ -1553,7 +1553,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had forgotten') explains a past inability ('couldn't log in yesterday') via an earlier oversight.<br>✘ <b>have</b>: present perfect clashes with 'yesterday' and 'couldn't'. <i>I couldn't log in yesterday because I have forgotten it. (present perfect clashes with past 'couldn't')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'forgotten'. <i>I did forgotten to update my password. (ungrammatical; 'did' takes bare 'forget')</i><br>✘ <b>was</b>: past form of 'be', which cannot precede active 'forgotten'. <i>I was forgotten to update my password. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had forgotten') explains a past inability ('couldn't log in yesterday') via an earlier oversight.<br>✘ <b>have</b>: present perfect clashes with 'yesterday' and 'couldn't'. <i>I can't log into the university portal right now because I have forgotten my password.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('forget'), not past participle 'forgotten'. <i>I did forget to update my password last week.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was forgotten'), not active 'had forgotten'. <i>The password update was forgotten until the account expired.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0129",
@@ -1565,7 +1565,7 @@
         "Have they",
         "Did they signed"
       ],
-      "why": "✔ <b>Had</b>: inverted past perfect ('Had + subject + already + past participle') asking whether an action was already complete at a past time.<br>✘ <b>Did they had</b>: ungrammatical double auxiliary ('Did they had signed'); past perfect questions invert 'Had' directly. <i>Did they had already signed the contract? (ungrammatical; never combine 'Did' with 'had')</i><br>✘ <b>Have they</b>: present perfect clashes with the past anchor 'when you called them on Thursday evening'. <i>Have they already signed it when you called? (present perfect clashes with past 'called')</i><br>✘ <b>Did they signed</b>: ungrammatical mix of 'Did' and past participle 'signed'. <i>Did they signed the contract when you called? (ungrammatical; 'Did' requires bare 'sign')</i>"
+      "why": "✔ <b>Had</b>: inverted past perfect ('Had + subject + already + past participle') asking whether an action was already complete at a past time.<br>✘ <b>Did they had</b>: invalid double auxiliary; past perfect questions invert 'Had' directly without 'Did'. <i>Had they already signed the subletting contract when you called?</i><br>✘ <b>Have they</b>: present perfect clashes with the past anchor 'when you called them on Thursday evening'. <i>Have they already signed the subletting contract?</i><br>✘ <b>Did they signed</b>: invalid mix of 'Did' and past participle 'signed'; 'Did' requires bare 'sign'. <i>Did they sign the subletting contract on Thursday evening?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0130",
@@ -1577,7 +1577,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had shipped') shows an action completed before the past state observed ('were completely empty').<br>✘ <b>has</b>: present perfect clashes with past 'were completely empty'. <i>The shelves were empty because the crew has shipped everything. (present perfect clashes with past 'were')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'shipped'. <i>The crew did shipped every pallet earlier. (ungrammatical; 'did' takes bare 'ship')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('the crew was shipped') with absurd meaning. <i>The night crew was shipped every pallet. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had shipped') shows an action completed before the past state observed ('were completely empty').<br>✘ <b>has</b>: present perfect clashes with past 'were completely empty'. <i>The night crew has shipped every pallet, so the shelves are empty now.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('ship'), not past participle 'shipped'. <i>The night crew did ship every pallet earlier.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was shipped'), not active 'had shipped'. <i>Every pallet was shipped earlier by the night crew.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0131",
@@ -1589,7 +1589,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had locked') expresses an action that did or didn't happen prior to a past realization ('realized').<br>✘ <b>has</b>: present perfect clashes with past 'realized'. <i>We realized that nobody has locked the door. (present perfect clashes with past 'realized')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'locked'. <i>Nobody did locked the balcony door. (ungrammatical; 'did' takes bare 'lock')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('nobody was locked') with nonsensical meaning. <i>Nobody was locked the balcony door. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had locked') expresses an action that did or didn't happen prior to a past realization ('realized').<br>✘ <b>has</b>: present perfect clashes with past 'realized'. <i>Nobody has locked the balcony door yet.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('lock'), not past participle 'locked'. <i>Nobody did lock the balcony door before leaving.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was locked'), not active 'had locked'. <i>The balcony door was locked before we left for the airport.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0132",
@@ -1601,7 +1601,7 @@
         "was",
         "be"
       ],
-      "why": "✔ <b>been</b>: past perfect continuous ('had been waiting') expresses continuous duration up to a past event ('when the airline finally announced').<br>✘ <b>being</b>: present participle of 'be', which cannot follow 'had'. <i>She had being waiting for over an hour. (ungrammatical; 'had' requires past participle 'been')</i><br>✘ <b>was</b>: finite past simple of 'be', impossible after 'had'. <i>She had was waiting for over an hour. (double finite verb error)</i><br>✘ <b>be</b>: bare infinitive of 'be', impossible after 'had'. <i>She had be waiting for over an hour. (ungrammatical; 'had' requires 'been')</i>"
+      "why": "✔ <b>been</b>: past perfect continuous ('had been waiting') expresses continuous duration up to a past event ('when the airline finally announced').<br>✘ <b>being</b>: present participle of 'be' used after 'is/was', not after 'had'. <i>The passengers were being updated by the gate agent.</i><br>✘ <b>was</b>: finite past simple of 'be', which cannot follow 'had'. <i>She was waiting at Gate B14 for over an hour.</i><br>✘ <b>be</b>: bare infinitive of 'be' used after modals like 'will', not after 'had'. <i>She will be waiting at Gate B14 until boarding starts.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0133",
@@ -1613,7 +1613,7 @@
         "sended",
         "sending"
       ],
-      "why": "✔ <b>sent</b>: past participle of irregular 'send' ('sent') following inverted 'Had the supplier'.<br>✘ <b>send</b>: bare infinitive, impossible after 'Had'. <i>Had the supplier send you the tracking number? (ungrammatical; 'Had' requires past participle 'sent')</i><br>✘ <b>sended</b>: non-existent regularized form; 'send' is irregular ('sent'). <i>Had the supplier sended you the number? (incorrect regularization of irregular 'send')</i><br>✘ <b>sending</b>: present participle, which cannot follow 'Had' without 'been'. <i>Had the supplier sending you the number? (missing 'been'; past perfect simple uses 'sent')</i>"
+      "why": "✔ <b>sent</b>: past participle of irregular 'send' ('sent') following inverted 'Had the supplier'.<br>✘ <b>send</b>: bare infinitive used after 'Did' or modals, not after 'Had'. <i>Did the supplier send you the revised tracking number yesterday?</i><br>✘ <b>sended</b>: non-existent regularized form; 'send' is irregular ('sent'). <i>Had the supplier sent you the revised tracking number before the broker contacted us?</i><br>✘ <b>sending</b>: present participle requiring 'been' after 'Had'. <i>Had the supplier been sending updates before the broker contacted us?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0134",
@@ -1637,7 +1637,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect ('Once... had cleared') denotes completion of the first past action before the second ('resumed').<br>✘ <b>has</b>: present perfect clashes with past 'resumed'. <i>Once the team has cleared it, production resumed. (present perfect clashes with past 'resumed')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'cleared'. <i>Once the team did cleared the conveyor... (ungrammatical; 'did' takes bare 'clear')</i><br>✘ <b>were</b>: past form of 'be', which would create a passive ('the team were cleared') with nonsensical meaning. <i>Once the team were cleared the conveyor... (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('Once... had cleared') denotes completion of the first past action before the second ('resumed').<br>✘ <b>has</b>: present perfect clashes with past 'resumed'. <i>The maintenance team has cleared the jammed conveyor, so production can resume.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('clear'), not past participle 'cleared'. <i>The maintenance team did clear the jammed conveyor this morning.</i><br>✘ <b>were</b>: past form of 'be' used for passive ('were cleared'), not active 'had cleared'. <i>The jammed rollers were cleared by the maintenance team.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0136",
@@ -1649,7 +1649,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had seen') expresses an earlier past experience explaining a later past recognition ('recognized').<br>✘ <b>have</b>: present perfect clashes with past 'recognized'. <i>I recognized it because I have seen photos of it. (present perfect clashes with past 'recognized')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'seen'. <i>I did seen photos of it before. (ungrammatical; 'did' takes bare 'see')</i><br>✘ <b>was</b>: past form of 'be', which would create a nonsensical passive ('I was seen photos'). <i>I was seen photos of it. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had seen') expresses an earlier past experience explaining a later past recognition ('recognized').<br>✘ <b>have</b>: present perfect clashes with past 'recognized'. <i>I have seen photos of that landmark in a design journal.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('see'), not past participle 'seen'. <i>I did see photos of that landmark last month.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was seen'), not active 'had seen'. <i>That architectural landmark was seen in several design journals.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0137",
@@ -1673,7 +1673,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('By the end of September... had completed') marks completion prior to a finished past boundary.<br>✘ <b>has</b>: present perfect clashes with a finished past boundary ('By the end of September' in a past narrative). <i>By the end of September, he has completed it. (past boundary takes past perfect 'had completed')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'completed'. <i>He did completed his internship by September. (ungrammatical; 'did' takes bare 'complete')</i><br>✘ <b>was</b>: past form of 'be', which cannot precede active 'completed'. <i>He was completed his internship. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('By the end of September... had completed') marks completion prior to a finished past boundary.<br>✘ <b>has</b>: present perfect clashes with a finished past boundary ('By the end of September' in a past narrative). <i>Enzo has completed his three-month civil engineering internship.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('complete'), not past participle 'completed'. <i>Enzo did complete his three-month internship in September.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was completed'), not active 'had completed'. <i>The three-month internship was completed by the end of September.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0139",
@@ -1685,7 +1685,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect continuous ('had been walking') explains a past physical state ('were soaking wet') via an earlier continuous activity.<br>✘ <b>have</b>: present perfect continuous clashes with past 'were soaking wet' and 'reached'. <i>They were wet because they have been walking in the rain. (present perfect clashes with past 'were')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'been walking'. <i>They did been walking in the rain. (ungrammatical; 'been' requires 'had', not 'did')</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been walking'. <i>They were been walking in the rain. (ungrammatical; 'were' cannot precede 'been')</i>"
+      "why": "✔ <b>had</b>: past perfect continuous ('had been walking') explains a past physical state ('were soaking wet') via an earlier continuous activity.<br>✘ <b>have</b>: present perfect continuous clashes with past 'were soaking wet' and 'reached'. <i>They are soaking wet because they have been walking in the rain.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('walk'), not 'been walking'. <i>They did walk back to the hotel in the rain.</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been walking'. <i>They were walking in the rain without umbrellas.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0140",
@@ -1697,7 +1697,7 @@
         "Have you",
         "Did you visited"
       ],
-      "why": "✔ <b>Had</b>: inverted past perfect ('Had you ever visited...?') asks about life experience prior to a past decision ('before you applied').<br>✘ <b>Did you had</b>: ungrammatical double auxiliary ('Did you had visited'); invert 'Had' directly. <i>Did you had ever visited Austria? (ungrammatical; never combine 'Did' with 'had')</i><br>✘ <b>Have you</b>: present perfect asks about experience up to NOW, clashing with 'before you applied'. <i>Have you ever visited Austria before you applied? (present perfect clashes with past 'applied')</i><br>✘ <b>Did you visited</b>: ungrammatical mix of 'Did' and past participle 'visited'. <i>Did you visited Austria before you applied? (ungrammatical; 'Did' requires bare 'visit')</i>"
+      "why": "✔ <b>Had</b>: inverted past perfect ('Had you ever visited...?') asks about life experience prior to a past decision ('before you applied').<br>✘ <b>Did you had</b>: invalid double auxiliary; invert 'Had' directly without 'Did'. <i>Had you ever visited Austria before you applied for the semester abroad?</i><br>✘ <b>Have you</b>: present perfect asks about experience up to NOW, clashing with 'before you applied'. <i>Have you ever visited Austria?</i><br>✘ <b>Did you visited</b>: invalid mix of 'Did' and past participle 'visited'; 'Did' requires bare 'visit'. <i>Did you visit Austria last summer?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0141",
@@ -1709,7 +1709,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had blocked') identifies the earlier cause of a subsequent past failure ('overheated').<br>✘ <b>has</b>: present perfect clashes with past 'overheated'. <i>The bench overheated because someone has blocked the fan. (present perfect clashes with past 'overheated')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'blocked'. <i>Someone did blocked the rear fan. (ungrammatical; 'did' takes bare 'block')</i><br>✘ <b>was</b>: past form of 'be', which would create a nonsensical passive ('someone was blocked the fan'). <i>Someone was blocked the rear fan. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had blocked') identifies the earlier cause of a subsequent past failure ('overheated').<br>✘ <b>has</b>: present perfect clashes with past 'overheated'. <i>The test bench is overheating because someone has blocked the rear exhaust fan.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('block'), not past participle 'blocked'. <i>Someone did block the rear exhaust fan with cardboard boxes.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was blocked'), not active 'had blocked'. <i>The rear exhaust fan was blocked with cardboard boxes.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0142",
@@ -1721,7 +1721,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had already formatted') expresses an action finished before 'When I opened... I saw'.<br>✘ <b>has</b>: present perfect clashes with past 'opened' and 'saw'. <i>I saw that my classmate has already formatted it. (present perfect clashes with past 'saw')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'already formatted'. <i>My classmate did already formatted it. (ungrammatical; 'did' takes bare 'format')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('my classmate was formatted') with absurd meaning. <i>My classmate was already formatted the report. (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('had already formatted') expresses an action finished before 'When I opened... I saw'.<br>✘ <b>has</b>: present perfect clashes with past 'opened' and 'saw'. <i>My classmate has already formatted the entire report.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('format'), not 'already formatted'. <i>My classmate did format the entire report yesterday.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was formatted'), not active 'had formatted'. <i>The entire report was already formatted before I opened the folder.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0143",
@@ -1733,7 +1733,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had planned') expresses an earlier intention prior to a past disruption ('when the harbor strike began').<br>✘ <b>have</b>: present perfect clashes with past 'had to rebook' and 'began'. <i>We have planned to take it, so we had to rebook. (present perfect clashes with past 'had to')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'planned'. <i>We did planned to take the early ferry. (ungrammatical; 'did' takes bare 'plan')</i><br>✘ <b>were</b>: past form of 'be', which cannot precede active transitive 'planned'. <i>We were planned to take the ferry. (wrong auxiliary for active subject 'We')</i>"
+      "why": "✔ <b>had</b>: past perfect ('had planned') expresses an earlier intention prior to a past disruption ('when the harbor strike began').<br>✘ <b>have</b>: present perfect clashes with past 'had to rebook' and 'began'. <i>We have planned to take the early ferry tomorrow.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('plan'), not past participle 'planned'. <i>We did plan to take the early ferry, but we had to rebook.</i><br>✘ <b>were</b>: past form of 'be' used for passive ('were planned'), not active 'had planned'. <i>Several harbor strikes were planned for that week.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0144",
@@ -1745,7 +1745,7 @@
         "inspecting",
         "inspects"
       ],
-      "why": "✔ <b>inspected</b>: past participle ('inspected') required after inverted 'Had the customs officer'.<br>✘ <b>inspect</b>: bare infinitive, impossible after 'Had'. <i>Had the officer inspect all four boxes? (ungrammatical; 'Had' requires past participle 'inspected')</i><br>✘ <b>inspecting</b>: present participle, which cannot follow 'Had' without 'been'. <i>Had the officer inspecting all four boxes? (missing 'been'; past perfect simple uses 'inspected')</i><br>✘ <b>inspects</b>: third-person singular present simple, impossible after 'Had'. <i>Had the officer inspects all four boxes? (ungrammatical; 'Had' requires 'inspected')</i>"
+      "why": "✔ <b>inspected</b>: past participle ('inspected') required after inverted 'Had the customs officer'.<br>✘ <b>inspect</b>: bare infinitive used after 'Did' or modals, not after 'Had'. <i>Did the customs officer inspect all four boxes before releasing the pallet?</i><br>✘ <b>inspecting</b>: present participle requiring 'been' after 'Had'. <i>Had the customs officer been inspecting the shipment when the driver arrived?</i><br>✘ <b>inspects</b>: third-person singular present simple, which cannot follow 'Had'. <i>The customs officer inspects every incoming pallet at the border.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0145",
@@ -1757,7 +1757,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had practiced') explains a past feeling ('felt much calmer') via prior preparation.<br>✘ <b>has</b>: present perfect clashes with past 'felt'. <i>She felt calmer because she has practiced her slides. (present perfect clashes with past 'felt')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'practiced'. <i>She did practiced her slides a dozen times. (ungrammatical; 'did' takes bare 'practice')</i><br>✘ <b>was</b>: past form of 'be', which cannot precede active 'practiced'. <i>She was practiced her slides. (wrong auxiliary for active subject 'She')</i>"
+      "why": "✔ <b>had</b>: past perfect ('had practiced') explains a past feeling ('felt much calmer') via prior preparation.<br>✘ <b>has</b>: present perfect clashes with past 'felt'. <i>She feels calm now because she has practiced her slides a dozen times.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('practice'), not past participle 'practiced'. <i>She did practice her slides a dozen times before the exam.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was practiced'), not active 'had practiced'. <i>Her presentation was practiced a dozen times before the exam.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0146",
@@ -1769,7 +1769,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('had already left') emphasizes that the departure occurred prior to our arrival on the stairs ('sprinted').<br>✘ <b>has</b>: present perfect clashes with past 'sprinted'. <i>The train has already left before we sprinted down. (present perfect clashes with past 'sprinted')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'already left'. <i>The train did already left the platform. (ungrammatical; 'did' takes bare 'leave')</i><br>✘ <b>was</b>: past form of 'be', whereas modern English uses 'had left' for active past perfect. <i>The train was already left the platform. (ungrammatical auxiliary; use 'had left')</i>"
+      "why": "✔ <b>had</b>: past perfect ('had already left') emphasizes that the departure occurred prior to our arrival on the stairs ('sprinted').<br>✘ <b>has</b>: present perfect clashes with past 'sprinted'. <i>The local train has already left the platform.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('leave'), not 'already left'. <i>The local train did leave the platform on time.</i><br>✘ <b>was</b>: past form of 'be', whereas modern English uses 'had left' for active past perfect. <i>The platform was already empty when we sprinted down the stairs.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0147",
@@ -1793,7 +1793,7 @@
         "has",
         "did the R&D lab tested"
       ],
-      "why": "✔ <b>had</b>: inverted past perfect auxiliary ('How many prototypes had the R&D lab tested...?') prior to a past passive event ('was frozen').<br>✘ <b>did the R&D lab had</b>: ungrammatical double auxiliary ('did... had tested'); invert 'had' directly. <i>How many prototypes did the lab had tested? (ungrammatical; never combine 'did' with 'had')</i><br>✘ <b>has</b>: present perfect clashes with past 'before the final design was frozen'. <i>How many prototypes has the lab tested before it was frozen? (present perfect clashes with past 'was frozen')</i><br>✘ <b>did the R&D lab tested</b>: ungrammatical mix of 'did' and past participle 'tested'. <i>How many prototypes did the lab tested? (ungrammatical; 'did' requires bare 'test')</i>"
+      "why": "✔ <b>had</b>: inverted past perfect auxiliary ('How many prototypes had the R&D lab tested...?') prior to a past passive event ('was frozen').<br>✘ <b>did the R&D lab had</b>: invalid double auxiliary; invert 'had' directly without 'did'. <i>How many prototypes had the R&D lab tested before the design was frozen?</i><br>✘ <b>has</b>: present perfect clashes with past 'before the final design was frozen'. <i>How many prototypes has the R&D lab tested so far this year?</i><br>✘ <b>did the R&D lab tested</b>: invalid mix of 'did' and past participle 'tested'; 'did' requires bare 'test'. <i>How many prototypes did the R&D lab test last quarter?</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0149",
@@ -1805,7 +1805,7 @@
         "did",
         "were"
       ],
-      "why": "✔ <b>had</b>: past perfect continuous ('had been staring') explains a past physical condition ('were strained at midnight') via an earlier continuous activity.<br>✘ <b>have</b>: present perfect continuous clashes with past 'were strained at midnight'. <i>Our eyes were strained because we have been staring at screens. (present perfect clashes with past 'were')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede 'been staring'. <i>We did been staring at waveforms all evening. (ungrammatical; 'been' requires 'had', not 'did')</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been staring'. <i>We were been staring at waveforms. (ungrammatical; 'were' cannot precede 'been')</i>"
+      "why": "✔ <b>had</b>: past perfect continuous ('had been staring') explains a past physical condition ('were strained at midnight') via an earlier continuous activity.<br>✘ <b>have</b>: present perfect continuous clashes with past 'were strained at midnight'. <i>Our eyes are strained because we have been staring at oscilloscope waveforms.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('stare'), not 'been staring'. <i>We did stare at oscilloscope waveforms for hours last night.</i><br>✘ <b>were</b>: finite past simple of 'be', which cannot precede 'been staring'. <i>We were staring at oscilloscope waveforms all evening.</i>"
     },
     {
       "id": "past-simple-continuous-present-perfect-past-perfect_0150",
@@ -1817,7 +1817,7 @@
         "did",
         "was"
       ],
-      "why": "✔ <b>had</b>: past perfect ('After... had verified') marks completion of verification prior to the subsequent past event ('cleared inspection').<br>✘ <b>has</b>: present perfect clashes with past 'cleared inspection'. <i>After the broker has verified them, the shipment cleared. (present perfect clashes with past 'cleared')</i><br>✘ <b>did</b>: past simple auxiliary, which cannot precede past participle 'verified'. <i>After the broker did verified every number... (ungrammatical; 'did' takes bare 'verify')</i><br>✘ <b>was</b>: past form of 'be', which would create a passive ('the broker was verified') with nonsensical meaning. <i>After the broker was verified every serial number... (nonsensical passive construction)</i>"
+      "why": "✔ <b>had</b>: past perfect ('After... had verified') marks completion of verification prior to the subsequent past event ('cleared inspection').<br>✘ <b>has</b>: present perfect clashes with past 'cleared inspection'. <i>The customs broker has verified every serial number on the manifest.</i><br>✘ <b>did</b>: past simple auxiliary used with a bare infinitive ('verify'), not past participle 'verified'. <i>The customs broker did verify every serial number yesterday.</i><br>✘ <b>was</b>: past form of 'be' used for passive ('was verified'), not active 'had verified'. <i>Every serial number on the manifest was verified before the shipment cleared.</i>"
     }
   ]
 }

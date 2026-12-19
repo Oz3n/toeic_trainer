@@ -41,7 +41,7 @@
         "couldn't",
         "wasn't"
       ],
-      "why": "✔ <b>wouldn't</b>: as the past equivalent of 'won't', 'wouldn't' expresses past refusal ('Je lui ai demandé de venir, mais elle n'a pas voulu').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses moral advice or obligation ('ne devrait pas') rather than stubborn past refusal. <i>You shouldn't sign a contract without reading it. (advice, whereas past refusal uses 'wouldn't')</i><br>✘ <b>couldn't</b>: 'couldn't' expresses inability ('ne pouvait pas') rather than deliberate refusal ('n'a pas voulu'). <i>She couldn't sign because she was in surgery. (inability, whereas refusal uses 'wouldn't')</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' cannot stand alone for 'refused to sign' without a main verb. <i>She wasn't ready to sign yet. (wrong auxiliary; elliptical refusal requires 'wouldn't')</i>"
+      "why": "✔ <b>wouldn't</b>: as the past equivalent of 'won't', 'wouldn't' expresses past refusal ('Je lui ai demandé de venir, mais elle n'a pas voulu').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses moral advice or obligation ('ne devrait pas') rather than stubborn past refusal. <i>You shouldn't sign a contract without reading it first.</i><br>✘ <b>couldn't</b>: 'couldn't' expresses inability ('ne pouvait pas') rather than deliberate refusal ('n'a pas voulu'). <i>She couldn't sign the NDA because she was traveling.</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' cannot stand alone for 'refused to sign' without a main verb or adjective. <i>She wasn't ready to sign the revised NDA before Friday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0003",
@@ -53,7 +53,7 @@
         "shan't",
         "didn't"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't have + past participle' forms the negative past conditional.<br>✘ <b>wouldn't had</b>: modals like 'wouldn't' must be followed by bare 'have', never past 'had'. <i>I wouldn't had liked to live back then. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>shan't</b>: archaic future negative, which cannot precede 'have liked' for a past conditional. <i>I shan't have liked to live back then. (wrong modal and tense)</i><br>✘ <b>didn't</b>: past simple 'didn't' cannot precede 'have liked' ('didn't have liked' is ungrammatical). <i>I didn't have liked to live back then. (invalid auxiliary combination)</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't have + past participle' forms the negative past conditional.<br>✘ <b>wouldn't had</b>: modals like 'wouldn't' must be followed by bare 'have', never past 'had'. <i>Personally, I wouldn't have liked to live in the 18th century.</i><br>✘ <b>shan't</b>: archaic future negative, which cannot precede 'have liked' for a past conditional. <i>We shan't forget your kindness during the project.</i><br>✘ <b>didn't</b>: past simple 'didn't' is used with bare infinitives ('like'), not 'have liked'. <i>Personally, I didn't like living without modern medicine.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0004",
@@ -77,7 +77,7 @@
         "Are",
         "Have"
       ],
-      "why": "✔ <b>Would</b>: inverted modal 'Would + subject + base verb?' forms a polite request in the present conditional.<br>✘ <b>Did</b>: past simple 'Did you mind...?' asks about a completed past event rather than making a polite request now. <i>Did you mind reviewing it yesterday? (past simple asks about the past, not a current request)</i><br>✘ <b>Are</b>: auxiliary 'Are' cannot precede the bare infinitive 'mind'. <i>Are you mind reviewing the abstract? (ungrammatical; 'Are' cannot precede bare 'mind')</i><br>✘ <b>Have</b>: auxiliary 'Have' cannot precede the bare infinitive 'mind'. <i>Have you mind reviewing the abstract? (ungrammatical; 'Have' requires 'minded')</i>"
+      "why": "✔ <b>Would</b>: inverted modal 'Would + subject + base verb?' forms a polite request in the present conditional.<br>✘ <b>Did</b>: past simple 'Did you mind...?' asks about a completed past event rather than making a polite request now. <i>Did you mind reviewing the English abstract yesterday?</i><br>✘ <b>Are</b>: auxiliary 'Are' is used with '-ing' participles or adjectives, not bare infinitive 'mind'. <i>Are you planning to review the English abstract tonight?</i><br>✘ <b>Have</b>: auxiliary 'Have' is used with past participles ('minded'), not bare infinitive 'mind'. <i>Have you reviewed the English abstract of our paper yet?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0006",
@@ -89,7 +89,7 @@
         "wouldn't have",
         "wasn't"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past mechanical refusal ('le moteur ne voulait pas démarrer').<br>✘ <b>shouldn't</b>: 'shouldn't' gives advice rather than describing a machine failing to start in the past. <i>The engine shouldn't run without oil. (advice, whereas past mechanical refusal uses 'wouldn't')</i><br>✘ <b>wouldn't have</b>: 'wouldn't have' requires a past participle ('turned'), not the bare infinitive 'turn'. <i>The engine wouldn't have turned over. (cannot precede bare 'turn')</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' cannot precede the bare infinitive 'turn'. <i>The engine wasn't turn over. (ungrammatical; 'wasn't' cannot precede bare 'turn')</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past mechanical refusal ('le moteur ne voulait pas démarrer').<br>✘ <b>shouldn't</b>: 'shouldn't' gives advice rather than describing a machine failing to start in the past. <i>You shouldn't run a diesel generator indoors.</i><br>✘ <b>wouldn't have</b>: 'wouldn't have' requires a past participle ('turned'), not the bare infinitive 'turn'. <i>The engine wouldn't have turned over without a jump start.</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' is used with '-ing' participles or adjectives, not bare infinitive 'turn'. <i>The diesel generator wasn't turning over in the freezing cold.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0007",
@@ -101,7 +101,7 @@
         "will have",
         "would has"
       ],
-      "why": "✔ <b>would have</b>: past conditional ('would have + past participle') expresses an unrealized past consequence ('nous aurions grillé le régulateur').<br>✘ <b>would had</b>: modals like 'would' must be followed by bare 'have', never past 'had'. <i>We would had burned out the regulator. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect ('will have') refers to future completion rather than a counterfactual past event. <i>We will have burned it out by tomorrow. (future perfect, whereas unrealized past uses 'would have')</i><br>✘ <b>would has</b>: modals never take 'has' across any grammatical person. <i>She would has burned it out. (ungrammatical; 'would' requires bare 'have')</i>"
+      "why": "✔ <b>would have</b>: past conditional ('would have + past participle') expresses an unrealized past consequence ('nous aurions grillé le régulateur').<br>✘ <b>would had</b>: modals like 'would' must be followed by bare 'have', never past 'had'. <i>Without your correction, we would have burned out the voltage regulator.</i><br>✘ <b>will have</b>: future perfect ('will have') refers to future completion rather than a counterfactual past event. <i>We will have finished testing the voltage regulator by tomorrow.</i><br>✘ <b>would has</b>: modals never take 'has' across any grammatical person; always use bare 'have'. <i>She would have burned out the regulator without your help.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0008",
@@ -113,7 +113,7 @@
         "'s",
         "'ve"
       ],
-      "why": "✔ <b>'d</b>: standard contracted form of 'would' ('she'd') followed by bare infinitive 'send' in reported speech.<br>✘ <b>'ll</b>: contracted 'will' does not backshift properly after the past reporting verb 'promised'. <i>She promises she'll send it. (present 'promises' takes 'will', whereas past 'promised' takes 'would')</i><br>✘ <b>'s</b>: contracted 'is/has', which cannot precede the bare infinitive 'send'. <i>She's send us the signed contract. (ungrammatical; 'is/has' cannot precede bare 'send')</i><br>✘ <b>'ve</b>: contracted 'have', which disagrees with singular 'she' and cannot precede bare 'send'. <i>She've send us the signed contract. (wrong number and invalid verb form)</i>"
+      "why": "✔ <b>'d</b>: standard contracted form of 'would' ('she'd') followed by bare infinitive 'send' in reported speech.<br>✘ <b>'ll</b>: contracted 'will' does not backshift properly after the past reporting verb 'promised'. <i>She promises she'll send us the signed contract soon.</i><br>✘ <b>'s</b>: contracted 'is/has' is used with '-ing' or past participles, not bare infinitive 'send'. <i>She's sending us the signed subletting contract today.</i><br>✘ <b>'ve</b>: contracted 'have' disagrees with singular 'she' and cannot precede bare 'send'. <i>We've sent the signed subletting contract to Vienna.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0009",
@@ -125,7 +125,7 @@
         "hadn't",
         "weren't"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses deliberate past refusal ('il a refusé d'accepter').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice rather than past refusal. <i>You shouldn't agree to unrealistic deadlines. (advice, whereas past refusal uses 'wouldn't')</i><br>✘ <b>hadn't</b>: past perfect auxiliary 'hadn't' requires a past participle ('agreed'), not bare 'agree'. <i>The supplier hadn't agreed to it. (cannot precede bare 'agree')</i><br>✘ <b>weren't</b>: plural past 'weren't' disagrees with singular 'the supplier' and cannot precede bare 'agree'. <i>The supplier weren't agree to it. (wrong number and invalid verb combination)</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses deliberate past refusal ('il a refusé d'accepter').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice rather than past refusal. <i>You shouldn't agree to unrealistic lead times.</i><br>✘ <b>hadn't</b>: past perfect auxiliary 'hadn't' requires a past participle ('agreed'), not bare 'agree'. <i>The supplier hadn't agreed to the new terms before the meeting.</i><br>✘ <b>weren't</b>: plural past 'weren't' disagrees with singular 'the supplier' and cannot precede bare 'agree'. <i>The suppliers weren't willing to shorten the lead time.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0010",
@@ -149,7 +149,7 @@
         "won't",
         "shouldn't had"
       ],
-      "why": "✔ <b>wouldn't</b>: negative past conditional ('wouldn't have + past participle') expresses past surprise ('Je ne me serais pas attendu à ce que...').<br>✘ <b>wouldn't had</b>: ungrammatical mix of modal 'wouldn't' and past 'had'. <i>I wouldn't had expected it to be so fast. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>won't</b>: future negative 'won't' clashes with past participle 'expected' in this past reflection. <i>I won't have expected it by tomorrow. (future perfect rather than past conditional reflection)</i><br>✘ <b>shouldn't had</b>: ungrammatical mix of modal 'shouldn't' and past 'had'. <i>I shouldn't had expected it. (ungrammatical; modals require bare 'have')</i>"
+      "why": "✔ <b>wouldn't</b>: negative past conditional ('wouldn't have + past participle') expresses past surprise ('Je ne me serais pas attendu à ce que...').<br>✘ <b>wouldn't had</b>: invalid mix of modal 'wouldn't' and past 'had'; modals require bare 'have'. <i>I wouldn't have expected customs clearance to be so fast.</i><br>✘ <b>won't</b>: future negative 'won't' clashes with past participle 'expected' in this past reflection. <i>I won't expect customs clearance to be that fast next time.</i><br>✘ <b>shouldn't had</b>: invalid mix of modal 'shouldn't' and past 'had'; modals require bare 'have'. <i>I shouldn't have expected a delay in Amsterdam.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0012",
@@ -173,7 +173,7 @@
         "wouldn't have",
         "isn't"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses persistent past refusal by software ('elle ne voulait pas exporter').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice rather than past software failure/refusal. <i>The database shouldn't export raw passwords. (advice/rule, whereas past refusal uses 'wouldn't')</i><br>✘ <b>wouldn't have</b>: cannot precede the bare infinitive 'export' ('wouldn't have export' is ungrammatical). <i>The database wouldn't have export the file. (requires past participle 'exported', not bare 'export')</i><br>✘ <b>isn't</b>: present auxiliary 'isn't' clashes with past 'we set' and cannot precede bare 'export'. <i>The database isn't export the file. (wrong tense and invalid verb combination)</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses persistent past refusal by software ('elle ne voulait pas exporter').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice rather than past software failure/refusal. <i>The database shouldn't export unencrypted user passwords.</i><br>✘ <b>wouldn't have</b>: requires a past participle ('exported'), not the bare infinitive 'export'. <i>The database wouldn't have exported the file without that flag.</i><br>✘ <b>isn't</b>: present auxiliary 'isn't' clashes with past 'we set' and cannot precede bare 'export'. <i>The legacy database isn't exporting the CSV file right now.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0014",
@@ -185,7 +185,7 @@
         "did",
         "had"
       ],
-      "why": "✔ <b>would</b>: inverted past conditional ('would + subject + have + past participle') asks about a counterfactual past duration.<br>✘ <b>will</b>: indicative 'will' expresses future certainty rather than a counterfactual past alternative ('without your script'). <i>How many hours will it have taken by Friday? (future perfect, whereas counterfactual past uses 'would')</i><br>✘ <b>did</b>: auxiliary 'did' cannot combine with 'have taken' ('did... have taken' is ungrammatical). <i>How many hours did it have taken? (invalid auxiliary combination)</i><br>✘ <b>had</b>: past auxiliary 'had' cannot combine with 'have taken' ('had... have taken' is ungrammatical). <i>How many hours had it have taken? (invalid double 'have')</i>"
+      "why": "✔ <b>would</b>: inverted past conditional ('would + subject + have + past participle') asks about a counterfactual past duration.<br>✘ <b>will</b>: indicative 'will' expresses future certainty rather than a counterfactual past alternative ('without your script'). <i>How many hours will the inventory audit take tomorrow?</i><br>✘ <b>did</b>: auxiliary 'did' is used with bare infinitives ('take'), not 'have taken'. <i>How many hours did that manual inventory audit take last week?</i><br>✘ <b>had</b>: past auxiliary 'had' is used with past participles ('taken'), not 'have taken'. <i>How many hours had the team spent on the audit before you wrote the script?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0015",
@@ -209,7 +209,7 @@
         "hasn't",
         "didn't be"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past official refusal ('il a refusé de remettre le colis').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses moral advice rather than an official's past refusal. <i>Officers shouldn't release uninspected cargo. (general rule/advice, whereas past refusal uses 'wouldn't')</i><br>✘ <b>hasn't</b>: present perfect 'hasn't' clashes with past 'asked' and cannot precede bare 'release'. <i>He hasn't release the parcel. (wrong tense and requires 'released')</i><br>✘ <b>didn't be</b>: ungrammatical combination of 'didn't' and bare 'be'. <i>He didn't be release the parcel. (invalid auxiliary combination)</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past official refusal ('il a refusé de remettre le colis').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses moral advice rather than an official's past refusal. <i>Customs officers shouldn't release cargo without a commercial invoice.</i><br>✘ <b>hasn't</b>: present perfect 'hasn't' clashes with past 'asked' and requires past participle 'released'. <i>The customs officer hasn't released the parcel yet.</i><br>✘ <b>didn't be</b>: invalid combination of 'didn't' and bare 'be'; use 'wasn't' for 'be' in the past simple. <i>The commercial invoice wasn't inside the parcel.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0017",
@@ -221,7 +221,7 @@
         "won't",
         "shouldn't had"
       ],
-      "why": "✔ <b>wouldn't</b>: negative past conditional ('wouldn't have + past participle') expresses an unrealized past decision ('je n'aurais pas acheté').<br>✘ <b>wouldn't had</b>: ungrammatical mix of modal 'wouldn't' and past 'had'. <i>I wouldn't had bought that monitor. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>won't</b>: future negative 'won't' clashes with past counterfactual 'if I had noticed'. <i>I won't buy it if I notice a dead pixel. (real future, whereas counterfactual past uses 'wouldn't have')</i><br>✘ <b>shouldn't had</b>: ungrammatical mix of modal 'shouldn't' and past 'had'. <i>I shouldn't had bought it. (ungrammatical; modals require bare 'have')</i>"
+      "why": "✔ <b>wouldn't</b>: negative past conditional ('wouldn't have + past participle') expresses an unrealized past decision ('je n'aurais pas acheté').<br>✘ <b>wouldn't had</b>: invalid mix of modal 'wouldn't' and past 'had'; modals require bare 'have'. <i>I wouldn't have bought that secondhand monitor if I had noticed the dead pixel.</i><br>✘ <b>won't</b>: future negative 'won't' clashes with past counterfactual 'if I had noticed'. <i>I won't buy that monitor if I notice a dead pixel.</i><br>✘ <b>shouldn't had</b>: invalid mix of modal 'shouldn't' and past 'had'; modals require bare 'have'. <i>I shouldn't have bought that secondhand monitor without testing it.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0018",
@@ -245,7 +245,7 @@
         "wouldn't have",
         "wasn't"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses personal past refusal ('je n'ai pas voulu m'en séparer').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice rather than past refusal. <i>You shouldn't part with a reliable camera. (advice, whereas past refusal uses 'wouldn't')</i><br>✘ <b>wouldn't have</b>: cannot precede the bare infinitive 'part' ('wouldn't have part' is ungrammatical). <i>I wouldn't have part with it. (requires past participle 'parted', not bare 'part')</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' cannot precede the bare infinitive 'part'. <i>I wasn't part with it. (ungrammatical; 'wasn't' cannot precede bare 'part')</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses personal past refusal ('je n'ai pas voulu m'en séparer').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice rather than past refusal. <i>You shouldn't part with a reliable camera like that.</i><br>✘ <b>wouldn't have</b>: requires a past participle ('parted'), not the bare infinitive 'part'. <i>I wouldn't have parted with my camera for any price.</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' is used with '-ing' participles or adjectives, not bare infinitive 'part'. <i>I wasn't ready to part with my Canon R6 Mark II.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0020",
@@ -257,7 +257,7 @@
         "Have",
         "Shall"
       ],
-      "why": "✔ <b>Would</b>: inverted modal 'Would + subject + base verb?' politely asks about a preference.<br>✘ <b>Are</b>: auxiliary 'Are' cannot precede the bare infinitive 'prefer'. <i>Are you prefer Monday or Tuesday? (ungrammatical; 'Are' cannot precede bare 'prefer')</i><br>✘ <b>Have</b>: auxiliary 'Have' cannot precede the bare infinitive 'prefer'. <i>Have you prefer Monday or Tuesday? (ungrammatical; 'Have' requires 'preferred')</i><br>✘ <b>Shall</b>: 'Shall' is not used with 'you' in modern English preference questions. <i>Shall you prefer Monday or Tuesday? (archaic/unidiomatic; use 'Would you prefer...?')</i>"
+      "why": "✔ <b>Would</b>: inverted modal 'Would + subject + base verb?' politely asks about a preference.<br>✘ <b>Are</b>: auxiliary 'Are' is used with '-ing' participles or adjectives, not bare infinitive 'prefer'. <i>Are you planning to schedule the handover for Monday?</i><br>✘ <b>Have</b>: auxiliary 'Have' is used with past participles ('preferred'), not bare infinitive 'prefer'. <i>Have you scheduled our Vienna apartment handover yet?</i><br>✘ <b>Shall</b>: 'Shall' is not used with 'you' in modern English preference questions. <i>Shall we schedule our Vienna apartment handover for Monday afternoon?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0021",
@@ -269,7 +269,7 @@
         "did",
         "had"
       ],
-      "why": "✔ <b>would</b>: past conditional ('would have + past participle') expresses a past deduction/counterfactual ('Personne n'aurait deviné').<br>✘ <b>will</b>: indicative future 'will' clashes with the past narrative ('he had stayed up all night'). <i>Nobody will guess tomorrow. (future, whereas past narrative reflection uses 'would have')</i><br>✘ <b>did</b>: auxiliary 'did' cannot combine with 'have guessed' ('Nobody did have guessed' is ungrammatical). <i>Nobody did have guessed it. (invalid auxiliary combination)</i><br>✘ <b>had</b>: past auxiliary 'had' cannot combine with 'have guessed' ('Nobody had have guessed' is ungrammatical). <i>Nobody had have guessed it. (invalid double 'have')</i>"
+      "why": "✔ <b>would</b>: past conditional ('would have + past participle') expresses a past deduction/counterfactual ('Personne n'aurait deviné').<br>✘ <b>will</b>: indicative future 'will' clashes with the past narrative ('he had stayed up all night'). <i>Nobody will guess how hard he worked on this release.</i><br>✘ <b>did</b>: auxiliary 'did' is used with bare infinitives ('guess'), not 'have guessed'. <i>Nobody did guess that he had stayed up all night.</i><br>✘ <b>had</b>: past auxiliary 'had' is used with past participles ('guessed'), not 'have guessed'. <i>Nobody had guessed the truth before the morning stand-up.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0022",
@@ -293,7 +293,7 @@
         "wouldn't have",
         "didn't be"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past physical resistance / refusal ('la grille ne voulait pas s'ouvrir').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice/prohibition rather than a jammed gate refusing to open. <i>The gate shouldn't open while the lift is moving. (safety rule, whereas past physical refusal uses 'wouldn't')</i><br>✘ <b>wouldn't have</b>: cannot precede the bare infinitive 'open' ('wouldn't have open' is ungrammatical). <i>The gate wouldn't have open. (requires past participle 'opened', not bare 'open')</i><br>✘ <b>didn't be</b>: ungrammatical combination of 'didn't' and bare 'be'. <i>The gate didn't be open. (invalid auxiliary combination)</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past physical resistance / refusal ('la grille ne voulait pas s'ouvrir').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice/prohibition rather than a jammed gate refusing to open. <i>The freight elevator gate shouldn't open while the lift is moving.</i><br>✘ <b>wouldn't have</b>: requires a past participle ('opened'), not the bare infinitive 'open'. <i>The jammed steel gate wouldn't have opened without a crowbar.</i><br>✘ <b>didn't be</b>: invalid combination of 'didn't' and bare 'be'; use 'wasn't' for 'be' in the past simple. <i>The freight elevator gate wasn't open when we arrived.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0024",
@@ -305,7 +305,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>would</b>: past conditional ('would + adverb + have + past participle') expresses an unrealized past outcome.<br>✘ <b>will</b>: indicative future 'will' clashes with the past counterfactual 'if... had been higher'. <i>She will accept it if the allowance is higher. (real future, whereas counterfactual past uses 'would')</i><br>✘ <b>has</b>: present perfect 'has' cannot follow 'She... have accepted' ('She has certainly have accepted' is ungrammatical). <i>She has certainly have accepted it. (invalid double auxiliary)</i><br>✘ <b>had</b>: past auxiliary 'had' cannot precede 'certainly have accepted'. <i>She had certainly have accepted it. (invalid double 'have')</i>"
+      "why": "✔ <b>would</b>: past conditional ('would + adverb + have + past participle') expresses an unrealized past outcome.<br>✘ <b>will</b>: indicative future 'will' clashes with the past counterfactual 'if... had been higher'. <i>She will certainly accept the offer if the allowance is higher.</i><br>✘ <b>has</b>: present perfect 'has' is used with past participles ('accepted'), not 'have accepted'. <i>She has certainly accepted the internship offer in Munich.</i><br>✘ <b>had</b>: past auxiliary 'had' is used with past participles ('accepted'), not 'have accepted'. <i>She had already accepted another offer before Munich replied.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0025",
@@ -329,7 +329,7 @@
         "hasn't",
         "wasn't"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses stubborn past refusal ('il n'a toujours pas voulu céder').<br>✘ <b>shouldn't</b>: 'shouldn't' gives advice rather than describing past refusal. <i>Landlords shouldn't withhold deposits unfairly. (advice/rule, whereas past refusal uses 'wouldn't')</i><br>✘ <b>hasn't</b>: present perfect 'hasn't' clashes with past 'offered' and cannot precede bare 'budge'. <i>He hasn't budge on the deposit. (wrong tense and requires 'budged')</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' cannot precede the bare infinitive 'budge'. <i>He wasn't budge on the deposit. (ungrammatical; 'wasn't' cannot precede bare 'budge')</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses stubborn past refusal ('il n'a toujours pas voulu céder').<br>✘ <b>shouldn't</b>: 'shouldn't' gives advice rather than describing past refusal. <i>Landlords shouldn't withhold security deposits without valid receipts.</i><br>✘ <b>hasn't</b>: present perfect 'hasn't' clashes with past 'offered' and requires past participle 'budged'. <i>The landlord still hasn't budged on the security deposit.</i><br>✘ <b>wasn't</b>: auxiliary 'wasn't' is used with '-ing' participles or adjectives, not bare infinitive 'budge'. <i>The landlord wasn't willing to budge on the security deposit.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0027",
@@ -341,7 +341,7 @@
         "will have",
         "would has"
       ],
-      "why": "✔ <b>would have</b>: past conditional ('would have + past participle') expresses an unrealized past failure.<br>✘ <b>would had</b>: ungrammatical mix of modal 'would' and past 'had'. <i>The recorder would had died halfway through. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect ('will have') refers to future completion rather than a counterfactual past event. <i>The battery will have died by 8:00 p.m. (future perfect, whereas counterfactual past uses 'would have')</i><br>✘ <b>would has</b>: modals never take 'has' even with singular subjects. <i>The recorder would has died. (ungrammatical; 'would' requires bare 'have')</i>"
+      "why": "✔ <b>would have</b>: past conditional ('would have + past participle') expresses an unrealized past failure.<br>✘ <b>would had</b>: invalid mix of modal 'would' and past 'had'; modals require bare 'have'. <i>Without that backup battery, our field recorder would have died.</i><br>✘ <b>will have</b>: future perfect ('will have') refers to future completion rather than a counterfactual past event. <i>The field recorder battery will have died by 8:00 p.m.</i><br>✘ <b>would has</b>: modals never take 'has' even with singular subjects; always use bare 'have'. <i>Our field recorder would have died halfway through the interview.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0028",
@@ -353,7 +353,7 @@
         "Have",
         "Did"
       ],
-      "why": "✔ <b>Would</b>: inverted present conditional ('Would + subject + be willing...?') makes a polite hypothetical inquiry.<br>✘ <b>Are</b>: while 'Are you willing...?' is direct, 'Would you be willing...?' is the present conditional form matching 'be'. <i>Are you willing to co-present? (missing 'be' here; 'Would you be willing...?' is the conditional form)</i><br>✘ <b>Have</b>: auxiliary 'Have' cannot precede bare 'be' ('Have you be' is ungrammatical). <i>Have you be willing to co-present? (ungrammatical; 'Have' requires 'been')</i><br>✘ <b>Did</b>: past simple 'Did' cannot precede bare 'be' ('Did you be' is ungrammatical). <i>Did you be willing to co-present? (ungrammatical; 'be' does not take 'did')</i>"
+      "why": "✔ <b>Would</b>: inverted present conditional ('Would + subject + be willing...?') makes a polite hypothetical inquiry.<br>✘ <b>Are</b>: 'Are you willing...?' is direct, whereas 'Would you be willing...?' is the conditional form matching 'be'. <i>Are you willing to co-present the engineering case study next Thursday?</i><br>✘ <b>Have</b>: auxiliary 'Have' is used with past participles ('been'), not bare 'be'. <i>Have you been asked to co-present the engineering case study?</i><br>✘ <b>Did</b>: past simple 'Did' cannot precede bare 'be'; use 'Were' for 'be' in past questions. <i>Were you willing to co-present the case study last week?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0029",
@@ -365,7 +365,7 @@
         "wouldn't have",
         "didn't be"
       ],
-      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past device refusal ('elle ne voulait pas s'appairer').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice/expectation rather than past refusal. <i>It shouldn't pair with unauthorized devices. (rule/advice, whereas past refusal uses 'wouldn't')</i><br>✘ <b>wouldn't have</b>: cannot precede the bare infinitive 'pair' ('wouldn't have pair' is ungrammatical). <i>The clicker wouldn't have pair. (requires past participle 'paired', not bare 'pair')</i><br>✘ <b>didn't be</b>: ungrammatical combination of 'didn't' and bare 'be'. <i>The clicker didn't be pair. (invalid auxiliary combination)</i>"
+      "why": "✔ <b>wouldn't</b>: 'wouldn't + base verb' expresses past device refusal ('elle ne voulait pas s'appairer').<br>✘ <b>shouldn't</b>: 'shouldn't' expresses advice/expectation rather than past refusal. <i>The wireless clicker shouldn't pair with unauthorized laptops.</i><br>✘ <b>wouldn't have</b>: requires a past participle ('paired'), not the bare infinitive 'pair'. <i>The clicker wouldn't have paired without the USB receiver.</i><br>✘ <b>didn't be</b>: invalid combination of 'didn't' and bare 'be'; use 'wasn't' for 'be' in the past simple. <i>The wireless clicker wasn't paired with the classroom MacBook.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0030",
@@ -413,7 +413,7 @@
         "will be",
         "would be"
       ],
-      "why": "✔ <b>is</b>: standard grammar rule: in a Type 1 'if'-clause ('... we'll immediately notify'), use the PRESENT SIMPLE ('is'), NEVER 'will be' or 'is going to be'.<br>✘ <b>is going to be</b>: 'be going to' is incompatible with 'if' in standard conditional syntax. <i>If it is delayed, we'll notify them. (never use 'be going to' inside an 'if'-clause)</i><br>✘ <b>will be</b>: future 'will' is forbidden inside standard 'if'-clauses; use present simple 'is' instead. <i>If the shipment will be delayed... (ungrammatical; use present 'is' after 'if')</i><br>✘ <b>would be</b>: conditional 'would' belongs in the main clause of Type 2, never inside a Type 1 'if'-clause. <i>If it were delayed, we would notify them. (mismatched with main-clause 'we'll notify')</i>"
+      "why": "✔ <b>is</b>: standard grammar rule: in a Type 1 'if'-clause ('... we'll immediately notify'), use the PRESENT SIMPLE ('is'), NEVER 'will be' or 'is going to be'.<br>✘ <b>is going to be</b>: 'be going to' is incompatible with 'if' in standard conditional syntax. <i>The shipment is going to be delayed at customs tomorrow.</i><br>✘ <b>will be</b>: future 'will' is not used inside standard 'if'-clauses; use present simple 'is' instead. <i>If the shipment is delayed at customs tomorrow, we will notify the client.</i><br>✘ <b>would be</b>: conditional 'would' belongs in the main clause of Type 2, never inside a Type 1 'if'-clause. <i>If the shipment were delayed, we would notify the Vienna client.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0034",
@@ -425,7 +425,7 @@
         "will have",
         "would have"
       ],
-      "why": "✔ <b>had</b>: Type 2 conditional ('If + preterite -> could / would + base') uses the preterite 'had' for an unreal present hypothesis.<br>✘ <b>have</b>: present simple 'have' would require indicative 'can / will' in the main clause rather than hypothetical 'could'. <i>If we have a dual-extruder printer, we can print it. (real Type 1 present, whereas 'could' requires preterite 'had')</i><br>✘ <b>will have</b>: future 'will' is forbidden in 'if'-clauses and clashes with hypothetical 'could'. <i>If we will have a printer... (ungrammatical in 'if'-clauses)</i><br>✘ <b>would have</b>: 'would' is never placed inside the 'if'-clause itself in standard English. <i>If we would have a printer... (ungrammatical; put 'would/could' only in the main clause)</i>"
+      "why": "✔ <b>had</b>: Type 2 conditional ('If + preterite -> could / would + base') uses the preterite 'had' for an unreal present hypothesis.<br>✘ <b>have</b>: present simple 'have' would require indicative 'can / will' in the main clause rather than hypothetical 'could'. <i>If we have a dual-extruder 3D printer, we can print soluble supports.</i><br>✘ <b>will have</b>: future 'will' is not used in 'if'-clauses and clashes with hypothetical 'could'. <i>We will have a dual-extruder 3D printer in the lab next semester.</i><br>✘ <b>would have</b>: 'would' is never placed inside the 'if'-clause itself in standard English. <i>If we had a dual-extruder 3D printer, we would print soluble supports.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0035",
@@ -437,7 +437,7 @@
         "will reverse",
         "reversed"
       ],
-      "why": "✔ <b>reverse</b>: Type 1 conditional ('If + present simple -> will + base verb') expresses a real cause-and-effect warning.<br>✘ <b>are going to reverse</b>: explicitly 'be going to' is incompatible with 'if'; use present simple 'reverse'. <i>If you reverse the polarity, they will burst. ('be going to' is incompatible with 'if')</i><br>✘ <b>will reverse</b>: future 'will' is not used inside standard 'if'-clauses. <i>If you will reverse the polarity... (ungrammatical; use present simple after 'if')</i><br>✘ <b>reversed</b>: preterite 'reversed' would require 'would overheat' in the main clause, clashing with 'will overheat'. <i>If you reversed the polarity, they would burst. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>reverse</b>: Type 1 conditional ('If + present simple -> will + base verb') expresses a real cause-and-effect warning.<br>✘ <b>are going to reverse</b>: 'be going to' is incompatible with 'if'; use present simple 'reverse'. <i>If you reverse the polarity, the capacitors will overheat and burst.</i><br>✘ <b>will reverse</b>: future 'will' is not used inside standard 'if'-clauses. <i>The capacitors will overheat and burst during power-up.</i><br>✘ <b>reversed</b>: preterite 'reversed' would require 'would overheat' in the main clause, clashing with 'will overheat'. <i>If you reversed the polarity, they would overheat and burst.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0036",
@@ -449,7 +449,7 @@
         "will have",
         "would have"
       ],
-      "why": "✔ <b>had</b>: Type 2 conditional ('What would you change... if + preterite') uses preterite 'had' to match 'would change'.<br>✘ <b>have</b>: present simple 'have' clashes with hypothetical 'would change'. <i>What will you change if you have control? (present 'have' requires 'will', not 'would')</i><br>✘ <b>will have</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'would change'. <i>If you will have control... (ungrammatical; use preterite 'had' to match 'would')</i><br>✘ <b>would have</b>: 'would' belongs in the main clause ('What would you change'), never inside the 'if'-clause. <i>If you would have control... (ungrammatical; never put 'would' in the 'if'-clause)</i>"
+      "why": "✔ <b>had</b>: Type 2 conditional ('What would you change... if + preterite') uses preterite 'had' to match 'would change'.<br>✘ <b>have</b>: present simple 'have' clashes with hypothetical 'would change'. <i>What will you change about our thumbnail design if you have full control?</i><br>✘ <b>will have</b>: future 'will' is not used in 'if'-clauses and clashes with 'would change'. <i>You will have full creative control over our next YouTube thumbnail.</i><br>✘ <b>would have</b>: 'would' belongs in the main clause ('What would you change'), never inside the 'if'-clause. <i>If you had full creative control, you would change the thumbnail design.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0037",
@@ -461,7 +461,7 @@
         "will cancel",
         "canceled"
       ],
-      "why": "✔ <b>cancels</b>: Type 1 conditional ('If + present simple -> we'll be rebooked') uses third-person singular present 'cancels'.<br>✘ <b>is going to cancel</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'cancels'. <i>If KLM cancels the flight, we'll be rebooked. ('be going to' is incompatible with 'if')</i><br>✘ <b>will cancel</b>: future 'will' is not used inside standard 'if'-clauses. <i>If KLM will cancel the flight... (ungrammatical; use present simple after 'if')</i><br>✘ <b>canceled</b>: preterite 'canceled' would require 'we'd be rebooked' in the main clause rather than 'we'll'. <i>If KLM canceled the flight, we'd be rebooked. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>cancels</b>: Type 1 conditional ('If + present simple -> we'll be rebooked') uses third-person singular present 'cancels'.<br>✘ <b>is going to cancel</b>: 'be going to' is incompatible with 'if'; use present simple 'cancels'. <i>KLM is going to cancel the morning flight from Lyon if the storm worsens.</i><br>✘ <b>will cancel</b>: future 'will' is not used inside standard 'if'-clauses. <i>KLM will automatically rebook us onto the afternoon departure.</i><br>✘ <b>canceled</b>: preterite 'canceled' would require 'we'd be rebooked' in the main clause rather than 'we'll'. <i>If KLM canceled the morning flight, we'd be rebooked.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0038",
@@ -473,7 +473,7 @@
         "will be",
         "would be"
       ],
-      "why": "✔ <b>were</b>: Type 2 conditional ('If I were... I wouldn't sign') uses the preterite/subjunctive 'were' for hypothetical advice.<br>✘ <b>am</b>: present simple 'am' clashes with hypothetical 'wouldn't sign'. <i>If I am late, I won't sign in. (present 'am' requires 'won't', not 'wouldn't')</i><br>✘ <b>will be</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'wouldn't'. <i>If I will be in your shoes... (ungrammatical; use 'were' to match 'wouldn't')</i><br>✘ <b>would be</b>: 'would' is never placed inside the 'if'-clause in standard English. <i>If I would be in your shoes... (ungrammatical; put 'would' only in the main clause)</i>"
+      "why": "✔ <b>were</b>: Type 2 conditional ('If I were... I wouldn't sign') uses the preterite/subjunctive 'were' for hypothetical advice.<br>✘ <b>am</b>: present simple 'am' clashes with hypothetical 'wouldn't sign'. <i>If I am unsure about a contract, I never sign it right away.</i><br>✘ <b>will be</b>: future 'will' is not used in 'if'-clauses and clashes with 'wouldn't'. <i>I will be in Vienna next week to sign the sublease.</i><br>✘ <b>would be</b>: 'would' is never placed inside the 'if'-clause in standard English. <i>If I were in your shoes, I would be careful with the sublease.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0039",
@@ -485,7 +485,7 @@
         "would have",
         "had"
       ],
-      "why": "✔ <b>will</b>: Type 1 conditional main clause ('will + bare infinitive') paired with present simple 'if the client has...'.<br>✘ <b>would</b>: conditional 'would' requires a preterite in the 'if'-clause ('if the client had...'), clashing with present 'has'. <i>We would finish before noon if the client had it cleared. (present 'has' requires 'will', not 'would')</i><br>✘ <b>would have</b>: 'would have' requires a past participle ('finished') and a Type 3 'if'-clause ('if the client had had...'). <i>We would have finished if he had had it cleared. (Type 3 past perfect, not Type 1 present)</i><br>✘ <b>had</b>: past 'had' cannot precede the bare infinitive 'finish'. <i>We had finish assembling them. (ungrammatical verb combination)</i>"
+      "why": "✔ <b>will</b>: Type 1 conditional main clause ('will + bare infinitive') paired with present simple 'if the client has...'.<br>✘ <b>would</b>: conditional 'would' requires a preterite in the 'if'-clause ('if the client had...'), clashing with present 'has'. <i>We would finish assembling all the shelving units if the client had the room cleared.</i><br>✘ <b>would have</b>: 'would have' requires a past participle ('finished') and a Type 3 'if'-clause ('if the client had had...'). <i>We would have finished before noon if the client had cleared the room.</i><br>✘ <b>had</b>: past 'had' is used with past participles ('finished'), not bare infinitive 'finish'. <i>We had finished assembling all the shelving units before noon.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0040",
@@ -497,7 +497,7 @@
         "will be",
         "would be"
       ],
-      "why": "✔ <b>were</b>: Type 2 conditional ('If + preterite -> would take') describes an unreal present geographic hypothesis.<br>✘ <b>is</b>: present simple 'is' clashes with hypothetical 'would take'. <i>If the lab is closer, commuting will take less time. (present 'is' requires 'will', not 'would')</i><br>✘ <b>will be</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'would take'. <i>If the lab will be closer... (ungrammatical; use 'were' to match 'would')</i><br>✘ <b>would be</b>: 'would' cannot be used inside the 'if'-clause itself. <i>If the lab would be closer... (ungrammatical; put 'would' only in the main clause)</i>"
+      "why": "✔ <b>were</b>: Type 2 conditional ('If + preterite -> would take') describes an unreal present geographic hypothesis.<br>✘ <b>is</b>: present simple 'is' clashes with hypothetical 'would take'. <i>If our laboratory is closer to the metro, commuting will take half the time.</i><br>✘ <b>will be</b>: future 'will' is not used in 'if'-clauses and clashes with 'would take'. <i>Our new laboratory will be much closer to the city center next year.</i><br>✘ <b>would be</b>: 'would' cannot be used inside the 'if'-clause itself. <i>If our laboratory were closer to the city center, commuting would be much easier.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0041",
@@ -509,7 +509,7 @@
         "will leave",
         "left"
       ],
-      "why": "✔ <b>leave</b>: Type 1 conditional ('If + present simple -> won't load') states a real technical consequence.<br>✘ <b>are going to leave</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'leave'. <i>If you leave any errors, it won't load. ('be going to' is incompatible with 'if')</i><br>✘ <b>will leave</b>: future 'will' is not used inside standard 'if'-clauses. <i>If you will leave any errors... (ungrammatical; use present simple after 'if')</i><br>✘ <b>left</b>: preterite 'left' would require 'wouldn't load' in the main clause rather than 'won't load'. <i>If you left errors, it wouldn't load. (preterite requires 'wouldn't', not 'won't')</i>"
+      "why": "✔ <b>leave</b>: Type 1 conditional ('If + present simple -> won't load') states a real technical consequence.<br>✘ <b>are going to leave</b>: 'be going to' is incompatible with 'if'; use present simple 'leave'. <i>If you leave any syntax errors in the JSON file, the web app won't load.</i><br>✘ <b>will leave</b>: future 'will' is not used inside standard 'if'-clauses. <i>The web app will fail to load if the JSON file is invalid.</i><br>✘ <b>left</b>: preterite 'left' would require 'wouldn't load' in the main clause rather than 'won't load'. <i>If you left syntax errors in the file, the web app wouldn't load.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0042",
@@ -521,7 +521,7 @@
         "would have",
         "has"
       ],
-      "why": "✔ <b>would</b>: Type 2 conditional main clause ('would + bare infinitive') paired with preterite 'if she practiced...'.<br>✘ <b>will</b>: indicative 'will' requires present 'if she practices', clashing with preterite 'practiced'. <i>She will speak fluently if she practices. (preterite 'practiced' requires 'would', not 'will')</i><br>✘ <b>would have</b>: 'would have' requires a past participle ('spoken') and Type 3 'if she had practiced'. <i>She would have spoken fluently if she had practiced. (Type 3 past perfect, not Type 2)</i><br>✘ <b>has</b>: auxiliary 'has' cannot precede the bare infinitive 'speak'. <i>She has speak German fluently. (ungrammatical; 'has' requires 'spoken')</i>"
+      "why": "✔ <b>would</b>: Type 2 conditional main clause ('would + bare infinitive') paired with preterite 'if she practiced...'.<br>✘ <b>will</b>: indicative 'will' requires present 'if she practices', clashing with preterite 'practiced'. <i>She will speak German much more fluently if she practices every evening.</i><br>✘ <b>would have</b>: 'would have' requires a past participle ('spoken') and Type 3 'if she had practiced'. <i>She would have spoken German more fluently if she had practiced every evening.</i><br>✘ <b>has</b>: auxiliary 'has' is used with past participles ('spoken'), not bare infinitive 'speak'. <i>She has spoken German with local students in Vienna.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0043",
@@ -533,7 +533,7 @@
         "will be",
         "were"
       ],
-      "why": "✔ <b>is</b>: Type 1 conditional ('If + present simple -> we'll set up') uses present 'is' for a real future condition.<br>✘ <b>is going to be</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'is'. <i>If the weather is clear, we'll shoot. ('be going to' is incompatible with 'if')</i><br>✘ <b>will be</b>: future 'will' is forbidden inside standard 'if'-clauses. <i>If the weather will be clear... (ungrammatical; use present simple after 'if')</i><br>✘ <b>were</b>: preterite 'were' would require 'we'd set up' in the main clause rather than 'we'll set up'. <i>If the weather were clear, we'd shoot. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>is</b>: Type 1 conditional ('If + present simple -> we'll set up') uses present 'is' for a real future condition.<br>✘ <b>is going to be</b>: 'be going to' is incompatible with 'if'; use present simple 'is'. <i>The weather is going to be clear tomorrow evening.</i><br>✘ <b>will be</b>: future 'will' is not used inside standard 'if'-clauses. <i>We will set up the tripod on the balcony tomorrow evening.</i><br>✘ <b>were</b>: preterite 'were' would require 'we'd set up' in the main clause rather than 'we'll set up'. <i>If the weather were clear tonight, we'd set up the tripod.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0044",
@@ -545,7 +545,7 @@
         "will know",
         "would know"
       ],
-      "why": "✔ <b>knew</b>: Type 2 conditional ('If + preterite -> I'd automate') uses preterite 'knew' for a present hypothetical skill.<br>✘ <b>know</b>: present simple 'know' would require 'I'll automate' in the main clause, clashing with 'I'd automate'. <i>If I know how, I'll automate it. (present 'know' requires 'will', not 'would')</i><br>✘ <b>will know</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'I'd automate'. <i>If I will know how... (ungrammatical; use preterite 'knew' to match 'I'd')</i><br>✘ <b>would know</b>: 'would' never appears inside the 'if'-clause in standard English. <i>If I would know how... (ungrammatical; put 'would' only in the main clause)</i>"
+      "why": "✔ <b>knew</b>: Type 2 conditional ('If + preterite -> I'd automate') uses preterite 'knew' for a present hypothetical skill.<br>✘ <b>know</b>: present simple 'know' would require 'I'll automate' in the main clause, clashing with 'I'd automate'. <i>If I know the right API, I'll automate our research workflow.</i><br>✘ <b>will know</b>: future 'will' is not used in 'if'-clauses and clashes with 'I'd automate'. <i>I will know more about Safari extensions after the workshop.</i><br>✘ <b>would know</b>: 'would' never appears inside the 'if'-clause in standard English. <i>If I knew how to write Safari extensions, I would automate our workflow.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0045",
@@ -557,7 +557,7 @@
         "would have",
         "are"
       ],
-      "why": "✔ <b>will</b>: Type 1 conditional main clause ('will + bare infinitive') paired with present simple 'if their first flight takes off...'.<br>✘ <b>would</b>: conditional 'would' requires preterite 'took off' in the 'if'-clause, clashing with present 'takes off'. <i>They would miss it if their flight took off late. (present 'takes off' requires 'will', not 'would')</i><br>✘ <b>would have</b>: 'would have' requires past participle 'missed' and Type 3 'if... had taken off'. <i>They would have missed it if it had taken off late. (Type 3 past perfect, not Type 1)</i><br>✘ <b>are</b>: auxiliary 'are' cannot precede the bare infinitive 'miss'. <i>They are miss their connecting train. (ungrammatical; 'are' cannot precede bare 'miss')</i>"
+      "why": "✔ <b>will</b>: Type 1 conditional main clause ('will + bare infinitive') paired with present simple 'if their first flight takes off...'.<br>✘ <b>would</b>: conditional 'would' requires preterite 'took off' in the 'if'-clause, clashing with present 'takes off'. <i>They would miss their connecting train if their first flight took off late.</i><br>✘ <b>would have</b>: 'would have' requires past participle 'missed' and Type 3 'if... had taken off'. <i>They would have missed their connecting train if their flight had taken off late.</i><br>✘ <b>are</b>: auxiliary 'are' is used with '-ing' participles or adjectives, not bare infinitive 'miss'. <i>They are going to miss their connecting train in Amsterdam.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0046",
@@ -569,7 +569,7 @@
         "will choose",
         "chose"
       ],
-      "why": "✔ <b>choose</b>: Type 1 conditional ('If + present simple -> you'll be able') uses present simple 'choose'.<br>✘ <b>are going to choose</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'choose'. <i>If you choose that model, you'll run it smoothly. ('be going to' is incompatible with 'if')</i><br>✘ <b>will choose</b>: future 'will' is not used inside standard 'if'-clauses. <i>If you will choose that model... (ungrammatical; use present simple after 'if')</i><br>✘ <b>chose</b>: preterite 'chose' would require 'you'd be able' in the main clause rather than 'you'll be able'. <i>If you chose that model, you'd run it smoothly. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>choose</b>: Type 1 conditional ('If + present simple -> you'll be able') uses present simple 'choose'.<br>✘ <b>are going to choose</b>: 'be going to' is incompatible with 'if'; use present simple 'choose'. <i>If you choose a 16 GB MacBook Air, you'll run local LLMs smoothly.</i><br>✘ <b>will choose</b>: future 'will' is not used inside standard 'if'-clauses. <i>You will be able to run quantized local LLMs smoothly.</i><br>✘ <b>chose</b>: preterite 'chose' would require 'you'd be able' in the main clause rather than 'you'll be able'. <i>If you chose a 16 GB MacBook Air, you'd be able to run local LLMs.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0047",
@@ -581,7 +581,7 @@
         "will offer",
         "would offer"
       ],
-      "why": "✔ <b>offered</b>: Type 2 conditional ('If + preterite -> we wouldn't have to pay') expresses an unreal present financial hypothesis.<br>✘ <b>offers</b>: present simple 'offers' would require 'we won't have to pay' in the main clause rather than 'we wouldn't'. <i>If the university offers grants, we won't pay. (present 'offers' requires 'won't', not 'wouldn't')</i><br>✘ <b>will offer</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'wouldn't'. <i>If the university will offer grants... (ungrammatical; use preterite 'offered' to match 'wouldn't')</i><br>✘ <b>would offer</b>: 'would' is never placed inside the 'if'-clause itself. <i>If the university would offer grants... (ungrammatical; put 'would' only in the main clause)</i>"
+      "why": "✔ <b>offered</b>: Type 2 conditional ('If + preterite -> we wouldn't have to pay') expresses an unreal present financial hypothesis.<br>✘ <b>offers</b>: present simple 'offers' would require 'we won't have to pay' in the main clause rather than 'we wouldn't'. <i>If the university offers travel grants, we won't have to pay ourselves.</i><br>✘ <b>will offer</b>: future 'will' is not used in 'if'-clauses and clashes with 'wouldn't'. <i>The university will offer travel grants for exchange students next fall.</i><br>✘ <b>would offer</b>: 'would' is never placed inside the 'if'-clause itself. <i>If the university offered travel grants, we would apply immediately.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0048",
@@ -593,7 +593,7 @@
         "will mount",
         "mounted"
       ],
-      "why": "✔ <b>mount</b>: Type 1 conditional ('If + present simple -> heat transfer will be') states a real physical consequence.<br>✘ <b>are going to mount</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'mount'. <i>If you mount it dry, transfer will be poor. ('be going to' is incompatible with 'if')</i><br>✘ <b>will mount</b>: future 'will' is forbidden in standard 'if'-clauses. <i>If you will mount it without paste... (ungrammatical; use present simple after 'if')</i><br>✘ <b>mounted</b>: preterite 'mounted' would require 'would be terrible' in the main clause rather than 'will be'. <i>If you mounted it dry, transfer would be poor. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>mount</b>: Type 1 conditional ('If + present simple -> heat transfer will be') states a real physical consequence.<br>✘ <b>are going to mount</b>: 'be going to' is incompatible with 'if'; use present simple 'mount'. <i>If you mount that copper heatsink without thermal paste, it will overheat.</i><br>✘ <b>will mount</b>: future 'will' is not used inside standard 'if'-clauses. <i>Heat transfer will be terrible without thermal paste.</i><br>✘ <b>mounted</b>: preterite 'mounted' would require 'would be terrible' in the main clause rather than 'will be'. <i>If you mounted that heatsink without paste, heat transfer would be terrible.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0049",
@@ -605,7 +605,7 @@
         "would have",
         "am"
       ],
-      "why": "✔ <b>would</b>: Type 2 conditional main clause ('would + adverb + bare infinitive') paired with preterite 'if I didn't have...'.<br>✘ <b>will</b>: indicative 'will' requires present 'if I don't have', clashing with preterite 'didn't have'. <i>I will gladly help you if I don't have an exam. (preterite 'didn't have' requires 'would', not 'will')</i><br>✘ <b>would have</b>: 'would have' requires past participle 'helped' and Type 3 'if I hadn't had...'. <i>I would have helped you if I hadn't had an exam. (Type 3 past perfect, not Type 2)</i><br>✘ <b>am</b>: auxiliary 'am' cannot precede the bare infinitive 'help'. <i>I am gladly help you. (ungrammatical; 'am' cannot precede bare 'help')</i>"
+      "why": "✔ <b>would</b>: Type 2 conditional main clause ('would + adverb + bare infinitive') paired with preterite 'if I didn't have...'.<br>✘ <b>will</b>: indicative 'will' requires present 'if I don't have', clashing with preterite 'didn't have'. <i>I will gladly help you assemble the wardrobe if I don't have an exam.</i><br>✘ <b>would have</b>: 'would have' requires past participle 'helped' and Type 3 'if I hadn't had...'. <i>I would have gladly helped you last Saturday if I hadn't had an exam.</i><br>✘ <b>am</b>: auxiliary 'am' is used with '-ing' participles or adjectives, not bare infinitive 'help'. <i>I am happy to help you assemble the IKEA wardrobe.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0050",
@@ -617,7 +617,7 @@
         "will converge",
         "converged"
       ],
-      "why": "✔ <b>converges</b>: Type 1 conditional ('If + present simple -> we'll export') uses third-person singular present 'converges'.<br>✘ <b>is going to converge</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'converges'. <i>If it converges before six, we'll export the plots. ('be going to' is incompatible with 'if')</i><br>✘ <b>will converge</b>: future 'will' is forbidden inside standard 'if'-clauses. <i>If our simulation will converge... (ungrammatical; use present simple after 'if')</i><br>✘ <b>converged</b>: preterite 'converged' would require 'we'd export' in the main clause rather than 'we'll export'. <i>If it converged before six, we'd export them. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>converges</b>: Type 1 conditional ('If + present simple -> we'll export') uses third-person singular present 'converges'.<br>✘ <b>is going to converge</b>: 'be going to' is incompatible with 'if'; use present simple 'converges'. <i>Our acoustic simulation is going to converge before 6:00 p.m.</i><br>✘ <b>will converge</b>: future 'will' is not used inside standard 'if'-clauses. <i>We will export the frequency-response plots tonight.</i><br>✘ <b>converged</b>: preterite 'converged' would require 'we'd export' in the main clause rather than 'we'll export'. <i>If our acoustic simulation converged before 6:00 p.m., we'd export the plots.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0051",
@@ -629,7 +629,7 @@
         "did",
         "has"
       ],
-      "why": "✔ <b>would</b>: Type 2 conditional main clause ('What would happen... if + preterite replaced') asks about a hypothetical engineering change.<br>✘ <b>will</b>: indicative 'will' requires present 'if we replace', clashing with preterite 'replaced'. <i>What will happen if we replace them? (preterite 'replaced' requires 'would', not 'will')</i><br>✘ <b>did</b>: past simple 'What did happen...' asks about a real past event rather than a hypothetical design test. <i>What did happen when we replaced them yesterday? (real past event, not hypothetical)</i><br>✘ <b>has</b>: auxiliary 'has' cannot precede the bare infinitive 'happen'. <i>What has happen to the load? (ungrammatical; 'has' requires 'happened')</i>"
+      "why": "✔ <b>would</b>: Type 2 conditional main clause ('What would happen... if + preterite replaced') asks about a hypothetical engineering change.<br>✘ <b>will</b>: indicative 'will' requires present 'if we replace', clashing with preterite 'replaced'. <i>What will happen to the load distribution if we replace those steel brackets?</i><br>✘ <b>did</b>: past simple 'What did happen...' asks about a real past event rather than a hypothetical design test. <i>What happened to the load distribution when we tested the PLA brackets?</i><br>✘ <b>has</b>: auxiliary 'has' is used with past participles ('happened'), not bare infinitive 'happen'. <i>What has happened to the structural load distribution?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0052",
@@ -641,7 +641,7 @@
         "will share",
         "shared"
       ],
-      "why": "✔ <b>share</b>: Type 1 conditional ('If + present simple -> everyone will see') describes a real workflow result.<br>✘ <b>are going to share</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'share'. <i>If you share the template, everyone will see updates. ('be going to' is incompatible with 'if')</i><br>✘ <b>will share</b>: future 'will' is not used inside standard 'if'-clauses. <i>If you will share the template... (ungrammatical; use present simple after 'if')</i><br>✘ <b>shared</b>: preterite 'shared' would require 'everyone would see' in the main clause rather than 'will see'. <i>If you shared it, everyone would see updates. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>share</b>: Type 1 conditional ('If + present simple -> everyone will see') describes a real workflow result.<br>✘ <b>are going to share</b>: 'be going to' is incompatible with 'if'; use present simple 'share'. <i>If you share the Notion template with your teammates, everyone will see updates.</i><br>✘ <b>will share</b>: future 'will' is not used inside standard 'if'-clauses. <i>Everyone will see live task updates once the database is shared.</i><br>✘ <b>shared</b>: preterite 'shared' would require 'everyone would see' in the main clause rather than 'will see'. <i>If you shared the Notion template, everyone would see live updates.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0053",
@@ -653,7 +653,7 @@
         "will be",
         "would be"
       ],
-      "why": "✔ <b>were</b>: Type 2 conditional ('If there were... fewer students would fly') uses preterite 'were' for a counterfactual present wish.<br>✘ <b>are</b>: present simple 'are' would require indicative 'will fly' in the main clause rather than 'would fly'. <i>If there are more trains, fewer people will fly. (present 'are' requires 'will', not 'would')</i><br>✘ <b>will be</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'would fly'. <i>If there will be more trains... (ungrammatical; use 'were' to match 'would')</i><br>✘ <b>would be</b>: 'would' is never placed inside the 'if'-clause itself. <i>If there would be more trains... (ungrammatical; put 'would' only in the main clause)</i>"
+      "why": "✔ <b>were</b>: Type 2 conditional ('If there were... fewer students would fly') uses preterite 'were' for a counterfactual present wish.<br>✘ <b>are</b>: present simple 'are' would require indicative 'will fly' in the main clause rather than 'would fly'. <i>If there are more direct night trains next year, fewer students will fly.</i><br>✘ <b>will be</b>: future 'will' is not used in 'if'-clauses and clashes with 'would fly'. <i>There will be more direct night trains between Marseille and Vienna soon.</i><br>✘ <b>would be</b>: 'would' is never placed inside the 'if'-clause itself. <i>If there were more direct night trains, traveling by rail would be much easier.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0054",
@@ -665,7 +665,7 @@
         "would have",
         "have"
       ],
-      "why": "✔ <b>will</b>: Type 1 conditional main clause ('will + bare infinitive') paired with present simple 'if you pack...'.<br>✘ <b>would</b>: conditional 'would' requires preterite 'packed' in the 'if'-clause, clashing with present 'pack'. <i>You would save forty euros if you packed lightly. (present 'pack' requires 'will', not 'would')</i><br>✘ <b>would have</b>: 'would have' requires past participle 'saved' and Type 3 'if you had packed...'. <i>You would have saved forty euros if you had packed lightly. (Type 3 past perfect, not Type 1)</i><br>✘ <b>have</b>: auxiliary 'have' cannot precede the bare infinitive 'save'. <i>You have save forty euros. (ungrammatical; 'have' requires 'saved')</i>"
+      "why": "✔ <b>will</b>: Type 1 conditional main clause ('will + bare infinitive') paired with present simple 'if you pack...'.<br>✘ <b>would</b>: conditional 'would' requires preterite 'packed' in the 'if'-clause, clashing with present 'pack'. <i>You would save nearly forty euros if you packed everything into two suitcases.</i><br>✘ <b>would have</b>: 'would have' requires past participle 'saved' and Type 3 'if you had packed...'. <i>You would have saved forty euros if you had packed everything into two suitcases.</i><br>✘ <b>have</b>: auxiliary 'have' is used with past participles ('saved'), not bare infinitive 'save'. <i>You have saved nearly forty euros on baggage fees.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0055",
@@ -677,7 +677,7 @@
         "will approve",
         "approved"
       ],
-      "why": "✔ <b>approves</b>: Type 1 conditional ('If + present simple -> we'll receive') uses present simple 'approves'.<br>✘ <b>is going to approve</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'approves'. <i>If the inspector approves it, we'll get the certificate. ('be going to' is incompatible with 'if')</i><br>✘ <b>will approve</b>: future 'will' is forbidden inside standard 'if'-clauses. <i>If the inspector will approve it... (ungrammatical; use present simple after 'if')</i><br>✘ <b>approved</b>: preterite 'approved' would require 'we'd receive' in the main clause rather than 'we'll receive'. <i>If the inspector approved it, we'd get it. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>approves</b>: Type 1 conditional ('If + present simple -> we'll receive') uses present simple 'approves'.<br>✘ <b>is going to approve</b>: 'be going to' is incompatible with 'if'; use present simple 'approves'. <i>The municipal inspector is going to approve the electrical panel tomorrow.</i><br>✘ <b>will approve</b>: future 'will' is not used inside standard 'if'-clauses. <i>We will receive our compliance certificate tomorrow morning.</i><br>✘ <b>approved</b>: preterite 'approved' would require 'we'd receive' in the main clause rather than 'we'll receive'. <i>If the municipal inspector approved the panel today, we'd receive the certificate.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0056",
@@ -689,7 +689,7 @@
         "will",
         "would"
       ],
-      "why": "✔ <b>could</b>: Type 2 conditional ('If + preterite/modal could -> I wouldn't need') expresses an unreal present ability.<br>✘ <b>can</b>: present modal 'can' would require indicative 'won't need' in the main clause rather than 'wouldn't need'. <i>If I can speak Spanish, I won't need subtitles. (present 'can' requires 'won't', not 'wouldn't')</i><br>✘ <b>will</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'wouldn't need'. <i>If I will speak Spanish... (ungrammatical; use 'could' to match 'wouldn't')</i><br>✘ <b>would</b>: 'would' is never placed inside the 'if'-clause itself. <i>If I would speak Spanish... (ungrammatical; put 'would' only in the main clause)</i>"
+      "why": "✔ <b>could</b>: Type 2 conditional ('If + preterite/modal could -> I wouldn't need') expresses an unreal present ability.<br>✘ <b>can</b>: present modal 'can' would require indicative 'won't need' in the main clause rather than 'wouldn't need'. <i>If I can understand the speaker, I won't need subtitles.</i><br>✘ <b>will</b>: future 'will' is not used in 'if'-clauses and clashes with 'wouldn't need'. <i>I will practice Spanish before our next international seminar.</i><br>✘ <b>would</b>: 'would' is never placed inside the 'if'-clause itself. <i>If I could speak fluent Spanish, I would enjoy the seminar even more.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0057",
@@ -701,7 +701,7 @@
         "will unplug",
         "unplugged"
       ],
-      "why": "✔ <b>unplug</b>: Type 1 conditional ('If + present simple -> you'll corrupt') gives an immediate practical warning.<br>✘ <b>are going to unplug</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'unplug'. <i>If you unplug it now, you'll corrupt the drive. ('be going to' is incompatible with 'if')</i><br>✘ <b>will unplug</b>: future 'will' is not used inside standard 'if'-clauses. <i>If you will unplug that hub... (ungrammatical; use present simple after 'if')</i><br>✘ <b>unplugged</b>: preterite 'unplugged' would require 'you'd corrupt' in the main clause rather than 'you'll corrupt'. <i>If you unplugged it, you'd corrupt the drive. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>unplug</b>: Type 1 conditional ('If + present simple -> you'll corrupt') gives an immediate practical warning.<br>✘ <b>are going to unplug</b>: 'be going to' is incompatible with 'if'; use present simple 'unplug'. <i>If you unplug that USB-C hub too early, you'll corrupt the partition.</i><br>✘ <b>will unplug</b>: future 'will' is not used inside standard 'if'-clauses. <i>You will corrupt the external partition if you disconnect the drive now.</i><br>✘ <b>unplugged</b>: preterite 'unplugged' would require 'you'd corrupt' in the main clause rather than 'you'll corrupt'. <i>If you unplugged that hub right now, you'd corrupt the partition.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0058",
@@ -713,7 +713,7 @@
         "would have",
         "has"
       ],
-      "why": "✔ <b>would</b>: Type 2 conditional main clause ('would + bare infinitive') paired with preterite 'if we offered...'.<br>✘ <b>will</b>: indicative 'will' requires present 'if we offer', clashing with preterite 'offered'. <i>Our service will attract more clients if we offer evening slots. (preterite 'offered' requires 'would', not 'will')</i><br>✘ <b>would have</b>: 'would have' requires past participle 'attracted' and Type 3 'if we had offered...'. <i>It would have attracted more clients if we had offered them. (Type 3 past perfect, not Type 2)</i><br>✘ <b>has</b>: auxiliary 'has' cannot precede the bare infinitive 'attract'. <i>Our service has attract more clients. (ungrammatical; 'has' requires 'attracted')</i>"
+      "why": "✔ <b>would</b>: Type 2 conditional main clause ('would + bare infinitive') paired with preterite 'if we offered...'.<br>✘ <b>will</b>: indicative 'will' requires present 'if we offer', clashing with preterite 'offered'. <i>Our freelance assembly service will attract more clients if we offer evening appointments.</i><br>✘ <b>would have</b>: 'would have' requires past participle 'attracted' and Type 3 'if we had offered...'. <i>Our service would have attracted more clients if we had offered evening appointments.</i><br>✘ <b>has</b>: auxiliary 'has' is used with past participles ('attracted'), not bare infinitive 'attract'. <i>Our freelance assembly service has attracted many new clients this month.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0059",
@@ -725,7 +725,7 @@
         "will be",
         "were"
       ],
-      "why": "✔ <b>is</b>: Type 1 conditional ('If + present simple -> we'll pick up') uses present 'is'.<br>✘ <b>is going to be</b>: grammar rule rule: 'be going to' is incompatible with 'if'; use present simple 'is'. <i>If the bakery is open, we'll buy pastries. ('be going to' is incompatible with 'if')</i><br>✘ <b>will be</b>: future 'will' is forbidden inside standard 'if'-clauses. <i>If the bakery will be open... (ungrammatical; use present simple after 'if')</i><br>✘ <b>were</b>: preterite 'were' would require 'we'd pick up' in the main clause rather than 'we'll pick up'. <i>If the bakery were open, we'd buy pastries. (preterite requires 'would', not 'will')</i>"
+      "why": "✔ <b>is</b>: Type 1 conditional ('If + present simple -> we'll pick up') uses present 'is'.<br>✘ <b>is going to be</b>: 'be going to' is incompatible with 'if'; use present simple 'is'. <i>The bakery across from Gasometer is going to be open on Sundays.</i><br>✘ <b>will be</b>: future 'will' is not used inside standard 'if'-clauses. <i>We will pick up fresh pastries before studying.</i><br>✘ <b>were</b>: preterite 'were' would require 'we'd pick up' in the main clause rather than 'we'll pick up'. <i>If the bakery were open on Sundays, we'd pick up fresh pastries.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0060",
@@ -737,7 +737,7 @@
         "will have",
         "would have"
       ],
-      "why": "✔ <b>had</b>: Type 2 conditional ('If + preterite -> would you extend') matches the hypothetical main clause.<br>✘ <b>have</b>: present simple 'have' would require indicative 'will you extend' rather than 'would you extend'. <i>If you have a chance, which line will you extend? (present 'have' requires 'will', not 'would')</i><br>✘ <b>will have</b>: future 'will' is forbidden in 'if'-clauses and clashes with 'would you extend'. <i>If you will have a chance... (ungrammatical; use preterite 'had' to match 'would')</i><br>✘ <b>would have</b>: 'would' is never placed inside the 'if'-clause itself. <i>If you would have a chance... (ungrammatical; put 'would' only in the main clause)</i>"
+      "why": "✔ <b>had</b>: Type 2 conditional ('If + preterite -> would you extend') matches the hypothetical main clause.<br>✘ <b>have</b>: present simple 'have' would require indicative 'will you extend' rather than 'would you extend'. <i>If you have a chance to redesign the map, which bus line will you extend?</i><br>✘ <b>will have</b>: future 'will' is not used in 'if'-clauses and clashes with 'would you extend'. <i>You will have a chance to present your transit map next week.</i><br>✘ <b>would have</b>: 'would' is never placed inside the 'if'-clause itself. <i>If you had a chance to redesign the map, which line would you extend?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0061",
@@ -749,7 +749,7 @@
         "have",
         "was"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional uses the past perfect ('had + past participle') in the 'if'-clause.<br>✘ <b>would have</b>: 'would have' belongs in the main clause ('I wouldn't have come'), NEVER inside the 'if'-clause in standard English. <i>If I would have known... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>have</b>: present perfect 'have known' clashes with counterfactual past 'wouldn't have come'. <i>If I have known... (present perfect cannot express an unreal past condition)</i><br>✘ <b>was</b>: auxiliary 'was' cannot precede the active past participle 'known' ('If I was known' means 'if people knew me'). <i>If I was known... (wrong auxiliary and meaning)</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional uses the past perfect ('had + past participle') in the 'if'-clause.<br>✘ <b>would have</b>: 'would have' belongs in the main clause ('I wouldn't have come'), NEVER inside the 'if'-clause in standard English. <i>If I had known the library closed early, I would have stayed home.</i><br>✘ <b>have</b>: present perfect 'have known' clashes with counterfactual past 'wouldn't have come'. <i>I have known about the Saturday closing hours for months.</i><br>✘ <b>was</b>: auxiliary 'was' is used for passive ('was known'), not active 'had known'. <i>It was widely known that the campus library closed early on Saturdays.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0062",
@@ -761,7 +761,7 @@
         "won't have",
         "hadn't"
       ],
-      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') paired with past perfect 'If the technicians had calibrated...'.<br>✘ <b>wouldn't had</b>: modals like 'wouldn't' must be followed by bare 'have', never past 'had'. <i>The link wouldn't had dropped packets. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>won't have</b>: future perfect ('won't have') clashes with the counterfactual past 'If... had calibrated'. <i>The link won't have dropped packets by noon. (future perfect, whereas Type 3 past uses 'wouldn't have')</i><br>✘ <b>hadn't</b>: past perfect 'hadn't dropped' belongs in an 'if'-clause, not as the counterfactual result in a Type 3 main clause. <i>If it hadn't dropped packets... (past perfect belongs in the 'if'-clause, not the result clause)</i>"
+      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') paired with past perfect 'If the technicians had calibrated...'.<br>✘ <b>wouldn't had</b>: modals like 'wouldn't' must be followed by bare 'have', never past 'had'. <i>The free-space link wouldn't have dropped packets during the fog test.</i><br>✘ <b>won't have</b>: future perfect ('won't have') clashes with the counterfactual past 'If... had calibrated'. <i>The link won't have dropped any packets by the end of tomorrow's test.</i><br>✘ <b>hadn't</b>: past perfect 'hadn't dropped' belongs in an 'if'-clause, not as the counterfactual result in a Type 3 main clause. <i>If the link hadn't dropped packets, the test would have passed.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0063",
@@ -773,7 +773,7 @@
         "didn't",
         "won't have"
       ],
-      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') expressing an unrealized past consequence.<br>✘ <b>wouldn't had</b>: ungrammatical mix of modal 'wouldn't' and past 'had'. <i>We wouldn't had missed our connection. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>didn't</b>: past simple 'didn't' cannot precede the past participle 'missed' ('We didn't missed' is ungrammatical). <i>We didn't missed our connection. (invalid verb combination)</i><br>✘ <b>won't have</b>: future perfect 'won't have' clashes with past counterfactual 'hadn't been delayed'. <i>We won't have missed it by tomorrow. (future perfect, not Type 3 counterfactual past)</i>"
+      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') expressing an unrealized past consequence.<br>✘ <b>wouldn't had</b>: invalid mix of modal 'wouldn't' and past 'had'; modals require bare 'have'. <i>We wouldn't have missed our KLM connection if the first flight had been on time.</i><br>✘ <b>didn't</b>: past simple 'didn't' is used with bare infinitives ('miss'), not past participle 'missed'. <i>We didn't miss our KLM connection in Amsterdam yesterday.</i><br>✘ <b>won't have</b>: future perfect 'won't have' clashes with past counterfactual 'hadn't been delayed'. <i>We won't have missed our connection if we arrive by 3:00 p.m.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0064",
@@ -785,7 +785,7 @@
         "have",
         "were"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause requires past perfect ('had + past participle' = 'had backed up').<br>✘ <b>would have</b>: 'would have' is forbidden inside the 'if'-clause in standard English. <i>If you would have backed them up... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>have</b>: present perfect 'have backed up' clashes with past counterfactual 'wouldn't have lost'. <i>If you have backed them up... (present perfect cannot form a Type 3 past condition)</i><br>✘ <b>were</b>: auxiliary 'were' cannot precede active past participle 'backed up'. <i>If you were backed up... (wrong auxiliary for active transitive verb)</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause requires past perfect ('had + past participle' = 'had backed up').<br>✘ <b>would have</b>: 'would have' belongs in the main clause, not inside the 'if'-clause in standard English. <i>If you had backed up your assemblies, you would have saved three days of work.</i><br>✘ <b>have</b>: present perfect 'have backed up' clashes with past counterfactual 'wouldn't have lost'. <i>I have backed up all my Fusion 360 assemblies to the cloud.</i><br>✘ <b>were</b>: auxiliary 'were' cannot precede active past participle 'backed up'. <i>All the Fusion 360 assemblies were backed up before the drive failed.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0065",
@@ -797,7 +797,7 @@
         "has",
         "was"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had shut down') to match 'would... have reached'.<br>✘ <b>would have</b>: 'would have' is never used inside the 'if'-clause itself. <i>If the metro line would have shut down... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>has</b>: present perfect 'has shut down' clashes with past counterfactual 'would... have reached'. <i>If the line has shut down... (present perfect clashes with Type 3 'would have reached')</i><br>✘ <b>was</b>: auxiliary 'was' cannot form the active past perfect with 'shut down'. <i>If the line was shut down... (state passive rather than Type 3 active past perfect 'had shut down')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had shut down') to match 'would... have reached'.<br>✘ <b>would have</b>: 'would have' is never used inside the 'if'-clause itself. <i>Alexia would have arrived late if the U3 metro line had shut down.</i><br>✘ <b>has</b>: present perfect 'has shut down' clashes with past counterfactual 'would... have reached'. <i>The U3 metro line has shut down for weekend maintenance.</i><br>✘ <b>was</b>: auxiliary 'was' cannot form the active past perfect with 'shut down'. <i>The U3 metro line was shut down for maintenance last Sunday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0066",
@@ -809,7 +809,7 @@
         "will have",
         "had"
       ],
-      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle' = 'would have been finished') paired with 'If we had ordered...'.<br>✘ <b>would had</b>: ungrammatical mix of modal 'would' and past 'had'. <i>The project would had been finished. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect ('will have') clashes with counterfactual past 'If we had ordered'. <i>It will have been finished by Friday. (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>had</b>: past perfect 'had been finished' belongs in an 'if'-clause rather than the counterfactual main clause. <i>If it had been finished... (past perfect belongs in the 'if'-clause)</i>"
+      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle' = 'would have been finished') paired with 'If we had ordered...'.<br>✘ <b>would had</b>: invalid mix of modal 'would' and past 'had'; modals require bare 'have'. <i>The entire shelving project would have been finished before the weekend.</i><br>✘ <b>will have</b>: future perfect ('will have') clashes with counterfactual past 'If we had ordered'. <i>The shelving project will have been finished by Friday evening.</i><br>✘ <b>had</b>: past perfect 'had been finished' belongs in an 'if'-clause rather than the counterfactual main clause. <i>If the project had been finished earlier, we could have rested.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0067",
@@ -821,7 +821,7 @@
         "would had",
         "will have"
       ],
-      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with negative past perfect 'if she hadn't already signed...'.<br>✘ <b>would has</b>: modals never take 'has', even with third-person singular 'She'. <i>She would has accepted the offer. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>would had</b>: ungrammatical mix of modal 'would' and past 'had'. <i>She would had accepted the offer. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'if she hadn't already signed'. <i>She will have accepted it by tomorrow. (future perfect, not Type 3 counterfactual past)</i>"
+      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with negative past perfect 'if she hadn't already signed...'.<br>✘ <b>would has</b>: modals never take 'has', even with third-person singular 'She'; always use bare 'have'. <i>She would have accepted the summer internship in Marseille.</i><br>✘ <b>would had</b>: invalid mix of modal 'would' and past 'had'; modals require bare 'have'. <i>She would have accepted the offer if she hadn't signed with Eiffage.</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'if she hadn't already signed'. <i>She will have accepted the internship offer by next Monday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0068",
@@ -833,7 +833,7 @@
         "didn't",
         "hasn't"
       ],
-      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't tripped') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' belongs in the main clause, NEVER inside the 'if'-clause. <i>If the fuse wouldn't have tripped... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>didn't</b>: past simple 'didn't' cannot precede past participle 'tripped' ('didn't tripped' is ungrammatical). <i>If the fuse didn't tripped... (invalid verb form)</i><br>✘ <b>hasn't</b>: present perfect 'hasn't tripped' clashes with counterfactual past 'would have caught fire'. <i>If the fuse hasn't tripped... (present perfect clashes with Type 3 main clause)</i>"
+      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't tripped') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' belongs in the main clause, never inside the 'if'-clause. <i>The power supply wouldn't have caught fire if the fuse had tripped.</i><br>✘ <b>didn't</b>: past simple 'didn't' is used with bare infinitives ('trip'), not past participle 'tripped'. <i>The thermal fuse didn't trip during the overload test.</i><br>✘ <b>hasn't</b>: present perfect 'hasn't tripped' clashes with counterfactual past 'would have caught fire'. <i>The thermal fuse hasn't tripped since we replaced the capacitor.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0069",
@@ -845,7 +845,7 @@
         "had",
         "did"
       ],
-      "why": "✔ <b>would</b>: inverted Type 3 main clause ('What would + subject + have + past participle') paired with 'if you had been...'.<br>✘ <b>will</b>: indicative 'will' clashes with past counterfactual 'if you had been'. <i>What will you have done by next week? (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>had</b>: past auxiliary 'had' cannot combine with 'have done' ('What had you have done' is ungrammatical). <i>What had you have done? (invalid double 'have')</i><br>✘ <b>did</b>: auxiliary 'did' cannot combine with 'have done' ('What did you have done' is ungrammatical). <i>What did you have done? (invalid auxiliary combination)</i>"
+      "why": "✔ <b>would</b>: inverted Type 3 main clause ('What would + subject + have + past participle') paired with 'if you had been...'.<br>✘ <b>will</b>: indicative 'will' clashes with past counterfactual 'if you had been'. <i>What will you have accomplished by the end of the festival?</i><br>✘ <b>had</b>: past auxiliary 'had' is used with past participles ('done'), not 'have done'. <i>What had you done before the partnership outreach started?</i><br>✘ <b>did</b>: auxiliary 'did' is used with bare infinitives ('do'), not 'have done'. <i>What did you do differently during the festival's outreach?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0070",
@@ -857,7 +857,7 @@
         "has",
         "was"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had mentioned').<br>✘ <b>would have</b>: 'would have' is forbidden inside the 'if'-clause in standard English. <i>If the seller would have mentioned it... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>has</b>: present perfect 'has mentioned' clashes with past counterfactual 'wouldn't have driven'. <i>If the seller has mentioned it... (present perfect clashes with Type 3 main clause)</i><br>✘ <b>was</b>: auxiliary 'was' cannot precede active past participle 'mentioned'. <i>If the seller was mentioned... (passive meaning 'someone mentioned the seller')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had mentioned').<br>✘ <b>would have</b>: 'would have' belongs in the main clause, not inside the 'if'-clause in standard English. <i>I would have stayed home if the seller had mentioned the scratched viewfinder.</i><br>✘ <b>has</b>: present perfect 'has mentioned' clashes with past counterfactual 'wouldn't have driven'. <i>The seller has mentioned the scratched viewfinder in the updated listing.</i><br>✘ <b>was</b>: auxiliary 'was' is used for passive ('was mentioned'), not active 'had mentioned'. <i>The scratched viewfinder was mentioned in the fine print.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0071",
@@ -869,7 +869,7 @@
         "will have",
         "had"
       ],
-      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle' = 'would have gotten') paired with 'if we had published...'.<br>✘ <b>would had</b>: ungrammatical mix of modal 'would' and past 'had'. <i>The episode would had gotten more views. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect clashes with counterfactual past 'if we had published'. <i>It will have gotten more views by Sunday. (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>had</b>: past perfect 'had gotten' belongs in an 'if'-clause rather than the counterfactual result clause. <i>If it had gotten more views... (past perfect belongs in the 'if'-clause)</i>"
+      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle' = 'would have gotten') paired with 'if we had published...'.<br>✘ <b>would had</b>: invalid mix of modal 'would' and past 'had'; modals require bare 'have'. <i>Our YouTube episode would have gotten twice as many impressions.</i><br>✘ <b>will have</b>: future perfect clashes with counterfactual past 'if we had published'. <i>Our YouTube episode will have gotten ten thousand views by Sunday.</i><br>✘ <b>had</b>: past perfect 'had gotten' belongs in an 'if'-clause rather than the counterfactual result clause. <i>If our episode had gotten more impressions, we would have gained subscribers.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0072",
@@ -881,7 +881,7 @@
         "have",
         "were"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had checked').<br>✘ <b>would have</b>: 'would have' is never placed inside the 'if'-clause in standard English. <i>If we would have checked the radar... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>have</b>: present perfect 'have checked' clashes with counterfactual past 'wouldn't have been caught'. <i>If we have checked the radar... (present perfect clashes with Type 3 main clause)</i><br>✘ <b>were</b>: auxiliary 'were' cannot precede active past participle 'checked'. <i>If we were checked... (passive meaning 'someone checked us')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had checked').<br>✘ <b>would have</b>: 'would have' is never placed inside the 'if'-clause in standard English. <i>We would have stayed in port if we had checked the weather radar.</i><br>✘ <b>have</b>: present perfect 'have checked' clashes with counterfactual past 'wouldn't have been caught'. <i>We have checked the weather radar before every departure this season.</i><br>✘ <b>were</b>: auxiliary 'were' is used for passive ('were checked'), not active 'had checked'. <i>All life jackets were checked before leaving the harbor.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0073",
@@ -893,7 +893,7 @@
         "would had",
         "will have"
       ],
-      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with negative past perfect 'if... hadn't compensated'.<br>✘ <b>would has</b>: modals never take 'has' even with singular 'The prototype drone'. <i>The drone would has crashed. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>would had</b>: ungrammatical mix of modal 'would' and past 'had'. <i>The drone would had crashed. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'hadn't compensated'. <i>The drone will have crashed by then. (future perfect, not Type 3 counterfactual past)</i>"
+      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with negative past perfect 'if... hadn't compensated'.<br>✘ <b>would has</b>: modals never take 'has' even with singular 'The prototype drone'; always use bare 'have'. <i>The prototype drone would have crashed during the wind-tunnel test.</i><br>✘ <b>would had</b>: invalid mix of modal 'would' and past 'had'; modals require bare 'have'. <i>The drone would have crashed without automatic compensation.</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'hadn't compensated'. <i>The drone will have completed twenty test flights by Friday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0074",
@@ -905,7 +905,7 @@
         "have",
         "was"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had realized').<br>✘ <b>would have</b>: 'would have' belongs in the main clause ('I would have packed'), NEVER inside the 'if'-clause. <i>If I would have realized... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>have</b>: present perfect 'have realized' clashes with counterfactual past 'would have packed'. <i>If I have realized... (present perfect clashes with Type 3 main clause)</i><br>✘ <b>was</b>: auxiliary 'was' cannot precede active past participle 'realized'. <i>If I was realized... (ungrammatical passive)</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had realized').<br>✘ <b>would have</b>: 'would have' belongs in the main clause ('I would have packed'), never inside the 'if'-clause. <i>I would have packed lighter suitcases if I had realized how steep the hill was.</i><br>✘ <b>have</b>: present perfect 'have realized' clashes with counterfactual past 'would have packed'. <i>I have realized that traveling light makes city trips much easier.</i><br>✘ <b>was</b>: auxiliary 'was' cannot precede active past participle 'realized'. <i>I was surprised by how steep the cobblestone hill was.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0075",
@@ -917,7 +917,7 @@
         "will have",
         "had"
       ],
-      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with 'if the supplier hadn't delivered...'.<br>✘ <b>would had</b>: ungrammatical mix of modal 'would' and past 'had'. <i>They would had completed it on time. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'hadn't delivered'. <i>They will have completed it by Friday. (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>had</b>: past perfect 'had completed' belongs in an 'if'-clause rather than the counterfactual main clause. <i>If they had completed it... (past perfect belongs in the 'if'-clause)</i>"
+      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with 'if the supplier hadn't delivered...'.<br>✘ <b>would had</b>: invalid mix of modal 'would' and past 'had'; modals require bare 'have'. <i>They would have completed the drywall installation on schedule.</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'hadn't delivered'. <i>They will have completed the drywall installation by next Friday.</i><br>✘ <b>had</b>: past perfect 'had completed' belongs in an 'if'-clause rather than the counterfactual main clause. <i>If they had completed the installation on time, we could have painted today.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0076",
@@ -929,7 +929,7 @@
         "have",
         "were"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had left').<br>✘ <b>would have</b>: 'would have' is forbidden inside the 'if'-clause in standard English. <i>If you would have left it on silent... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>have</b>: present perfect 'have left' clashes with counterfactual past 'wouldn't have rung'. <i>If you have left it on silent... (present perfect clashes with Type 3 main clause)</i><br>✘ <b>were</b>: auxiliary 'were' cannot precede active past participle 'left'. <i>If you were left... (passive meaning 'someone left you behind')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had left').<br>✘ <b>would have</b>: 'would have' belongs in the main clause, not inside the 'if'-clause in standard English. <i>Your iPhone wouldn't have rung if you had left it on silent mode.</i><br>✘ <b>have</b>: present perfect 'have left' clashes with counterfactual past 'wouldn't have rung'. <i>I have left my iPhone on silent mode for the entire lecture.</i><br>✘ <b>were</b>: auxiliary 'were' is used for passive ('were left'), not active 'had left'. <i>Several phones were left in lockers outside the exam room.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0077",
@@ -941,7 +941,7 @@
         "won't",
         "hadn't"
       ],
-      "why": "✔ <b>wouldn't</b>: negative Type 3 main clause ('wouldn't have + past participle') paired with 'if he hadn't called out...'.<br>✘ <b>wouldn't had</b>: ungrammatical mix of modal 'wouldn't' and past 'had'. <i>I wouldn't had recognized him. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>won't</b>: future negative 'won't' clashes with past counterfactual 'if he hadn't called out'. <i>I won't have recognized him by tomorrow. (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>hadn't</b>: past perfect 'hadn't' cannot combine with 'have recognized' ('I hadn't have recognized' is ungrammatical). <i>I hadn't have recognized him. (invalid double 'have')</i>"
+      "why": "✔ <b>wouldn't</b>: negative Type 3 main clause ('wouldn't have + past participle') paired with 'if he hadn't called out...'.<br>✘ <b>wouldn't had</b>: invalid mix of modal 'wouldn't' and past 'had'; modals require bare 'have'. <i>I wouldn't have recognized our former classmate at the station.</i><br>✘ <b>won't</b>: future negative 'won't' clashes with past counterfactual 'if he hadn't called out'. <i>I won't forget his face after seeing him at the station.</i><br>✘ <b>hadn't</b>: past perfect 'hadn't' is used with past participles ('recognized'), not 'have recognized'. <i>I hadn't recognized him until he called out my name.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0078",
@@ -953,7 +953,7 @@
         "has",
         "was"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had been available') to match 'could have spotted'.<br>✘ <b>would have</b>: 'would have' is forbidden inside the 'if'-clause in standard English. <i>If the camera would have been available... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>has</b>: present perfect 'has been' clashes with past time marker 'last week' and counterfactual 'could have spotted'. <i>If the camera has been available... (present perfect clashes with 'last week')</i><br>✘ <b>was</b>: preterite 'was' does not form the required Type 3 past perfect ('had been') with 'could have spotted'. <i>If the camera was available yesterday... (Type 3 counterfactual past requires past perfect 'had been')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had been available') to match 'could have spotted'.<br>✘ <b>would have</b>: 'would have' belongs in the main clause, not inside the 'if'-clause in standard English. <i>We could have spotted the leak if the camera had been available.</i><br>✘ <b>has</b>: present perfect 'has been' clashes with past time marker 'last week' and counterfactual 'could have spotted'. <i>The thermal imaging camera has been available in Lab 2 all morning.</i><br>✘ <b>was</b>: preterite 'was' does not form the required Type 3 past perfect ('had been') with 'could have spotted'. <i>The thermal imaging camera was available for booking yesterday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0079",
@@ -965,7 +965,7 @@
         "had",
         "did"
       ],
-      "why": "✔ <b>would</b>: inverted Type 3 main clause ('Where would + subject + have + past participle') paired with 'if... hadn't offered'.<br>✘ <b>will</b>: indicative 'will' clashes with past counterfactual 'hadn't offered'. <i>Where will you have stored it by June? (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>had</b>: past auxiliary 'had' cannot combine with 'have stored' ('Where had you have stored' is ungrammatical). <i>Where had you have stored it? (invalid double 'have')</i><br>✘ <b>did</b>: auxiliary 'did' cannot combine with 'have stored' ('Where did you have stored' is ungrammatical). <i>Where did you have stored it? (invalid auxiliary combination)</i>"
+      "why": "✔ <b>would</b>: inverted Type 3 main clause ('Where would + subject + have + past participle') paired with 'if... hadn't offered'.<br>✘ <b>will</b>: indicative 'will' clashes with past counterfactual 'hadn't offered'. <i>Where will you store the spare camera gear next semester?</i><br>✘ <b>had</b>: past auxiliary 'had' is used with past participles ('stored'), not 'have stored'. <i>Where had you stored the camera gear before moving to Vienna?</i><br>✘ <b>did</b>: auxiliary 'did' is used with bare infinitives ('store'), not 'have stored'. <i>Where did you store the spare camera gear last winter?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0080",
@@ -977,7 +977,7 @@
         "didn't",
         "haven't"
       ],
-      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't booked') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' belongs in the main clause, NEVER inside the 'if'-clause. <i>If we wouldn't have booked it... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>didn't</b>: past simple 'didn't' cannot precede past participle 'booked' ('didn't booked' is ungrammatical). <i>If we didn't booked it... (invalid verb form)</i><br>✘ <b>haven't</b>: present perfect 'haven't booked' clashes with past counterfactual 'would have been taken'. <i>If we haven't booked it... (present perfect clashes with Type 3 main clause)</i>"
+      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't booked') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' belongs in the main clause, never inside the 'if'-clause. <i>All the apartments would have been taken if we hadn't booked early.</i><br>✘ <b>didn't</b>: past simple 'didn't' is used with bare infinitives ('book'), not past participle 'booked'. <i>We didn't book the studio until we received our acceptance letter.</i><br>✘ <b>haven't</b>: present perfect 'haven't booked' clashes with past counterfactual 'would have been taken'. <i>We haven't booked our return flights yet.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0081",
@@ -989,7 +989,7 @@
         "wouldn't had",
         "won't have"
       ],
-      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') paired with 'if you had run...'.<br>✘ <b>wouldn't has</b>: modals never take 'has', even with singular 'The automated deployment pipeline'. <i>The pipeline wouldn't has failed. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>wouldn't had</b>: ungrammatical mix of modal 'wouldn't' and past 'had'. <i>The pipeline wouldn't had failed. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>won't have</b>: future perfect clashes with past counterfactual 'if you had run'. <i>It won't have failed by tomorrow. (future perfect, not Type 3 counterfactual past)</i>"
+      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') paired with 'if you had run...'.<br>✘ <b>wouldn't has</b>: modals never take 'has', even with singular 'The automated deployment pipeline'. <i>The automated deployment pipeline wouldn't have failed in production.</i><br>✘ <b>wouldn't had</b>: invalid mix of modal 'wouldn't' and past 'had'; modals require bare 'have'. <i>The pipeline wouldn't have failed if you had run the unit tests.</i><br>✘ <b>won't have</b>: future perfect clashes with past counterfactual 'if you had run'. <i>The pipeline won't have finished deploying before 5:00 p.m.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0082",
@@ -1001,7 +1001,7 @@
         "didn't",
         "hasn't"
       ],
-      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't shared') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' is forbidden inside the 'if'-clause in standard English. <i>If the lecturer wouldn't have shared them... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>didn't</b>: past simple 'didn't' cannot precede past participle 'shared' ('didn't shared' is ungrammatical). <i>If the lecturer didn't shared them... (invalid verb form)</i><br>✘ <b>hasn't</b>: present perfect 'hasn't shared' clashes with past counterfactual 'would have been'. <i>If the lecturer hasn't shared them... (present perfect clashes with Type 3 main clause)</i>"
+      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't shared') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' belongs in the main clause, not inside the 'if'-clause in standard English. <i>Studying would have been harder if the lecturer hadn't shared the slides.</i><br>✘ <b>didn't</b>: past simple 'didn't' is used with bare infinitives ('share'), not past participle 'shared'. <i>The lecturer didn't share the annotated PDF slides until Monday.</i><br>✘ <b>hasn't</b>: present perfect 'hasn't shared' clashes with past counterfactual 'would have been'. <i>The lecturer hasn't shared today's annotated slides yet.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0083",
@@ -1013,7 +1013,7 @@
         "won't have",
         "didn't"
       ],
-      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') expressing an unrealized past choice.<br>✘ <b>wouldn't had</b>: ungrammatical mix of modal 'wouldn't' and past 'had'. <i>I wouldn't had bought a new one. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>won't have</b>: future perfect clashes with past counterfactual 'if I had known'. <i>I won't have bought it by Friday. (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>didn't</b>: past simple 'didn't' cannot precede past participle 'bought' ('didn't bought' is ungrammatical). <i>I didn't bought a new one. (invalid verb combination)</i>"
+      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') expressing an unrealized past choice.<br>✘ <b>wouldn't had</b>: invalid mix of modal 'wouldn't' and past 'had'; modals require bare 'have'. <i>I wouldn't have bought a brand-new laptop if I had checked the refurbished store.</i><br>✘ <b>won't have</b>: future perfect clashes with past counterfactual 'if I had known'. <i>I won't have saved enough for a new laptop by Friday.</i><br>✘ <b>didn't</b>: past simple 'didn't' is used with bare infinitives ('buy'), not past participle 'bought'. <i>I didn't buy a brand-new laptop because the refurbished store had M5 models.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0084",
@@ -1025,7 +1025,7 @@
         "has",
         "was"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had rung').<br>✘ <b>would have</b>: 'would have' is never used inside the 'if'-clause itself. <i>If the courier would have rung... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>has</b>: present perfect 'has rung' clashes with past time marker 'yesterday' and 'would have received'. <i>If the courier has rung yesterday... (present perfect clashes with 'yesterday')</i><br>✘ <b>was</b>: auxiliary 'was' cannot precede active past participle 'rung'. <i>If the courier was rung... (passive meaning 'someone called the courier')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had rung').<br>✘ <b>would have</b>: 'would have' is never used inside the 'if'-clause itself. <i>We would have received the package yesterday if the courier had rung the intercom.</i><br>✘ <b>has</b>: present perfect 'has rung' clashes with past time marker 'yesterday' and 'would have received'. <i>The courier has rung the downstairs intercom twice already.</i><br>✘ <b>was</b>: auxiliary 'was' is used for passive, not active past participle 'rung'. <i>The downstairs intercom was rung at 9:00 a.m.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0085",
@@ -1037,7 +1037,7 @@
         "had",
         "did"
       ],
-      "why": "✔ <b>would</b>: inverted Type 3 main clause ('How much time would + subject + have + past participle') paired with 'if we had brought...'.<br>✘ <b>will</b>: indicative 'will' clashes with past counterfactual 'if we had brought'. <i>How much time will we have saved by 5:00 p.m.? (future perfect, not Type 3 counterfactual past)</i><br>✘ <b>had</b>: past auxiliary 'had' cannot combine with 'have saved' ('had we have saved' is ungrammatical). <i>How much time had we have saved? (invalid double 'have')</i><br>✘ <b>did</b>: auxiliary 'did' cannot combine with 'have saved' ('did we have saved' is ungrammatical). <i>How much time did we have saved? (invalid auxiliary combination)</i>"
+      "why": "✔ <b>would</b>: inverted Type 3 main clause ('How much time would + subject + have + past participle') paired with 'if we had brought...'.<br>✘ <b>will</b>: indicative 'will' clashes with past counterfactual 'if we had brought'. <i>How much time will we save if we bring the cordless impact driver?</i><br>✘ <b>had</b>: past auxiliary 'had' is used with past participles ('saved'), not 'have saved'. <i>How much time had we saved before the battery ran out?</i><br>✘ <b>did</b>: auxiliary 'did' is used with bare infinitives ('save'), not 'have saved'. <i>How much time did we save on site yesterday?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0086",
@@ -1049,7 +1049,7 @@
         "didn't",
         "haven't"
       ],
-      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't underestimated') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' is forbidden inside the 'if'-clause in standard English. <i>If our team wouldn't have underestimated it... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>didn't</b>: past simple 'didn't' cannot precede past participle 'underestimated' ('didn't underestimated' is ungrammatical). <i>If our team didn't underestimated it... (invalid verb form)</i><br>✘ <b>haven't</b>: present perfect 'haven't underestimated' clashes with past counterfactual 'would have passed'. <i>If our team haven't underestimated it... (present perfect clashes with Type 3 main clause)</i>"
+      "why": "✔ <b>hadn't</b>: negative past perfect ('hadn't + past participle' = 'hadn't underestimated') in a Type 3 'if'-clause.<br>✘ <b>wouldn't have</b>: 'wouldn't have' belongs in the main clause, not inside the 'if'-clause in standard English. <i>Our optical link budget would have passed if we hadn't underestimated the loss.</i><br>✘ <b>didn't</b>: past simple 'didn't' is used with bare infinitives ('underestimate'), not past participle 'underestimated'. <i>Our team didn't underestimate the atmospheric turbulence loss.</i><br>✘ <b>haven't</b>: present perfect 'haven't underestimated' clashes with past counterfactual 'would have passed'. <i>We haven't underestimated the turbulence loss in this new model.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0087",
@@ -1061,7 +1061,7 @@
         "would had",
         "will have"
       ],
-      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with 'if they hadn't... booked'.<br>✘ <b>would has</b>: modals never take 'has', even with singular 'She'. <i>She would has enjoyed it more. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>would had</b>: ungrammatical mix of modal 'would' and past 'had'. <i>She would had enjoyed it more. (ungrammatical; 'would' requires bare 'have')</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'if they hadn't booked'. <i>She will have enjoyed it by tonight. (future perfect, not Type 3 counterfactual past)</i>"
+      "why": "✔ <b>would have</b>: Type 3 conditional main clause ('would have + past participle') paired with 'if they hadn't... booked'.<br>✘ <b>would has</b>: modals never take 'has', even with singular 'She'; always use bare 'have'. <i>She would have enjoyed the Pathé screening much more.</i><br>✘ <b>would had</b>: invalid mix of modal 'would' and past 'had'; modals require bare 'have'. <i>She would have enjoyed the screening if they had booked better seats.</i><br>✘ <b>will have</b>: future perfect clashes with past counterfactual 'if they hadn't booked'. <i>She will have watched the whole trilogy by Sunday.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0088",
@@ -1073,7 +1073,7 @@
         "have",
         "were"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had told').<br>✘ <b>would have</b>: 'would have' belongs in the main clause ('I would have cleared'), NEVER inside the 'if'-clause. <i>If you would have told me... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>have</b>: present perfect 'have told' clashes with past counterfactual 'would have cleared'. <i>If you have told me... (present perfect clashes with Type 3 main clause)</i><br>✘ <b>were</b>: auxiliary 'were' cannot precede active past participle 'told' without changing to passive ('if you were told'). <i>If you were told me... (ungrammatical with direct object 'me')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had told').<br>✘ <b>would have</b>: 'would have' belongs in the main clause ('I would have cleared'), never inside the 'if'-clause. <i>I would have cleared my morning schedule if you had told me.</i><br>✘ <b>have</b>: present perfect 'have told' clashes with past counterfactual 'would have cleared'. <i>I have told him that I need a ride to the station tomorrow.</i><br>✘ <b>were</b>: auxiliary 'were' is used for passive ('if you were told'), not active 'had told' with direct object 'me'. <i>If you were told to arrive early, you should leave now.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0089",
@@ -1085,7 +1085,7 @@
         "wouldn't had",
         "won't have"
       ],
-      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') paired with 'if we had used...'.<br>✘ <b>wouldn't has</b>: modals never take 'has', even with singular 'The acoustic panel'. <i>The panel wouldn't has fallen. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>wouldn't had</b>: ungrammatical mix of modal 'wouldn't' and past 'had'. <i>The panel wouldn't had fallen. (ungrammatical; 'wouldn't' requires bare 'have')</i><br>✘ <b>won't have</b>: future perfect clashes with past counterfactual 'if we had used'. <i>The panel won't have fallen by tomorrow. (future perfect, not Type 3 counterfactual past)</i>"
+      "why": "✔ <b>wouldn't have</b>: Type 3 conditional main clause ('wouldn't have + past participle') paired with 'if we had used...'.<br>✘ <b>wouldn't has</b>: modals never take 'has', even with singular 'The acoustic panel'; always use bare 'have'. <i>The acoustic panel wouldn't have fallen off the drywall.</i><br>✘ <b>wouldn't had</b>: invalid mix of modal 'wouldn't' and past 'had'; modals require bare 'have'. <i>The panel wouldn't have fallen if we had used toggle anchors.</i><br>✘ <b>won't have</b>: future perfect clashes with past counterfactual 'if we had used'. <i>The drywall won't have dried completely before tomorrow morning.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0090",
@@ -1097,7 +1097,7 @@
         "have",
         "was"
       ],
-      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had seen').<br>✘ <b>would have</b>: 'would have' is forbidden inside the 'if'-clause in standard English. <i>If I would have seen that warning... (ungrammatical; never put 'would have' in the 'if'-clause)</i><br>✘ <b>have</b>: present perfect 'have seen' clashes with past counterfactual 'wouldn't have overwritten'. <i>If I have seen that warning... (present perfect clashes with Type 3 main clause)</i><br>✘ <b>was</b>: auxiliary 'was' cannot precede active past participle 'seen'. <i>If I was seen... (passive meaning 'someone saw me')</i>"
+      "why": "✔ <b>had</b>: Type 3 conditional 'if'-clause uses past perfect ('had + past participle' = 'had seen').<br>✘ <b>would have</b>: 'would have' belongs in the main clause, not inside the 'if'-clause in standard English. <i>I wouldn't have overwritten the config file if I had seen the warning.</i><br>✘ <b>have</b>: present perfect 'have seen' clashes with past counterfactual 'wouldn't have overwritten'. <i>I have seen that warning message on the terminal before.</i><br>✘ <b>was</b>: auxiliary 'was' is used for passive ('was seen'), not active 'had seen'. <i>The warning message was seen by the lead developer.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0091",
@@ -1121,7 +1121,7 @@
         "Should",
         "Would"
       ],
-      "why": "✔ <b>Had</b>: formal 'if'-omission in Type 3 conditionals inverts 'Had + subject + past participle'.<br>✘ <b>Have</b>: 'Have I known...' forms a present perfect question rather than a counterfactual past conditional replacing 'If I had known...'. <i>Have I known him long? (present perfect question, not counterfactual past inversion)</i><br>✘ <b>Should</b>: 'Should I known...' is ungrammatical because modal 'Should' cannot precede past participle 'known'. <i>Should I known... (ungrammatical; 'Should' requires bare 'know', not 'known')</i><br>✘ <b>Would</b>: 'Would I known...' is ungrammatical; 'Would' never inverts to replace 'If I had...'. <i>Would I known... (ungrammatical; Type 3 inversion uses 'Had')</i>"
+      "why": "✔ <b>Had</b>: formal 'if'-omission in Type 3 conditionals inverts 'Had + subject + past participle'.<br>✘ <b>Have</b>: 'Have I known...' forms a present perfect question rather than a counterfactual past conditional. <i>Have I known you long enough to ask a favor?</i><br>✘ <b>Should</b>: modal 'Should' requires bare infinitive 'know', not past participle 'known'. <i>Should I book a separate seat reservation for the regional train?</i><br>✘ <b>Would</b>: 'Would' never inverts to replace 'If I had...'; Type 3 inversion uses 'Had'. <i>Would you book a seat reservation in advance?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0093",
@@ -1133,7 +1133,7 @@
         "Had",
         "Would"
       ],
-      "why": "✔ <b>Should</b>: formal conditional inversion ('Should + subject + bare infinitive' = 'If any technical issues should arise / arise...').<br>✘ <b>Will</b>: 'Will any issues arise...' forms a direct yes/no question rather than a conditional clause. <i>Will any issues arise tonight? (direct question, whereas conditional inversion uses 'Should')</i><br>✘ <b>Had</b>: 'Had' cannot precede the bare infinitive 'arise' ('Had any issues arise' is ungrammatical). <i>Had any issues arisen... (requires past participle 'arisen', not bare 'arise')</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion. <i>Would any issues arise... (ungrammatical for conditional inversion; use 'Should')</i>"
+      "why": "✔ <b>Should</b>: formal conditional inversion ('Should + subject + bare infinitive' = 'If any technical issues should arise / arise...').<br>✘ <b>Will</b>: 'Will any issues arise...' forms a direct yes/no question rather than a conditional clause. <i>Will any technical issues arise during tonight's server migration?</i><br>✘ <b>Had</b>: 'Had' requires past participle 'arisen', not bare infinitive 'arise'. <i>Had any technical issues arisen, our engineer would have rolled back the update.</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion; use 'Should'. <i>Would you roll back the update if an issue arose?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0094",
@@ -1145,7 +1145,7 @@
         "Should",
         "Would"
       ],
-      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If the supplier had delivered...').<br>✘ <b>Has</b>: 'Has the supplier delivered...' forms a present perfect question rather than a past counterfactual conditional. <i>Has the supplier delivered them yet? (present perfect question, not Type 3 conditional)</i><br>✘ <b>Should</b>: 'Should' cannot precede the past participle 'delivered' ('Should the supplier delivered' is ungrammatical). <i>Should the supplier deliver them... (requires bare 'deliver', not 'delivered')</i><br>✘ <b>Would</b>: 'Would' cannot precede past participle 'delivered' or replace 'If'. <i>Would the supplier delivered... (ungrammatical; Type 3 inversion uses 'Had')</i>"
+      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If the supplier had delivered...').<br>✘ <b>Has</b>: 'Has the supplier delivered...' forms a present perfect question rather than a past counterfactual conditional. <i>Has the supplier delivered the aluminum enclosures yet?</i><br>✘ <b>Should</b>: 'Should' requires bare infinitive 'deliver', not past participle 'delivered'. <i>Should the supplier deliver the enclosures on Friday, we will start assembly.</i><br>✘ <b>Would</b>: 'Would' cannot precede past participle 'delivered' or replace 'If'. <i>Would we finish assembly over the weekend if they arrived on Friday?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0095",
@@ -1193,7 +1193,7 @@
         "Should",
         "Would"
       ],
-      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If Alexia had submitted...').<br>✘ <b>Has</b>: 'Has Alexia submitted...' forms a present perfect question rather than a counterfactual past conditional. <i>Has Alexia submitted her portfolio? (present perfect question, not Type 3 conditional)</i><br>✘ <b>Should</b>: 'Should' cannot precede past participle 'submitted' ('Should Alexia submitted' is ungrammatical). <i>Should Alexia submit her portfolio... (requires bare 'submit', not 'submitted')</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion. <i>Would Alexia submitted... (ungrammatical; Type 3 inversion uses 'Had')</i>"
+      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If Alexia had submitted...').<br>✘ <b>Has</b>: 'Has Alexia submitted...' forms a present perfect question rather than a counterfactual past conditional. <i>Has Alexia submitted her Parcoursup portfolio yet?</i><br>✘ <b>Should</b>: 'Should' requires bare infinitive 'submit', not past participle 'submitted'. <i>Should Alexia submit her portfolio late, the portal will reject it.</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion; Type 3 inversion uses 'Had'. <i>Would the portal reject a late upload automatically?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0099",
@@ -1229,7 +1229,7 @@
         "Had",
         "Would"
       ],
-      "why": "✔ <b>Should</b>: formal conditional inversion ('Should + subject + bare infinitive' = 'If any questions arise...').<br>✘ <b>Do</b>: 'Do any questions arise...' forms a direct question rather than a formal conditional clause. <i>Do any questions arise during onboarding? (direct question, not conditional inversion)</i><br>✘ <b>Had</b>: 'Had' cannot precede bare 'arise' ('Had any questions arise' is ungrammatical). <i>Had any questions arisen... (requires past participle 'arisen', not bare 'arise')</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion. <i>Would any questions arise... (ungrammatical for conditional inversion; use 'Should')</i>"
+      "why": "✔ <b>Should</b>: formal conditional inversion ('Should + subject + bare infinitive' = 'If any questions arise...').<br>✘ <b>Do</b>: 'Do any questions arise...' forms a direct question rather than a formal conditional clause. <i>Do any questions arise regarding the internship contract clauses?</i><br>✘ <b>Had</b>: 'Had' requires past participle 'arisen', not bare infinitive 'arise'. <i>Had any questions arisen, we would have contacted Human Resources.</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion; use 'Should'. <i>Would you reach out to Human Resources if you had questions?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0102",
@@ -1265,7 +1265,7 @@
         "Should",
         "Would"
       ],
-      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If our flight... had departed...').<br>✘ <b>Has</b>: 'Has our flight departed...' forms a present perfect question rather than a counterfactual past conditional. <i>Has our flight departed yet? (present perfect question, not Type 3 conditional)</i><br>✘ <b>Should</b>: 'Should' cannot precede past participle 'departed' ('Should our flight departed' is ungrammatical). <i>Should our flight depart early... (requires bare 'depart', not 'departed')</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion. <i>Would our flight departed... (ungrammatical; Type 3 inversion uses 'Had')</i>"
+      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If our flight... had departed...').<br>✘ <b>Has</b>: 'Has our flight departed...' forms a present perfect question rather than a counterfactual past conditional. <i>Has our flight from Lyon departed yet?</i><br>✘ <b>Should</b>: 'Should' requires bare infinitive 'depart', not past participle 'departed'. <i>Should our flight depart on time, we will catch the earlier train.</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion; Type 3 inversion uses 'Had'. <i>Would we catch the earlier train if the flight departed on time?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0105",
@@ -1457,7 +1457,7 @@
         "Should",
         "Would"
       ],
-      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If the customs declaration had included...').<br>✘ <b>Has</b>: 'Has the declaration included...' forms a present perfect question rather than a counterfactual past conditional. <i>Has the declaration included them? (present perfect question, not Type 3 conditional)</i><br>✘ <b>Should</b>: 'Should' cannot precede past participle 'included' ('Should the declaration included' is ungrammatical). <i>Should the declaration include them... (requires bare 'include', not 'included')</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion. <i>Would the declaration included... (ungrammatical; Type 3 inversion uses 'Had')</i>"
+      "why": "✔ <b>Had</b>: formal Type 3 conditional inversion ('Had + subject + past participle' = 'If the customs declaration had included...').<br>✘ <b>Has</b>: 'Has the declaration included...' forms a present perfect question rather than a counterfactual past conditional. <i>Has the customs declaration included all the serial numbers?</i><br>✘ <b>Should</b>: 'Should' requires bare infinitive 'include', not past participle 'included'. <i>Should the customs declaration include the serial numbers, it will clear quickly.</i><br>✘ <b>Would</b>: 'Would' cannot replace 'If' in formal conditional inversion; Type 3 inversion uses 'Had'. <i>Would the instruments clear border control immediately?</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0121",
@@ -1469,7 +1469,7 @@
         "Shutting",
         "You shut"
       ],
-      "why": "✔ <b>Shut</b>: use the bare infinitive ('Shut') without a subject.<br>✘ <b>To shut</b>: imperatives never use the 'to'-infinitive. <i>To shut the door behind you. (ungrammatical; imperatives drop 'to')</i><br>✘ <b>Shutting</b>: an '-ing' participle cannot form a standard imperative command. <i>Shutting the door behind you. (sentence fragment, not an imperative)</i><br>✘ <b>You shut</b>: adding 'You' turns the command into a declarative statement describing a habit rather than an imperative. <i>You shut the door every evening. (declarative statement, not an imperative)</i>"
+      "why": "✔ <b>Shut</b>: 2nd-person affirmative imperative uses the bare infinitive ('Shut') without a subject.<br>✘ <b>To shut</b>: imperatives never use the 'to'-infinitive; 'to shut' is used after verbs like 'remember' or 'need'. <i>Remember to shut the cleanroom door behind you.</i><br>✘ <b>Shutting</b>: '-ing' participle used as a gerund or with 'be', not as a standard imperative command. <i>Shutting the cleanroom door keeps dust particles out.</i><br>✘ <b>You shut</b>: adding 'You' turns the command into a declarative statement describing a habit rather than an imperative. <i>You shut the cleanroom door every evening before leaving.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0122",
@@ -1481,7 +1481,7 @@
         "Doesn't",
         "No"
       ],
-      "why": "✔ <b>Don't</b>: use 'Don't + bare infinitive'.<br>✘ <b>Not</b>: bare 'Not' cannot negate a second-person imperative ('Not shut' is ungrammatical). <i>Not shut the window yet. (ungrammatical; negative imperatives require 'Don't')</i><br>✘ <b>Doesn't</b>: third-person singular 'Doesn't' cannot form a second-person imperative. <i>Doesn't shut the window yet. (wrong auxiliary for imperative)</i><br>✘ <b>No</b>: 'No' cannot precede a bare verb ('No shut' is ungrammatical). <i>No shut the window yet. (ungrammatical; use 'Don't shut')</i>"
+      "why": "✔ <b>Don't</b>: 2nd-person negative imperative uses 'Don't + bare infinitive'.<br>✘ <b>Not</b>: bare 'Not' cannot negate a second-person imperative; it is used in infinitive phrases like 'try not to'. <i>Try not to shut the laboratory window yet.</i><br>✘ <b>Doesn't</b>: third-person singular 'Doesn't' is used in declarative present simple, not imperatives. <i>The exhaust fan doesn't clear the soldering fumes quickly enough.</i><br>✘ <b>No</b>: 'No' is used before nouns or '-ing' signs ('No smoking'), not before bare verbs like 'shut'. <i>No soldering is allowed with the window closed.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0123",
@@ -1493,7 +1493,7 @@
         "we go",
         "lets"
       ],
-      "why": "✔ <b>let's</b>: use 'let's + bare infinitive'.<br>✘ <b>let us to</b>: 'let' is followed by a bare infinitive without 'to' ('let us to go' is ungrammatical). <i>Let us to go for a walk. (ungrammatical; never put 'to' after 'let')</i><br>✘ <b>we go</b>: declarative 'we go' states a routine rather than making a first-person plural imperative suggestion. <i>We go for a walk every day. (declarative habit, not an imperative)</i><br>✘ <b>lets</b>: without the apostrophe, 'lets' is the third-person singular verb 'allows' rather than the contraction 'let us'. <i>He lets us go early. ('lets' = allows, whereas 'let's' = let us)</i>"
+      "why": "✔ <b>let's</b>: 1st-person plural imperative uses 'let's + bare infinitive'.<br>✘ <b>let us to</b>: 'let' is always followed by a bare infinitive without 'to'. <i>Let's go for a quick walk outside to clear our heads.</i><br>✘ <b>we go</b>: declarative 'we go' states a routine rather than making a first-person plural imperative suggestion. <i>We go for a quick walk outside every afternoon.</i><br>✘ <b>lets</b>: without the apostrophe, 'lets' is the third-person singular verb 'allows' rather than 'let us'. <i>Our team lead lets us take a short break every afternoon.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0124",
@@ -1505,7 +1505,7 @@
         "Not let's",
         "Lets not"
       ],
-      "why": "✔ <b>Let's</b>: use 'Let's not + bare infinitive'.<br>✘ <b>Don't let's to</b>: ungrammatical because 'to' cannot follow 'let's'. <i>Don't let's to go out tonight. (ungrammatical; remove 'to')</i><br>✘ <b>Not let's</b>: word order is backwards; 'not' comes AFTER 'Let's' ('Let's not go'). <i>Not let's go out tonight. (incorrect word order; use 'Let's not')</i><br>✘ <b>Lets not</b>: missing the required apostrophe in 'Let's' (= 'Let us'). <i>Lets not go out tonight. (missing apostrophe in 'Let's')</i>"
+      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative uses 'Let's not + bare infinitive'.<br>✘ <b>Don't let's to</b>: 'let's' cannot be followed by 'to'; use 'Let's not + bare infinitive'. <i>Let's not go out to eat tonight.</i><br>✘ <b>Not let's</b>: word order is backwards; 'not' comes AFTER 'Let's' ('Let's not go'). <i>Let's not waste the food we have in the fridge.</i><br>✘ <b>Lets not</b>: missing the required apostrophe in 'Let's' (= 'Let us'). <i>Let's not go out to eat tonight.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0125",
@@ -1517,7 +1517,7 @@
         "let to",
         "lets"
       ],
-      "why": "✔ <b>let</b>: go'), use 'let + object pronoun + bare infinitive'.<br>✘ <b>let's</b>: 'let's' means 'let us' (1st-person plural), which clashes with the 3rd-person object 'him'. <i>Let's go for a walk. (1st-person plural 'us', whereas 3rd-person 'him' takes 'let')</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to' ('let him to handle' is ungrammatical). <i>Let him to handle it. (ungrammatical; never put 'to' after 'let')</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject ('He lets him...'); an imperative starts with bare 'let'. <i>She lets him handle it. (declarative sentence, not a 3rd-person imperative)</i>"
+      "why": "✔ <b>let</b>: 3rd-person affirmative imperative uses 'let + object pronoun + bare infinitive'.<br>✘ <b>let's</b>: 'let's' means 'let us' (1st-person plural), which clashes with the 3rd-person object 'him'. <i>Let's calibrate the laser level together.</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to'. <i>Let him handle the alignment on the far wall.</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject ('She lets him...'); an imperative starts with bare 'let'. <i>The supervisor lets him handle the laser alignment.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0126",
@@ -1529,7 +1529,7 @@
         "Let's not",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: go'), use 'Don't let + object + bare infinitive'.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative ('Not let them' is ungrammatical). <i>Not let them touch it. (ungrammatical; negative imperatives require 'Don't')</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', which clashes with the 3rd-person object 'them'. <i>Let's not go there. (1st-person plural 'us', whereas 'them' requires 'Don't let them')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form an imperative. <i>Doesn't let them touch it. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 3rd-person negative imperative uses 'Don't let + object + bare infinitive'.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative; negative imperatives require 'Don't'. <i>Please try not to touch the high-voltage capacitor bank.</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', which clashes with the 3rd-person object 'them'. <i>Let's not touch the capacitor bank until it is discharged.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>The safety protocol doesn't allow anyone near the capacitor bank.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0127",
@@ -1541,7 +1541,7 @@
         "To let",
         "Letting"
       ],
-      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + it/noun + bare infinitive' = 'Let the update finish') meaning 'Laisse la mise à jour se terminer'.<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which cannot take 'the firmware update' as a separate object. <i>Let's finish the update. (1st-person plural 'us', whereas 3rd-person subject takes 'Let')</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>To let the update finish. (ungrammatical; remove 'to')</i><br>✘ <b>Letting</b>: an '-ing' participle cannot form an imperative command. <i>Letting the update finish. (sentence fragment, not an imperative)</i>"
+      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + it/noun + bare infinitive' = 'Let the update finish') meaning 'Laisse la mise à jour se terminer'.<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which cannot take 'the firmware update' as a separate object. <i>Let's finish the firmware update before unplugging the cable.</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>Remember to let the firmware update finish completely.</i><br>✘ <b>Letting</b>: '-ing' participle used as a gerund, not as an imperative command. <i>Letting the firmware update finish prevents file corruption.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0128",
@@ -1553,7 +1553,7 @@
         "No",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: 2nd-person negative imperative ('Don't + bare infinitive') warning someone not to forget.<br>✘ <b>Not</b>: bare 'Not' cannot negate a second-person imperative. <i>Not forget to attach it. (ungrammatical; use 'Don't forget')</i><br>✘ <b>No</b>: 'No' cannot precede a bare verb ('No forget' is ungrammatical). <i>No forget to attach it. (ungrammatical; use 'Don't forget')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form a second-person imperative. <i>Doesn't forget to attach it. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 2nd-person negative imperative ('Don't + bare infinitive') warning someone not to forget.<br>✘ <b>Not</b>: bare 'Not' cannot negate a second-person imperative. <i>Try not to forget the itemized customs invoice.</i><br>✘ <b>No</b>: 'No' is used before nouns or '-ing' forms, not before bare verbs like 'forget'. <i>No packages leave without an itemized customs invoice.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>The shipping clerk doesn't forget to attach the customs invoice.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0129",
@@ -1565,7 +1565,7 @@
         "let's to",
         "we head"
       ],
-      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') proposing a joint action.<br>✘ <b>let</b>: without ''s' ('us'), 'let head' lacks the required pronoun object. <i>Let head toward Gate B12. (missing pronoun; 1st-person plural requires 'let's')</i><br>✘ <b>let's to</b>: 'let's' is followed by a bare infinitive without 'to'. <i>Let's to head toward the gate. (ungrammatical; remove 'to')</i><br>✘ <b>we head</b>: declarative 'we head' describes a habit rather than making an imperative suggestion. <i>We head to Gate B12 every Friday. (declarative habit, not an imperative)</i>"
+      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') proposing a joint action.<br>✘ <b>let</b>: without ''s' ('us'), 'let' needs an object pronoun like 'us' or 'them'. <i>Let us head toward Gate B12 right now.</i><br>✘ <b>let's to</b>: 'let's' is always followed by a bare infinitive without 'to'. <i>Let's head toward Gate B12 right now.</i><br>✘ <b>we head</b>: declarative 'we head' describes a habit rather than making an imperative suggestion. <i>We usually head toward the gate forty minutes before boarding.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0130",
@@ -1577,7 +1577,7 @@
         "Not let's",
         "Lets not"
       ],
-      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive' = 'Ne perdons plus de temps').<br>✘ <b>Don't</b>: 'Don't waste...' is 2nd-person ('Ne perdez pas'), whereas 'our presentation' calls for 1st-person plural 'Let's not'. <i>Don't waste your time. (2nd-person command, whereas 1st-person plural uses 'Let's not')</i><br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Not let's waste time. (incorrect word order; use 'Let's not')</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Lets not waste time. (missing apostrophe in 'Let's')</i>"
+      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive' = 'Ne perdons plus de temps').<br>✘ <b>Don't</b>: 'Don't waste...' is 2nd-person ('Ne perdez pas'), whereas 'our presentation' calls for 1st-person plural 'Let's not'. <i>Don't waste any more time debating font sizes.</i><br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Let's not waste any more time debating font sizes.</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Let's not waste time on minor formatting details.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0131",
@@ -1589,7 +1589,7 @@
         "let to",
         "lets"
       ],
-      "why": "✔ <b>let</b>: 3rd-person affirmative imperative ('let + object pronoun her + bare infinitive take' = 'laisse-la prendre une pause').<br>✘ <b>let's</b>: 'let's' means 'let us', which clashes with the 3rd-person object 'her'. <i>Let's take a coffee break. (1st-person plural 'us', whereas 'her' requires 'let')</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to' ('let her to take' is ungrammatical). <i>Let her to take a break. (ungrammatical; remove 'to' after 'let')</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject ('He lets her...'); imperatives use bare 'let'. <i>He lets her take a break. (declarative sentence, not an imperative)</i>"
+      "why": "✔ <b>let</b>: 3rd-person affirmative imperative ('let + object pronoun her + bare infinitive take' = 'laisse-la prendre une pause').<br>✘ <b>let's</b>: 'let's' means 'let us', which clashes with the 3rd-person object 'her'. <i>Let's take a quiet coffee break before we pack the bags.</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to'. <i>Let her take a quiet coffee break before we pack.</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject ('He lets her...'); imperatives use bare 'let'. <i>He always lets her take a quiet coffee break after editing.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0132",
@@ -1601,7 +1601,7 @@
         "Let's not",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + object + bare infinitive') warning against allowing a dangerous state.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative. <i>Not let the iron sit there. (ungrammatical; use 'Don't let')</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', whereas a direct safety warning to someone uses 'Don't let'. <i>Let's not leave it plugged in. (1st-person plural, whereas direct warning uses 'Don't let')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form an imperative. <i>Doesn't let it sit there. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + object + bare infinitive') warning against allowing a dangerous state.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative; negative imperatives require 'Don't'. <i>Be careful not to leave the soldering iron plugged in.</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', whereas a direct safety warning to someone uses 'Don't let'. <i>Let's not leave the soldering iron unattended on the workbench.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>The lab rule doesn't allow unattended soldering irons.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0133",
@@ -1613,7 +1613,7 @@
         "Keeping",
         "You keep"
       ],
-      "why": "✔ <b>Keep</b>: 2nd-person affirmative imperative using bare infinitive 'Keep' without a subject.<br>✘ <b>To keep</b>: imperatives never use the 'to'-infinitive. <i>To keep your glasses on. (ungrammatical; remove 'to')</i><br>✘ <b>Keeping</b>: an '-ing' participle cannot form an imperative command. <i>Keeping your glasses on. (sentence fragment, not an imperative)</i><br>✘ <b>You keep</b>: adding 'You' turns the command into a declarative statement. <i>You keep your glasses on every day. (declarative statement, not an imperative)</i>"
+      "why": "✔ <b>Keep</b>: 2nd-person affirmative imperative using bare infinitive 'Keep' without a subject.<br>✘ <b>To keep</b>: imperatives never use the 'to'-infinitive. <i>Remember to keep your safety glasses on at all times.</i><br>✘ <b>Keeping</b>: '-ing' participle used as a gerund, not as an imperative command. <i>Keeping your safety glasses on is mandatory in the fabrication lab.</i><br>✘ <b>You keep</b>: adding 'You' turns the command into a declarative statement. <i>You keep your safety glasses on whenever you use the CNC router.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0134",
@@ -1625,7 +1625,7 @@
         "Lets not",
         "Let not us"
       ],
-      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive') matching 'our luggage... while we look'.<br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Not let's leave our luggage. (incorrect word order; use 'Let's not')</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Lets not leave our luggage. (missing apostrophe in 'Let's')</i><br>✘ <b>Let not us</b>: unnatural word order in modern English; use 'Let's not'. <i>Let not us leave our luggage. (archaic/unnatural; use 'Let's not')</i>"
+      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive') matching 'our luggage... while we look'.<br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Let's not leave our luggage unattended in the terminal.</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Let's not leave our luggage unattended while we check the screen.</i><br>✘ <b>Let not us</b>: unnatural word order in modern English; use 'Let's not'. <i>Let's not leave our luggage unattended in the airport.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0135",
@@ -1637,7 +1637,7 @@
         "let to",
         "lets"
       ],
-      "why": "✔ <b>let</b>: 3rd-person affirmative imperative ('let + object pronoun him + bare infinitive leave' = 'laisse-le déposer le colis').<br>✘ <b>let's</b>: 'let's' means 'let us', which clashes with the 3rd-person object 'him'. <i>Let's leave the parcel here. (1st-person plural 'us', whereas 'him' requires 'let')</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to'. <i>Let him to leave the parcel. (ungrammatical; remove 'to' after 'let')</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject; imperatives use bare 'let'. <i>She lets him leave it. (declarative sentence, not an imperative)</i>"
+      "why": "✔ <b>let</b>: 3rd-person affirmative imperative ('let + object pronoun him + bare infinitive leave' = 'laisse-le déposer le colis').<br>✘ <b>let's</b>: 'let's' means 'let us', which clashes with the 3rd-person object 'him'. <i>Let's leave the parcel with the concierge.</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to'. <i>Let him leave the parcel with the concierge.</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject; imperatives use bare 'let'. <i>The building manager lets him leave parcels at reception.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0136",
@@ -1649,7 +1649,7 @@
         "No",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: 2nd-person negative imperative ('Don't + bare infinitive') giving a practical DIY warning.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative. <i>Not overtighten those anchors. (ungrammatical; use 'Don't')</i><br>✘ <b>No</b>: 'No' cannot precede a bare verb ('No overtighten' is ungrammatical). <i>No overtighten those anchors. (ungrammatical; use 'Don't')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form a second-person imperative. <i>Doesn't overtighten those anchors. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 2nd-person negative imperative ('Don't + bare infinitive') giving a practical DIY warning.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative; negative imperatives require 'Don't'. <i>Be careful not to overtighten those drywall anchors.</i><br>✘ <b>No</b>: 'No' is used before nouns or '-ing' forms, not before bare verbs like 'overtighten'. <i>No impact drivers are needed for these plastic anchors.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>A manual screwdriver doesn't strip the plasterboard threads.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0137",
@@ -1661,7 +1661,7 @@
         "let's to",
         "to let's"
       ],
-      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') proposing a joint review.<br>✘ <b>let</b>: without ''s' ('us'), 'let review' lacks the required pronoun object. <i>Let review them together. (missing pronoun; 1st-person plural requires 'let's')</i><br>✘ <b>let's to</b>: 'let's' is followed by a bare infinitive without 'to'. <i>Let's to review them together. (ungrammatical; remove 'to')</i><br>✘ <b>to let's</b>: imperatives never take 'to' before 'let's'. <i>To let's review them together. (ungrammatical; remove 'to')</i>"
+      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') proposing a joint review.<br>✘ <b>let</b>: without ''s' ('us'), 'let' needs an object pronoun like 'us' or 'them'. <i>Let us review the simulation plots together.</i><br>✘ <b>let's to</b>: 'let's' is followed by a bare infinitive without 'to'. <i>Let's review the simulation plots together before sending the report.</i><br>✘ <b>to let's</b>: imperatives never take 'to' before 'let's'. <i>Let's review the plots with our advisor this afternoon.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0138",
@@ -1673,7 +1673,7 @@
         "Let's not",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + object them + bare infinitive rush' = 'Ne les laisse pas te presser').<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative. <i>Not let them rush you. (ungrammatical; use 'Don't let')</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', which clashes with the 3rd-person object 'them'. <i>Let's not rush into signing. (1st-person plural, whereas 'them' requires 'Don't let them')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form an imperative. <i>Doesn't let them rush you. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + object them + bare infinitive rush' = 'Ne les laisse pas te presser').<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative; negative imperatives require 'Don't'. <i>Try not to rush into signing the subletting lease.</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', which clashes with the 3rd-person object 'them'. <i>Let's not rush into signing the subletting lease.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>A reliable agency doesn't rush tenants into signing a lease.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0139",
@@ -1685,7 +1685,7 @@
         "To let",
         "Lets"
       ],
-      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + noun + bare infinitive cure' = 'Laisse la résine durcir').<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which cannot take 'the epoxy' as a separate subject of 'cure'. <i>Let's cure the joint. (1st-person plural 'us', whereas 'the epoxy' takes 'Let')</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>To let the epoxy cure. (ungrammatical; remove 'to')</i><br>✘ <b>Lets</b>: third-person singular 'Lets' requires a subject; imperatives start with bare 'Let'. <i>He lets the epoxy cure. (declarative sentence, not an imperative)</i>"
+      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + noun + bare infinitive cure' = 'Laisse la résine durcir').<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which cannot take 'the epoxy' as a separate subject of 'cure'. <i>Let's wait twenty-four hours before testing the joint.</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>Remember to let the epoxy cure for a full twenty-four hours.</i><br>✘ <b>Lets</b>: third-person singular 'Lets' requires a subject; imperatives start with bare 'Let'. <i>He lets the epoxy cure overnight before applying any load.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0140",
@@ -1697,7 +1697,7 @@
         "Lets not",
         "Don't let's to"
       ],
-      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive' = 'Ne compliquons pas inutilement...').<br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Not let's complicate it. (incorrect word order; use 'Let's not')</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Lets not complicate it. (missing apostrophe in 'Let's')</i><br>✘ <b>Don't let's to</b>: ungrammatical because 'to' cannot follow 'let's'. <i>Don't let's to complicate it. (ungrammatical; remove 'to')</i>"
+      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive' = 'Ne compliquons pas inutilement...').<br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Let's not complicate the database schema unnecessarily.</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Let's not add extra tables to the schema.</i><br>✘ <b>Don't let's to</b>: 'let's' cannot be followed by 'to'; use 'Let's not + bare infinitive'. <i>Let's not complicate the database schema.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0141",
@@ -1709,7 +1709,7 @@
         "Copying",
         "You copy"
       ],
-      "why": "✔ <b>Copy</b>: 2nd-person affirmative imperative using bare infinitive 'Copy' for step-by-step instructions.<br>✘ <b>To copy</b>: imperatives never use the 'to'-infinitive. <i>To copy the files first. (ungrammatical; remove 'to')</i><br>✘ <b>Copying</b>: an '-ing' participle cannot form an imperative command. <i>Copying the files first. (sentence fragment, not an imperative)</i><br>✘ <b>You copy</b>: adding 'You' turns the instruction into a declarative statement. <i>You copy files every night. (declarative statement, not an imperative)</i>"
+      "why": "✔ <b>Copy</b>: 2nd-person affirmative imperative using bare infinitive 'Copy' for step-by-step instructions.<br>✘ <b>To copy</b>: imperatives never use the 'to'-infinitive. <i>Remember to copy the raw camera files onto the SSD first.</i><br>✘ <b>Copying</b>: '-ing' participle used as a gerund, not as an imperative command. <i>Copying the raw camera files first prevents accidental data loss.</i><br>✘ <b>You copy</b>: adding 'You' turns the instruction into a declarative statement. <i>You copy the raw camera files onto the SSD after every shoot.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0142",
@@ -1721,7 +1721,7 @@
         "Let's not",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + noun + bare infinitive get' = 'Ne laisse pas l'humidité entrer').<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative. <i>Not let moisture get inside. (ungrammatical; use 'Don't let')</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', which clashes with the 3rd-person noun 'moisture'. <i>Let's not open the box. (1st-person plural, whereas 'moisture' takes 'Don't let')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form an imperative. <i>Doesn't let moisture get inside. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + noun + bare infinitive get' = 'Ne laisse pas l'humidité entrer').<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative; negative imperatives require 'Don't'. <i>Be careful not to leave the filament dry box open.</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', which clashes with the 3rd-person noun 'moisture'. <i>Let's not open the filament dry box in a humid room.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>A sealed dry box doesn't let moisture reach the filament.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0143",
@@ -1733,7 +1733,7 @@
         "let's to",
         "we get"
       ],
-      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') matching 'our flight... while we can'.<br>✘ <b>let</b>: without ''s' ('us'), 'let get' lacks the required pronoun object. <i>Let get some sleep. (missing pronoun; 1st-person plural requires 'let's')</i><br>✘ <b>let's to</b>: 'let's' is followed by a bare infinitive without 'to'. <i>Let's to get some sleep. (ungrammatical; remove 'to')</i><br>✘ <b>we get</b>: declarative 'we get' states a routine rather than making an imperative suggestion. <i>We get eight hours of sleep every night. (declarative habit, not an imperative)</i>"
+      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') matching 'our flight... while we can'.<br>✘ <b>let</b>: without ''s' ('us'), 'let' needs an object pronoun like 'us'. <i>Let us get some sleep while we can!</i><br>✘ <b>let's to</b>: 'let's' is followed by a bare infinitive without 'to'. <i>Let's get some sleep before our 7:00 a.m. flight!</i><br>✘ <b>we get</b>: declarative 'we get' states a routine rather than making an imperative suggestion. <i>We usually get eight hours of sleep before an early flight.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0144",
@@ -1745,7 +1745,7 @@
         "let to",
         "lets"
       ],
-      "why": "✔ <b>let</b>: 3rd-person affirmative imperative ('let + object pronoun her + bare infinitive clone' = 'laisse-la cloner le dépôt').<br>✘ <b>let's</b>: 'let's' means 'let us', which clashes with the 3rd-person object 'her'. <i>Let's clone the repository. (1st-person plural 'us', whereas 'her' requires 'let')</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to'. <i>Let her to clone it. (ungrammatical; remove 'to' after 'let')</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject; imperatives use bare 'let'. <i>He lets her clone it. (declarative sentence, not an imperative)</i>"
+      "why": "✔ <b>let</b>: 3rd-person affirmative imperative ('let + object pronoun her + bare infinitive clone' = 'laisse-la cloner le dépôt').<br>✘ <b>let's</b>: 'let's' means 'let us', which clashes with the 3rd-person object 'her'. <i>Let's clone the repository onto the lab computer.</i><br>✘ <b>let to</b>: 'let' takes a bare infinitive without 'to'. <i>Let her clone the repository onto her own laptop.</i><br>✘ <b>lets</b>: third-person singular 'lets' requires a subject; imperatives use bare 'let'. <i>The instructor lets her clone the repository for testing.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0145",
@@ -1757,7 +1757,7 @@
         "No",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: 2nd-person negative imperative ('Don't + bare infinitive') giving an urgent technical warning.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative. <i>Not unplug the router yet. (ungrammatical; use 'Don't')</i><br>✘ <b>No</b>: 'No' cannot precede a bare verb ('No unplug' is ungrammatical). <i>No unplug the router yet. (ungrammatical; use 'Don't')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form a second-person imperative. <i>Doesn't unplug the router yet. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 2nd-person negative imperative ('Don't + bare infinitive') giving an urgent technical warning.<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative; negative imperatives require 'Don't'. <i>Be sure not to unplug the router during a firmware update.</i><br>✘ <b>No</b>: 'No' is used before nouns or '-ing' forms, not before bare verbs like 'unplug'. <i>No power interruptions are safe during a firmware update.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>The router doesn't finish updating while the light is blinking amber.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0146",
@@ -1769,7 +1769,7 @@
         "Lets not",
         "Don't let's to"
       ],
-      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive' = 'N'oublions pas de remettre...') matching 'once we finish'.<br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Not let's forget to switch it back. (incorrect word order; use 'Let's not')</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Lets not forget to switch it back. (missing apostrophe in 'Let's')</i><br>✘ <b>Don't let's to</b>: ungrammatical because 'to' cannot follow 'let's'. <i>Don't let's to forget. (ungrammatical; remove 'to')</i>"
+      "why": "✔ <b>Let's</b>: 1st-person plural negative imperative ('Let's not + bare infinitive' = 'N'oublions pas de remettre...') matching 'once we finish'.<br>✘ <b>Not let's</b>: incorrect word order; 'not' must follow 'Let's'. <i>Let's not forget to switch the display resolution back to 16:10.</i><br>✘ <b>Lets not</b>: missing the apostrophe in 'Let's' (= 'Let us'). <i>Let's not forget to reset the macOS display settings.</i><br>✘ <b>Don't let's to</b>: 'let's' cannot be followed by 'to'; use 'Let's not + bare infinitive'. <i>Let's not forget to switch the resolution back.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0147",
@@ -1781,7 +1781,7 @@
         "To let",
         "Lets"
       ],
-      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + noun + bare infinitive ask' = 'Laisse les étudiants poser leurs questions').<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which clashes with the 3rd-person subject 'the students'. <i>Let's ask our questions now. (1st-person plural 'us', whereas 'the students' takes 'Let')</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>To let the students ask questions. (ungrammatical; remove 'to')</i><br>✘ <b>Lets</b>: third-person singular 'Lets' requires a subject; imperatives start with bare 'Let'. <i>She lets the students ask questions. (declarative sentence, not an imperative)</i>"
+      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + noun + bare infinitive ask' = 'Laisse les étudiants poser leurs questions').<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which clashes with the 3rd-person subject 'the students'. <i>Let's answer questions at the end of each section.</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>Plan to let the students ask their questions at the end.</i><br>✘ <b>Lets</b>: third-person singular 'Lets' requires a subject; imperatives start with bare 'Let'. <i>The professor lets the students ask questions after each section.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0148",
@@ -1793,7 +1793,7 @@
         "Let's not",
         "Doesn't"
       ],
-      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + object anyone + bare infinitive enter' = 'Ne laisse personne entrer').<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative. <i>Not let anyone enter. (ungrammatical; use 'Don't let')</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', whereas a direct safety rule uses 'Don't let'. <i>Let's not enter the chamber. (1st-person plural, whereas 'anyone' takes 'Don't let')</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' cannot form an imperative. <i>Doesn't let anyone enter. (wrong auxiliary for imperative)</i>"
+      "why": "✔ <b>Don't</b>: 3rd-person negative imperative ('Don't let + object anyone + bare infinitive enter' = 'Ne laisse personne entrer').<br>✘ <b>Not</b>: bare 'Not' cannot negate an imperative; negative imperatives require 'Don't'. <i>Remind everyone not to enter the acoustic test chamber.</i><br>✘ <b>Let's not</b>: 'Let's not' means 'Let us not', whereas a direct safety rule uses 'Don't let'. <i>Let's not enter the acoustic test chamber during the sweep.</i><br>✘ <b>Doesn't</b>: third-person 'Doesn't' is used in declarative present simple, not imperatives. <i>The safety interlock doesn't let anyone enter during a sweep.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0149",
@@ -1805,7 +1805,7 @@
         "let's to",
         "we grab"
       ],
-      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') matching 'We have...'.<br>✘ <b>let</b>: without ''s' ('us'), 'let grab' lacks the required pronoun object. <i>Let grab two espressos. (missing pronoun; 1st-person plural requires 'let's')</i><br>✘ <b>let's to</b>: 'let's' is followed by a bare infinitive without 'to'. <i>Let's to grab two espressos. (ungrammatical; remove 'to')</i><br>✘ <b>we grab</b>: declarative 'we grab' states a habit rather than making a suggestion. <i>We grab espressos every morning. (declarative habit, not an imperative)</i>"
+      "why": "✔ <b>let's</b>: 1st-person plural affirmative imperative ('let's + bare infinitive') matching 'We have...'.<br>✘ <b>let</b>: without ''s' ('us'), 'let' needs an object pronoun like 'us'. <i>Let us grab two espressos from the machine in the hallway.</i><br>✘ <b>let's to</b>: 'let's' is followed by a bare infinitive without 'to'. <i>Let's grab two espressos before the seminar starts.</i><br>✘ <b>we grab</b>: declarative 'we grab' states a habit rather than making a suggestion. <i>We grab two espressos from the hallway machine every morning.</i>"
     },
     {
       "id": "conditional-if-clauses-imperative_0150",
@@ -1817,7 +1817,7 @@
         "To let",
         "Letting"
       ],
-      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + noun + bare infinitive cool' = 'Laisse le dissipateur refroidir').<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which cannot take 'the aluminum heatsink' as the subject of 'cool'. <i>Let's cool the room down. (1st-person plural 'us', whereas 'the heatsink' takes 'Let')</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>To let the heatsink cool down. (ungrammatical; remove 'to')</i><br>✘ <b>Letting</b>: an '-ing' participle cannot form an imperative command. <i>Letting the heatsink cool down. (sentence fragment, not an imperative)</i>"
+      "why": "✔ <b>Let</b>: 3rd-person affirmative imperative ('Let + noun + bare infinitive cool' = 'Laisse le dissipateur refroidir').<br>✘ <b>Let's</b>: 'Let's' means 'Let us', which cannot take 'the aluminum heatsink' as the subject of 'cool'. <i>Let's wait five minutes before touching the motor housing.</i><br>✘ <b>To let</b>: imperatives never use the 'to'-infinitive. <i>Be sure to let the aluminum heatsink cool down for five minutes.</i><br>✘ <b>Letting</b>: '-ing' participle used as a gerund, not as an imperative command. <i>Letting the heatsink cool down prevents burns.</i>"
     }
   ]
 }

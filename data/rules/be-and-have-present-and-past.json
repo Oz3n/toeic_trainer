@@ -29,7 +29,7 @@
         "are",
         "was"
       ],
-      "why": "✔ <b>am</b>: the first-person singular present form of 'be', matching the subject 'I' and the current timeframe 'this week'.<br>✘ <b>is</b>: the third-person singular present form of 'be', which cannot pair with 'I'. <i>I is responsible for updating the checklist. (subject-verb mismatch with 'I')</i><br>✘ <b>are</b>: the present form used with 'you', 'we', 'they', and plural nouns, not 'I'. <i>I are responsible for updating the checklist. (wrong person/number for 'I')</i><br>✘ <b>was</b>: the past simple singular form of 'be', which conflicts with 'this week' indicating an ongoing present duty. <i>I was responsible for updating the checklist last month. (past tense, wrong timeframe here)</i>"
+      "why": "✔ <b>am</b>: the first-person singular present form of 'be', matching the subject 'I' and the current timeframe 'this week'.<br>✘ <b>is</b>: the third-person singular present form of 'be', which cannot pair with 'I'. <i>She is responsible for updating the checklist this week.</i><br>✘ <b>are</b>: the present form used with 'you', 'we', 'they', and plural nouns, not 'I'. <i>We are responsible for updating the checklist this week.</i><br>✘ <b>was</b>: the past simple singular form of 'be', which conflicts with 'this week' indicating an ongoing present duty. <i>I was responsible for updating the checklist last month.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0002",
@@ -41,7 +41,7 @@
         "am",
         "was"
       ],
-      "why": "✔ <b>are</b>: the present simple form of 'be' required with the second-person pronoun 'you'.<br>✘ <b>is</b>: the third-person singular form of 'be', which never agrees with 'you'. <i>You is welcome to join the briefing. (ungrammatical subject-verb agreement)</i><br>✘ <b>am</b>: the first-person singular form reserved strictly for 'I'. <i>You am welcome to join the briefing. (wrong person; 'am' only goes with 'I')</i><br>✘ <b>was</b>: the past singular form of 'be', which neither agrees with 'you' nor fits a current invitation. <i>You was welcome to join. (ungrammatical; 'you' takes 'were' in the past)</i>"
+      "why": "✔ <b>are</b>: the present simple form of 'be' required with the second-person pronoun 'you'.<br>✘ <b>is</b>: the third-person singular form of 'be', which never agrees with 'you'. <i>He is welcome to join the afternoon briefing.</i><br>✘ <b>am</b>: the first-person singular form reserved strictly for 'I'. <i>I am happy to join the afternoon briefing.</i><br>✘ <b>was</b>: the past singular form of 'be', which neither agrees with 'you' nor fits a current invitation. <i>She was welcome to join the briefing yesterday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0003",
@@ -53,7 +53,7 @@
         "am",
         "were"
       ],
-      "why": "✔ <b>is</b>: the third-person singular present form of 'be', matching singular 'director' and 'currently'.<br>✘ <b>are</b>: the plural present form of 'be', which clashes with the singular subject 'director'. <i>The regional sales director are traveling. (plural verb with a singular subject)</i><br>✘ <b>am</b>: the first-person singular present form, used only with 'I'. <i>The regional sales director am traveling. (wrong person; 'am' is only for 'I')</i><br>✘ <b>were</b>: the past plural/second-person form of 'be', wrong in both number and tense here. <i>The regional sales director were traveling. (wrong number and past tense)</i>"
+      "why": "✔ <b>is</b>: the third-person singular present form of 'be', matching singular 'director' and 'currently'.<br>✘ <b>are</b>: the plural present form of 'be', which clashes with the singular subject 'director'. <i>The regional sales directors are currently traveling in Austria.</i><br>✘ <b>am</b>: the first-person singular present form, used only with 'I'. <i>I am currently traveling in Austria for client meetings.</i><br>✘ <b>were</b>: the past plural/second-person form of 'be', wrong in both number and tense here. <i>The regional sales directors were traveling in Austria last week.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0004",
@@ -65,7 +65,7 @@
         "was",
         "am"
       ],
-      "why": "✔ <b>are</b>: the present plural form of 'be', agreeing with the plural head noun 'reports' for a standing state.<br>✘ <b>is</b>: the present singular form of 'be', which fails to agree with plural 'reports'. <i>All of the reports is stored in the folder. (singular verb with plural subject)</i><br>✘ <b>was</b>: the past singular form of 'be', wrong in both number and tense for a current setup. <i>All of the reports was stored there. (ungrammatical number and past tense)</i><br>✘ <b>am</b>: the first-person singular form of 'be', used exclusively with 'I'. <i>All of the reports am stored there. (wrong person; 'am' only pairs with 'I')</i>"
+      "why": "✔ <b>are</b>: the present plural form of 'be', agreeing with the plural head noun 'reports' for a standing state.<br>✘ <b>is</b>: the present singular form of 'be', which fails to agree with plural 'reports'. <i>The quarterly compliance report is stored in the encrypted folder.</i><br>✘ <b>was</b>: the past singular form of 'be', wrong in both number and tense for a current setup. <i>The report was stored in the encrypted folder last year.</i><br>✘ <b>am</b>: the first-person singular form of 'be', used exclusively with 'I'. <i>I am responsible for storing the compliance reports.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0005",
@@ -77,7 +77,7 @@
         "am",
         "is"
       ],
-      "why": "✔ <b>was</b>: the first-person singular past form of 'be', matching 'I' and the completed past marker 'Yesterday morning'.<br>✘ <b>were</b>: the past form of 'be' for 'you' and plural subjects, which cannot pair with singular 'I' in indicative statements. <i>Yesterday morning, I were in a meeting. (ungrammatical; 'I' takes 'was' in the past simple)</i><br>✘ <b>am</b>: the present simple form of 'be', which clashes with the past time cue 'Yesterday morning'. <i>Yesterday morning, I am in a meeting. (present tense with a past time marker)</i><br>✘ <b>is</b>: the third-person singular present form of 'be', wrong in both person and tense. <i>Yesterday morning, I is in a meeting. (wrong person and wrong tense)</i>"
+      "why": "✔ <b>was</b>: the first-person singular past form of 'be', matching 'I' and the completed past marker 'Yesterday morning'.<br>✘ <b>were</b>: the past form of 'be' for 'you' and plural subjects, which cannot pair with singular 'I' in indicative statements. <i>Yesterday morning, we were in a budget review meeting.</i><br>✘ <b>am</b>: the present simple form of 'be', which clashes with the past time cue 'Yesterday morning'. <i>Right now, I am in a budget review meeting.</i><br>✘ <b>is</b>: the third-person singular present form of 'be', wrong in both person and tense. <i>The finance controller is in a budget review meeting now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0006",
@@ -89,7 +89,7 @@
         "is",
         "are"
       ],
-      "why": "✔ <b>was</b>: the singular past form of 'be', matching singular 'The conference room' and the past verb 'arrived'.<br>✘ <b>were</b>: the plural past form of 'be', which does not agree with the singular subject 'room'. <i>The conference room were too warm when they arrived. (plural verb with singular subject)</i><br>✘ <b>is</b>: the singular present form of 'be', creating a tense mismatch with 'arrived'. <i>The conference room is too warm when they arrived. (mixes present state with past event)</i><br>✘ <b>are</b>: the plural present form of 'be', wrong in both number and tense here. <i>The conference room are too warm when they arrived. (wrong number and wrong tense)</i>"
+      "why": "✔ <b>was</b>: the singular past form of 'be', matching singular 'The conference room' and the past verb 'arrived'.<br>✘ <b>were</b>: the plural past form of 'be', which does not agree with the singular subject 'room'. <i>The conference rooms were too warm when the auditors arrived.</i><br>✘ <b>is</b>: the singular present form of 'be', creating a tense mismatch with 'arrived'. <i>The conference room is too warm right now.</i><br>✘ <b>are</b>: the plural present form of 'be', wrong in both number and tense here. <i>The conference rooms are too warm today.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0007",
@@ -101,7 +101,7 @@
         "are",
         "is"
       ],
-      "why": "✔ <b>were</b>: the second-person past form of 'be', required with 'you' in a past narrative ('when the courier delivered').<br>✘ <b>was</b>: the singular past form for 'I/he/she/it', which is ungrammatical with 'you' in standard English. <i>You was not at your workstation yesterday. (non-standard; 'you' always takes 'were')</i><br>✘ <b>are</b>: the present form of 'be', which conflicts with the past clause 'when the courier delivered'. <i>You are not at your desk when he arrived. (present verb in a past narrative)</i><br>✘ <b>is</b>: the third-person singular present form, wrong in both person and tense. <i>You is not at your desk. (ungrammatical subject-verb agreement)</i>"
+      "why": "✔ <b>were</b>: the second-person past form of 'be', required with 'you' in a past narrative ('when the courier delivered').<br>✘ <b>was</b>: the singular past form for 'I/he/she/it', which is ungrammatical with 'you' in standard English. <i>He was not at his workstation when the courier arrived.</i><br>✘ <b>are</b>: the present form of 'be', which conflicts with the past clause 'when the courier delivered'. <i>You are not at your workstation right now.</i><br>✘ <b>is</b>: the third-person singular present form, wrong in both person and tense. <i>She is not at her workstation today.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0008",
@@ -113,7 +113,7 @@
         "are",
         "is"
       ],
-      "why": "✔ <b>were</b>: the plural past form of 'be', agreeing with plural 'attendees' and the past clause 'before... started'.<br>✘ <b>was</b>: the singular past form of 'be', which disagrees with the plural noun 'attendees'. <i>The attendees was already seated. (singular verb with plural subject)</i><br>✘ <b>are</b>: the plural present form of 'be', which clashes with the past verb 'started'. <i>The attendees are already seated before it started. (present verb with past event)</i><br>✘ <b>is</b>: the singular present form of 'be', wrong in both number and tense. <i>The attendees is already seated. (wrong number and wrong tense)</i>"
+      "why": "✔ <b>were</b>: the plural past form of 'be', agreeing with plural 'attendees' and the past clause 'before... started'.<br>✘ <b>was</b>: the singular past form of 'be', which disagrees with the plural noun 'attendees'. <i>The keynote speaker was already seated before the event started.</i><br>✘ <b>are</b>: the plural present form of 'be', which clashes with the past verb 'started'. <i>The attendees are already seated in the main hall.</i><br>✘ <b>is</b>: the singular present form of 'be', wrong in both number and tense. <i>The moderator is already seated on stage.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0009",
@@ -125,7 +125,7 @@
         "Is",
         "Were"
       ],
-      "why": "✔ <b>Am</b>: the inverted first-person singular present form of 'be' used to form a direct question with 'I'.<br>✘ <b>Are</b>: the present form used with 'you', 'we', 'they', or plural nouns, not with 'I' in standard positive questions. <i>Are I included on the distribution list? (ungrammatical; 'I' requires 'Am' in questions)</i><br>✘ <b>Is</b>: the third-person singular present form, which cannot precede 'I'. <i>Is I included on the distribution list? (subject-verb mismatch with 'I')</i><br>✘ <b>Were</b>: the plural/second-person past form, wrong in both number and tense here. <i>Were I included on the current list? (wrong number and past tense)</i>"
+      "why": "✔ <b>Am</b>: the inverted first-person singular present form of 'be' used to form a direct question with 'I'.<br>✘ <b>Are</b>: the present form used with 'you', 'we', 'they', or plural nouns, not with 'I' in standard positive questions. <i>Are we included on the updated distribution list?</i><br>✘ <b>Is</b>: the third-person singular present form, which cannot precede 'I'. <i>Is she included on the updated distribution list?</i><br>✘ <b>Were</b>: the plural/second-person past form, wrong in both number and tense here. <i>Were you included on last week's distribution list?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0010",
@@ -137,7 +137,7 @@
         "Am",
         "Was"
       ],
-      "why": "✔ <b>Are</b>: the inverted present simple form of 'be' used to form a question with 'you'.<br>✘ <b>Is</b>: the third-person singular present form, which cannot pair with 'you'. <i>Is you familiar with the procedure? (ungrammatical; 'you' takes 'Are')</i><br>✘ <b>Am</b>: the first-person singular present form, used only with 'I'. <i>Am you familiar with the procedure? (wrong person; 'Am' only goes with 'I')</i><br>✘ <b>Was</b>: the singular past form for 'I/he/she/it', wrong in both number and tense for a current inquiry. <i>Was you familiar with the current policy? (ungrammatical; 'you' never takes 'Was')</i>"
+      "why": "✔ <b>Are</b>: the inverted present simple form of 'be' used to form a question with 'you'.<br>✘ <b>Is</b>: the third-person singular present form, which cannot pair with 'you'. <i>Is he familiar with the new expense procedure?</i><br>✘ <b>Am</b>: the first-person singular present form, used only with 'I'. <i>Am I listed on the new approval form?</i><br>✘ <b>Was</b>: the singular past form for 'I/he/she/it', wrong in both number and tense for a current inquiry. <i>Was she familiar with the old expense procedure?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0011",
@@ -149,7 +149,7 @@
         "Was",
         "Am"
       ],
-      "why": "✔ <b>Is</b>: the inverted third-person singular present form of 'be', matching singular 'manager' and 'right now'.<br>✘ <b>Are</b>: the plural present form of 'be', which disagrees with the singular subject 'manager'. <i>Are the logistics manager available right now? (plural verb with singular subject)</i><br>✘ <b>Was</b>: the singular past form of 'be', which conflicts with the present marker 'right now'. <i>Was the logistics manager available right now? (past verb with 'right now')</i><br>✘ <b>Am</b>: the first-person singular present form, used only with 'I'. <i>Am the logistics manager available? (wrong person; 'Am' only pairs with 'I')</i>"
+      "why": "✔ <b>Is</b>: the inverted third-person singular present form of 'be', matching singular 'manager' and 'right now'.<br>✘ <b>Are</b>: the plural present form of 'be', which disagrees with the singular subject 'manager'. <i>Are the logistics managers available to sign right now?</i><br>✘ <b>Was</b>: the singular past form of 'be', which conflicts with the present marker 'right now'. <i>Was the logistics manager available yesterday?</i><br>✘ <b>Am</b>: the first-person singular present form, used only with 'I'. <i>Am I authorized to sign the customs declaration?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0012",
@@ -161,7 +161,7 @@
         "Is",
         "Are"
       ],
-      "why": "✔ <b>Was</b>: the inverted singular past form of 'be', matching singular 'the shipment' and 'yesterday'.<br>✘ <b>Were</b>: the plural past form of 'be', which clashes with the singular noun 'shipment'. <i>Were the shipment delayed yesterday? (plural verb with singular subject)</i><br>✘ <b>Is</b>: the singular present form of 'be', which contradicts the past time cue 'yesterday'. <i>Is the shipment delayed yesterday? (present verb with a past time marker)</i><br>✘ <b>Are</b>: the plural present form of 'be', wrong in both number and tense. <i>Are the shipment delayed yesterday? (wrong number and wrong tense)</i>"
+      "why": "✔ <b>Was</b>: the inverted singular past form of 'be', matching singular 'the shipment' and 'yesterday'.<br>✘ <b>Were</b>: the plural past form of 'be', which clashes with the singular noun 'shipment'. <i>Were the shipments delayed because of heavy fog yesterday?</i><br>✘ <b>Is</b>: the singular present form of 'be', which contradicts the past time cue 'yesterday'. <i>Is the shipment delayed today?</i><br>✘ <b>Are</b>: the plural present form of 'be', wrong in both number and tense. <i>Are the shipments delayed right now?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0013",
@@ -173,7 +173,7 @@
         "Are",
         "Is"
       ],
-      "why": "✔ <b>Were</b>: the inverted plural past form of 'be', matching plural 'modules' and the past marker 'last month'.<br>✘ <b>Was</b>: the singular past form of 'be', which fails to agree with plural 'modules'. <i>Was the new training modules useful last month? (singular verb with plural subject)</i><br>✘ <b>Are</b>: the plural present form of 'be', which clashes with 'last month'. <i>Are the new training modules useful last month? (present verb with past marker)</i><br>✘ <b>Is</b>: the singular present form of 'be', wrong in both number and tense. <i>Is the new training modules useful last month? (wrong number and wrong tense)</i>"
+      "why": "✔ <b>Were</b>: the inverted plural past form of 'be', matching plural 'modules' and the past marker 'last month'.<br>✘ <b>Was</b>: the singular past form of 'be', which fails to agree with plural 'modules'. <i>Was the new training module useful last month?</i><br>✘ <b>Are</b>: the plural present form of 'be', which clashes with 'last month'. <i>Are the new training modules useful for the analysts?</i><br>✘ <b>Is</b>: the singular present form of 'be', wrong in both number and tense. <i>Is the new training module useful?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0014",
@@ -185,7 +185,7 @@
         "are",
         "were"
       ],
-      "why": "✔ <b>am</b>: the first-person singular present form of 'be' in the negative structure 'I am not convinced'.<br>✘ <b>is</b>: the third-person singular present form, which cannot follow 'I'. <i>I is not convinced by the schedule. (subject-verb mismatch with 'I')</i><br>✘ <b>are</b>: the present form for 'you/we/they/plural', not 'I'. <i>I are not convinced by the schedule. (wrong person for 'I')</i><br>✘ <b>were</b>: the past plural/second-person form, wrong in both person and tense here. <i>I were not convinced yesterday. (ungrammatical; 'I' takes 'was' in the past)</i>"
+      "why": "✔ <b>am</b>: the first-person singular present form of 'be' in the negative structure 'I am not convinced'.<br>✘ <b>is</b>: the third-person singular present form, which cannot follow 'I'. <i>She is not convinced that the schedule is realistic.</i><br>✘ <b>are</b>: the present form for 'you/we/they/plural', not 'I'. <i>We are not convinced that the schedule leaves enough time.</i><br>✘ <b>were</b>: the past plural/second-person form, wrong in both person and tense here. <i>They were not convinced by the initial proposal.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0015",
@@ -197,7 +197,7 @@
         "is",
         "are"
       ],
-      "why": "✔ <b>was</b>: the singular past form of 'be' in a negative past clause ('during Tuesday's power outage').<br>✘ <b>were</b>: the plural past form of 'be', which disagrees with singular 'The backup generator'. <i>The backup generator were not operational on Tuesday. (plural verb with singular subject)</i><br>✘ <b>is</b>: the singular present form of 'be', which conflicts with the past event 'Tuesday's power outage'. <i>The backup generator is not operational during Tuesday's outage. (present verb in a past context)</i><br>✘ <b>are</b>: the plural present form of 'be', wrong in both number and tense. <i>The backup generator are not operational then. (wrong number and wrong tense)</i>"
+      "why": "✔ <b>was</b>: the singular past form of 'be' in a negative past clause ('during Tuesday's power outage').<br>✘ <b>were</b>: the plural past form of 'be', which disagrees with singular 'The backup generator'. <i>The backup generators were not operational during the outage.</i><br>✘ <b>is</b>: the singular present form of 'be', which conflicts with the past event 'Tuesday's power outage'. <i>The backup generator is fully operational today.</i><br>✘ <b>are</b>: the plural present form of 'be', wrong in both number and tense. <i>The backup generators are operational now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0016",
@@ -209,7 +209,7 @@
         "was",
         "am"
       ],
-      "why": "✔ <b>are</b>: the plural present form of 'be' in a negative current statement ('yet'), agreeing with 'contracts'.<br>✘ <b>is</b>: the singular present form of 'be', which clashes with plural 'contracts'. <i>Those draft contracts is not ready yet. (singular verb with plural subject)</i><br>✘ <b>was</b>: the singular past form of 'be', wrong in both number and tense here. <i>Those draft contracts was not ready yet. (wrong number and past tense)</i><br>✘ <b>am</b>: the first-person singular form of 'be', used only with 'I'. <i>Those draft contracts am not ready yet. (wrong person; 'am' only goes with 'I')</i>"
+      "why": "✔ <b>are</b>: the plural present form of 'be' in a negative current statement ('yet'), agreeing with 'contracts'.<br>✘ <b>is</b>: the singular present form of 'be', which clashes with plural 'contracts'. <i>This draft contract is not ready for signature yet.</i><br>✘ <b>was</b>: the singular past form of 'be', wrong in both number and tense here. <i>The draft contract was not ready yesterday.</i><br>✘ <b>am</b>: the first-person singular form of 'be', used only with 'I'. <i>I am not ready to sign the contract yet.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0017",
@@ -221,7 +221,7 @@
         "are",
         "is"
       ],
-      "why": "✔ <b>were</b>: the plural past form of 'be', agreeing with 'We' in a past passive statement.<br>✘ <b>was</b>: the singular past form of 'be', which cannot pair with plural 'We' in standard English. <i>We was not informed about the room change. (singular verb with plural 'we')</i><br>✘ <b>are</b>: the plural present form of 'be', which conflicts with the past narrative ('until ten minutes before'). <i>We are not informed until ten minutes before it started. (present verb in a past sequence)</i><br>✘ <b>is</b>: the singular present form of 'be', wrong in both number and tense. <i>We is not informed about the change. (ungrammatical subject-verb agreement)</i>"
+      "why": "✔ <b>were</b>: the plural past form of 'be', agreeing with 'We' in a past passive statement.<br>✘ <b>was</b>: the singular past form of 'be', which cannot pair with plural 'We' in standard English. <i>I was not informed about the room change until later.</i><br>✘ <b>are</b>: the plural present form of 'be', which conflicts with the past narrative ('until ten minutes before'). <i>We are informed about room changes by email.</i><br>✘ <b>is</b>: the singular present form of 'be', wrong in both number and tense. <i>She is informed about every schedule change.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0018",
@@ -233,7 +233,7 @@
         "were",
         "am"
       ],
-      "why": "✔ <b>is</b>: the singular present form of 'be', required because the grammatical subject is singular 'Each' (not 'branches').<br>✘ <b>are</b>: the plural present form, a common trap triggered by the nearby plural noun 'branches'. <i>Each of the regional branches are audited annually. (verb wrongly agrees with 'branches' instead of 'Each')</i><br>✘ <b>were</b>: the plural past form, wrong in both number and tense for a standing annual routine. <i>Each of the branches were audited annually. (wrong number and past tense)</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>Each of the branches am audited. (wrong person; 'am' only pairs with 'I')</i>"
+      "why": "✔ <b>is</b>: the singular present form of 'be', required because the grammatical subject is singular 'Each' (not 'branches').<br>✘ <b>are</b>: the plural present form, which agrees with plural subjects rather than singular 'Each'. <i>All of the regional branches are audited once a year.</i><br>✘ <b>were</b>: the plural past form, wrong in both number and tense for a standing annual routine. <i>The regional branches were audited last month.</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>I am audited by compliance every year.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0019",
@@ -245,7 +245,7 @@
         "was",
         "am"
       ],
-      "why": "✔ <b>are</b>: with 'neither... nor', the verb agrees with the nearer subject ('lead engineers'), which is plural.<br>✘ <b>is</b>: the singular present form, which would fit only if the nearer subject were singular. <i>Neither the engineers nor the project manager are available. (here 'manager' is singular, so 'is' would be required)</i><br>✘ <b>was</b>: the singular past form, wrong in both number and tense ('today'). <i>Neither the manager nor the engineers was available today. (wrong number and past tense)</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>Neither the manager nor the engineers am available. (wrong person; 'am' only goes with 'I')</i>"
+      "why": "✔ <b>are</b>: with 'neither... nor', the verb agrees with the nearer subject ('lead engineers'), which is plural.<br>✘ <b>is</b>: the singular present form, which would fit only if the nearer subject were singular. <i>Neither the engineers nor the project manager is available today.</i><br>✘ <b>was</b>: the singular past form, wrong in both number and tense ('today'). <i>The project manager was unavailable yesterday.</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>I am available for a call today.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0020",
@@ -257,7 +257,7 @@
         "is",
         "am"
       ],
-      "why": "✔ <b>were</b>: the plural past form of 'be', agreeing with the plural head noun 'terms' rather than singular 'agreement'.<br>✘ <b>was</b>: the singular past form, a trap caused by the intervening singular noun 'agreement'. <i>The terms of the lease agreement was clear. (verb wrongly agrees with 'agreement' instead of 'terms')</i><br>✘ <b>is</b>: the singular present form, failing plural agreement with 'terms'. <i>The terms of the lease agreement is clear. (singular verb with plural subject 'terms')</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>The terms of the lease am clear. (wrong person; 'am' only pairs with 'I')</i>"
+      "why": "✔ <b>were</b>: the plural past form of 'be', agreeing with the plural head noun 'terms' rather than singular 'agreement'.<br>✘ <b>was</b>: the singular past form, which agrees with singular nouns rather than plural 'terms'. <i>The revised lease agreement was completely clear.</i><br>✘ <b>is</b>: the singular present form, failing plural agreement with 'terms'. <i>The lease agreement is clear to both sides.</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>I am clear on the terms of the agreement.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0021",
@@ -281,7 +281,7 @@
         "wasn't",
         "don't"
       ],
-      "why": "✔ <b>aren't</b>: the contracted negative plural present form ('are not'), agreeing with plural 'tables' and 'yet'.<br>✘ <b>isn't</b>: the contracted negative singular present form, which clashes with plural 'tables'. <i>Why isn't the updated pricing tables uploaded yet? (singular verb with plural subject)</i><br>✘ <b>wasn't</b>: the contracted negative singular past form, wrong in both number and tense ('yet'). <i>Why wasn't the tables uploaded yet? (wrong number and past tense)</i><br>✘ <b>don't</b>: the negative present auxiliary for action verbs, which cannot form a passive with 'uploaded'. <i>Why don't the tables uploaded yet? (ungrammatical; passive requires 'be', not 'do')</i>"
+      "why": "✔ <b>aren't</b>: the contracted negative plural present form ('are not'), agreeing with plural 'tables' and 'yet'.<br>✘ <b>isn't</b>: the contracted negative singular present form, which clashes with plural 'tables'. <i>Why isn't the updated pricing table uploaded yet?</i><br>✘ <b>wasn't</b>: the contracted negative singular past form, wrong in both number and tense ('yet'). <i>The pricing table wasn't uploaded yesterday.</i><br>✘ <b>don't</b>: the negative present auxiliary for action verbs, which cannot form a passive with 'uploaded'. <i>Why don't they upload the pricing tables now?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0023",
@@ -293,7 +293,7 @@
         "Are",
         "Did"
       ],
-      "why": "✔ <b>Were</b>: the inverted plural past form of 'be' in an existential question ('Were there...'), matching plural 'issues' and 'yesterday'.<br>✘ <b>Was</b>: the singular past form, which disagrees with the plural noun 'issues'. <i>Was there any technical issues yesterday? (singular 'Was' with plural 'issues')</i><br>✘ <b>Are</b>: the plural present form, which conflicts with the past time marker 'yesterday'. <i>Are there any technical issues yesterday? (present verb with a past marker)</i><br>✘ <b>Did</b>: the past auxiliary for main verbs, which cannot precede 'there' without a bare infinitive. <i>Did there any issues happen? (ungrammatical existential structure)</i>"
+      "why": "✔ <b>Were</b>: the inverted plural past form of 'be' in an existential question ('Were there...'), matching plural 'issues' and 'yesterday'.<br>✘ <b>Was</b>: the singular past form, which disagrees with the plural noun 'issues'. <i>Was there any technical issue during the demo?</i><br>✘ <b>Are</b>: the plural present form, which conflicts with the past time marker 'yesterday'. <i>Are there any technical issues right now?</i><br>✘ <b>Did</b>: the past auxiliary for main verbs, which cannot precede 'there' without a bare infinitive. <i>Did any technical issues occur yesterday?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0024",
@@ -305,7 +305,7 @@
         "were",
         "am"
       ],
-      "why": "✔ <b>is</b>: the singular present form of 'be', agreeing with the singular head noun 'list' (not 'suppliers').<br>✘ <b>are</b>: the plural present form, a common agreement trap triggered by 'suppliers'. <i>A complete list of approved suppliers are posted online. (verb wrongly agrees with 'suppliers' instead of 'list')</i><br>✘ <b>were</b>: the plural past form, wrong in both number and tense for a standing resource. <i>A complete list of suppliers were posted. (wrong number and past tense)</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>A list of suppliers am posted. (wrong person; 'am' only pairs with 'I')</i>"
+      "why": "✔ <b>is</b>: the singular present form of 'be', agreeing with the singular head noun 'list' (not 'suppliers').<br>✘ <b>are</b>: the plural present form, which agrees with plural subjects rather than singular 'list'. <i>All approved suppliers are listed on the procurement intranet.</i><br>✘ <b>were</b>: the plural past form, wrong in both number and tense for a standing resource. <i>Several new suppliers were added last week.</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>I am listed on the internal directory.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0025",
@@ -317,7 +317,7 @@
         "is",
         "am"
       ],
-      "why": "✔ <b>were</b>: the plural past form of 'be', required for a 'Both A and B' compound subject.<br>✘ <b>was</b>: the singular past form, which cannot agree with a 'Both... and...' plural subject. <i>Both the supervisor and the crew was present. (singular verb with compound plural subject)</i><br>✘ <b>is</b>: the singular present form, wrong in both number and tense. <i>Both the supervisor and the crew is present. (singular verb with plural subject)</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>Both the supervisor and I am present. (wrong number; 'am' cannot follow a compound subject)</i>"
+      "why": "✔ <b>were</b>: the plural past form of 'be', required for a 'Both A and B' compound subject.<br>✘ <b>was</b>: the singular past form, which cannot agree with a 'Both... and...' plural subject. <i>The warehouse supervisor was present for the safety drill.</i><br>✘ <b>is</b>: the singular present form, wrong in both number and tense. <i>The warehouse supervisor is present today.</i><br>✘ <b>am</b>: the first-person singular form, used only with 'I'. <i>I am present for the safety drill.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0026",
@@ -329,7 +329,7 @@
         "is",
         "are"
       ],
-      "why": "✔ <b>was</b>: the singular past form of 'be', matching singular interrogative 'Who' in a past context ('before Sarah joined').<br>✘ <b>were</b>: the plural past form, whereas 'Who' defaults to singular agreement when asking about a single role. <i>Who were in charge before Sarah joined? (plural verb for a single role)</i><br>✘ <b>is</b>: the singular present form, which clashes with the past clause 'before Sarah joined'. <i>Who is in charge before Sarah joined? (present verb in a past timeframe)</i><br>✘ <b>are</b>: the plural present form, wrong in both number and tense. <i>Who are in charge before Sarah joined? (wrong number and wrong tense)</i>"
+      "why": "✔ <b>was</b>: the singular past form of 'be', matching singular interrogative 'Who' in a past context ('before Sarah joined').<br>✘ <b>were</b>: the plural past form, whereas 'Who' defaults to singular agreement when asking about a single role. <i>Who were the coordinators before Sarah joined?</i><br>✘ <b>is</b>: the singular present form, which clashes with the past clause 'before Sarah joined'. <i>Who is in charge of travel arrangements now?</i><br>✘ <b>are</b>: the plural present form, wrong in both number and tense. <i>Who are the team leads this quarter?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0027",
@@ -353,7 +353,7 @@
         "are",
         "did"
       ],
-      "why": "✔ <b>were</b>: the plural past form of 'be', matching plural 'engineers' and the past event 'when the server rack overheated'.<br>✘ <b>was</b>: the singular past form, which disagrees with plural 'engineers'. <i>How many engineers was on site? (singular verb with plural noun 'engineers')</i><br>✘ <b>are</b>: the plural present form, which clashes with the past verb 'overheated'. <i>How many engineers are on site when it overheated? (present verb in a past narrative)</i><br>✘ <b>did</b>: the past auxiliary for action verbs, which cannot stand before the prepositional phrase 'on site'. <i>How many engineers did on site? (ungrammatical; location requires 'be', not 'do')</i>"
+      "why": "✔ <b>were</b>: the plural past form of 'be', matching plural 'engineers' and the past event 'when the server rack overheated'.<br>✘ <b>was</b>: the singular past form, which disagrees with plural 'engineers'. <i>One engineer was on site when the server rack overheated.</i><br>✘ <b>are</b>: the plural present form, which clashes with the past verb 'overheated'. <i>How many engineers are on site right now?</i><br>✘ <b>did</b>: the past auxiliary for action verbs, which cannot stand before the prepositional phrase 'on site'. <i>How many engineers did the inspection?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0029",
@@ -377,7 +377,7 @@
         "Do",
         "Was"
       ],
-      "why": "✔ <b>Are</b>: the inverted plural present form of 'be', agreeing with plural 'projections' for a current evaluation.<br>✘ <b>Is</b>: the singular present form, which disagrees with plural 'projections'. <i>Is the financial projections accurate enough? (singular verb with plural subject)</i><br>✘ <b>Do</b>: the present auxiliary for main verbs, which cannot precede the adjective 'accurate'. <i>Do the financial projections accurate enough? (ungrammatical; adjectives require 'be', not 'do')</i><br>✘ <b>Was</b>: the singular past form, wrong in both number and tense here. <i>Was the financial projections accurate? (singular verb with plural subject)</i>"
+      "why": "✔ <b>Are</b>: the inverted plural present form of 'be', agreeing with plural 'projections' for a current evaluation.<br>✘ <b>Is</b>: the singular present form, which disagrees with plural 'projections'. <i>Is the financial projection accurate enough for the board?</i><br>✘ <b>Do</b>: the present auxiliary for main verbs, which cannot precede the adjective 'accurate'. <i>Do the financial projections look accurate enough?</i><br>✘ <b>Was</b>: the singular past form, wrong in both number and tense here. <i>Was the previous projection accurate?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0031",
@@ -389,7 +389,7 @@
         "got",
         "had"
       ],
-      "why": "✔ <b>have</b>: the bare infinitive required after the present auxiliary 'Do' in a question with 'you'.<br>✘ <b>has</b>: the third-person singular present form, which is never used after 'Do' or with 'you'. <i>Do you has a spare adapter? (ungrammatical; auxiliaries take the base form 'have')</i><br>✘ <b>got</b>: the past participle used in 'Have you got...?', which cannot follow 'Do you'. <i>Do you got a spare adapter? (ungrammatical mix of 'do' and 'got' in standard English)</i><br>✘ <b>had</b>: the past simple/participle form, which conflicts with the present auxiliary 'Do'. <i>Do you had a spare adapter? (ungrammatical; 'Do' must be followed by base 'have')</i>"
+      "why": "✔ <b>have</b>: the bare infinitive required after the present auxiliary 'Do' in a question with 'you'.<br>✘ <b>has</b>: the third-person singular present form, which is never used after 'Do' or with 'you'. <i>She has a spare USB-C adapter in her bag.</i><br>✘ <b>got</b>: the past participle used in 'Have you got...?', which cannot follow 'Do you'. <i>Have you got a spare USB-C adapter?</i><br>✘ <b>had</b>: the past simple/participle form, which conflicts with the present auxiliary 'Do'. <i>Did you have a spare adapter yesterday?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0032",
@@ -401,7 +401,7 @@
         "got",
         "having"
       ],
-      "why": "✔ <b>has</b>: the third-person singular present form of 'have', agreeing with singular 'Our Munich branch'.<br>✘ <b>have</b>: the present form for 'I/you/we/they/plural', which disagrees with singular 'branch'. <i>Our Munich branch have a dedicated lab. (plural verb with a singular subject)</i><br>✘ <b>got</b>: an incomplete form missing 'has' ('has got') in standard English. <i>Our Munich branch got a dedicated lab. (missing auxiliary 'has' for present possession)</i><br>✘ <b>having</b>: the present participle, which cannot function alone as the main finite verb. <i>Our Munich branch having a dedicated lab. (incomplete sentence without a finite verb)</i>"
+      "why": "✔ <b>has</b>: the third-person singular present form of 'have', agreeing with singular 'Our Munich branch'.<br>✘ <b>have</b>: the present form for 'I/you/we/they/plural', which disagrees with singular 'branch'. <i>Our German branches have dedicated testing labs.</i><br>✘ <b>got</b>: an incomplete form missing 'has' ('has got') in standard English. <i>Our Munich branch has got a dedicated testing lab.</i><br>✘ <b>having</b>: the present participle, which cannot function alone as the main finite verb. <i>They are having a meeting in the testing lab.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0033",
@@ -413,7 +413,7 @@
         "got",
         "had"
       ],
-      "why": "✔ <b>have</b>: the base verb 'have' required after 'do not' in a negative present statement.<br>✘ <b>has</b>: the third-person singular present form, which cannot follow 'do not'. <i>We do not has enough bandwidth. (ungrammatical; 'do not' requires base 'have')</i><br>✘ <b>got</b>: used with 'haven't' ('We haven't got'), not after 'do not'. <i>We do not got enough bandwidth. (ungrammatical combination of 'do not' and 'got')</i><br>✘ <b>had</b>: the past form, which cannot follow present 'do not'. <i>We do not had enough bandwidth. (ungrammatical; 'do not' takes base 'have')</i>"
+      "why": "✔ <b>have</b>: the base verb 'have' required after 'do not' in a negative present statement.<br>✘ <b>has</b>: the third-person singular present form, which cannot follow 'do not'. <i>This room has enough bandwidth for 4K streaming.</i><br>✘ <b>got</b>: used with 'haven't' ('We haven't got'), not after 'do not'. <i>We haven't got enough bandwidth to stream in 4K.</i><br>✘ <b>had</b>: the past form, which cannot follow present 'do not'. <i>We did not have enough bandwidth yesterday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0034",
@@ -425,7 +425,7 @@
         "gotten",
         "gets"
       ],
-      "why": "✔ <b>got</b>: completes the present possession structure 'have got' ('I've got'), equivalent to 'I have'.<br>✘ <b>get</b>: the base verb meaning 'obtain/receive', which does not form the present possession idiom after 'have'. <i>I have get a few questions. (ungrammatical; 'have' takes a past participle, not base 'get')</i><br>✘ <b>gotten</b>: the North American past participle meaning 'acquired/obtained', whereas 'have got' uses 'got' for simple possession. <i>I have gotten a few questions about it. (means 'received questions' rather than 'currently have questions')</i><br>✘ <b>gets</b>: the third-person singular present form of 'get', impossible after 'have'. <i>I have gets a few questions. (ungrammatical verb combination)</i>"
+      "why": "✔ <b>got</b>: completes the present possession structure 'have got' ('I've got'), equivalent to 'I have'.<br>✘ <b>get</b>: the base verb meaning 'obtain/receive', which does not form the present possession idiom after 'have'. <i>I usually get good answers from HR.</i><br>✘ <b>gotten</b>: the North American past participle meaning 'acquired/obtained', whereas 'have got' uses 'got' for simple possession. <i>I have gotten several replies about the policy.</i><br>✘ <b>gets</b>: the third-person singular present form of 'get', impossible after 'have'. <i>She gets a lot of questions about the policy.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0035",
@@ -437,7 +437,7 @@
         "gotten",
         "getting"
       ],
-      "why": "✔ <b>got</b>: pairs with 'She has' to form 'has got' (meaning 'has') for possessing a quality or experience.<br>✘ <b>get</b>: the base form of 'get', which cannot follow 'has'. <i>She has get extensive experience. (ungrammatical; 'has' cannot take base 'get')</i><br>✘ <b>gotten</b>: used for 'acquired/become' in American English, not for the static possession idiom 'has got'. <i>She has gotten extensive experience. (unidiomatic for static possession; use 'has' or 'has got')</i><br>✘ <b>getting</b>: the '-ing' participle, which does not fit a stative possession statement. <i>She is getting extensive experience. (changes meaning to an ongoing process)</i>"
+      "why": "✔ <b>got</b>: pairs with 'She has' to form 'has got' (meaning 'has') for possessing a quality or experience.<br>✘ <b>get</b>: the base form of 'get', which cannot follow 'has'. <i>Employees get extensive training during onboarding.</i><br>✘ <b>gotten</b>: used for 'acquired/become' in American English, not for the static possession idiom 'has got'. <i>She has gotten very good at managing supply chains.</i><br>✘ <b>getting</b>: the '-ing' participle, which does not fit a stative possession statement. <i>She is getting more experience every month.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0036",
@@ -449,7 +449,7 @@
         "gotten",
         "gets"
       ],
-      "why": "✔ <b>got</b>: forms the present interrogative 'Have you got...?', equivalent to 'Do you have...?' without 'do'.<br>✘ <b>get</b>: the base verb, which cannot follow 'Have you'. <i>Have you get the final sign-off? (ungrammatical; 'Have' requires a past participle)</i><br>✘ <b>gotten</b>: means 'obtained/received' in American English, whereas 'Have you got...?' asks about current possession. <i>Have you gotten their reply yet? (valid for 'received', but 'got' is the standard 'have got' form)</i><br>✘ <b>gets</b>: the third-person singular form of 'get', impossible in this structure. <i>Have you gets the sign-off? (ungrammatical form)</i>"
+      "why": "✔ <b>got</b>: forms the present interrogative 'Have you got...?', equivalent to 'Do you have...?' without 'do'.<br>✘ <b>get</b>: the base verb, which cannot follow 'Have you'. <i>Did you get the final sign-off from legal?</i><br>✘ <b>gotten</b>: means 'obtained/received' in American English, whereas 'Have you got...?' asks about current possession. <i>Have you gotten their reply yet?</i><br>✘ <b>gets</b>: the third-person singular form of 'get', impossible in this structure. <i>He usually gets the final sign-off on Fridays.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0037",
@@ -461,7 +461,7 @@
         "got",
         "had"
       ],
-      "why": "✔ <b>have</b>: the bare infinitive 'have' required after the third-person present auxiliary 'Does'.<br>✘ <b>has</b>: a very common error after 'Does'; the '-s' is already carried by 'Does', so the main verb must be 'have'. <i>Does the new contract has a clause? (double third-person marking; use base 'have' after 'Does')</i><br>✘ <b>got</b>: used in 'Has the contract got...?', never after 'Does'. <i>Does the new contract got a clause? (ungrammatical mix of 'Does' and 'got')</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Does'. <i>Does the new contract had a clause? (ungrammatical; 'Does' requires base 'have')</i>"
+      "why": "✔ <b>have</b>: the bare infinitive 'have' required after the third-person present auxiliary 'Does'.<br>✘ <b>has</b>: the third-person singular form used in affirmative statements without 'Does'. <i>The new contract has a force majeure clause.</i><br>✘ <b>got</b>: used in 'Has the contract got...?', never after 'Does'. <i>Has the new contract got a force majeure clause?</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Does'. <i>The old contract had a force majeure clause.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0038",
@@ -473,7 +473,7 @@
         "got",
         "having"
       ],
-      "why": "✔ <b>have</b>: the base form 'have' required after 'does not' in a singular third-person negative.<br>✘ <b>has</b>: the affirmative third-person singular form, ungrammatical after 'does not'. <i>The office does not has direct access. (double third-person '-s'; use 'have' after 'does not')</i><br>✘ <b>got</b>: pairs with 'hasn't' ('hasn't got'), never with 'does not'. <i>The office does not got direct access. (ungrammatical combination of 'does not' and 'got')</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'does not'. <i>The office does not having access. (ungrammatical; 'does not' takes a bare infinitive)</i>"
+      "why": "✔ <b>have</b>: the base form 'have' required after 'does not' in a singular third-person negative.<br>✘ <b>has</b>: the affirmative third-person singular form, ungrammatical after 'does not'. <i>The central office has direct access to the database.</i><br>✘ <b>got</b>: pairs with 'hasn't' ('hasn't got'), never with 'does not'. <i>The regional office hasn't got direct access.</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'does not'. <i>They are having trouble accessing the database.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0039",
@@ -485,7 +485,7 @@
         "don't",
         "aren't"
       ],
-      "why": "✔ <b>haven't</b>: the contracted negative 'have not' required before 'got' with the plural subject 'We'.<br>✘ <b>hasn't</b>: the third-person singular contraction, which disagrees with plural 'We'. <i>We hasn't got any spare monitors. (singular verb with plural 'we')</i><br>✘ <b>don't</b>: pairs with base 'have' ('We don't have'), not with 'got' in standard English. <i>We don't got any spare monitors. (non-standard; use 'haven't got' or 'don't have')</i><br>✘ <b>aren't</b>: the negative form of 'be', which cannot precede 'got' for possession. <i>We aren't got any spare monitors. (wrong auxiliary; possession uses 'have', not 'be')</i>"
+      "why": "✔ <b>haven't</b>: the contracted negative 'have not' required before 'got' with the plural subject 'We'.<br>✘ <b>hasn't</b>: the third-person singular contraction, which disagrees with plural 'We'. <i>The IT room hasn't got any spare monitors left.</i><br>✘ <b>don't</b>: pairs with base 'have' ('We don't have'), not with 'got' in standard English. <i>We don't have any spare monitors left.</i><br>✘ <b>aren't</b>: the negative form of 'be', which cannot precede 'got' for possession. <i>Spare monitors aren't available in the storage room.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0040",
@@ -497,7 +497,7 @@
         "doesn't",
         "isn't"
       ],
-      "why": "✔ <b>hasn't</b>: the contracted third-person singular negative ('has not') paired with 'got' for singular 'coordinator'.<br>✘ <b>haven't</b>: the plural/first/second-person negative, which fails to agree with singular 'coordinator'. <i>The new coordinator haven't got a phone yet. (plural verb with singular subject)</i><br>✘ <b>doesn't</b>: pairs with bare 'have' ('doesn't have'), never with 'got'. <i>The new coordinator doesn't got a phone yet. (ungrammatical mix of 'doesn't' and 'got')</i><br>✘ <b>isn't</b>: the negative of 'be', which cannot form a possession structure with 'got'. <i>The new coordinator isn't got a phone yet. (wrong auxiliary; use 'hasn't got' or 'doesn't have')</i>"
+      "why": "✔ <b>hasn't</b>: the contracted third-person singular negative ('has not') paired with 'got' for singular 'coordinator'.<br>✘ <b>haven't</b>: the plural/first/second-person negative, which fails to agree with singular 'coordinator'. <i>The new coordinators haven't got company phones yet.</i><br>✘ <b>doesn't</b>: pairs with bare 'have' ('doesn't have'), never with 'got'. <i>The new coordinator doesn't have a company phone yet.</i><br>✘ <b>isn't</b>: the negative of 'be', which cannot form a possession structure with 'got'. <i>The new coordinator isn't listed in the directory yet.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0041",
@@ -509,7 +509,7 @@
         "Does",
         "Is"
       ],
-      "why": "✔ <b>Has</b>: the inverted third-person singular auxiliary paired with 'got' for singular collective 'your team'.<br>✘ <b>Have</b>: the plural auxiliary, which disagrees with singular 'your team' in standard TOEIC usage. <i>Have your team got enough support? (plural auxiliary with singular noun 'team')</i><br>✘ <b>Does</b>: pairs with bare 'have' ('Does your team have...?'), not with 'got'. <i>Does your team got enough support? (ungrammatical mix of 'Does' and 'got')</i><br>✘ <b>Is</b>: the present form of 'be', which cannot pair with 'got' for possession. <i>Is your team got enough support? (wrong auxiliary; possession requires 'Has/Have')</i>"
+      "why": "✔ <b>Has</b>: the inverted third-person singular auxiliary paired with 'got' for singular collective 'your team'.<br>✘ <b>Have</b>: the plural auxiliary, which disagrees with singular 'your team' in standard TOEIC usage. <i>Have your engineers got enough support?</i><br>✘ <b>Does</b>: pairs with bare 'have' ('Does your team have...?'), not with 'got'. <i>Does your team have enough engineering support?</i><br>✘ <b>Is</b>: the present form of 'be', which cannot pair with 'got' for possession. <i>Is your team ready for the Friday deadline?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0042",
@@ -521,7 +521,7 @@
         "'m",
         "'d"
       ],
-      "why": "✔ <b>'ve</b>: the standard contraction of 'have' ('I've got') expressing current possession.<br>✘ <b>'s</b>: the contraction of 'has' or 'is', which cannot attach to 'I'. <i>I's got the updated floor plan. (ungrammatical; 'I' contracts with 'have' to 'I've')</i><br>✘ <b>'m</b>: the contraction of 'am', which cannot precede 'got' for possession. <i>I'm got the updated floor plan. (wrong auxiliary; 'be' cannot replace 'have')</i><br>✘ <b>'d</b>: the contraction of 'had' or 'would', wrong for a present possession statement. <i>I'd got the floor plan when we met. (past perfect/colloquial past, not present)</i>"
+      "why": "✔ <b>'ve</b>: the standard contraction of 'have' ('I've got') expressing current possession.<br>✘ <b>'s</b>: the contraction of 'has' or 'is', which cannot attach to 'I'. <i>She's got the updated floor plan on her tablet.</i><br>✘ <b>'m</b>: the contraction of 'am', which cannot precede 'got' for possession. <i>I'm reviewing the updated floor plan now.</i><br>✘ <b>'d</b>: the contraction of 'had' or 'would', wrong for a present possession statement. <i>I'd like to review the floor plan now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0043",
@@ -533,7 +533,7 @@
         "'d",
         "'re"
       ],
-      "why": "✔ <b>'s</b>: the standard contraction of 'has' ('He's got') for third-person singular present possession.<br>✘ <b>'ve</b>: the contraction of 'have', which cannot attach to singular 'He'. <i>He've got a valid clearance. (ungrammatical; 'he' takes 'has' -> 'he's')</i><br>✘ <b>'d</b>: the contraction of 'had' or 'would', not present 'has'. <i>He'd got a clearance before he left. (past form, wrong for current status)</i><br>✘ <b>'re</b>: the contraction of 'are', wrong in both person and auxiliary choice. <i>He're got a clearance. (invalid contraction)</i>"
+      "why": "✔ <b>'s</b>: the standard contraction of 'has' ('He's got') for third-person singular present possession.<br>✘ <b>'ve</b>: the contraction of 'have', which cannot attach to singular 'He'. <i>They've got valid security clearances.</i><br>✘ <b>'d</b>: the contraction of 'had' or 'would', not present 'has'. <i>He'd already left the facility before noon.</i><br>✘ <b>'re</b>: the contraction of 'are', wrong in both person and auxiliary choice. <i>We're cleared for the restricted facility.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0044",
@@ -545,7 +545,7 @@
         "aren't",
         "doesn't"
       ],
-      "why": "✔ <b>don't</b>: the present negative auxiliary for 'you' paired with the main verb 'have'.<br>✘ <b>haven't</b>: used before 'got' ('Why haven't you got...?') or a past participle, not directly before bare 'have' here. <i>Why haven't you have the schematics? (ungrammatical; 'haven't' cannot precede bare 'have')</i><br>✘ <b>aren't</b>: the negative of 'be', which cannot precede the bare infinitive 'have'. <i>Why aren't you have the schematics? (wrong auxiliary; main verb 'have' uses 'do')</i><br>✘ <b>doesn't</b>: the third-person singular auxiliary, which disagrees with 'you'. <i>Why doesn't you have the schematics? (singular auxiliary with 'you')</i>"
+      "why": "✔ <b>don't</b>: the present negative auxiliary for 'you' paired with the main verb 'have'.<br>✘ <b>haven't</b>: used before 'got' ('Why haven't you got...?') or a past participle, not directly before bare 'have' here. <i>Why haven't you got the updated schematics?</i><br>✘ <b>aren't</b>: the negative of 'be', which cannot precede the bare infinitive 'have'. <i>Why aren't you checking the updated schematics?</i><br>✘ <b>doesn't</b>: the third-person singular auxiliary, which disagrees with 'you'. <i>Why doesn't he have the updated schematics?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0045",
@@ -557,7 +557,7 @@
         "hasn't",
         "isn't"
       ],
-      "why": "✔ <b>doesn't</b>: the third-person singular present negative auxiliary paired with bare 'have' for singular 'the branch office'.<br>✘ <b>don't</b>: the plural/first/second-person auxiliary, which clashes with singular 'the branch office'. <i>Why don't the branch office have fiber? (plural auxiliary with singular subject)</i><br>✘ <b>hasn't</b>: pairs with 'got' ('Why hasn't it got...?') or a past participle, not bare 'have'. <i>Why hasn't the branch office have fiber? (ungrammatical; 'hasn't' cannot precede bare 'have')</i><br>✘ <b>isn't</b>: the negative of 'be', which cannot precede the bare verb 'have'. <i>Why isn't the branch office have fiber? (wrong auxiliary; use 'doesn't have')</i>"
+      "why": "✔ <b>doesn't</b>: the third-person singular present negative auxiliary paired with bare 'have' for singular 'the branch office'.<br>✘ <b>don't</b>: the plural/first/second-person auxiliary, which clashes with singular 'the branch office'. <i>Why don't the branch offices have fiber yet?</i><br>✘ <b>hasn't</b>: pairs with 'got' ('Why hasn't it got...?') or a past participle, not bare 'have'. <i>Why hasn't the branch office got fiber yet?</i><br>✘ <b>isn't</b>: the negative of 'be', which cannot precede the bare verb 'have'. <i>Why isn't the fiber-optic line active yet?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0046",
@@ -569,7 +569,7 @@
         "got",
         "having"
       ],
-      "why": "✔ <b>have</b>: the plural present form of 'have', agreeing with 'Both candidates'.<br>✘ <b>has</b>: the third-person singular present form, which disagrees with plural 'Both candidates'. <i>Both candidates has strong backgrounds. (singular verb with plural subject)</i><br>✘ <b>got</b>: missing 'have' ('have got'); 'got' alone is not standard for present possession. <i>Both candidates got strong backgrounds. (missing 'have' in standard English)</i><br>✘ <b>having</b>: the present participle, which cannot serve as the sole finite verb. <i>Both candidates having strong backgrounds. (sentence fragment without a finite verb)</i>"
+      "why": "✔ <b>have</b>: the plural present form of 'have', agreeing with 'Both candidates'.<br>✘ <b>has</b>: the third-person singular present form, which disagrees with plural 'Both candidates'. <i>Each candidate has a strong background in Python.</i><br>✘ <b>got</b>: missing 'have' ('have got'); 'got' alone is not standard for present possession. <i>Both candidates have got strong backgrounds.</i><br>✘ <b>having</b>: the present participle, which cannot serve as the sole finite verb. <i>Both candidates are having interviews today.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0047",
@@ -581,7 +581,7 @@
         "got",
         "having"
       ],
-      "why": "✔ <b>has</b>: the singular present form of 'have', required because 'Neither' is grammatically singular in standard TOEIC grammar.<br>✘ <b>have</b>: the plural present form, a common trap triggered by the plural noun 'printers'. <i>Neither of the printers have enough paper. (verb wrongly agrees with 'printers' instead of 'Neither')</i><br>✘ <b>got</b>: missing 'has' ('has got') in standard written English. <i>Neither printer got enough paper. (missing 'has' for present state)</i><br>✘ <b>having</b>: the '-ing' form, which cannot act as a finite main verb. <i>Neither printer having enough paper. (incomplete clause)</i>"
+      "why": "✔ <b>has</b>: the singular present form of 'have', required because 'Neither' is grammatically singular in standard TOEIC grammar.<br>✘ <b>have</b>: the plural present form, which agrees with plural subjects rather than singular 'Neither'. <i>Both printers on this floor have enough paper.</i><br>✘ <b>got</b>: missing 'has' ('has got') in standard written English. <i>Neither printer has got enough paper.</i><br>✘ <b>having</b>: the '-ing' form, which cannot act as a finite main verb. <i>We are having trouble with the floor printer.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0048",
@@ -593,7 +593,7 @@
         "Does",
         "Is"
       ],
-      "why": "✔ <b>Has</b>: indefinite pronouns like 'anybody' are singular and take 'Has' in a 'Has... got' question.<br>✘ <b>Have</b>: the plural auxiliary, which fails singular agreement with 'anybody' in standard grammar. <i>Have anybody got the tracking number? (plural verb with singular pronoun 'anybody')</i><br>✘ <b>Does</b>: pairs with bare 'have' ('Does anybody have...?'), not with 'got'. <i>Does anybody got the tracking number? (ungrammatical mix of 'Does' and 'got')</i><br>✘ <b>Is</b>: the present form of 'be', which cannot form a possession question with 'got'. <i>Is anybody got the tracking number? (wrong auxiliary; use 'Has... got' or 'Does... have')</i>"
+      "why": "✔ <b>Has</b>: indefinite pronouns like 'anybody' are singular and take 'Has' in a 'Has... got' question.<br>✘ <b>Have</b>: the plural auxiliary, which fails singular agreement with 'anybody' in standard grammar. <i>Have the logistics coordinators got the tracking number?</i><br>✘ <b>Does</b>: pairs with bare 'have' ('Does anybody have...?'), not with 'got'. <i>Does anybody have the carrier's tracking number?</i><br>✘ <b>Is</b>: the present form of 'be', which cannot form a possession question with 'got'. <i>Is anybody in logistics available right now?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0049",
@@ -605,7 +605,7 @@
         "'re",
         "'d"
       ],
-      "why": "✔ <b>'ve</b>: the contracted form of 'have' ('They've got') expressing current possession.<br>✘ <b>'s</b>: the contracted form of 'has' or 'is', which cannot attach to plural 'They'. <i>They's got three prototypes ready. (ungrammatical; 'they' takes 'have' -> 'they've')</i><br>✘ <b>'re</b>: the contracted form of 'are', which cannot precede 'got' for possession. <i>They're got three prototypes ready. (wrong auxiliary; 'be' cannot replace 'have')</i><br>✘ <b>'d</b>: the contracted form of 'had' or 'would', not present 'have'. <i>They'd got three prototypes last week. (past form, wrong for current status)</i>"
+      "why": "✔ <b>'ve</b>: the contracted form of 'have' ('They've got') expressing current possession.<br>✘ <b>'s</b>: the contracted form of 'has' or 'is', which cannot attach to plural 'They'. <i>She's got three prototypes ready for tomorrow.</i><br>✘ <b>'re</b>: the contracted form of 'are', which cannot precede 'got' for possession. <i>They're preparing three prototypes for tomorrow.</i><br>✘ <b>'d</b>: the contracted form of 'had' or 'would', not present 'have'. <i>They'd already tested the prototypes last week.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0050",
@@ -617,7 +617,7 @@
         "have",
         "does"
       ],
-      "why": "✔ <b>do</b>: the present auxiliary required with 'you' and the main verb 'have' in a 'wh-' question.<br>✘ <b>are</b>: the present form of 'be', which cannot precede the bare verb 'have'. <i>How many days are you have remaining? (wrong auxiliary; 'have' takes 'do', not 'be')</i><br>✘ <b>have</b>: would require 'got' ('How many days have you got remaining?'), whereas here bare 'have' follows 'you'. <i>How many days have you have remaining? (duplicate 'have'; use 'do you have')</i><br>✘ <b>does</b>: the third-person singular auxiliary, which disagrees with 'you'. <i>How many days does you have? (singular auxiliary with 'you')</i>"
+      "why": "✔ <b>do</b>: the present auxiliary required with 'you' and the main verb 'have' in a 'wh-' question.<br>✘ <b>are</b>: the present form of 'be', which cannot precede the bare verb 'have'. <i>How many vacation days are you taking this year?</i><br>✘ <b>have</b>: would require 'got' ('How many days have you got remaining?'), whereas here bare 'have' follows 'you'. <i>How many vacation days have you got remaining?</i><br>✘ <b>does</b>: the third-person singular auxiliary, which disagrees with 'you'. <i>How many vacation days does he have remaining?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0051",
@@ -629,7 +629,7 @@
         "has",
         "is"
       ],
-      "why": "✔ <b>does</b>: the third-person singular present auxiliary required with singular 'the new backup server' and bare 'have'.<br>✘ <b>do</b>: the plural/first/second-person auxiliary, which clashes with singular 'server'. <i>How much capacity do the new server have? (plural auxiliary with singular subject)</i><br>✘ <b>has</b>: cannot precede 'the new backup server have' without creating a double verb. <i>How much capacity has the new server have? (ungrammatical double 'have')</i><br>✘ <b>is</b>: the present form of 'be', which cannot pair with bare 'have'. <i>How much capacity is the new server have? (wrong auxiliary; use 'does... have')</i>"
+      "why": "✔ <b>does</b>: the third-person singular present auxiliary required with singular 'the new backup server' and bare 'have'.<br>✘ <b>do</b>: the plural/first/second-person auxiliary, which clashes with singular 'server'. <i>How much storage capacity do the new servers have?</i><br>✘ <b>has</b>: cannot precede 'the new backup server have' without creating a double verb. <i>How much storage capacity has the server got?</i><br>✘ <b>is</b>: the present form of 'be', which cannot pair with bare 'have'. <i>How much storage is available on the server?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0052",
@@ -641,7 +641,7 @@
         "am not",
         "doesn't"
       ],
-      "why": "✔ <b>don't</b>: the first-person singular negative auxiliary paired with the main verb 'have'.<br>✘ <b>haven't</b>: used before 'got' ('I haven't got a copy') or a past participle, not directly before bare 'have'. <i>I haven't have a physical copy. (ungrammatical; 'haven't' cannot precede bare 'have')</i><br>✘ <b>am not</b>: the negative of 'be', which cannot precede the bare verb 'have'. <i>I am not have a physical copy. (wrong auxiliary; main verb 'have' negates with 'don't')</i><br>✘ <b>doesn't</b>: the third-person singular auxiliary, which cannot pair with 'I'. <i>I doesn't have a physical copy. (subject-verb mismatch with 'I')</i>"
+      "why": "✔ <b>don't</b>: the first-person singular negative auxiliary paired with the main verb 'have'.<br>✘ <b>haven't</b>: used before 'got' ('I haven't got a copy') or a past participle, not directly before bare 'have'. <i>I haven't got a physical copy of the manual.</i><br>✘ <b>am not</b>: the negative of 'be', which cannot precede the bare verb 'have'. <i>I am not sure where the physical manual is.</i><br>✘ <b>doesn't</b>: the third-person singular auxiliary, which cannot pair with 'I'. <i>She doesn't have a physical copy of the manual.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0053",
@@ -653,7 +653,7 @@
         "doesn't",
         "isn't"
       ],
-      "why": "✔ <b>hasn't</b>: the singular third-person negative ('has not') paired with 'got' for 'She'.<br>✘ <b>haven't</b>: the plural/first/second-person negative, which disagrees with singular 'She'. <i>She haven't got the authority. (plural auxiliary with singular 'She')</i><br>✘ <b>doesn't</b>: pairs with bare 'have' ('She doesn't have the authority'), never with 'got'. <i>She doesn't got the authority. (ungrammatical mix of 'doesn't' and 'got')</i><br>✘ <b>isn't</b>: the negative of 'be', which cannot form a possession clause with 'got'. <i>She isn't got the authority. (wrong auxiliary; possession uses 'hasn't got')</i>"
+      "why": "✔ <b>hasn't</b>: the singular third-person negative ('has not') paired with 'got' for 'She'.<br>✘ <b>haven't</b>: the plural/first/second-person negative, which disagrees with singular 'She'. <i>They haven't got the authority to approve invoices.</i><br>✘ <b>doesn't</b>: pairs with bare 'have' ('She doesn't have the authority'), never with 'got'. <i>She doesn't have the authority to approve invoices.</i><br>✘ <b>isn't</b>: the negative of 'be', which cannot form a possession clause with 'got'. <i>She isn't authorized to approve invoices.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0054",
@@ -665,7 +665,7 @@
         "Have",
         "Does"
       ],
-      "why": "✔ <b>Do</b>: the present auxiliary required with 'we' and the main verb 'have' in a yes/no question.<br>✘ <b>Are</b>: the present form of 'be', which cannot precede bare 'have'. <i>Are we have all the permits? (wrong auxiliary; main verb 'have' requires 'Do')</i><br>✘ <b>Have</b>: would require 'got' ('Have we got all the permits?'), not bare 'have' after 'we'. <i>Have we have all the permits? (ungrammatical repetition of 'have')</i><br>✘ <b>Does</b>: the third-person singular auxiliary, which clashes with plural 'we'. <i>Does we have all the permits? (singular auxiliary with plural 'we')</i>"
+      "why": "✔ <b>Do</b>: the present auxiliary required with 'we' and the main verb 'have' in a yes/no question.<br>✘ <b>Are</b>: the present form of 'be', which cannot precede bare 'have'. <i>Are we ready for construction to begin next Monday?</i><br>✘ <b>Have</b>: would require 'got' ('Have we got all the permits?'), not bare 'have' after 'we'. <i>Have we got all the necessary permits?</i><br>✘ <b>Does</b>: the third-person singular auxiliary, which clashes with plural 'we'. <i>Does the contractor have all the necessary permits?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0055",
@@ -677,7 +677,7 @@
         "is",
         "does"
       ],
-      "why": "✔ <b>has</b>: the third-person singular present auxiliary paired with 'got' for singular 'The shipping container'.<br>✘ <b>have</b>: the plural present auxiliary, which disagrees with singular 'container'. <i>The shipping container have got a seal. (plural verb with singular subject)</i><br>✘ <b>is</b>: the present form of 'be', which cannot precede 'got' to express possession/having. <i>The shipping container is got a seal. (wrong auxiliary; use 'has got' or 'has')</i><br>✘ <b>does</b>: cannot precede 'got' in standard English. <i>The shipping container does got a seal. (ungrammatical combination)</i>"
+      "why": "✔ <b>has</b>: the third-person singular present auxiliary paired with 'got' for singular 'The shipping container'.<br>✘ <b>have</b>: the plural present auxiliary, which disagrees with singular 'container'. <i>The shipping containers have got customs seals attached.</i><br>✘ <b>is</b>: the present form of 'be', which cannot precede 'got' to express possession/having. <i>A customs seal is attached to the rear doors.</i><br>✘ <b>does</b>: cannot precede 'got' in standard English. <i>Does the shipping container have a customs seal?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0056",
@@ -689,7 +689,7 @@
         "'re",
         "'d"
       ],
-      "why": "✔ <b>'ve</b>: contracts 'have' ('You've got to...') to express obligation/necessity in everyday workplace English.<br>✘ <b>'s</b>: contracts 'has' or 'is', which cannot attach to 'You'. <i>You's got to submit your receipts. (ungrammatical; 'you' takes 'have' -> 'you've')</i><br>✘ <b>'re</b>: contracts 'are', which cannot precede 'got to'. <i>You're got to submit your receipts. (wrong auxiliary; 'be' cannot replace 'have')</i><br>✘ <b>'d</b>: contracts 'had' or 'would', not present 'have'. <i>You'd got to submit them yesterday. (past form, clashes with 'next/this Friday')</i>"
+      "why": "✔ <b>'ve</b>: contracts 'have' ('You've got to...') to express obligation/necessity in everyday workplace English.<br>✘ <b>'s</b>: contracts 'has' or 'is', which cannot attach to 'You'. <i>She's got to submit her expense receipts on Friday.</i><br>✘ <b>'re</b>: contracts 'are', which cannot precede 'got to'. <i>You're required to submit your receipts on Friday.</i><br>✘ <b>'d</b>: contracts 'had' or 'would', not present 'have'. <i>You'd better submit your receipts before Friday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0057",
@@ -701,7 +701,7 @@
         "is",
         "has"
       ],
-      "why": "✔ <b>does</b>: the third-person singular present auxiliary required with singular 'My manager' and 'not have'.<br>✘ <b>do</b>: the plural/first/second-person auxiliary, which fails agreement with singular 'My manager'. <i>My manager do not have time today. (plural auxiliary with singular subject)</i><br>✘ <b>is</b>: the present form of 'be', which cannot precede 'not have'. <i>My manager is not have time. (wrong auxiliary; main verb 'have' uses 'does')</i><br>✘ <b>has</b>: cannot precede 'not have' to negate possession. <i>My manager has not have time. (ungrammatical; use 'does not have' or 'hasn't got')</i>"
+      "why": "✔ <b>does</b>: the third-person singular present auxiliary required with singular 'My manager' and 'not have'.<br>✘ <b>do</b>: the plural/first/second-person auxiliary, which fails agreement with singular 'My manager'. <i>My managers do not have time to review the deck.</i><br>✘ <b>is</b>: the present form of 'be', which cannot precede 'not have'. <i>My manager is not available until tomorrow morning.</i><br>✘ <b>has</b>: cannot precede 'not have' to negate possession. <i>My manager has not got time until tomorrow.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0058",
@@ -713,7 +713,7 @@
         "Are",
         "Have"
       ],
-      "why": "✔ <b>Do</b>: the present auxiliary required with plural 'your colleagues' and the bare verb 'have'.<br>✘ <b>Does</b>: the third-person singular auxiliary, which clashes with plural 'colleagues'. <i>Does your colleagues have access? (singular auxiliary with plural subject)</i><br>✘ <b>Are</b>: the present form of 'be', which cannot pair with bare 'have'. <i>Are your colleagues have access? (wrong auxiliary; 'have' takes 'Do')</i><br>✘ <b>Have</b>: would require 'got' ('Have your colleagues got access?'), not bare 'have'. <i>Have your colleagues have access? (ungrammatical duplicate 'have')</i>"
+      "why": "✔ <b>Do</b>: the present auxiliary required with plural 'your colleagues' and the bare verb 'have'.<br>✘ <b>Does</b>: the third-person singular auxiliary, which clashes with plural 'colleagues'. <i>Does your colleague have access to the repository?</i><br>✘ <b>Are</b>: the present form of 'be', which cannot pair with bare 'have'. <i>Are your colleagues using the shared cloud repository?</i><br>✘ <b>Have</b>: would require 'got' ('Have your colleagues got access?'), not bare 'have'. <i>Have your colleagues got access to the repository?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0059",
@@ -725,7 +725,7 @@
         "is",
         "had"
       ],
-      "why": "✔ <b>has</b>: the third-person singular present auxiliary paired with 'got' for singular 'This workstation'.<br>✘ <b>have</b>: the plural present auxiliary, which disagrees with singular 'workstation'. <i>This workstation have got dual monitors. (plural verb with singular subject)</i><br>✘ <b>is</b>: the present form of 'be', which cannot precede 'got' for possession. <i>This workstation is got dual monitors. (wrong auxiliary; use 'has got')</i><br>✘ <b>had</b>: the past form of 'have', which does not form the present 'has got' construction. <i>This workstation had got dual monitors. (past perfect, wrong for current equipment)</i>"
+      "why": "✔ <b>has</b>: the third-person singular present auxiliary paired with 'got' for singular 'This workstation'.<br>✘ <b>have</b>: the plural present auxiliary, which disagrees with singular 'workstation'. <i>These workstations have got dual 4K monitors.</i><br>✘ <b>is</b>: the present form of 'be', which cannot precede 'got' for possession. <i>This workstation is equipped with dual 4K monitors.</i><br>✘ <b>had</b>: the past form of 'have', which does not form the present 'has got' construction. <i>The old workstation had dual monitors.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0060",
@@ -737,7 +737,7 @@
         "don't",
         "am not"
       ],
-      "why": "✔ <b>haven't</b>: the first-person singular negative ('have not') paired with 'got' and 'yet' to mean 'I don't have'.<br>✘ <b>hasn't</b>: the third-person singular negative, which cannot follow 'I'. <i>I hasn't got your email yet. (singular auxiliary with 'I')</i><br>✘ <b>don't</b>: pairs with bare 'have' ('I don't have your email'), not with 'got'. <i>I don't got your email yet. (non-standard mix of 'don't' and 'got')</i><br>✘ <b>am not</b>: the negative of 'be', which cannot precede 'got'. <i>I am not got your email yet. (wrong auxiliary; use 'haven't got')</i>"
+      "why": "✔ <b>haven't</b>: the first-person singular negative ('have not') paired with 'got' and 'yet' to mean 'I don't have'.<br>✘ <b>hasn't</b>: the third-person singular negative, which cannot follow 'I'. <i>She hasn't got your email yet.</i><br>✘ <b>don't</b>: pairs with bare 'have' ('I don't have your email'), not with 'got'. <i>I don't have your email yet.</i><br>✘ <b>am not</b>: the negative of 'be', which cannot precede 'got'. <i>I am not sure if you sent the attachment.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0061",
@@ -749,7 +749,7 @@
         "has",
         "got"
       ],
-      "why": "✔ <b>have</b>: in the past simple interrogative, 'Did' carries the past tense, so the main verb must return to its bare infinitive 'have'.<br>✘ <b>had</b>: a classic double-past error; never use 'had' after 'Did'. <i>Did you had a chance to review it? (double past marking; use base 'have' after 'Did')</i><br>✘ <b>has</b>: the third-person singular present form, impossible after 'Did' or with 'you'. <i>Did you has a chance to review it? (wrong tense and person after 'Did')</i><br>✘ <b>got</b>: never used after 'Did' ('have got' is not used in the past simple). <i>Did you got a chance to review it? (ungrammatical; past simple uses 'Did... have')</i>"
+      "why": "✔ <b>have</b>: in the past simple interrogative, 'Did' carries the past tense, so the main verb must return to its bare infinitive 'have'.<br>✘ <b>had</b>: the past simple form used in affirmative statements, not after 'Did'. <i>We had a chance to review the agreement yesterday.</i><br>✘ <b>has</b>: the third-person singular present form, impossible after 'Did' or with 'you'. <i>She has a copy of the revised agreement.</i><br>✘ <b>got</b>: never used after 'Did' ('have got' is not used in the past simple). <i>Have you got time to review the agreement?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0062",
@@ -761,7 +761,7 @@
         "has",
         "got"
       ],
-      "why": "✔ <b>have</b>: after 'did not' (didn't) in the past simple negative, the main verb takes its base form 'have'.<br>✘ <b>had</b>: the past simple form, which is ungrammatical after 'did not'. <i>The company did not had a warehouse then. (double past error; use base 'have' after 'did not')</i><br>✘ <b>has</b>: the third-person singular present form, wrong in tense and impossible after 'did not'. <i>The company did not has a warehouse. (wrong tense after 'did not')</i><br>✘ <b>got</b>: not used in the past simple with 'did not'; past possession uses 'did not have'. <i>The company did not got a warehouse. (ungrammatical; use 'did not have')</i>"
+      "why": "✔ <b>have</b>: after 'did not' (didn't) in the past simple negative, the main verb takes its base form 'have'.<br>✘ <b>had</b>: the past simple form, which is ungrammatical after 'did not'. <i>The company had a warehouse in Lyon five years ago.</i><br>✘ <b>has</b>: the third-person singular present form, wrong in tense and impossible after 'did not'. <i>The company now has a warehouse in southern France.</i><br>✘ <b>got</b>: not used in the past simple with 'did not'; past possession uses 'did not have'. <i>The company hasn't got a warehouse there.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0063",
@@ -773,7 +773,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>had</b>: the affirmative past simple form of 'have', matching the completed past time marker 'last Tuesday'.<br>✘ <b>have</b>: the present simple form, which conflicts with 'last Tuesday'. <i>We have a productive call last Tuesday. (present verb with a past time marker)</i><br>✘ <b>has</b>: the third-person singular present form, wrong in both number and tense. <i>We has a productive call last Tuesday. (wrong person and wrong tense)</i><br>✘ <b>having</b>: the present participle, which cannot stand alone without an auxiliary verb. <i>We having a productive call last Tuesday. (incomplete verb phrase)</i>"
+      "why": "✔ <b>had</b>: the affirmative past simple form of 'have', matching the completed past time marker 'last Tuesday'.<br>✘ <b>have</b>: the present simple form, which conflicts with 'last Tuesday'. <i>We have a kickoff call every Tuesday morning.</i><br>✘ <b>has</b>: the third-person singular present form, wrong in both number and tense. <i>The Vienna team has a weekly call on Tuesdays.</i><br>✘ <b>having</b>: the present participle, which cannot stand alone without an auxiliary verb. <i>We are having a kickoff call right now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0064",
@@ -785,7 +785,7 @@
         "wasn't",
         "doesn't"
       ],
-      "why": "✔ <b>didn't</b>: the contracted past simple negative auxiliary ('did not') required with bare 'have' and 'on Monday'.<br>✘ <b>hadn't</b>: cannot precede bare 'have' ('hadn't... have' is ungrammatical; past simple negatives use 'didn't'). <i>Why hadn't the provider have the paperwork? (ungrammatical; 'hadn't' cannot precede bare 'have')</i><br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede the bare verb 'have'. <i>Why wasn't the provider have the paperwork? (wrong auxiliary; main verb 'have' uses 'didn't')</i><br>✘ <b>doesn't</b>: the present simple negative auxiliary, which clashes with past 'on Monday'. <i>Why doesn't the provider have it last Monday? (present auxiliary with a past time cue)</i>"
+      "why": "✔ <b>didn't</b>: the contracted past simple negative auxiliary ('did not') required with bare 'have' and 'on Monday'.<br>✘ <b>hadn't</b>: cannot precede bare 'have'; past simple negatives use 'didn't'. <i>The provider hadn't prepared the paperwork on Monday.</i><br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede the bare verb 'have'. <i>Why wasn't the customs paperwork ready on Monday?</i><br>✘ <b>doesn't</b>: the present simple negative auxiliary, which clashes with past 'on Monday'. <i>Why doesn't the provider have the paperwork today?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0065",
@@ -797,7 +797,7 @@
         "has",
         "did have"
       ],
-      "why": "✔ <b>had</b>: the past simple form of 'have', describing a past state prior to the migration.<br>✘ <b>have</b>: the present simple form, which clashes with the past timeframe 'Before the software migration'. <i>Before the migration, our staff have three dashboards. (present verb in a past context)</i><br>✘ <b>has</b>: the third-person singular present form, wrong in tense and number. <i>Before the migration, our staff has three dashboards. (wrong tense)</i><br>✘ <b>did have</b>: emphatic form not warranted here; standard affirmative past possession is simply 'had'. <i>Before the migration, staff had three dashboards. (simple 'had' is the neutral past form)</i>"
+      "why": "✔ <b>had</b>: the past simple form of 'have', describing a past state prior to the migration.<br>✘ <b>have</b>: the present simple form, which clashes with the past timeframe 'Before the software migration'. <i>Our support staff currently have access to one dashboard.</i><br>✘ <b>has</b>: the third-person singular present form, wrong in tense and number. <i>Each support agent has access to the new dashboard.</i><br>✘ <b>did have</b>: emphatic form not warranted here; standard affirmative past possession is simply 'had'. <i>Before the migration, our staff had three dashboards.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0066",
@@ -809,7 +809,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>have</b>: the bare infinitive 'have' required after 'Did' in a past simple question.<br>✘ <b>had</b>: the past simple form, ungrammatical after 'Did'. <i>Did the contractor had the certifications? (double past error after 'Did')</i><br>✘ <b>has</b>: the singular present form, ungrammatical after 'Did'. <i>Did the contractor has the certifications? (present '-s' form cannot follow 'Did')</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'Did'. <i>Did the contractor having the certifications? (ungrammatical; 'Did' takes a bare infinitive)</i>"
+      "why": "✔ <b>have</b>: the bare infinitive 'have' required after 'Did' in a past simple question.<br>✘ <b>had</b>: the past simple form, ungrammatical after 'Did'. <i>The contractor had all the required safety certifications.</i><br>✘ <b>has</b>: the singular present form, ungrammatical after 'Did'. <i>The contractor has all the required certifications now.</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'Did'. <i>They are having a safety briefing before entering.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0067",
@@ -821,7 +821,7 @@
         "wasn't",
         "don't"
       ],
-      "why": "✔ <b>didn't</b>: the contracted past simple negative auxiliary ('did not') paired with bare 'have' and 'before the printer closed'.<br>✘ <b>hadn't</b>: cannot precede bare 'have' in standard past simple negation ('didn't have' is required). <i>I hadn't have enough time yesterday. (ungrammatical; use 'didn't have' for past simple)</i><br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede bare 'have'. <i>I wasn't have enough time yesterday. (wrong auxiliary; 'have' takes 'didn't')</i><br>✘ <b>don't</b>: the present negative auxiliary, which conflicts with the past verb 'closed'. <i>I don't have enough time before it closed. (present auxiliary with past event)</i>"
+      "why": "✔ <b>didn't</b>: the contracted past simple negative auxiliary ('did not') paired with bare 'have' and 'before the printer closed'.<br>✘ <b>hadn't</b>: cannot precede bare 'have' in standard past simple negation ('didn't have' is required). <i>I hadn't finished the appendix before the printer closed.</i><br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede bare 'have'. <i>I wasn't able to finish the appendix in time.</i><br>✘ <b>don't</b>: the present negative auxiliary, which conflicts with the past verb 'closed'. <i>I don't have enough time to finish this today.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0068",
@@ -845,7 +845,7 @@
         "Were",
         "Do"
       ],
-      "why": "✔ <b>Did</b>: the past simple question auxiliary required before 'they have to reschedule'.<br>✘ <b>Had</b>: cannot precede 'they have to reschedule' in a past simple obligation question. <i>Had they have to reschedule the meeting? (ungrammatical; use 'Did... have to')</i><br>✘ <b>Were</b>: the past form of 'be', which cannot precede bare 'have to'. <i>Were they have to reschedule the meeting? (wrong auxiliary; 'have to' uses 'Did')</i><br>✘ <b>Do</b>: the present auxiliary, wrong if the strike and rescheduling are in the past. <i>Did they have to reschedule it yesterday? (past context requires 'Did')</i>"
+      "why": "✔ <b>Did</b>: the past simple question auxiliary required before 'they have to reschedule'.<br>✘ <b>Had</b>: cannot precede 'they have to reschedule' in a past simple obligation question. <i>Had they already rescheduled the board meeting?</i><br>✘ <b>Were</b>: the past form of 'be', which cannot precede bare 'have to'. <i>Were they forced to reschedule the board meeting?</i><br>✘ <b>Do</b>: the present auxiliary, wrong if the strike and rescheduling are in the past. <i>Did they have to reschedule it yesterday?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0070",
@@ -869,7 +869,7 @@
         "'m not",
         "don't"
       ],
-      "why": "✔ <b>'s not</b>: the valid contracted negative of 'It is not' ('It's not' or 'It isn't') for a current observation.<br>✘ <b>'re not</b>: the contracted negative of 'are not', which disagrees with singular 'It'. <i>It're not clear from the log. (plural contraction with singular 'It')</i><br>✘ <b>'m not</b>: the contracted negative of 'am not', used only with 'I'. <i>It'm not clear from the log. (wrong person; 'am' only pairs with 'I')</i><br>✘ <b>don't</b>: the present negative auxiliary for main verbs, which cannot precede the adjective 'clear'. <i>It don't clear from the log. (wrong auxiliary and wrong agreement)</i>"
+      "why": "✔ <b>'s not</b>: the valid contracted negative of 'It is not' ('It's not' or 'It isn't') for a current observation.<br>✘ <b>'re not</b>: the contracted negative of 'are not', which disagrees with singular 'It'. <i>They're not sure who authorized the reboot.</i><br>✘ <b>'m not</b>: the contracted negative of 'am not', used only with 'I'. <i>I'm not sure who authorized the reboot.</i><br>✘ <b>don't</b>: the present negative auxiliary for main verbs, which cannot precede the adjective 'clear'. <i>The audit logs don't show who authorized it.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0072",
@@ -881,7 +881,7 @@
         "didn't",
         "haven't"
       ],
-      "why": "✔ <b>weren't</b>: the contracted plural past negative ('were not') of 'be' before the adjective 'aware'.<br>✘ <b>wasn't</b>: the singular past negative contraction, which disagrees with plural 'They'. <i>They wasn't aware of the new deadline. (singular verb with plural 'They')</i><br>✘ <b>didn't</b>: the past negative auxiliary for main verbs, which cannot precede the adjective 'aware'. <i>They didn't aware of the new deadline. (ungrammatical; adjectives take 'be', not 'do')</i><br>✘ <b>haven't</b>: the present perfect auxiliary, which cannot precede the adjective 'aware' without 'been'. <i>They haven't aware of the deadline. (missing 'been'; use 'weren't' or 'haven't been')</i>"
+      "why": "✔ <b>weren't</b>: the contracted plural past negative ('were not') of 'be' before the adjective 'aware'.<br>✘ <b>wasn't</b>: the singular past negative contraction, which disagrees with plural 'They'. <i>She wasn't aware that the deadline had moved.</i><br>✘ <b>didn't</b>: the past negative auxiliary for main verbs, which cannot precede the adjective 'aware'. <i>They didn't know that the deadline had moved.</i><br>✘ <b>haven't</b>: the present perfect auxiliary, which cannot precede the adjective 'aware' without 'been'. <i>They haven't been informed about the deadline yet.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0073",
@@ -893,7 +893,7 @@
         "didn't",
         "hasn't"
       ],
-      "why": "✔ <b>wasn't</b>: the contracted singular past negative ('was not') of 'be', matching singular 'He'.<br>✘ <b>weren't</b>: the plural/second-person past negative contraction, which disagrees with singular 'He'. <i>He weren't the only applicant. (plural verb with singular 'He')</i><br>✘ <b>didn't</b>: the past negative auxiliary for main verbs, which cannot precede a noun phrase ('the only applicant'). <i>He didn't the only applicant. (ungrammatical; noun complements require 'be', not 'do')</i><br>✘ <b>hasn't</b>: the present singular auxiliary, which cannot precede a noun phrase without 'been'. <i>He hasn't the only applicant. (missing 'been'; use 'wasn't')</i>"
+      "why": "✔ <b>wasn't</b>: the contracted singular past negative ('was not') of 'be', matching singular 'He'.<br>✘ <b>weren't</b>: the plural/second-person past negative contraction, which disagrees with singular 'He'. <i>They weren't the only applicants who qualified.</i><br>✘ <b>didn't</b>: the past negative auxiliary for main verbs, which cannot precede a noun phrase ('the only applicant'). <i>He didn't meet all of the technical qualifications.</i><br>✘ <b>hasn't</b>: the present singular auxiliary, which cannot precede a noun phrase without 'been'. <i>He hasn't been selected for the role yet.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0074",
@@ -905,7 +905,7 @@
         "'re not",
         "didn't"
       ],
-      "why": "✔ <b>'ve not</b>: or 'haven't' — contracts 'We have not' before the past participle 'received'.<br>✘ <b>'s not</b>: contracts 'has not' or 'is not', which disagrees with plural 'We'. <i>We's not received the agreement yet. (singular contraction with plural 'We')</i><br>✘ <b>'re not</b>: contracts 'are not', which would make the sentence passive ('We aren't received', nonsensical). <i>We're not received the agreement yet. (wrong auxiliary; active present perfect uses 'have')</i><br>✘ <b>didn't</b>: the past simple negative, less natural with 'yet' in standard British/TOEIC present perfect usage. <i>We haven't received it yet. ('have + past participle' pairs naturally with 'yet')</i>"
+      "why": "✔ <b>'ve not</b>: or 'haven't' — contracts 'We have not' before the past participle 'received'.<br>✘ <b>'s not</b>: contracts 'has not' or 'is not', which disagrees with plural 'We'. <i>She's not received the signed agreement yet.</i><br>✘ <b>'re not</b>: contracts 'are not', which would make the sentence passive. <i>We're not expecting the signed agreement until Friday.</i><br>✘ <b>didn't</b>: the past simple negative, less natural with 'yet' in standard British/TOEIC present perfect usage. <i>We haven't received it yet.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0075",
@@ -917,7 +917,7 @@
         "had",
         "were"
       ],
-      "why": "✔ <b>did</b>: the past simple question auxiliary required before the base verb 'produce' in a past question.<br>✘ <b>was</b>: the singular past form of 'be', which cannot precede the bare infinitive 'produce'. <i>How many units was the factory produce? (wrong auxiliary; active base verbs take 'did')</i><br>✘ <b>had</b>: would require a past participle ('produced'), not the bare verb 'produce'. <i>How many units had the factory produce? (ungrammatical; 'had' requires 'produced')</i><br>✘ <b>were</b>: the plural past form of 'be', which cannot precede bare 'produce'. <i>How many units were the factory produce? (wrong auxiliary and wrong number)</i>"
+      "why": "✔ <b>did</b>: the past simple question auxiliary required before the base verb 'produce' in a past question.<br>✘ <b>was</b>: the singular past form of 'be', which cannot precede the bare infinitive 'produce'. <i>How many units were produced before the upgrade?</i><br>✘ <b>had</b>: would require a past participle ('produced'), not the bare verb 'produce'. <i>How many units had the factory produced by June?</i><br>✘ <b>were</b>: the plural past form of 'be', which cannot precede bare 'produce'. <i>How many workers were operating the assembly line?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0076",
@@ -929,7 +929,7 @@
         "has",
         "got"
       ],
-      "why": "✔ <b>have</b>: the base verb 'have' required after 'Did' in a past simple question ('have trouble').<br>✘ <b>had</b>: the past simple form, which cannot follow 'Did'. <i>Did you had any trouble connecting? (double past error after 'Did')</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>Did you has any trouble connecting? (present form after 'Did')</i><br>✘ <b>got</b>: never used after 'Did' in past questions. <i>Did you got any trouble connecting? (ungrammatical; use 'Did... have')</i>"
+      "why": "✔ <b>have</b>: the base verb 'have' required after 'Did' in a past simple question ('have trouble').<br>✘ <b>had</b>: the past simple form, which cannot follow 'Did'. <i>I had some trouble connecting to the corporate VPN.</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>He has trouble connecting from hotel networks.</i><br>✘ <b>got</b>: never used after 'Did' in past questions. <i>Have you got a stable VPN connection now?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0077",
@@ -941,7 +941,7 @@
         "hadn't",
         "don't"
       ],
-      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') required with bare 'have' and 'yesterday'.<br>✘ <b>weren't</b>: the plural past negative of 'be', which cannot precede bare 'have'. <i>The managers weren't have enough data yesterday. (wrong auxiliary; 'have' takes 'didn't')</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in past simple negation. <i>The managers hadn't have enough data. (ungrammatical; use 'didn't have')</i><br>✘ <b>don't</b>: the present negative auxiliary, which clashes with 'yesterday'. <i>The managers don't have enough data yesterday. (present auxiliary with past marker)</i>"
+      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') required with bare 'have' and 'yesterday'.<br>✘ <b>weren't</b>: the plural past negative of 'be', which cannot precede bare 'have'. <i>The regional managers weren't ready to finalize the forecast.</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in past simple negation. <i>The managers hadn't received enough data yesterday.</i><br>✘ <b>don't</b>: the present negative auxiliary, which clashes with 'yesterday'. <i>The managers don't have enough data today.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0078",
@@ -953,7 +953,7 @@
         "'m not",
         "don't"
       ],
-      "why": "✔ <b>'re not</b>: the contracted plural/second-person present negative ('You're not' / 'You aren't') before 'expected'.<br>✘ <b>'s not</b>: contracts 'is not' or 'has not', which cannot attach to 'You'. <i>You's not expected to attend. (ungrammatical; 'you' takes 'are' -> 'you're')</i><br>✘ <b>'m not</b>: contracts 'am not', used only with 'I'. <i>You'm not expected to attend. (wrong person; 'am' only pairs with 'I')</i><br>✘ <b>don't</b>: cannot precede the past participle 'expected' to form a passive. <i>You don't expected to attend. (ungrammatical; passive requires 'be', not 'do')</i>"
+      "why": "✔ <b>'re not</b>: the contracted plural/second-person present negative ('You're not' / 'You aren't') before 'expected'.<br>✘ <b>'s not</b>: contracts 'is not' or 'has not', which cannot attach to 'You'. <i>He's not expected to attend while traveling.</i><br>✘ <b>'m not</b>: contracts 'am not', used only with 'I'. <i>I'm not expected to attend tomorrow's stand-up.</i><br>✘ <b>don't</b>: cannot precede the past participle 'expected' to form a passive. <i>You don't need to attend the stand-up while traveling.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0079",
@@ -965,7 +965,7 @@
         "'ve",
         "'m"
       ],
-      "why": "✔ <b>'d</b>: the standard contraction of 'had' ('She'd already left') forming the past perfect before 'when the courier arrived'.<br>✘ <b>'s</b>: contracts 'has' or 'is', which creates a present tense mismatch with 'when the courier arrived'. <i>She's already left when the courier arrived. (present perfect clashes with past 'arrived')</i><br>✘ <b>'ve</b>: contracts 'have', which cannot attach to singular 'She'. <i>She've already left. (ungrammatical; 'she' takes 'has/had')</i><br>✘ <b>'m</b>: contracts 'am', used only with 'I'. <i>She'm already left. (invalid contraction)</i>"
+      "why": "✔ <b>'d</b>: the standard contraction of 'had' ('She'd already left') forming the past perfect before 'when the courier arrived'.<br>✘ <b>'s</b>: contracts 'has' or 'is', which creates a present tense mismatch with 'when the courier arrived'. <i>She's already left the office for today.</i><br>✘ <b>'ve</b>: contracts 'have', which cannot attach to singular 'She'. <i>They've already left the office.</i><br>✘ <b>'m</b>: contracts 'am', used only with 'I'. <i>I'm already at the office waiting for the courier.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0080",
@@ -977,7 +977,7 @@
         "did",
         "had"
       ],
-      "why": "✔ <b>was</b>: the singular past form of 'be', agreeing with singular 'the main reason' in a past inquiry.<br>✘ <b>were</b>: the plural past form, which disagrees with singular 'the main reason' (triggered by plural 'parts'). <i>What were the main reason for the delay? (verb wrongly agrees with 'parts' instead of 'reason')</i><br>✘ <b>did</b>: the past auxiliary for action verbs, which cannot precede a noun phrase without a main verb. <i>What did the main reason for the delay? (missing main verb; use 'was')</i><br>✘ <b>had</b>: expresses possession, not identification ('What was the reason?'). <i>What had the main reason for the delay? (nonsensical verb choice)</i>"
+      "why": "✔ <b>was</b>: the singular past form of 'be', agreeing with singular 'the main reason' in a past inquiry.<br>✘ <b>were</b>: the plural past form, which disagrees with singular 'the main reason'. <i>What were the main reasons for the shipping delay?</i><br>✘ <b>did</b>: the past auxiliary for action verbs, which cannot precede a noun phrase without a main verb. <i>What caused the delay in shipping the parts?</i><br>✘ <b>had</b>: expresses possession, not identification ('What was the reason?'). <i>The supplier had a valid reason for the delay.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0081",
@@ -989,7 +989,7 @@
         "hadn't",
         "doesn't"
       ],
-      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') paired with bare 'have' for a completed placement.<br>✘ <b>weren't</b>: the plural past negative of 'be', which cannot precede bare 'have'. <i>The interns weren't have access to records. (wrong auxiliary; 'have' takes 'didn't')</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in past simple negation. <i>The interns hadn't have access. (ungrammatical; use 'didn't have')</i><br>✘ <b>doesn't</b>: the singular present auxiliary, wrong in both number and tense. <i>The interns doesn't have access. (singular present auxiliary with plural past context)</i>"
+      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') paired with bare 'have' for a completed placement.<br>✘ <b>weren't</b>: the plural past negative of 'be', which cannot precede bare 'have'. <i>The interns weren't allowed to view confidential records.</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in past simple negation. <i>The interns hadn't seen confidential records during their placement.</i><br>✘ <b>doesn't</b>: the singular present auxiliary, wrong in both number and tense. <i>The intern doesn't have access to confidential records.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0082",
@@ -1001,7 +1001,7 @@
         "Was",
         "Are"
       ],
-      "why": "✔ <b>Were</b>: the inverted second-person past form of 'be' before the location phrase 'at the Munich trade fair' and 'last October'.<br>✘ <b>Did</b>: the past auxiliary for main verbs, which cannot stand before a prepositional phrase without a verb. <i>Did you at the Munich trade fair last October? (missing main verb; location requires 'Were')</i><br>✘ <b>Was</b>: the singular past form for 'I/he/she/it', which cannot pair with 'you'. <i>Was you at the Munich trade fair? (ungrammatical; 'you' takes 'Were')</i><br>✘ <b>Are</b>: the present form of 'be', which conflicts with 'last October'. <i>Are you at the trade fair last October? (present verb with a past marker)</i>"
+      "why": "✔ <b>Were</b>: the inverted second-person past form of 'be' before the location phrase 'at the Munich trade fair' and 'last October'.<br>✘ <b>Did</b>: the past auxiliary for main verbs, which cannot stand before a prepositional phrase without a verb. <i>Did you attend the Munich trade fair last October?</i><br>✘ <b>Was</b>: the singular past form for 'I/he/she/it', which cannot pair with 'you'. <i>Was your colleague at the Munich trade fair?</i><br>✘ <b>Are</b>: the present form of 'be', which conflicts with 'last October'. <i>Are you at the trade fair this week?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0083",
@@ -1013,7 +1013,7 @@
         "hadn't",
         "don't"
       ],
-      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') required with bare 'have' and 'yesterday'.<br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede bare 'have'. <i>I wasn't have my badge yesterday. (wrong auxiliary; 'have' takes 'didn't')</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in standard past simple negation. <i>I hadn't have my badge yesterday. (ungrammatical; use 'didn't have')</i><br>✘ <b>don't</b>: the present negative auxiliary, which conflicts with 'yesterday'. <i>I don't have my badge yesterday. (present auxiliary with a past marker)</i>"
+      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') required with bare 'have' and 'yesterday'.<br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede bare 'have'. <i>I wasn't carrying my badge yesterday.</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in standard past simple negation. <i>I hadn't brought my badge with me yesterday.</i><br>✘ <b>don't</b>: the present negative auxiliary, which conflicts with 'yesterday'. <i>I don't have my badge with me today.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0084",
@@ -1025,7 +1025,7 @@
         "'re",
         "'d"
       ],
-      "why": "✔ <b>'ve</b>: the standard contraction of 'have' ('They've been working') with plural 'They' and 'since early January'.<br>✘ <b>'s</b>: contracts 'has' or 'is', which disagrees with plural 'They'. <i>They's been working on the update. (singular contraction with plural 'They')</i><br>✘ <b>'re</b>: contracts 'are', which cannot precede the past participle 'been'. <i>They're been working on the update. (wrong auxiliary; 'been' requires 'have')</i><br>✘ <b>'d</b>: contracts 'had' or 'would', wrong when 'since early January' connects to the present. <i>They'd been working on it since January. (past perfect shifts the action away from now)</i>"
+      "why": "✔ <b>'ve</b>: the standard contraction of 'have' ('They've been working') with plural 'They' and 'since early January'.<br>✘ <b>'s</b>: contracts 'has' or 'is', which disagrees with plural 'They'. <i>She's been working on the update since January.</i><br>✘ <b>'re</b>: contracts 'are', which cannot precede the past participle 'been'. <i>They're working on the firmware update now.</i><br>✘ <b>'d</b>: contracts 'had' or 'would', wrong when 'since early January' connects to the present. <i>They'd been working on it before the deadline.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0085",
@@ -1037,7 +1037,7 @@
         "has",
         "got"
       ],
-      "why": "✔ <b>have</b>: the base verb 'have' required after 'Did' in a past simple question.<br>✘ <b>had</b>: the past simple form, which is ungrammatical after 'Did'. <i>Did the finance team had enough time? (double past error after 'Did')</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>Did the finance team has enough time? (present '-s' form cannot follow 'Did')</i><br>✘ <b>got</b>: never used after 'Did' in past simple questions. <i>Did the finance team got enough time? (ungrammatical; use 'Did... have')</i>"
+      "why": "✔ <b>have</b>: the base verb 'have' required after 'Did' in a past simple question.<br>✘ <b>had</b>: the past simple form, which is ungrammatical after 'Did'. <i>The finance team had enough time to audit the invoices.</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>The finance team has enough time to audit them.</i><br>✘ <b>got</b>: never used after 'Did' in past simple questions. <i>Has the finance team got enough time today?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0086",
@@ -1049,7 +1049,7 @@
         "had",
         "is"
       ],
-      "why": "✔ <b>was</b>: the singular past form of 'be', matching singular 'Our previous office' in a past comparison.<br>✘ <b>were</b>: the plural past form, which disagrees with singular 'office'. <i>Our previous office were much smaller. (plural verb with singular subject)</i><br>✘ <b>had</b>: expresses possession rather than describing size/attributes ('was smaller'). <i>Our previous office had much smaller. (wrong verb; predicate adjectives take 'be')</i><br>✘ <b>is</b>: the singular present form, which conflicts with 'previous'. <i>Our previous office is much smaller. (present verb with 'previous')</i>"
+      "why": "✔ <b>was</b>: the singular past form of 'be', matching singular 'Our previous office' in a past comparison.<br>✘ <b>were</b>: the plural past form, which disagrees with singular 'office'. <i>Our previous offices were much smaller.</i><br>✘ <b>had</b>: expresses possession rather than describing size/attributes ('was smaller'). <i>Our previous office had fewer meeting rooms.</i><br>✘ <b>is</b>: the singular present form, which conflicts with 'previous'. <i>Our new office is much larger.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0087",
@@ -1061,7 +1061,7 @@
         "hadn't",
         "doesn't"
       ],
-      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') required with bare 'have' and 'when we proposed'.<br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede bare 'have'. <i>He wasn't have any objections. (wrong auxiliary; 'have' takes 'didn't')</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in past simple negation. <i>He hadn't have any objections. (ungrammatical; use 'didn't have')</i><br>✘ <b>doesn't</b>: the present negative auxiliary, which clashes with past 'proposed'. <i>He doesn't have any objections when we proposed it. (present auxiliary in a past clause)</i>"
+      "why": "✔ <b>didn't</b>: the past simple negative auxiliary ('did not') required with bare 'have' and 'when we proposed'.<br>✘ <b>wasn't</b>: the past negative of 'be', which cannot precede bare 'have'. <i>He wasn't opposed to moving the launch to Thursday.</i><br>✘ <b>hadn't</b>: cannot precede bare 'have' in past simple negation. <i>He hadn't raised any objections before the meeting.</i><br>✘ <b>doesn't</b>: the present negative auxiliary, which clashes with past 'proposed'. <i>He doesn't have any objections to the current plan.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0088",
@@ -1073,7 +1073,7 @@
         "'re been",
         "didn't been"
       ],
-      "why": "✔ <b>'s been</b>: contracts 'It has been' for a quarter that has just concluded or is wrapping up now.<br>✘ <b>'ve been</b>: contracts 'have been', which disagrees with singular 'It'. <i>It've been a demanding quarter. (plural verb with singular 'It')</i><br>✘ <b>'re been</b>: grammatically invalid; 'been' requires 'have/has', never 'are'. <i>It're been a demanding quarter. (invalid auxiliary combination)</i><br>✘ <b>didn't been</b>: grammatically invalid; 'didn't' must be followed by a bare infinitive, not 'been'. <i>It didn't been a demanding quarter. (ungrammatical; 'didn't' takes 'be', not 'been')</i>"
+      "why": "✔ <b>'s been</b>: contracts 'It has been' for a quarter that has just concluded or is wrapping up now.<br>✘ <b>'ve been</b>: contracts 'have been', which disagrees with singular 'It'. <i>We've been very busy this quarter.</i><br>✘ <b>'re been</b>: grammatically invalid; 'been' requires 'have/has', never 'are'. <i>They're very pleased with the Q4 results.</i><br>✘ <b>didn't been</b>: grammatically invalid; 'didn't' must be followed by a bare infinitive, not 'been'. <i>It didn't seem like an easy quarter.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0089",
@@ -1085,7 +1085,7 @@
         "didn't",
         "aren't"
       ],
-      "why": "✔ <b>weren't</b>: the contracted second-person past negative ('were not') before the prepositional phrase 'at the client kickoff call'.<br>✘ <b>wasn't</b>: the singular past negative for 'I/he/she/it', which cannot pair with 'you'. <i>Why wasn't you at the kickoff call? (ungrammatical; 'you' takes 'weren't')</i><br>✘ <b>didn't</b>: the past negative auxiliary for main verbs, which cannot precede 'at the client kickoff call'. <i>Why didn't you at the kickoff call? (missing main verb; location uses 'weren't')</i><br>✘ <b>aren't</b>: the present negative form, which conflicts with 'on Wednesday afternoon' (past). <i>Why aren't you at the call last Wednesday? (present verb with past marker)</i>"
+      "why": "✔ <b>weren't</b>: the contracted second-person past negative ('were not') before the prepositional phrase 'at the client kickoff call'.<br>✘ <b>wasn't</b>: the singular past negative for 'I/he/she/it', which cannot pair with 'you'. <i>Why wasn't he at the kickoff call on Wednesday?</i><br>✘ <b>didn't</b>: the past negative auxiliary for main verbs, which cannot precede 'at the client kickoff call'. <i>Why didn't you join the kickoff call?</i><br>✘ <b>aren't</b>: the present negative form, which conflicts with 'on Wednesday afternoon' (past). <i>Why aren't you at your desk right now?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0090",
@@ -1097,7 +1097,7 @@
         "doesn't",
         "'re not"
       ],
-      "why": "✔ <b>'s not</b>: or 'hasn't' — contracts 'She has not' before 'got' in a present negative statement.<br>✘ <b>'ve not</b>: contracts 'have not', which disagrees with singular 'She'. <i>She've not got a confirmation email. (plural verb with singular 'She')</i><br>✘ <b>doesn't</b>: pairs with bare 'have' ('She doesn't have'), never with 'got'. <i>She doesn't got a confirmation email. (ungrammatical mix of 'doesn't' and 'got')</i><br>✘ <b>'re not</b>: contracts 'are not', wrong in both number and auxiliary choice. <i>She're not got a confirmation email. (invalid contraction and wrong auxiliary)</i>"
+      "why": "✔ <b>'s not</b>: or 'hasn't' — contracts 'She has not' before 'got' in a present negative statement.<br>✘ <b>'ve not</b>: contracts 'have not', which disagrees with singular 'She'. <i>They've not got a confirmation email yet.</i><br>✘ <b>doesn't</b>: pairs with bare 'have' ('She doesn't have'), never with 'got'. <i>She doesn't have a confirmation email yet.</i><br>✘ <b>'re not</b>: contracts 'are not', wrong in both number and auxiliary choice. <i>We're not waiting for a confirmation email.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0091",
@@ -1109,7 +1109,7 @@
         "has",
         "are got"
       ],
-      "why": "✔ <b>have</b>: in the fixed collocation 'have lunch' (meaning eat lunch), 'have' is used as a dynamic action verb, never 'have got'.<br>✘ <b>have got</b>: expresses possession only and cannot replace 'have' in meal expressions like 'have lunch'. <i>We usually have got lunch at noon. (ungrammatical; 'have got' cannot mean 'eat')</i><br>✘ <b>has</b>: the third-person singular form, which disagrees with plural 'We'. <i>We usually has lunch at noon. (singular verb with plural 'We')</i><br>✘ <b>are got</b>: grammatically invalid combination. <i>We are got lunch at noon. (nonsensical auxiliary combination)</i>"
+      "why": "✔ <b>have</b>: in the fixed collocation 'have lunch' (meaning eat lunch), 'have' is used as a dynamic action verb, never 'have got'.<br>✘ <b>have got</b>: expresses possession only and cannot replace 'have' in meal expressions like 'have lunch'. <i>We have got a reservation for lunch at noon.</i><br>✘ <b>has</b>: the third-person singular form, which disagrees with plural 'We'. <i>The director usually has lunch at noon.</i><br>✘ <b>are got</b>: grammatically invalid combination. <i>We are having lunch in the executive dining room.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0092",
@@ -1121,7 +1121,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>have</b>: dynamic expressions like 'have dinner' MUST use 'do/does' in questions and never use 'got'.<br>✘ <b>got</b>: cannot be used in 'have dinner'; 'Have you got dinner?' changes the meaning to possessing raw ingredients/food. <i>Have you got dinner with suppliers every visit? (unidiomatic; routine meals take 'Do you have...?')</i><br>✘ <b>has</b>: the singular present form, ungrammatical after 'Do' or with 'you'. <i>Do you has dinner with them? (wrong form after 'Do')</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Do'. <i>Do you had dinner with them? (ungrammatical; 'Do' takes base 'have')</i>"
+      "why": "✔ <b>have</b>: dynamic expressions like 'have dinner' MUST use 'do/does' in questions and never use 'got'.<br>✘ <b>got</b>: cannot be used in 'have dinner' after 'Do you'. <i>Have you got time for dinner tonight?</i><br>✘ <b>has</b>: the singular present form, ungrammatical after 'Do' or with 'you'. <i>He has dinner with suppliers every month.</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Do'. <i>Did you have dinner with them in Frankfurt?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0093",
@@ -1133,7 +1133,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>have</b>: the expression 'have a walk' is an action collocation that requires 'doesn't have', never 'hasn't got'.<br>✘ <b>got</b>: cannot be used with 'have a walk'; 'hasn't got a walk' is nonsensical. <i>He hasn't got a walk during his break. (ungrammatical; 'have got' only expresses possession)</i><br>✘ <b>has</b>: the affirmative third-person singular form, ungrammatical after 'doesn't'. <i>He doesn't has a walk at noon. (double third-person '-s'; use base 'have')</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'doesn't'. <i>He doesn't having a walk. (ungrammatical; 'doesn't' requires bare 'have')</i>"
+      "why": "✔ <b>have</b>: the expression 'have a walk' is an action collocation that requires 'doesn't have', never 'hasn't got'.<br>✘ <b>got</b>: cannot be used with 'have a walk'; 'hasn't got a walk' is nonsensical. <i>He hasn't got an umbrella for his walk.</i><br>✘ <b>has</b>: the affirmative third-person singular form, ungrammatical after 'doesn't'. <i>He has a short walk during his lunch break.</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'doesn't'. <i>He is having a walk in the park right now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0094",
@@ -1145,7 +1145,7 @@
         "have",
         "does"
       ],
-      "why": "✔ <b>do</b>: when 'have a holiday' refers to taking/receiving annual leave as a routine, 'do... have' is standard.<br>✘ <b>are</b>: the present form of 'be', which cannot precede bare 'have'. <i>How many weeks are employees have? (wrong auxiliary; 'have' takes 'do', not 'be')</i><br>✘ <b>have</b>: would require 'got' for static possession, whereas 'do... have' fits general recurring entitlement. <i>How many weeks have employees have? (ungrammatical duplicate 'have')</i><br>✘ <b>does</b>: the singular auxiliary, which disagrees with plural 'employees'. <i>How many weeks does employees have? (singular auxiliary with plural 'employees')</i>"
+      "why": "✔ <b>do</b>: when 'have a holiday' refers to taking/receiving annual leave as a routine, 'do... have' is standard.<br>✘ <b>are</b>: the present form of 'be', which cannot precede bare 'have'. <i>How many employees are on holiday this week?</i><br>✘ <b>have</b>: would require 'got' for static possession, whereas 'do... have' fits general recurring entitlement. <i>How many vacation days have you got left?</i><br>✘ <b>does</b>: the singular auxiliary, which disagrees with plural 'employees'. <i>How many days does each employee have?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0095",
@@ -1157,7 +1157,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>have</b>: after 'Let's', the bare infinitive 'have' forms the idiomatic expression 'have a drink'.<br>✘ <b>have got</b>: 'have got' has no infinitive form and cannot follow 'Let's' or be used in 'have a drink'. <i>Let's have got a quick drink. (ungrammatical; 'have got' cannot follow 'Let's')</i><br>✘ <b>has</b>: the third-person singular form, impossible after 'Let's'. <i>Let's has a quick drink. (ungrammatical; 'Let's' takes a bare infinitive)</i><br>✘ <b>having</b>: the '-ing' form, impossible after 'Let's'. <i>Let's having a quick drink. (ungrammatical after 'Let's')</i>"
+      "why": "✔ <b>have</b>: after 'Let's', the bare infinitive 'have' forms the idiomatic expression 'have a drink'.<br>✘ <b>have got</b>: 'have got' has no infinitive form and cannot follow 'Let's' or be used in 'have a drink'. <i>We have got time for a quick drink.</i><br>✘ <b>has</b>: the third-person singular form, impossible after 'Let's'. <i>She has a quick coffee after every panel.</i><br>✘ <b>having</b>: the '-ing' form, impossible after 'Let's'. <i>They are having a drink at the hotel lounge.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0096",
@@ -1169,7 +1169,7 @@
         "have",
         "got"
       ],
-      "why": "✔ <b>has</b>: in 'have a meeting' (an action/event), singular 'The project team' takes simple present 'has' (never 'has got').<br>✘ <b>has got</b>: 'have got' cannot be used for scheduled events/activities like 'have a meeting'. <i>The project team has got a stand-up every morning. (unidiomatic; recurring events use 'has', not 'has got')</i><br>✘ <b>have</b>: the plural present form, which disagrees with singular 'The project team'. <i>The project team have a meeting every morning. (plural verb with singular collective subject)</i><br>✘ <b>got</b>: missing auxiliary and wrong for an action collocation. <i>The project team got a meeting every morning. (ungrammatical for a recurring routine)</i>"
+      "why": "✔ <b>has</b>: in 'have a meeting' (an action/event), singular 'The project team' takes simple present 'has' (never 'has got').<br>✘ <b>has got</b>: 'have got' cannot be used for scheduled events/activities like 'have a meeting'. <i>The project team has got a new conference room.</i><br>✘ <b>have</b>: the plural present form, which disagrees with singular 'The project team'. <i>The engineers have a brief stand-up every morning.</i><br>✘ <b>got</b>: missing auxiliary and wrong for an action collocation. <i>The team got a new schedule yesterday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0097",
@@ -1181,7 +1181,7 @@
         "had",
         "has"
       ],
-      "why": "✔ <b>have</b>: the idiomatic expression 'have a good flight/trip' takes 'Did... have' in the past simple.<br>✘ <b>got</b>: never used in 'have a good flight' or after 'Did'. <i>Did you got a good flight? (ungrammatical; 'Did' takes bare 'have')</i><br>✘ <b>had</b>: the past simple form, which cannot follow 'Did'. <i>Did you had a good flight? (double past error after 'Did')</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>Did you has a good flight? (wrong tense and person)</i>"
+      "why": "✔ <b>have</b>: the idiomatic expression 'have a good flight/trip' takes 'Did... have' in the past simple.<br>✘ <b>got</b>: never used in 'have a good flight' or after 'Did'. <i>Did you get a window seat on the flight?</i><br>✘ <b>had</b>: the past simple form, which cannot follow 'Did'. <i>We had a very smooth flight from Lyon.</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>She has a direct flight to Vienna tomorrow.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0098",
@@ -1205,7 +1205,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>have</b>: the meal collocation 'have breakfast' requires 'Does... have' in present simple questions.<br>✘ <b>got</b>: cannot be used for eating meals ('have breakfast'). <i>Has she got breakfast before the train? (unidiomatic; 'have got' does not mean 'eat')</i><br>✘ <b>has</b>: the affirmative third-person form, ungrammatical after 'Does'. <i>Does she usually has breakfast? (double third-person '-s'; use bare 'have')</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Does'. <i>Does she usually had breakfast? (wrong tense after 'Does')</i>"
+      "why": "✔ <b>have</b>: the meal collocation 'have breakfast' requires 'Does... have' in present simple questions.<br>✘ <b>got</b>: cannot be used for eating meals ('have breakfast'). <i>Has she got time for breakfast today?</i><br>✘ <b>has</b>: the affirmative third-person form, ungrammatical after 'Does'. <i>She usually has breakfast before catching the train.</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Does'. <i>She had breakfast at the station yesterday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0100",
@@ -1217,7 +1217,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>have</b>: the action expression 'have a break' takes 'don't have' in the present negative, never 'haven't got'.<br>✘ <b>got</b>: cannot be used in 'have a break' because taking a break is an action, not possession. <i>They haven't got a break until noon. (unidiomatic; actions use 'don't have')</i><br>✘ <b>has</b>: the third-person singular form, which disagrees with 'They' and cannot follow 'don't'. <i>They don't has a break. (wrong person and form after 'don't')</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'don't'. <i>They don't having a break. (ungrammatical after 'don't')</i>"
+      "why": "✔ <b>have</b>: the action expression 'have a break' takes 'don't have' in the present negative, never 'haven't got'.<br>✘ <b>got</b>: cannot be used in 'have a break' because taking a break is an action, not possession. <i>They haven't got any spare time until noon.</i><br>✘ <b>has</b>: the third-person singular form, which disagrees with 'They' and cannot follow 'don't'. <i>He has a short break at 10:30 a.m.</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'don't'. <i>They are having a break right now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0101",
@@ -1229,7 +1229,7 @@
         "has",
         "got"
       ],
-      "why": "✔ <b>have</b>: in the wish expression 'have a safe trip', the present/subjunctive base verb 'have' is used (never 'have got').<br>✘ <b>have got</b>: 'have got' expresses current possession and cannot be used in wishes like 'have a safe trip'. <i>I hope you have got a safe trip back. (ungrammatical; wishes/events take 'have', not 'have got')</i><br>✘ <b>has</b>: the third-person singular form, which disagrees with 'you'. <i>I hope you has a safe trip. (singular verb with 'you')</i><br>✘ <b>got</b>: cannot replace 'have' in 'have a safe trip'. <i>I hope you got a safe trip back. (past/colloquial form, wrong for a future wish)</i>"
+      "why": "✔ <b>have</b>: in the wish expression 'have a safe trip', the present/subjunctive base verb 'have' is used (never 'have got').<br>✘ <b>have got</b>: 'have got' expresses current possession and cannot be used in wishes like 'have a safe trip'. <i>I hope you have got your boarding pass ready.</i><br>✘ <b>has</b>: the third-person singular form, which disagrees with 'you'. <i>She has a safe flight back to Marseille.</i><br>✘ <b>got</b>: cannot replace 'have' in 'have a safe trip'. <i>We got back to Marseille late last night.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0102",
@@ -1241,7 +1241,7 @@
         "have",
         "has"
       ],
-      "why": "✔ <b>had</b>: the collocation 'have a look' is an action, taking past simple 'had' before 'before restarting'.<br>✘ <b>had got</b>: 'had got' cannot be used with action expressions like 'have a look'. <i>The engineers had got a look at the logs. (unidiomatic; 'have a look' never uses 'got')</i><br>✘ <b>have</b>: the present simple form, which conflicts with the past narrative. <i>The engineers have a look at the logs yesterday. (present verb with past context)</i><br>✘ <b>has</b>: the singular present form, wrong in both number and tense. <i>The engineers has a look at the logs. (wrong number and wrong tense)</i>"
+      "why": "✔ <b>had</b>: the collocation 'have a look' is an action, taking past simple 'had' before 'before restarting'.<br>✘ <b>had got</b>: 'had got' cannot be used with action expressions like 'have a look'. <i>They had got the error logs before restarting.</i><br>✘ <b>have</b>: the present simple form, which conflicts with the past narrative. <i>The engineers have a look at the logs every morning.</i><br>✘ <b>has</b>: the singular present form, wrong in both number and tense. <i>The lead engineer has a look at the logs daily.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0103",
@@ -1253,7 +1253,7 @@
         "aren't",
         "doesn't"
       ],
-      "why": "✔ <b>don't</b>: in a suggestion ('Why don't we have a debriefing?'), 'don't' pairs with 'have' (never 'haven't we got').<br>✘ <b>haven't</b>: cannot be used in 'have a debriefing', which is an activity rather than possession. <i>Why haven't we got a debriefing right now? (unidiomatic; suggestions/events use 'don't... have')</i><br>✘ <b>aren't</b>: the negative of 'be', which cannot precede bare 'have'. <i>Why aren't we have a debriefing? (wrong auxiliary; 'have' takes 'don't')</i><br>✘ <b>doesn't</b>: the third-person singular auxiliary, which disagrees with 'we'. <i>Why doesn't we have a debriefing? (singular auxiliary with plural 'we')</i>"
+      "why": "✔ <b>don't</b>: in a suggestion ('Why don't we have a debriefing?'), 'don't' pairs with 'have' (never 'haven't we got').<br>✘ <b>haven't</b>: cannot be used in 'have a debriefing', which is an activity rather than possession. <i>Why haven't we got the final slides yet?</i><br>✘ <b>aren't</b>: the negative of 'be', which cannot precede bare 'have'. <i>Why aren't we scheduling a short debriefing?</i><br>✘ <b>doesn't</b>: the third-person singular auxiliary, which disagrees with 'we'. <i>Why doesn't she join the debriefing?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0104",
@@ -1265,7 +1265,7 @@
         "have",
         "is got"
       ],
-      "why": "✔ <b>had</b>: the daily routine expression 'have a shower' takes 'had' in the past simple, never 'had got'.<br>✘ <b>had got</b>: 'had got' is impossible with 'have a shower' (an action, not possession). <i>She had got a shower before the workshop. (ungrammatical; 'have got' cannot mean 'take a shower')</i><br>✘ <b>have</b>: the plural/base present form, wrong in both number and tense. <i>She have a shower before the workshop. (wrong number and wrong tense)</i><br>✘ <b>is got</b>: grammatically invalid combination. <i>She is got a shower. (nonsensical auxiliary combination)</i>"
+      "why": "✔ <b>had</b>: the daily routine expression 'have a shower' takes 'had' in the past simple, never 'had got'.<br>✘ <b>had got</b>: 'had got' is impossible with 'have a shower' (an action, not possession). <i>She had got a gym membership last year.</i><br>✘ <b>have</b>: the plural/base present form, wrong in both number and tense. <i>I have a shower at the gym every morning.</i><br>✘ <b>is got</b>: grammatically invalid combination. <i>She is at the gym right now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0105",
@@ -1277,7 +1277,7 @@
         "had",
         "has"
       ],
-      "why": "✔ <b>have</b>: the collocation 'have difficulty (doing something)' uses 'Did... have' in past simple questions.<br>✘ <b>got</b>: never used after 'Did' or in the dynamic expression 'have difficulty'. <i>Did they got any difficulty configuring it? (ungrammatical; 'Did' takes bare 'have')</i><br>✘ <b>had</b>: the past simple form, which cannot follow 'Did'. <i>Did they had any difficulty? (double past error after 'Did')</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>Did they has any difficulty? (wrong tense and person)</i>"
+      "why": "✔ <b>have</b>: the collocation 'have difficulty (doing something)' uses 'Did... have' in past simple questions.<br>✘ <b>got</b>: never used after 'Did' or in the dynamic expression 'have difficulty'. <i>Did they get the new firewall rules working?</i><br>✘ <b>had</b>: the past simple form, which cannot follow 'Did'. <i>They had some difficulty configuring the firewall.</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>He has difficulty configuring complex firewall rules.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0106",
@@ -1289,7 +1289,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>have</b>: after the modal 'will', only the bare infinitive 'have' is possible ('have got' has no infinitive after modals).<br>✘ <b>have got</b>: 'have got' can ONLY be used in the present simple and never follows 'will', 'can', 'must', or 'should'. <i>We will have got a team dinner next month. (ungrammatical; 'have got' cannot follow 'will')</i><br>✘ <b>has</b>: the third-person singular present form, impossible after 'will'. <i>We will has a team dinner. (wrong form after modal 'will')</i><br>✘ <b>had</b>: the past form, impossible after 'will'. <i>We will had a team dinner. (wrong form after modal 'will')</i>"
+      "why": "✔ <b>have</b>: after the modal 'will', only the bare infinitive 'have' is possible ('have got' has no infinitive after modals).<br>✘ <b>have got</b>: 'have got' can ONLY be used in the present simple and never follows 'will', 'can', 'must', or 'should'. <i>We have got a team dinner planned for next month.</i><br>✘ <b>has</b>: the third-person singular present form, impossible after 'will'. <i>The team has a celebratory dinner every year.</i><br>✘ <b>had</b>: the past form, impossible after 'will'. <i>We had a celebratory team dinner last month.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0107",
@@ -1301,7 +1301,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>have</b>: after the modal 'should', the bare infinitive 'have' forms 'have a chat'.<br>✘ <b>have got</b>: 'have got' cannot follow modal verbs like 'should' and cannot be used in 'have a chat'. <i>You should have got a chat with HR. (ungrammatical; modals take bare 'have', not 'have got')</i><br>✘ <b>has</b>: the third-person singular form, impossible after 'should'. <i>You should has a chat with HR. (wrong form after modal 'should')</i><br>✘ <b>had</b>: the past form, impossible directly after 'should'. <i>You should had a chat with HR. (ungrammatical after 'should')</i>"
+      "why": "✔ <b>have</b>: after the modal 'should', the bare infinitive 'have' forms 'have a chat'.<br>✘ <b>have got</b>: 'have got' cannot follow modal verbs like 'should' and cannot be used in 'have a chat'. <i>You have got a meeting with the HR advisor tomorrow.</i><br>✘ <b>has</b>: the third-person singular form, impossible after 'should'. <i>She has a chat with the HR advisor every month.</i><br>✘ <b>had</b>: the past form, impossible directly after 'should'. <i>I had a chat with the HR advisor yesterday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0108",
@@ -1313,7 +1313,7 @@
         "have",
         "were had"
       ],
-      "why": "✔ <b>had</b>: the idiomatic expression 'have a great time' is an experience/activity and takes 'had' in the past simple.<br>✘ <b>had got</b>: 'had got' is never used with 'have a great time'. <i>They had got a great time at the summit. (unidiomatic; 'have a good/great time' never uses 'got')</i><br>✘ <b>have</b>: the present simple form, which clashes with the completed summit event. <i>They have a great time at last year's summit. (present verb with past context)</i><br>✘ <b>were had</b>: passive form, nonsensical here. <i>They were had a great time. (ungrammatical passive construction)</i>"
+      "why": "✔ <b>had</b>: the idiomatic expression 'have a great time' is an experience/activity and takes 'had' in the past simple.<br>✘ <b>had got</b>: 'had got' is never used with 'have a great time'. <i>They had got their tickets before the summit started.</i><br>✘ <b>have</b>: the present simple form, which clashes with the completed summit event. <i>We always have a great time at the annual summit.</i><br>✘ <b>were had</b>: passive form, nonsensical here. <i>They were invited to network with industry partners.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0109",
@@ -1325,7 +1325,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>have</b>: organizing an event ('have an annual retreat') uses 'Does... have' in questions, never 'Has... got'.<br>✘ <b>got</b>: cannot be used for holding an event like 'have a retreat'. <i>Has the department got an annual retreat? (unidiomatic; scheduled events use 'Does... have')</i><br>✘ <b>has</b>: the affirmative singular form, ungrammatical after 'Does'. <i>Does the department has an annual retreat? (double third-person '-s'; use bare 'have')</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Does'. <i>Does the department had an annual retreat? (wrong tense after 'Does')</i>"
+      "why": "✔ <b>have</b>: organizing an event ('have an annual retreat') uses 'Does... have' in questions, never 'Has... got'.<br>✘ <b>got</b>: cannot be used for holding an event like 'have a retreat'. <i>Has the department got a budget for the retreat?</i><br>✘ <b>has</b>: the affirmative singular form, ungrammatical after 'Does'. <i>The department has an annual retreat every September.</i><br>✘ <b>had</b>: the past form, which cannot follow present 'Does'. <i>The department had an annual retreat last year.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0110",
@@ -1337,7 +1337,7 @@
         "had",
         "has"
       ],
-      "why": "✔ <b>have</b>: after 'didn't', the main verb takes its base form 'have' ('didn't have time').<br>✘ <b>got</b>: never used after 'didn't' in standard English. <i>I didn't got time to grab coffee. (ungrammatical; 'didn't' requires bare 'have')</i><br>✘ <b>had</b>: the past simple form, which cannot follow 'didn't'. <i>I didn't had time to grab coffee. (double past error after 'didn't')</i><br>✘ <b>has</b>: the singular present form, impossible after 'didn't'. <i>I didn't has time to grab coffee. (wrong tense and person)</i>"
+      "why": "✔ <b>have</b>: after 'didn't', the main verb takes its base form 'have' ('didn't have time').<br>✘ <b>got</b>: never used after 'didn't' in standard English. <i>I haven't got time to grab coffee right now.</i><br>✘ <b>had</b>: the past simple form, which cannot follow 'didn't'. <i>I had plenty of time to grab coffee yesterday.</i><br>✘ <b>has</b>: the singular present form, impossible after 'didn't'. <i>She has enough time to grab coffee before the meeting.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0111",
@@ -1349,7 +1349,7 @@
         "has",
         "was got"
       ],
-      "why": "✔ <b>had</b>: in the expression 'have an accident' (an event), past simple 'had' is used, never 'had got'.<br>✘ <b>had got</b>: 'had got' expresses past possession in older/regional usage, never an event like 'have an accident'. <i>He had got an accident on the highway. (ungrammatical; events use 'had', not 'had got')</i><br>✘ <b>has</b>: the singular present form, which clashes with the past narrative ('while driving'). <i>He has an accident while driving yesterday. (present verb in a past narrative)</i><br>✘ <b>was got</b>: grammatically invalid combination. <i>He was got an accident. (nonsensical auxiliary combination)</i>"
+      "why": "✔ <b>had</b>: in the expression 'have an accident' (an event), past simple 'had' is used, never 'had got'.<br>✘ <b>had got</b>: 'had got' expresses past possession in older/regional usage, never an event like 'have an accident'. <i>He had got a flat tire before reaching the highway.</i><br>✘ <b>has</b>: the singular present form, which clashes with the past narrative ('while driving'). <i>He has a long drive to the client site today.</i><br>✘ <b>was got</b>: grammatically invalid combination. <i>He was delayed on the icy highway this morning.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0112",
@@ -1361,7 +1361,7 @@
         "got",
         "have"
       ],
-      "why": "✔ <b>having</b>: dynamic 'have' ('have a town hall/meeting') can take the continuous form 'are having' for an arranged future event, unlike 'have got'.<br>✘ <b>getting</b>: changes the meaning to 'receiving/obtaining' rather than 'holding a meeting'. <i>We are getting a town hall this Friday. (wrong verb; holding a meeting is 'having')</i><br>✘ <b>got</b>: cannot follow 'are' to express holding an event. <i>We are got a town hall this Friday. (ungrammatical passive-like structure)</i><br>✘ <b>have</b>: the base/present form, which cannot follow 'are'. <i>We are have a town hall this Friday. (ungrammatical; 'are' requires '-ing' here)</i>"
+      "why": "✔ <b>having</b>: dynamic 'have' ('have a town hall/meeting') can take the continuous form 'are having' for an arranged future event, unlike 'have got'.<br>✘ <b>getting</b>: changes the meaning to 'receiving/obtaining' rather than 'holding a meeting'. <i>We are getting a new conference room next month.</i><br>✘ <b>got</b>: cannot follow 'are' to express holding an event. <i>We have got a department town hall this Friday.</i><br>✘ <b>have</b>: the base/present form, which cannot follow 'are'. <i>We have a department town hall every quarter.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0113",
@@ -1373,7 +1373,7 @@
         "have",
         "has"
       ],
-      "why": "✔ <b>having</b>: because 'have lunch' is a dynamic action, it takes the present continuous 'is having' for an action in progress ('right now').<br>✘ <b>having got</b>: 'have got' is purely stative and NEVER has an '-ing' form ('having got' is ungrammatical here). <i>She is having got lunch right now. (ungrammatical; 'have got' has no continuous form)</i><br>✘ <b>have</b>: the base form, which cannot follow 'is'. <i>She is have lunch right now. (ungrammatical; 'is' requires 'having')</i><br>✘ <b>has</b>: the finite third-person present form, which cannot follow 'is'. <i>She is has lunch right now. (double finite verb error)</i>"
+      "why": "✔ <b>having</b>: because 'have lunch' is a dynamic action, it takes the present continuous 'is having' for an action in progress ('right now').<br>✘ <b>having got</b>: 'have got' is purely stative and NEVER has an '-ing' form. <i>She has got a lunch meeting at 12:30 p.m.</i><br>✘ <b>have</b>: the base form, which cannot follow 'is'. <i>They usually have lunch with clients on Tuesdays.</i><br>✘ <b>has</b>: the finite third-person present form, which cannot follow 'is'. <i>She has lunch with the client every month.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0114",
@@ -1385,7 +1385,7 @@
         "had",
         "got"
       ],
-      "why": "✔ <b>having</b>: dynamic 'have an argument' takes the past continuous 'were having' for an action in progress at a past moment.<br>✘ <b>getting</b>: changes the verb to 'get', which does not collocate with 'an argument' in this sense. <i>They were getting an argument when I walked in. (wrong collocation; use 'having an argument')</i><br>✘ <b>had</b>: the past simple/participle form, which cannot follow 'were' in an active past continuous clause. <i>They were had an argument. (ungrammatical; 'were' requires 'having')</i><br>✘ <b>got</b>: cannot follow 'were' here. <i>They were got an argument. (ungrammatical verb form)</i>"
+      "why": "✔ <b>having</b>: dynamic 'have an argument' takes the past continuous 'were having' for an action in progress at a past moment.<br>✘ <b>getting</b>: changes the verb to 'get', which does not collocate with 'an argument' in this sense. <i>They were getting frustrated about the budget allocation.</i><br>✘ <b>had</b>: the past simple/participle form, which cannot follow 'were' in an active past continuous clause. <i>They had a long argument about the budget yesterday.</i><br>✘ <b>got</b>: cannot follow 'were' here. <i>They got into an argument about the budget allocation.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0115",
@@ -1397,7 +1397,7 @@
         "got",
         "has"
       ],
-      "why": "✔ <b>have</b>: after 'Did', the bare infinitive 'have' is required.<br>✘ <b>had</b>: the past simple form, ungrammatical after 'Did'. <i>Did the attendees had enough time? (double past error after 'Did')</i><br>✘ <b>got</b>: never used after 'Did' in standard English. <i>Did the attendees got enough time? (ungrammatical; use 'Did... have')</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>Did the attendees has enough time? (wrong tense and number)</i>"
+      "why": "✔ <b>have</b>: after 'Did', the bare infinitive 'have' is required.<br>✘ <b>had</b>: the past simple form, ungrammatical after 'Did'. <i>The attendees had plenty of time for Q&A.</i><br>✘ <b>got</b>: never used after 'Did' in standard English. <i>Have the attendees got any questions for the speaker?</i><br>✘ <b>has</b>: the singular present form, impossible after 'Did'. <i>Each workshop has a dedicated Q&A session.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0116",
@@ -1409,7 +1409,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>have</b>: in 'don't have to' (lack of obligation), bare 'have' follows 'don't'.<br>✘ <b>got</b>: would require 'haven't' ('You haven't got to attend'), never 'don't got'. <i>You don't got to attend the session. (non-standard mix of 'don't' and 'got')</i><br>✘ <b>has</b>: the third-person singular form, impossible with 'you' or after 'don't'. <i>You don't has to attend. (wrong person and form after 'don't')</i><br>✘ <b>had</b>: the past form, impossible after present 'don't'. <i>You don't had to attend. (wrong tense after 'don't')</i>"
+      "why": "✔ <b>have</b>: in 'don't have to' (lack of obligation), bare 'have' follows 'don't'.<br>✘ <b>got</b>: would require 'haven't' ('You haven't got to attend'), never 'don't got'. <i>You haven't got to attend the optional session.</i><br>✘ <b>has</b>: the third-person singular form, impossible with 'you' or after 'don't'. <i>She has to attend the afternoon session.</i><br>✘ <b>had</b>: the past form, impossible after present 'don't'. <i>You had to attend the morning session yesterday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0117",
@@ -1421,7 +1421,7 @@
         "have",
         "has"
       ],
-      "why": "✔ <b>had</b>: in 'have a coffee' (drink a cup of coffee), past simple 'had' is used, never 'had got'.<br>✘ <b>had got</b>: 'had got' cannot be used for drinking/eating expressions like 'have a coffee'. <i>He had got a coffee before the review. (unidiomatic; 'have got' cannot mean 'drink')</i><br>✘ <b>have</b>: the plural/base present form, wrong in both number and tense. <i>He have a coffee before the review. (wrong number and wrong tense)</i><br>✘ <b>has</b>: the singular present form, which conflicts with the past verb 'started'. <i>He has a coffee before the review started. (present verb in a past sequence)</i>"
+      "why": "✔ <b>had</b>: in 'have a coffee' (drink a cup of coffee), past simple 'had' is used, never 'had got'.<br>✘ <b>had got</b>: 'had got' cannot be used for drinking/eating expressions like 'have a coffee'. <i>He had got the design files before the review.</i><br>✘ <b>have</b>: the plural/base present form, wrong in both number and tense. <i>We always have a coffee before the design review.</i><br>✘ <b>has</b>: the singular present form, which conflicts with the past verb 'started'. <i>He has a coffee every morning at nine.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0118",
@@ -1433,7 +1433,7 @@
         "has",
         "had"
       ],
-      "why": "✔ <b>have</b>: after the modal 'Can', the bare infinitive 'have' is required in 'have a look'.<br>✘ <b>have got</b>: 'have got' cannot follow modal verbs like 'Can' and cannot be used in 'have a look'. <i>Can we have got a quick look? (ungrammatical; modals take bare 'have', not 'have got')</i><br>✘ <b>has</b>: the third-person singular form, impossible after 'Can'. <i>Can we has a quick look? (wrong form after modal 'Can')</i><br>✘ <b>had</b>: the past form, impossible after 'Can'. <i>Can we had a quick look? (wrong form after modal 'Can')</i>"
+      "why": "✔ <b>have</b>: after the modal 'Can', the bare infinitive 'have' is required in 'have a look'.<br>✘ <b>have got</b>: 'have got' cannot follow modal verbs like 'Can' and cannot be used in 'have a look'. <i>We have got the CAD assembly open right now.</i><br>✘ <b>has</b>: the third-person singular form, impossible after 'Can'. <i>The engineer has a look at every STEP file.</i><br>✘ <b>had</b>: the past form, impossible after 'Can'. <i>We had a quick look at the assembly yesterday.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0119",
@@ -1445,7 +1445,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>have</b>: in 'have a day off' (take leave), singular 'She' takes 'doesn't have' in the negative.<br>✘ <b>got</b>: pairs with 'hasn't' for static possession, whereas 'doesn't have' is standard for scheduled leave/days off. <i>She doesn't got a day off until Friday. (ungrammatical mix of 'doesn't' and 'got')</i><br>✘ <b>has</b>: the affirmative singular form, ungrammatical after 'doesn't'. <i>She doesn't has a day off. (double third-person '-s'; use bare 'have')</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'doesn't'. <i>She doesn't having a day off. (ungrammatical after 'doesn't')</i>"
+      "why": "✔ <b>have</b>: in 'have a day off' (take leave), singular 'She' takes 'doesn't have' in the negative.<br>✘ <b>got</b>: pairs with 'hasn't' for static possession, whereas 'doesn't have' is standard for scheduled leave/days off. <i>She hasn't got any days off left this month.</i><br>✘ <b>has</b>: the affirmative singular form, ungrammatical after 'doesn't'. <i>She has a day off next Friday.</i><br>✘ <b>having</b>: the '-ing' form, which cannot follow 'doesn't'. <i>She is having a day off tomorrow.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0120",
@@ -1457,7 +1457,7 @@
         "have",
         "were having got"
       ],
-      "why": "✔ <b>had</b>: the collocation 'have a wonderful time' is an experience and takes 'had' in the past simple.<br>✘ <b>had got</b>: 'had got' is never used with 'have a good/wonderful time'. <i>We had got a wonderful time in Vienna. (unidiomatic; 'have a great time' never uses 'got')</i><br>✘ <b>have</b>: the present simple form, which conflicts with the completed orientation week. <i>We have a wonderful time last week. (present verb with past context)</i><br>✘ <b>were having got</b>: grammatically impossible combination. <i>We were having got a wonderful time. (ungrammatical; 'have got' has no '-ing' form)</i>"
+      "why": "✔ <b>had</b>: the collocation 'have a wonderful time' is an experience and takes 'had' in the past simple.<br>✘ <b>had got</b>: 'had got' is never used with 'have a good/wonderful time'. <i>We had got our train passes before arriving in Vienna.</i><br>✘ <b>have</b>: the present simple form, which conflicts with the completed orientation week. <i>Students always have a great time during orientation.</i><br>✘ <b>were having got</b>: grammatically impossible combination. <i>We were having a wonderful time in Vienna.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0121",
@@ -1469,7 +1469,7 @@
         "have",
         "are"
       ],
-      "why": "✔ <b>is</b>: unlike French ('avoir 28 ans'), English ALWAYS expresses age with the verb 'be' ('is twenty-eight years old').<br>✘ <b>has</b>: a classic French interference error ('il/elle a 28 ans'); 'have' is never used to state someone's age in English. <i>The new lead has twenty-eight years old. (French interference; English uses 'is', not 'has', for age)</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number for a singular subject. <i>The new lead have twenty-eight years. (ungrammatical; use 'is 28 years old')</i><br>✘ <b>are</b>: the plural present form of 'be', which disagrees with singular 'lead'. <i>The new lead are twenty-eight years old. (plural verb with singular subject)</i>"
+      "why": "✔ <b>is</b>: unlike French ('avoir 28 ans'), English ALWAYS expresses age with the verb 'be' ('is twenty-eight years old').<br>✘ <b>has</b>: a classic French interference error; 'have' is never used to state someone's age in English. <i>He has two engineering degrees.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number for a singular subject. <i>Both leads have extensive experience.</i><br>✘ <b>are</b>: the plural present form of 'be', which disagrees with singular 'lead'. <i>Both engineering leads are twenty-eight years old.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0122",
@@ -1481,7 +1481,7 @@
         "are",
         "have"
       ],
-      "why": "✔ <b>is</b>: unlike French ('avoir froid'), English uses 'be' ('is cold / is freezing') to express feeling cold; 'everyone' is singular.<br>✘ <b>has</b>: a direct transfer from French 'avoir froid'; 'has cold' is ungrammatical in English. <i>Everyone in the annex has cold. (French interference; feeling cold uses 'be', not 'have')</i><br>✘ <b>are</b>: the plural form of 'be', whereas indefinite pronouns like 'everyone' take a singular verb ('is'). <i>Everyone in the annex are cold. (plural verb with singular pronoun 'everyone')</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number for 'everyone'. <i>Everyone have cold in this room. (ungrammatical; use 'is cold')</i>"
+      "why": "✔ <b>is</b>: unlike French ('avoir froid'), English uses 'be' ('is cold / is freezing') to express feeling cold; 'everyone' is singular.<br>✘ <b>has</b>: a direct transfer from French 'avoir froid'; 'has cold' is ungrammatical in English. <i>The server annex has a broken thermostat.</i><br>✘ <b>are</b>: the plural form of 'be', whereas indefinite pronouns like 'everyone' take a singular verb ('is'). <i>All of the engineers are freezing cold.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number for 'everyone'. <i>The technicians have warm jackets in their lockers.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0123",
@@ -1493,7 +1493,7 @@
         "was",
         "have"
       ],
-      "why": "✔ <b>has</b>: intransitive motion/change verbs like 'arrive' form the present perfect with 'have/has' ('has arrived'), NOT 'be' as in French ('est arrivé').<br>✘ <b>is</b>: a classic French interference error ('est arrivé'); 'is arrived' is ungrammatical in modern English. <i>The latest batch is already arrived at the port. (French interference; 'arrive' takes 'has', not 'is')</i><br>✘ <b>was</b>: the past form of 'be', which cannot form an active compound past with 'arrived'. <i>The latest batch was already arrived. (ungrammatical; active past uses 'arrived' or 'has arrived')</i><br>✘ <b>have</b>: the plural auxiliary, which disagrees with the singular head noun 'batch'. <i>The latest batch of sensors have arrived. (plural verb with singular head noun 'batch')</i>"
+      "why": "✔ <b>has</b>: intransitive motion/change verbs like 'arrive' form the present perfect with 'have/has' ('has arrived'), NOT 'be' as in French ('est arrivé').<br>✘ <b>is</b>: a classic French interference error ('est arrivé'); 'is arrived' is ungrammatical in modern English. <i>The latest batch is already in the warehouse.</i><br>✘ <b>was</b>: the past form of 'be', which cannot form an active compound past with 'arrived'. <i>The latest batch was delivered this morning.</i><br>✘ <b>have</b>: the plural auxiliary, which disagrees with the singular head noun 'batch'. <i>The precision sensors have already arrived.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0124",
@@ -1529,7 +1529,7 @@
         "was",
         "have"
       ],
-      "why": "✔ <b>were</b>: unlike French ('avoir raison'), English uses 'be right' ('were right') to mean 'be correct'.<br>✘ <b>had</b>: a direct transfer from French 'tu avais raison'; 'had right' is ungrammatical in English. <i>You had completely right to check the rate. (French interference; 'avoir raison' is 'be right', not 'have right')</i><br>✘ <b>was</b>: the singular past form for 'I/he/she/it', which cannot pair with 'you'. <i>You was completely right to check it. (ungrammatical; 'you' takes 'were')</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense for a completed past action. <i>You have right to check the rate. (French interference; use 'be right')</i>"
+      "why": "✔ <b>were</b>: unlike French ('avoir raison'), English uses 'be right' ('were right') to mean 'be correct'.<br>✘ <b>had</b>: a direct transfer from French 'tu avais raison'; 'had right' is ungrammatical in English. <i>You had good reason to check the exchange rate.</i><br>✘ <b>was</b>: the singular past form for 'I/he/she/it', which cannot pair with 'you'. <i>She was completely right to check the rate.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense for a completed past action. <i>You are completely right to check the rate.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0127",
@@ -1553,7 +1553,7 @@
         "was",
         "have"
       ],
-      "why": "✔ <b>were</b>: unlike French ('avoir de la chance'), English uses 'be lucky' ('were lucky'), never 'have lucky'.<br>✘ <b>had</b>: a transfer from French 'nous avons eu de la chance'; 'had' cannot precede the adjective 'lucky'. <i>We had very lucky to get that booth. (French interference; adjectives like 'lucky' take 'be', not 'have')</i><br>✘ <b>was</b>: the singular past form of 'be', which disagrees with plural 'We'. <i>We was very lucky to get that booth. (singular verb with plural 'We')</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense. <i>We have very lucky to get that booth. (ungrammatical; use 'were lucky')</i>"
+      "why": "✔ <b>were</b>: unlike French ('avoir de la chance'), English uses 'be lucky' ('were lucky'), never 'have lucky'.<br>✘ <b>had</b>: a transfer from French 'nous avons eu de la chance'; 'had' cannot precede the adjective 'lucky'. <i>We had good luck securing the last booth.</i><br>✘ <b>was</b>: the singular past form of 'be', which disagrees with plural 'We'. <i>I was very lucky to secure that booth.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense. <i>We are lucky to have a booth near the entrance.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0129",
@@ -1565,7 +1565,7 @@
         "It had",
         "They had"
       ],
-      "why": "✔ <b>There were</b>: existential 'il y avait' in the past before plural 'many compelling reasons' requires 'There were'.<br>✘ <b>There was</b>: used for singular or uncountable nouns in the past, whereas 'reasons' is plural. <i>There was many compelling reasons for the delay. (singular 'There was' with plural 'reasons')</i><br>✘ <b>It had</b>: a literal translation of French 'il y avait', ungrammatical in English. <i>It had many reasons to postpone the rollout. (French interference; 'il y avait' is 'There was/were')</i><br>✘ <b>They had</b>: means 'they possessed', not existential 'il y avait'. <i>They had many reasons why management postponed it. (wrong subject; use existential 'There were')</i>"
+      "why": "✔ <b>There were</b>: existential 'il y avait' in the past before plural 'many compelling reasons' requires 'There were'.<br>✘ <b>There was</b>: used for singular or uncountable nouns in the past, whereas 'reasons' is plural. <i>There was one compelling reason to postpone the rollout.</i><br>✘ <b>It had</b>: a literal translation of French 'il y avait', ungrammatical in English. <i>It had a major impact on the rollout schedule.</i><br>✘ <b>They had</b>: means 'they possessed', not existential 'il y avait'. <i>They had several reasons for postponing the rollout.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0130",
@@ -1577,7 +1577,7 @@
         "is",
         "do"
       ],
-      "why": "✔ <b>are</b>: questions about age use 'How old + be' ('How old are...?'), never 'have' as in French ('Quel âge ont...?').<br>✘ <b>have</b>: a transfer from French 'Quel âge ont les serveurs?'; 'have' is never used with 'How old'. <i>How old have the backup servers? (French interference; age questions always use 'be')</i><br>✘ <b>is</b>: the singular present form of 'be', which disagrees with plural 'servers'. <i>How old is the backup servers? (singular verb with plural 'servers')</i><br>✘ <b>do</b>: the present auxiliary for main verbs, which cannot precede the adjective 'old'. <i>How old do the backup servers? (ungrammatical; 'How old' requires 'be')</i>"
+      "why": "✔ <b>are</b>: questions about age use 'How old + be' ('How old are...?'), never 'have' as in French ('Quel âge ont...?').<br>✘ <b>have</b>: a transfer from French 'Quel âge ont les serveurs?'; 'have' is never used with 'How old'. <i>How much RAM do the backup servers have?</i><br>✘ <b>is</b>: the singular present form of 'be', which disagrees with plural 'servers'. <i>How old is the main database server?</i><br>✘ <b>do</b>: the present auxiliary for main verbs, which cannot precede the adjective 'old'. <i>How long do the backup servers last?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0131",
@@ -1589,7 +1589,7 @@
         "was",
         "have"
       ],
-      "why": "✔ <b>has</b>: with 'just' and intransitive 'arrived', English uses present perfect 'has arrived' (never 'is arrived' as in French).<br>✘ <b>is</b>: a French interference trap ('vient d'arriver / est arrivé'); English never forms the active perfect of 'arrive' with 'be'. <i>The keynote speaker is just arrived. (French interference; use 'has arrived', never 'is arrived')</i><br>✘ <b>was</b>: the past form of 'be', ungrammatical before 'just arrived'. <i>The keynote speaker was just arrived. (ungrammatical; 'arrive' uses 'have/has')</i><br>✘ <b>have</b>: the plural auxiliary, which disagrees with singular 'The keynote speaker'. <i>The keynote speaker have just arrived. (plural verb with singular subject)</i>"
+      "why": "✔ <b>has</b>: with 'just' and intransitive 'arrived', English uses present perfect 'has arrived' (never 'is arrived' as in French).<br>✘ <b>is</b>: a French interference trap ('vient d'arriver / est arrivé'); English never forms the active perfect of 'arrive' with 'be'. <i>The keynote speaker is already in the green room.</i><br>✘ <b>was</b>: the past form of 'be', ungrammatical before 'just arrived'. <i>The keynote speaker was welcomed at the entrance.</i><br>✘ <b>have</b>: the plural auxiliary, which disagrees with singular 'The keynote speaker'. <i>The panelists have just arrived at the center.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0132",
@@ -1613,7 +1613,7 @@
         "is",
         "are"
       ],
-      "why": "✔ <b>am</b>: physical states like hunger use 'be' ('I am hungry'), unlike French ('j'ai faim').<br>✘ <b>have</b>: a direct transfer from French 'j'ai faim'; 'I have hungry' is ungrammatical in English. <i>I have hungry because I skipped lunch. (French interference; physical states take 'be', not 'have')</i><br>✘ <b>is</b>: the third-person singular form of 'be', which cannot follow 'I'. <i>I is hungry after skipping lunch. (subject-verb mismatch with 'I')</i><br>✘ <b>are</b>: the plural/second-person form of 'be', wrong for 'I'. <i>I are hungry right now. (wrong person for 'I')</i>"
+      "why": "✔ <b>am</b>: physical states like hunger use 'be' ('I am hungry'), unlike French ('j'ai faim').<br>✘ <b>have</b>: a direct transfer from French 'j'ai faim'; 'I have hungry' is ungrammatical in English. <i>I have a sandwich in my bag for later.</i><br>✘ <b>is</b>: the third-person singular form of 'be', which cannot follow 'I'. <i>He is hungry because he skipped lunch.</i><br>✘ <b>are</b>: the plural/second-person form of 'be', wrong for 'I'. <i>We are hungry after skipping lunch.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0134",
@@ -1637,7 +1637,7 @@
         "are",
         "have"
       ],
-      "why": "✔ <b>is</b>: unlike French ('avoir peur'), English expresses fear/concern with 'be afraid' ('is afraid'), never 'has afraid'.<br>✘ <b>has</b>: a literal transfer from French 'elle a peur'; 'has afraid' is ungrammatical. <i>She has afraid that they will miss the deadline. (French interference; 'afraid' requires 'be')</i><br>✘ <b>are</b>: the plural form of 'be', which disagrees with singular 'She'. <i>She are afraid of missing the deadline. (plural verb with singular 'She')</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number. <i>She have afraid of delays. (ungrammatical; use 'is afraid')</i>"
+      "why": "✔ <b>is</b>: unlike French ('avoir peur'), English expresses fear/concern with 'be afraid' ('is afraid'), never 'has afraid'.<br>✘ <b>has</b>: a literal transfer from French 'elle a peur'; 'has afraid' is ungrammatical. <i>She has concerns about the revised shipping deadline.</i><br>✘ <b>are</b>: the plural form of 'be', which disagrees with singular 'She'. <i>They are afraid that the supplier will miss the deadline.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number. <i>We have doubts about the revised deadline.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0136",
@@ -1661,7 +1661,7 @@
         "have",
         "was"
       ],
-      "why": "✔ <b>had</b>: intransitive 'go' forms the past perfect with 'had' ('had gone'), never 'were' as in French ('étaient partis').<br>✘ <b>were</b>: a French interference trap ('étaient partis'); 'were gone' means 'were absent/disappeared' as an adjective, whereas 'had already gone home' is the standard past perfect action. <i>They were already gone home when it ended. (French interference; 'go home' forms its perfect with 'had')</i><br>✘ <b>have</b>: the present perfect auxiliary, which clashes with the past clause 'by the time the reception ended'. <i>All delegates have already gone home when it ended. (present perfect in a past narrative)</i><br>✘ <b>was</b>: the singular past form of 'be', wrong in both auxiliary choice and number. <i>All delegates was gone home. (wrong auxiliary and wrong number)</i>"
+      "why": "✔ <b>had</b>: intransitive 'go' forms the past perfect with 'had' ('had gone'), never 'were' as in French ('étaient partis').<br>✘ <b>were</b>: a French interference trap ('étaient partis'); 'had already gone home' is the standard past perfect action. <i>All of the delegates were already at the hotel.</i><br>✘ <b>have</b>: the present perfect auxiliary, which clashes with the past clause 'by the time the reception ended'. <i>Most of the delegates have already gone home.</i><br>✘ <b>was</b>: the singular past form of 'be', wrong in both auxiliary choice and number. <i>The keynote speaker was already at the airport.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0138",
@@ -1685,7 +1685,7 @@
         "had",
         "did"
       ],
-      "why": "✔ <b>was</b>: indefinite pronouns ('nobody', 'no one', 'everybody') are grammatically singular and take 'was' in the past.<br>✘ <b>were</b>: the plural past form, often mistakenly used after 'nobody'. <i>Nobody were inside the building at midnight. (singular pronoun 'nobody' requires 'was')</i><br>✘ <b>had</b>: expresses possession rather than location ('was inside'). <i>Nobody had inside the building. (nonsensical without an object; location takes 'be')</i><br>✘ <b>did</b>: cannot stand before the adverb/preposition 'inside' without a main verb. <i>Nobody did inside the building. (missing main verb; use 'was')</i>"
+      "why": "✔ <b>was</b>: indefinite pronouns ('nobody', 'no one', 'everybody') are grammatically singular and take 'was' in the past.<br>✘ <b>were</b>: the plural past form, which agrees with plural subjects rather than singular 'nobody'. <i>None of the employees were inside the building at midnight.</i><br>✘ <b>had</b>: expresses possession rather than location ('was inside'). <i>Nobody had a key to the building at midnight.</i><br>✘ <b>did</b>: cannot stand before the adverb/preposition 'inside' without a main verb. <i>Nobody did any work inside the building at midnight.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0140",
@@ -1697,7 +1697,7 @@
         "were",
         "have"
       ],
-      "why": "✔ <b>was</b>: unlike French ('avoir sommeil'), English uses 'be sleepy' ('was sleepy'), never 'had sleepy'.<br>✘ <b>had</b>: a direct transfer from French 'j'avais sommeil'; 'had sleepy' is ungrammatical. <i>I had sleepy during the webinar. (French interference; 'sleepy' is an adjective requiring 'be')</i><br>✘ <b>were</b>: the plural/second-person past form of 'be', which cannot pair with 'I'. <i>I were sleepy during the webinar. (ungrammatical; 'I' takes 'was')</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense. <i>I have sleepy right now. (French interference; use 'am/was sleepy')</i>"
+      "why": "✔ <b>was</b>: unlike French ('avoir sommeil'), English uses 'be sleepy' ('was sleepy'), never 'had sleepy'.<br>✘ <b>had</b>: a direct transfer from French 'j'avais sommeil'; 'had sleepy' is ungrammatical. <i>I had a headache during the afternoon compliance webinar.</i><br>✘ <b>were</b>: the plural/second-person past form of 'be', which cannot pair with 'I'. <i>We were sleepy during the afternoon compliance webinar.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense. <i>I have a cup of coffee before every webinar.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0141",
@@ -1709,7 +1709,7 @@
         "are",
         "have"
       ],
-      "why": "✔ <b>is</b>: adjectives like 'keen' or 'eager' take 'be' ('is keen'), unlike French 'avoir envie de'.<br>✘ <b>has</b>: a French interference trap ('a envie de'); 'has keen' is ungrammatical in English. <i>The new intern has very keen to learn. (French interference; adjectives take 'be', not 'has')</i><br>✘ <b>are</b>: the plural form of 'be', which disagrees with singular 'The new intern'. <i>The new intern are very keen. (plural verb with singular subject)</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number. <i>The new intern have keen to learn. (ungrammatical; use 'is keen')</i>"
+      "why": "✔ <b>is</b>: adjectives like 'keen' or 'eager' take 'be' ('is keen'), unlike French 'avoir envie de'.<br>✘ <b>has</b>: a French interference trap ('a envie de'); 'has keen' is ungrammatical in English. <i>The new intern has a strong desire to learn the suite.</i><br>✘ <b>are</b>: the plural form of 'be', which disagrees with singular 'The new intern'. <i>Both new interns are very keen to learn the suite.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong number. <i>The interns have access to our automated testing suite.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0142",
@@ -1733,7 +1733,7 @@
         "had",
         "are"
       ],
-      "why": "✔ <b>were</b>: plural 'Two key members' before the adjective 'absent' in a past context ('yesterday's') takes 'were'.<br>✘ <b>was</b>: the singular past form, a trap triggered by nearby singular 'team'. <i>Two members of the team was absent yesterday. (verb wrongly agrees with 'team' instead of 'members')</i><br>✘ <b>had</b>: cannot precede the adjective 'absent' ('had absent' is ungrammatical). <i>Two members had absent yesterday. (wrong verb; adjectives take 'be', not 'have')</i><br>✘ <b>are</b>: the plural present form, which clashes with 'yesterday's'. <i>Two members are absent from yesterday's briefing. (present verb with past marker)</i>"
+      "why": "✔ <b>were</b>: plural 'Two key members' before the adjective 'absent' in a past context ('yesterday's') takes 'were'.<br>✘ <b>was</b>: the singular past form, which agrees with singular nouns rather than plural 'Two key members'. <i>One member of the logistics team was absent yesterday.</i><br>✘ <b>had</b>: cannot precede the adjective 'absent'. <i>Two members had a scheduling conflict yesterday.</i><br>✘ <b>are</b>: the plural present form, which clashes with 'yesterday's'. <i>Two members are absent from today's safety briefing.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0144",
@@ -1745,7 +1745,7 @@
         "has",
         "were"
       ],
-      "why": "✔ <b>had</b>: intransitive 'depart' forms the past perfect with 'had' ('had departed'), NOT 'was' as in French ('était parti').<br>✘ <b>was</b>: a French interference trap ('était parti'); 'was departed' is ungrammatical in modern English. <i>The train was already departed when we arrived. (French interference; 'depart' takes 'had', not 'was')</i><br>✘ <b>has</b>: the present perfect auxiliary, which clashes with the past clause 'when we reached'. <i>The train has already departed when we reached the platform. (present perfect in a past narrative)</i><br>✘ <b>were</b>: the plural past form of 'be', wrong in both auxiliary choice and number. <i>The train were already departed. (wrong auxiliary and wrong number)</i>"
+      "why": "✔ <b>had</b>: intransitive 'depart' forms the past perfect with 'had' ('had departed'), NOT 'was' as in French ('était parti').<br>✘ <b>was</b>: a French interference trap ('était parti'); 'was departed' is ungrammatical in modern English. <i>The train was already gone when we reached the platform.</i><br>✘ <b>has</b>: the present perfect auxiliary, which clashes with the past clause 'when we reached'. <i>The train from Lyon has already departed.</i><br>✘ <b>were</b>: the plural past form of 'be', wrong in both auxiliary choice and number. <i>All of the passengers were already on board.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0145",
@@ -1769,7 +1769,7 @@
         "was",
         "have"
       ],
-      "why": "✔ <b>were</b>: unlike French ('avoir honte'), English uses 'be ashamed' ('were ashamed'), never 'have ashamed'.<br>✘ <b>had</b>: a transfer from French 'nous avions honte'; 'had ashamed' is ungrammatical. <i>We had ashamed to admit the mistake. (French interference; 'ashamed' is an adjective taking 'be')</i><br>✘ <b>was</b>: the singular past form of 'be', which disagrees with plural 'We'. <i>We was ashamed to admit it. (singular verb with plural 'We')</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense. <i>We have ashamed to admit it. (ungrammatical; use 'were ashamed')</i>"
+      "why": "✔ <b>were</b>: unlike French ('avoir honte'), English uses 'be ashamed' ('were ashamed'), never 'have ashamed'.<br>✘ <b>had</b>: a transfer from French 'nous avions honte'; 'had ashamed' is ungrammatical. <i>We had to admit that the shipment had been mislabeled.</i><br>✘ <b>was</b>: the singular past form of 'be', which disagrees with plural 'We'. <i>I was ashamed to admit that the shipment was mislabeled.</i><br>✘ <b>have</b>: wrong verb ('have' instead of 'be') and wrong tense. <i>We have apologized for the mislabeled shipment.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0147",
@@ -1781,7 +1781,7 @@
         "have",
         "do"
       ],
-      "why": "✔ <b>are</b>: in 'How many days are left...?', plural 'days' takes 'are' (never 'have' as in French 'Combien de jours reste-t-il?').<br>✘ <b>is</b>: the singular present form, which disagrees with plural 'days'. <i>How many days is left before the deadline? (singular verb with plural 'days')</i><br>✘ <b>have</b>: wrong verb; 'be left' expresses remaining time/items, not 'have left' without a subject. <i>How many days have left before the deadline? (ungrammatical; use 'are left')</i><br>✘ <b>do</b>: cannot precede the adjective/participle 'left'. <i>How many days do left? (ungrammatical; 'left' requires 'be')</i>"
+      "why": "✔ <b>are</b>: in 'How many days are left...?', plural 'days' takes 'are' (never 'have' as in French 'Combien de jours reste-t-il?').<br>✘ <b>is</b>: the singular present form, which disagrees with plural 'days'. <i>How much time is left before the final deadline?</i><br>✘ <b>have</b>: wrong verb; 'be left' expresses remaining time/items, not 'have left' without a subject. <i>How many days do we have left before the deadline?</i><br>✘ <b>do</b>: cannot precede the adjective/participle 'left' directly. <i>How many days do we need to finish the proposal?</i>"
     },
     {
       "id": "be-and-have-present-and-past_0148",
@@ -1793,7 +1793,7 @@
         "were",
         "is"
       ],
-      "why": "✔ <b>was</b>: unlike French ('être pressé' / 'avoir hâte'), English uses 'be in a hurry' ('was in a hurry') with past 'left'.<br>✘ <b>had</b>: cannot precede 'in a hurry' ('had in a hurry' is ungrammatical). <i>He had in a hurry to catch his flight. (wrong verb; 'in a hurry' requires 'be')</i><br>✘ <b>were</b>: the plural past form of 'be', which disagrees with singular 'He'. <i>He were in a hurry to catch his flight. (plural verb with singular 'He')</i><br>✘ <b>is</b>: the singular present form, which clashes with the past verb 'left'. <i>He is in a hurry so he left his charger. (present verb in a past narrative)</i>"
+      "why": "✔ <b>was</b>: unlike French ('être pressé' / 'avoir hâte'), English uses 'be in a hurry' ('was in a hurry') with past 'left'.<br>✘ <b>had</b>: cannot precede 'in a hurry'. <i>He had a flight to catch, so he left his charger.</i><br>✘ <b>were</b>: the plural past form of 'be', which disagrees with singular 'He'. <i>They were in a hurry to catch the evening flight.</i><br>✘ <b>is</b>: the singular present form, which clashes with the past verb 'left'. <i>He is in a hurry to catch his flight right now.</i>"
     },
     {
       "id": "be-and-have-present-and-past_0149",
@@ -1817,7 +1817,7 @@
         "has",
         "is"
       ],
-      "why": "✔ <b>have</b>: expressing years of experience (unlike stating someone's age) uses 'have' ('have over five years of experience'), agreeing with plural 'Both'.<br>✘ <b>are</b>: a hypercorrection trap: age uses 'be' ('are 30 years old'), whereas possessing experience uses 'have'. <i>Both technicians are five years of experience. (hypercorrection; possessing experience uses 'have', not 'be')</i><br>✘ <b>has</b>: the singular present form, which disagrees with plural 'Both'. <i>Both of the technicians has five years of experience. (singular verb with plural 'Both')</i><br>✘ <b>is</b>: wrong verb ('be' instead of 'have') and wrong number. <i>Both technicians is five years of experience. (ungrammatical; use 'have')</i>"
+      "why": "✔ <b>have</b>: expressing years of experience (unlike stating someone's age) uses 'have' ('have over five years of experience'), agreeing with plural 'Both'.<br>✘ <b>are</b>: a hypercorrection trap: age uses 'be' ('are 30 years old'), whereas possessing experience uses 'have'. <i>Both of the newly hired technicians are thirty years old.</i><br>✘ <b>has</b>: the singular present form, which disagrees with plural 'Both'. <i>Each of the newly hired technicians has five years of experience.</i><br>✘ <b>is</b>: wrong verb ('be' instead of 'have') and wrong number. <i>The senior technician is very experienced in field work.</i>"
     }
   ]
 }

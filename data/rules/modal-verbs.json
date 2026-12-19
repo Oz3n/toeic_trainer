@@ -57,7 +57,7 @@
         "musting",
         "have"
       ],
-      "why": "✔ <b>will have to</b>: expresses future obligation; must cannot combine with will.<br>✘ <b>must</b>: cannot follow will, since must has no future form. <i>Every branch will must submit figures. (invalid)</i><br>✘ <b>musting</b>: not a valid form of must. <i>The branch is musting to submit figures.</i><br>✘ <b>have</b>: incomplete without will or to. <i>Every branch have submit figures. (invalid)</i>"
+      "why": "✔ <b>will have to</b>: expresses future obligation; must cannot combine with will.<br>✘ <b>must</b>: used for present or general obligation, not after will. <i>Every branch must submit its figures earlier.</i><br>✘ <b>musting</b>: not a valid form of must; modals have no -ing form. <i>Every branch is going to have to submit figures earlier.</i><br>✘ <b>have</b>: used in the present plural (have to) or perfect, not directly before a bare verb like submit. <i>Every branch has to submit its figures earlier.</i>"
     },
     {
       "id": "modal-verbs_0004",
@@ -69,7 +69,7 @@
         "having to",
         "has to"
       ],
-      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>Managers will must report to two directors. (invalid)</i><br>✘ <b>having to</b>: not a finite verb form here. <i>Managers having to report causes confusion.</i><br>✘ <b>has to</b>: singular form; doesn't match the plural subject managers. <i>Managers has to report. (subject-verb mismatch)</i>"
+      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: used for present or general obligation, not after will. <i>Managers must report to two directors.</i><br>✘ <b>having to</b>: a participle, not a finite main verb for a future obligation. <i>Managers are having to report to two directors this month.</i><br>✘ <b>has to</b>: singular present form, which does not match plural managers or the future context. <i>Each manager has to report to two directors.</i>"
     },
     {
       "id": "modal-verbs_0005",
@@ -129,7 +129,7 @@
         "having to",
         "must to"
       ],
-      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>We will must find a new supplier. (invalid)</i><br>✘ <b>having to</b>: not a finite verb form here. <i>We are having to find a new supplier already.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>We must to find a new supplier.</i>"
+      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: used for present or general obligation, not after will. <i>We must find a new supplier soon.</i><br>✘ <b>having to</b>: a participle, not a finite main verb here. <i>We are having to find a new supplier.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>We must find a new supplier.</i>"
     },
     {
       "id": "modal-verbs_0010",
@@ -201,7 +201,7 @@
         "having to",
         "must to"
       ],
-      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>The factory will must hire more staff. (invalid)</i><br>✘ <b>having to</b>: not a finite verb form here. <i>The factory having to hire more staff worries managers.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>The factory must to hire more staff.</i>"
+      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: used for present or general obligation, not after will. <i>The factory must hire more staff.</i><br>✘ <b>having to</b>: a participle, not a finite main verb here. <i>The factory is having to hire more staff.</i><br>✘ <b>must to</b>: modals are never followed by to. <i>The factory must hire more staff next year.</i>"
     },
     {
       "id": "modal-verbs_0016",
@@ -237,7 +237,7 @@
         "musting",
         "has to"
       ],
-      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: cannot combine with will. <i>Employees will must log in that way. (invalid)</i><br>✘ <b>musting</b>: not a valid form of must. <i>Employees are musting to log in.</i><br>✘ <b>has to</b>: wrong number and tense for this future, plural context. <i>Employees has to log in. (subject-verb mismatch)</i>"
+      "why": "✔ <b>will have to</b>: expresses a future obligation; must cannot follow will.<br>✘ <b>must</b>: used for present or general obligation, not after will. <i>Employees must log in using two-factor authentication.</i><br>✘ <b>musting</b>: not a valid form of must; modals have no -ing form. <i>Employees will have to log in securely.</i><br>✘ <b>has to</b>: singular present form, which does not match plural employees or the future context. <i>Every employee has to log in securely.</i>"
     },
     {
       "id": "modal-verbs_0019",
@@ -789,7 +789,7 @@
         "Shall",
         "Ought"
       ],
-      "why": "✔ <b>Could</b>: a polite way to make a request.<br>✘ <b>Must</b>: asks about obligation, which sounds too strong for a simple request. <i>Must you pass the salt? (sounds like a complaint, not a request)</i><br>✘ <b>Shall</b>: usually used for offers or suggestions, not this kind of request. <i>Shall you pass the salt? (unnatural here)</i><br>✘ <b>Ought</b>: needs to be followed by to and doesn't fit a direct request like this. <i>Ought you pass the salt? (ungrammatical/unnatural)</i>"
+      "why": "✔ <b>Could</b>: a polite way to make a request.<br>✘ <b>Must</b>: asks about obligation, which sounds like a complaint rather than a polite request. <i>Must we finish this tonight?</i><br>✘ <b>Shall</b>: usually used for offers or suggestions with I or we, not requests with you. <i>Shall I pass the salt?</i><br>✘ <b>Ought</b>: needs to be followed by to and is not used for direct polite requests. <i>We ought to check the schedule first.</i>"
     },
     {
       "id": "modal-verbs_0065",
@@ -813,7 +813,7 @@
         "can to",
         "allowing to"
       ],
-      "why": "✔ <b>will be allowed to</b>: expresses a future permission.<br>✘ <b>may</b>: cannot naturally combine with a future time marker like by next year in this way. <i>By next year, interns may apply. (less precise for a planned future change)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Interns can to apply next year.</i><br>✘ <b>allowing to</b>: not a finite verb form; cannot stand alone as the main verb. <i>Interns allowing to apply next year. (ungrammatical)</i>"
+      "why": "✔ <b>will be allowed to</b>: expresses a future permission.<br>✘ <b>may</b>: used for present or future possibility/permission, less precise for a planned future rule change. <i>Interns may apply for permanent positions.</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Interns can apply for permanent positions.</i><br>✘ <b>allowing to</b>: a participle, not a finite main verb, and allow needs an object. <i>The company is allowing interns to apply.</i>"
     },
     {
       "id": "modal-verbs_0067",
@@ -849,7 +849,7 @@
         "can to",
         "allow to"
       ],
-      "why": "✔ <b>are allowed to</b>: expresses that guests have permission to do this.<br>✘ <b>must</b>: expresses an obligation, not permission. <i>Guests must bring one additional person. (an obligation, different meaning)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Guests can to bring a guest.</i><br>✘ <b>allow to</b>: allow needs an object before to, such as are allowed to. <i>Guests allow to bring a guest. (ungrammatical)</i>"
+      "why": "✔ <b>are allowed to</b>: expresses that guests have permission to do this.<br>✘ <b>must</b>: expresses an obligation rather than permission. <i>Guests must sign in at reception.</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Guests can bring one additional person.</i><br>✘ <b>allow to</b>: active allow needs an object before to, whereas passive are allowed to fits here. <i>The organizers allow guests to bring one person.</i>"
     },
     {
       "id": "modal-verbs_0070",
@@ -885,7 +885,7 @@
         "can to",
         "allow to"
       ],
-      "why": "✔ <b>are allowed to</b>: expresses the new permission granted by the badge.<br>✘ <b>must</b>: expresses an obligation, not permission. <i>Contractors must enter after 6 p.m. (an obligation, different meaning)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Contractors can to enter after 6.</i><br>✘ <b>allow to</b>: allow needs an object before to, such as are allowed to. <i>Contractors allow to enter after 6. (ungrammatical)</i>"
+      "why": "✔ <b>are allowed to</b>: expresses the new permission granted by the badge.<br>✘ <b>must</b>: expresses an obligation rather than permission. <i>Contractors must wear their badges on site.</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Contractors can enter after 6 p.m.</i><br>✘ <b>allow to</b>: active allow needs an object before to, whereas passive are allowed to fits here. <i>The badge allows contractors to enter after 6 p.m.</i>"
     },
     {
       "id": "modal-verbs_0073",
@@ -933,7 +933,7 @@
         "can to",
         "allowing to"
       ],
-      "why": "✔ <b>will be allowed to</b>: expresses a future permission once a condition is met.<br>✘ <b>may</b>: doesn't combine as naturally with once certified to express a future change. <i>Once certified, technicians may operate it. (less precise for a planned future change)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Technicians can to operate the equipment.</i><br>✘ <b>allowing to</b>: not a finite verb form; cannot stand alone as the main verb. <i>Technicians allowing to operate it. (ungrammatical)</i>"
+      "why": "✔ <b>will be allowed to</b>: expresses a future permission once a condition is met.<br>✘ <b>may</b>: used for present or general permission, less precise for a future rule change. <i>Certified technicians may operate the equipment.</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Technicians can operate the new equipment.</i><br>✘ <b>allowing to</b>: a participle, not a finite main verb, and allow needs an object. <i>Management is allowing technicians to operate it.</i>"
     },
     {
       "id": "modal-verbs_0077",
@@ -981,7 +981,7 @@
         "can to",
         "allow to"
       ],
-      "why": "✔ <b>are allowed to</b>: expresses the special permission senior staff have.<br>✘ <b>must</b>: expresses an obligation, not permission. <i>Senior staff must approve those expenses. (an obligation, different meaning)</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Senior staff can to approve expenses.</i><br>✘ <b>allow to</b>: allow needs an object before to, such as are allowed to. <i>Senior staff allow to approve expenses. (ungrammatical)</i>"
+      "why": "✔ <b>are allowed to</b>: expresses the special permission senior staff have.<br>✘ <b>must</b>: expresses an obligation rather than permission. <i>Senior staff must review all expense claims.</i><br>✘ <b>can to</b>: modals like can are never followed by to. <i>Senior staff can approve expenses over the limit.</i><br>✘ <b>allow to</b>: active allow needs an object before to, whereas passive are allowed to fits here. <i>Company policy allows senior staff to approve expenses.</i>"
     },
     {
       "id": "modal-verbs_0081",
@@ -1017,7 +1017,7 @@
         "had better to",
         "oughts"
       ],
-      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to; only ought is. <i>Applicants should to proofread it. (invalid)</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Applicants had better to proofread it.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Applicants oughts proofread it.</i>"
+      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Applicants should proofread their résumé carefully.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Applicants had better proofread their résumé.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Applicants ought to proofread their résumé.</i>"
     },
     {
       "id": "modal-verbs_0084",
@@ -1065,7 +1065,7 @@
         "oughts",
         "had better to"
       ],
-      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Employees should to report issues. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Employees oughts report issues.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Employees had better to report issues.</i>"
+      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Employees should report any safety issues immediately.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Employees ought to report safety issues.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Employees had better report safety issues.</i>"
     },
     {
       "id": "modal-verbs_0088",
@@ -1113,7 +1113,7 @@
         "oughts",
         "had better to"
       ],
-      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Visitors should to follow the instructions. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Visitors oughts follow the rules.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Visitors had better to follow the rules.</i>"
+      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Visitors should follow the safety instructions.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Visitors ought to follow the safety instructions.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Visitors had better follow the safety instructions.</i>"
     },
     {
       "id": "modal-verbs_0092",
@@ -1161,7 +1161,7 @@
         "oughts",
         "had better to"
       ],
-      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Staff should to wear their badges. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Staff oughts wear their badges.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Staff had better to wear their badges.</i>"
+      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Staff should wear their badges at all times.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Staff ought to wear their badges on site.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Staff had better wear their badges on site.</i>"
     },
     {
       "id": "modal-verbs_0096",
@@ -1209,7 +1209,7 @@
         "oughts",
         "had better to"
       ],
-      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Managers should to review each report. (invalid)</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Managers oughts review each report.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Managers had better to review each report.</i>"
+      "why": "✔ <b>ought</b>: ought is always followed by to, unlike should.<br>✘ <b>should to</b>: should is never followed by to. <i>Managers should review each report before sending it.</i><br>✘ <b>oughts</b>: not a valid form; ought never takes -s. <i>Managers ought to review each report carefully.</i><br>✘ <b>had better to</b>: had better is never followed by to. <i>Managers had better review each report first.</i>"
     },
     {
       "id": "modal-verbs_0100",
@@ -1497,7 +1497,7 @@
         "needn't has",
         "need not have to"
       ],
-      "why": "✔ <b>needn't have</b>: expresses that the action happened but was unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct form is simply didn't need to, without have. <i>She didn't need to have bought it. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>She needn't has bought it.</i><br>✘ <b>need not have to</b>: not a standard English combination; have to shouldn't follow needn't have. <i>She need not have to bought it.</i>"
+      "why": "✔ <b>needn't have</b>: expresses that the action happened but was unnecessary.<br>✘ <b>didn't need to have</b>: not a standard combination; use didn't need to + base verb when something wasn't needed. <i>She didn't need to buy a new printer.</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>She needn't have bought a new printer.</i><br>✘ <b>need not have to</b>: not a valid combination; use need not have + past participle. <i>She need not have spent so much.</i>"
     },
     {
       "id": "modal-verbs_0124",
@@ -1521,7 +1521,7 @@
         "couldn't has",
         "can't has"
       ],
-      "why": "✔ <b>can't have</b>: expresses a confident conclusion that something didn't happen.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>I can't left the stove on. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>I couldn't has left it on.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>I can't has left it on.</i>"
+      "why": "✔ <b>can't have</b>: expresses a confident conclusion that something didn't happen.<br>✘ <b>can't</b>: used for present impossibility, not a past action without have + past participle. <i>I can't leave the stove on when I go out.</i><br>✘ <b>couldn't has</b>: modals are never followed by has; use couldn't have. <i>I couldn't have left the stove on.</i><br>✘ <b>can't has</b>: modals are never followed by has; use can't have. <i>I can't have left the stove on.</i>"
     },
     {
       "id": "modal-verbs_0126",
@@ -1545,7 +1545,7 @@
         "needn't has",
         "need not have to"
       ],
-      "why": "✔ <b>needn't have</b>: expresses that hiring happened but turned out to be unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>They didn't need to have hired extra staff. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>They needn't has hired extra staff.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>They need not have to hired extra staff.</i>"
+      "why": "✔ <b>needn't have</b>: expresses that hiring happened but turned out to be unnecessary.<br>✘ <b>didn't need to have</b>: not a standard combination; use didn't need to + base verb. <i>They didn't need to hire extra staff.</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have. <i>They needn't have hired extra staff.</i><br>✘ <b>need not have to</b>: not a valid combination; use need not have + past participle. <i>They need not have hired anyone.</i>"
     },
     {
       "id": "modal-verbs_0128",
@@ -1557,7 +1557,7 @@
         "couldn't has",
         "can't has"
       ],
-      "why": "✔ <b>can't have</b>: expresses a confident conclusion that something was impossible.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>That can't been her. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>That couldn't has been her.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>That can't has been her.</i>"
+      "why": "✔ <b>can't have</b>: expresses a confident conclusion that something was impossible.<br>✘ <b>can't</b>: used for present impossibility, not a past action without have + past participle. <i>That can't be her on the phone right now.</i><br>✘ <b>couldn't has</b>: modals are never followed by has; use couldn't have. <i>That couldn't have been her on the call.</i><br>✘ <b>can't has</b>: modals are never followed by has; use can't have. <i>That can't have been her on the call.</i>"
     },
     {
       "id": "modal-verbs_0129",
@@ -1569,7 +1569,7 @@
         "couldn't has",
         "can't has"
       ],
-      "why": "✔ <b>can't have</b>: expresses a confident conclusion that forgetting is unlikely.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>He can't forgotten the password. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>He couldn't has forgotten it.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>He can't has forgotten it.</i>"
+      "why": "✔ <b>can't have</b>: expresses a confident conclusion that forgetting is unlikely.<br>✘ <b>can't</b>: used for present impossibility, not a past action without have + past participle. <i>He can't forget his own password.</i><br>✘ <b>couldn't has</b>: modals are never followed by has; use couldn't have. <i>He couldn't have forgotten the password.</i><br>✘ <b>can't has</b>: modals are never followed by has; use can't have. <i>He can't have forgotten the password.</i>"
     },
     {
       "id": "modal-verbs_0130",
@@ -1605,7 +1605,7 @@
         "needn't has",
         "need not have to"
       ],
-      "why": "✔ <b>needn't have</b>: expresses that printing happened but was unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>We didn't need to have printed so many. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>We needn't has printed so many.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>We need not have to printed so many.</i>"
+      "why": "✔ <b>needn't have</b>: expresses that printing happened but was unnecessary.<br>✘ <b>didn't need to have</b>: not a standard combination; use didn't need to + base verb. <i>We didn't need to print so many copies.</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have. <i>We needn't have printed so many copies.</i><br>✘ <b>need not have to</b>: not a valid combination; use need not have + past participle. <i>We need not have printed extra copies.</i>"
     },
     {
       "id": "modal-verbs_0133",
@@ -1617,7 +1617,7 @@
         "couldn't has",
         "can't has"
       ],
-      "why": "✔ <b>can't have</b>: expresses a confident conclusion that catching the train was impossible.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>He can't caught the last train. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>He couldn't has caught it.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>He can't has caught it.</i>"
+      "why": "✔ <b>can't have</b>: expresses a confident conclusion that catching the train was impossible.<br>✘ <b>can't</b>: used for present impossibility, not a past action without have + past participle. <i>He can't catch the last train if he leaves now.</i><br>✘ <b>couldn't has</b>: modals are never followed by has; use couldn't have. <i>He couldn't have caught the last train.</i><br>✘ <b>can't has</b>: modals are never followed by has; use can't have. <i>He can't have caught the last train.</i>"
     },
     {
       "id": "modal-verbs_0134",
@@ -1641,7 +1641,7 @@
         "couldn't has",
         "can't has"
       ],
-      "why": "✔ <b>can't have</b>: expresses a confident conclusion that leaving already is unlikely, given the evidence.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>They can't left already. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>They couldn't has left already.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>They can't has left already.</i>"
+      "why": "✔ <b>can't have</b>: expresses a confident conclusion that leaving already is unlikely, given the evidence.<br>✘ <b>can't</b>: used for present impossibility, not a past action without have + past participle. <i>They can't leave yet; the meeting isn't over.</i><br>✘ <b>couldn't has</b>: modals are never followed by has; use couldn't have. <i>They couldn't have left already.</i><br>✘ <b>can't has</b>: modals are never followed by has; use can't have. <i>They can't have left already.</i>"
     },
     {
       "id": "modal-verbs_0136",
@@ -1653,7 +1653,7 @@
         "needn't has",
         "need not have to"
       ],
-      "why": "✔ <b>needn't have</b>: expresses that worrying happened but turned out to be unnecessary.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>She didn't need to have worried. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>She needn't has worried.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>She need not have to worried.</i>"
+      "why": "✔ <b>needn't have</b>: expresses that worrying happened but turned out to be unnecessary.<br>✘ <b>didn't need to have</b>: not a standard combination; use didn't need to + base verb. <i>She didn't need to worry about the test.</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have. <i>She needn't have worried about the test.</i><br>✘ <b>need not have to</b>: not a valid combination; use need not have + past participle. <i>She need not have worried at all.</i>"
     },
     {
       "id": "modal-verbs_0137",
@@ -1665,7 +1665,7 @@
         "needn't has",
         "need not have to"
       ],
-      "why": "✔ <b>needn't have</b>: expresses that working all weekend was unnecessary, in hindsight.<br>✘ <b>didn't need to have</b>: not a standard English combination; the correct simple form is didn't need to. <i>The team didn't need to have worked all weekend. (incorrect double structure)</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have regardless of the subject. <i>The team needn't has worked all weekend.</i><br>✘ <b>need not have to</b>: not a standard English combination. <i>The team need not have to worked all weekend.</i>"
+      "why": "✔ <b>needn't have</b>: expresses that working all weekend was unnecessary, in hindsight.<br>✘ <b>didn't need to have</b>: not a standard combination; use didn't need to + base verb. <i>The team didn't need to work all weekend.</i><br>✘ <b>needn't has</b>: needn't is never followed by has; it takes have. <i>The team needn't have worked all weekend.</i><br>✘ <b>need not have to</b>: not a valid combination; use need not have + past participle. <i>The team need not have stayed late.</i>"
     },
     {
       "id": "modal-verbs_0138",
@@ -1701,7 +1701,7 @@
         "couldn't has",
         "can't has"
       ],
-      "why": "✔ <b>can't have</b>: expresses a confident conclusion that coincidence is very unlikely.<br>✘ <b>can't</b>: needs have plus the past participle to refer to the past. <i>It can't been a coincidence. (invalid, missing have)</i><br>✘ <b>couldn't has</b>: not standard; couldn't have is the correct past form, never with has. <i>It couldn't has been a coincidence.</i><br>✘ <b>can't has</b>: can't is never followed by has; it takes have regardless of the subject. <i>It can't has been a coincidence.</i>"
+      "why": "✔ <b>can't have</b>: expresses a confident conclusion that coincidence is very unlikely.<br>✘ <b>can't</b>: used for present impossibility, not a past action without have + past participle. <i>It can't be a coincidence that the numbers match.</i><br>✘ <b>couldn't has</b>: modals are never followed by has; use couldn't have. <i>It couldn't have been a coincidence.</i><br>✘ <b>can't has</b>: modals are never followed by has; use can't have. <i>It can't have been a coincidence.</i>"
     }
   ]
 }

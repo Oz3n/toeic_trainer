@@ -41,7 +41,7 @@
         "Do",
         "Am"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' is the standard idiomatic way to make a polite offer in modern English.<br>✘ <b>Will</b>: in first-person questions making an offer ('Shall I...?'), 'Shall' is the expected modal rather than 'Will I...?'. <i>Will I open the door for you? (unidiomatic for offers; use 'Shall I open...?')</i><br>✘ <b>Do</b>: present simple 'Do I open...?' asks about a routine habit rather than making an immediate offer. <i>Do I open the door every morning? (present simple asks about habits, not offers)</i><br>✘ <b>Am</b>: auxiliary 'Am' cannot precede the bare infinitive 'open'. <i>Am I open the door for you? (ungrammatical; 'Am' cannot precede a bare verb)</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' is the standard idiomatic way to make a polite offer in modern English.<br>✘ <b>Will</b>: 'Will I...?' asks for a prediction about what I will do rather than making an offer. <i>Will I need a badge to enter the cleanroom?</i><br>✘ <b>Do</b>: present simple 'Do I...?' asks about a routine habit rather than making an immediate offer. <i>Do I open the airlock every morning?</i><br>✘ <b>Am</b>: auxiliary 'Am' is used with '-ing' participles or adjectives, not a bare infinitive like 'open'. <i>Am I opening the airlock for the team today?</i>"
     },
     {
       "id": "expressing-the-future_0003",
@@ -53,7 +53,7 @@
         "is",
         "has"
       ],
-      "why": "✔ <b>will</b>: modal 'will' precedes 'not' and the bare infinitive 'require' (contracted form: 'won't').<br>✘ <b>does</b>: present simple auxiliary 'does not', which clashes with the future marker 'tonight's automated patch'. <i>The server does not require intervention during tonight's future patch. (wrong tense for future 'tonight')</i><br>✘ <b>is</b>: auxiliary 'be', which cannot precede the bare infinitive 'require'. <i>The server is not require manual intervention. (ungrammatical; 'is' cannot precede bare 'require')</i><br>✘ <b>has</b>: auxiliary 'have', which cannot precede the bare infinitive 'require'. <i>The server has not require manual intervention. (ungrammatical; 'has' requires past participle 'required')</i>"
+      "why": "✔ <b>will</b>: modal 'will' precedes 'not' and the bare infinitive 'require' (contracted form: 'won't').<br>✘ <b>does</b>: present simple auxiliary 'does not' is used for general habits or current facts, not tonight's future patch. <i>Our backup server does not require manual intervention during normal weekdays.</i><br>✘ <b>is</b>: auxiliary 'is' cannot precede the bare infinitive 'require'; it takes '-ing' or past participles. <i>Our backup server is not running any manual tasks right now.</i><br>✘ <b>has</b>: auxiliary 'has' requires a past participle like 'required' for present perfect, not bare 'require'. <i>Our backup server has not required manual intervention this month.</i>"
     },
     {
       "id": "expressing-the-future_0004",
@@ -65,7 +65,7 @@
         "Are",
         "Have"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' is the classic structure for making a joint suggestion ('Et si on prenait...?').<br>✘ <b>Will</b>: to propose a shared plan or suggestion with 'we', English uses 'Shall we...?' rather than 'Will we...?'. <i>Will we go to the cinema? (unidiomatic for suggestions; use 'Shall we go...?')</i><br>✘ <b>Are</b>: auxiliary 'Are' cannot precede the bare infinitive 'take'. <i>Are we take the direct line? (ungrammatical; 'Are' cannot precede bare 'take')</i><br>✘ <b>Have</b>: auxiliary 'Have' cannot precede the bare infinitive 'take'. <i>Have we take the direct line? (ungrammatical; 'Have' requires 'taken')</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' is the classic structure for making a joint suggestion.<br>✘ <b>Will</b>: 'Will we...?' asks about a future fact or prediction rather than proposing a shared plan. <i>Will we arrive at Gasometer before 5:00 p.m.?</i><br>✘ <b>Are</b>: auxiliary 'Are' pairs with '-ing' participles for arrangements, not the bare infinitive 'take'. <i>Are we taking the direct U-Bahn line to Gasometer?</i><br>✘ <b>Have</b>: auxiliary 'Have' requires a past participle like 'taken' for present perfect, not bare 'take'. <i>Have we taken this U-Bahn line before?</i>"
     },
     {
       "id": "expressing-the-future_0005",
@@ -77,7 +77,7 @@
         "will notified",
         "going to"
       ],
-      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'notify' expresses a future event (and note present simple 'clears' in the 'as soon as' clause).<br>✘ <b>will notifies</b>: verbs after 'will' must stay in the bare infinitive, never inflected with '-s'. <i>The supplier will notifies us soon. (ungrammatical; never inflect the verb after 'will')</i><br>✘ <b>will notified</b>: past forms cannot follow the modal 'will'. <i>The supplier will notified us soon. (ungrammatical; 'will' requires bare 'notify')</i><br>✘ <b>going to</b>: missing auxiliary 'is' ('is going to notify'), leaving a sentence fragment. <i>The supplier going to notify us soon. (missing 'is' before 'going to')</i>"
+      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'notify' expresses a future event (with present simple 'clears' in the 'as soon as' clause).<br>✘ <b>will notifies</b>: verbs after modal 'will' must stay in the bare infinitive, never inflected with '-s'. <i>The supplier usually notifies us as soon as the truck clears customs.</i><br>✘ <b>will notified</b>: past forms cannot follow modal 'will'; 'notified' is used in past simple or perfect tenses. <i>The supplier notified us yesterday afternoon.</i><br>✘ <b>going to</b>: 'going to' requires a form of 'be' ('is going to') to form a complete future predicate. <i>The supplier is going to notify us as soon as the truck clears customs.</i>"
     },
     {
       "id": "expressing-the-future_0006",
@@ -101,7 +101,7 @@
         "Is",
         "Shall"
       ],
-      "why": "✔ <b>Will</b>: inverted modal 'Will + subject + bare infinitive' forms a standard future yes/no question.<br>✘ <b>Does</b>: present simple auxiliary, which clashes with the upcoming event 'at Friday's briefing'. <i>Does the architect present it at next Friday's briefing? (wrong tense for a future event)</i><br>✘ <b>Is</b>: auxiliary 'Is', which cannot precede the bare infinitive 'present'. <i>Is the architect present the layout? (ungrammatical; 'Is' cannot precede bare verb 'present')</i><br>✘ <b>Shall</b>: 'Shall' in modern English is restricted to first-person 'I/we' questions, never third-person 'the lead architect'. <i>Shall the architect present it? (archaic/unidiomatic; 'Shall' is used with 'I/we')</i>"
+      "why": "✔ <b>Will</b>: inverted modal 'Will + subject + bare infinitive' forms a standard future yes/no question.<br>✘ <b>Does</b>: present simple auxiliary 'Does' asks about a regular schedule or habit rather than Friday's upcoming briefing. <i>Does the lead architect present new layouts every Friday?</i><br>✘ <b>Is</b>: auxiliary 'Is' pairs with '-ing' participles or 'going to', not the bare infinitive 'present'. <i>Is the lead architect presenting the revised layout on Friday?</i><br>✘ <b>Shall</b>: 'Shall' in modern English is restricted to first-person 'I/we' questions for offers and suggestions, not third-person subjects. <i>Shall we review the revised Vienna studio layout together?</i>"
     },
     {
       "id": "expressing-the-future_0008",
@@ -113,7 +113,7 @@
         "'ve",
         "'d"
       ],
-      "why": "✔ <b>'ll</b>: standard contracted form of 'will' ('We'll') followed by bare infinitive 'confirm'.<br>✘ <b>'re</b>: contracted form of 'are', which cannot precede the bare infinitive 'confirm'. <i>We're confirm the delivery window soon. (ungrammatical; 'are' cannot precede bare 'confirm')</i><br>✘ <b>'ve</b>: contracted form of 'have', which cannot precede the bare infinitive 'confirm'. <i>We've confirm the delivery window soon. (ungrammatical; 'have' requires 'confirmed')</i><br>✘ <b>'d</b>: contracted form of 'would/had', which expresses a hypothetical conditional rather than a real future ('once... checks'). <i>We'd confirm it once he checks. (mismatched conditional modal with indicative 'checks')</i>"
+      "why": "✔ <b>'ll</b>: standard contracted form of 'will' ('We'll') followed by bare infinitive 'confirm'.<br>✘ <b>'re</b>: contracted 'are' pairs with '-ing' participles or 'going to', not the bare infinitive 'confirm'. <i>We're confirming the exact delivery window this afternoon.</i><br>✘ <b>'ve</b>: contracted 'have' requires a past participle like 'confirmed', not bare 'confirm'. <i>We've confirmed the exact delivery window with the warehouse.</i><br>✘ <b>'d</b>: contracted 'would' expresses a hypothetical conditional and pairs with past 'checked', not indicative 'checks'. <i>We'd confirm the delivery window if the supervisor checked the schedule.</i>"
     },
     {
       "id": "expressing-the-future_0009",
@@ -125,7 +125,7 @@
         "Am",
         "Will"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' is used when offering to do something for someone.<br>✘ <b>Do</b>: present simple 'Do I print...?' asks about a regular duty rather than offering help right now. <i>Do I print two copies every week? (present simple asks about routines, not offers)</i><br>✘ <b>Am</b>: auxiliary 'Am' cannot precede the bare infinitive 'print'. <i>Am I print two extra copies? (ungrammatical; 'Am' cannot precede bare 'print')</i><br>✘ <b>Will</b>: first-person offers in standard English use 'Shall I...?' rather than 'Will I...?'. <i>Will I print two copies for you? (unidiomatic for polite offers; use 'Shall I...?')</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' is used when offering to do something for someone.<br>✘ <b>Do</b>: present simple 'Do I print...?' asks about a regular duty rather than offering help right now. <i>Do I print two extra copies for every meeting?</i><br>✘ <b>Am</b>: auxiliary 'Am' pairs with '-ing' participles or 'going to', not the bare infinitive 'print'. <i>Am I printing the specification sheet for the procurement team?</i><br>✘ <b>Will</b>: 'Will I...?' asks for a future prediction rather than making a polite offer. <i>Will I need to bring a printed copy to the meeting?</i>"
     },
     {
       "id": "expressing-the-future_0010",
@@ -137,7 +137,7 @@
         "will arriving",
         "is arrive"
       ],
-      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'arrive' states a future expectation.<br>✘ <b>will arrives</b>: third-person singular '-s' is forbidden after modal 'will'. <i>Your laptop will arrives before noon. (ungrammatical; never add '-s' after 'will')</i><br>✘ <b>will arriving</b>: an '-ing' participle cannot follow 'will' without 'be'. <i>Your laptop will arriving before noon. (missing 'be'; simple future uses bare 'arrive')</i><br>✘ <b>is arrive</b>: auxiliary 'is' cannot precede the bare infinitive 'arrive'. <i>Your laptop is arrive before noon. (invalid verb combination)</i>"
+      "why": "✔ <b>will</b>: modal 'will' + bare infinitive 'arrive' states a future expectation.<br>✘ <b>will arrives</b>: third-person singular '-s' is never added after modal 'will'; '-s' belongs in present simple. <i>The courier usually arrives at the pickup point before noon.</i><br>✘ <b>will arriving</b>: an '-ing' participle cannot follow 'will' without 'be' ('will be arriving'). <i>Your new MacBook Air will be arriving at the pickup point before noon.</i><br>✘ <b>is arrive</b>: auxiliary 'is' pairs with '-ing' participles or 'going to', not the bare infinitive 'arrive'. <i>Your new MacBook Air is arriving at the pickup point tomorrow.</i>"
     },
     {
       "id": "expressing-the-future_0011",
@@ -149,7 +149,7 @@
         "has",
         "shall"
       ],
-      "why": "✔ <b>will</b>: inverted modal 'will' after 'What time' + subject + bare infinitive 'depart'.<br>✘ <b>is</b>: auxiliary 'is' cannot precede the bare infinitive 'depart'. <i>What time is the flight depart? (ungrammatical; 'is' cannot precede bare 'depart')</i><br>✘ <b>has</b>: auxiliary 'has' cannot precede the bare infinitive 'depart'. <i>What time has the flight depart? (ungrammatical; 'has' requires 'departed')</i><br>✘ <b>shall</b>: 'shall' is not used in modern English questions with third-person subjects like 'the flight'. <i>What time shall the flight depart? (unidiomatic; 'shall' is reserved for 'I/we' offers/suggestions)</i>"
+      "why": "✔ <b>will</b>: inverted modal 'will' after 'What time' + subject + bare infinitive 'depart'.<br>✘ <b>is</b>: auxiliary 'is' pairs with '-ing' participles, not the bare infinitive 'depart'. <i>What time is the connecting KLM flight departing for Vienna?</i><br>✘ <b>has</b>: auxiliary 'has' requires a past participle like 'departed', not bare 'depart'. <i>Has the connecting KLM flight already departed?</i><br>✘ <b>shall</b>: 'shall' is reserved for first-person 'I/we' offers and suggestions, not third-person flight questions. <i>What time shall we leave for the airport?</i>"
     },
     {
       "id": "expressing-the-future_0012",
@@ -173,7 +173,7 @@
         "Are",
         "Have"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' makes a collaborative suggestion.<br>✘ <b>Do</b>: present simple 'Do we review...?' asks about an existing schedule rather than proposing an idea. <i>Do we review the slides every Tuesday? (present simple asks about routines, not suggestions)</i><br>✘ <b>Are</b>: auxiliary 'Are' cannot precede the bare infinitive 'review'. <i>Are we review the slides together? (ungrammatical; 'Are' cannot precede bare 'review')</i><br>✘ <b>Have</b>: auxiliary 'Have' cannot precede the bare infinitive 'review'. <i>Have we review the slides together? (ungrammatical; 'Have' requires 'reviewed')</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' makes a collaborative suggestion.<br>✘ <b>Do</b>: present simple 'Do we review...?' asks about an existing routine rather than proposing an idea. <i>Do we review the presentation slides every Tuesday?</i><br>✘ <b>Are</b>: auxiliary 'Are' pairs with '-ing' participles for arrangements, not the bare infinitive 'review'. <i>Are we reviewing the Wilson-Cowan slides during lunch?</i><br>✘ <b>Have</b>: auxiliary 'Have' requires a past participle like 'reviewed', not bare 'review'. <i>Have we reviewed the Wilson-Cowan slides yet?</i>"
     },
     {
       "id": "expressing-the-future_0014",
@@ -197,7 +197,7 @@
         "'d",
         "'re"
       ],
-      "why": "✔ <b>'ll</b>: contracted modal 'will' ('She'll') + adverb 'probably' + bare infinitive 'send'.<br>✘ <b>'s</b>: contracted 'is/has', which cannot precede the bare infinitive 'send'. <i>She's probably send us the agreement. (ungrammatical; 'is/has' cannot precede bare 'send')</i><br>✘ <b>'d</b>: contracted 'would/had', which clashes with indicative 'once she gets back'. <i>She'd probably send it once she gets back. (mismatched conditional 'would' with present 'gets')</i><br>✘ <b>'re</b>: plural contracted 'are', which disagrees with singular 'She' and cannot precede bare 'send'. <i>She're probably send us the agreement. (wrong person and invalid verb form)</i>"
+      "why": "✔ <b>'ll</b>: contracted modal 'will' ('She'll') + adverb 'probably' + bare infinitive 'send'.<br>✘ <b>'s</b>: contracted 'is/has' cannot precede the bare infinitive 'send'; it takes '-ing' or a past participle. <i>She's already sent us the signed subletting agreement.</i><br>✘ <b>'d</b>: contracted 'would' expresses a hypothetical conditional and pairs with past 'got back', not indicative 'gets back'. <i>She'd probably send us the agreement if she got back early.</i><br>✘ <b>'re</b>: plural contracted 'are' disagrees with singular 'She' and cannot precede bare 'send'. <i>They're sending us the signed agreement this afternoon.</i>"
     },
     {
       "id": "expressing-the-future_0016",
@@ -209,7 +209,7 @@
         "does",
         "has"
       ],
-      "why": "✔ <b>will</b>: inverted modal 'will' in a wh-question + subject + bare infinitive 'store'.<br>✘ <b>is</b>: auxiliary 'is' cannot precede the bare infinitive 'store'. <i>Where is the department store the spools? (ungrammatical; 'is' cannot precede bare 'store')</i><br>✘ <b>does</b>: present simple auxiliary, which clashes with future 'next semester'. <i>Where does the department store them next semester? (wrong tense for 'next semester')</i><br>✘ <b>has</b>: auxiliary 'has' cannot precede the bare infinitive 'store'. <i>Where has the department store the spools? (ungrammatical; 'has' requires 'stored')</i>"
+      "why": "✔ <b>will</b>: inverted modal 'will' in a wh-question + subject + bare infinitive 'store'.<br>✘ <b>is</b>: auxiliary 'is' pairs with '-ing' participles, not the bare infinitive 'store'. <i>Where is the engineering department storing the spare spools?</i><br>✘ <b>does</b>: present simple 'does' asks about current habitual storage rather than next semester's plan. <i>Where does the engineering department currently store the spare spools?</i><br>✘ <b>has</b>: auxiliary 'has' requires a past participle like 'stored', not bare 'store'. <i>Where has the engineering department stored the spare spools?</i>"
     },
     {
       "id": "expressing-the-future_0017",
@@ -221,7 +221,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: contracted negative modal ('will not') + bare infinitive 'run' in a first-conditional main clause ('if... is missing').<br>✘ <b>doesn't</b>: while possible for general truths, 'won't run' expresses the specific future outcome when the script executes. <i>The script won't run if a variable is missing. (future outcome in Type 1 conditional)</i><br>✘ <b>isn't</b>: negative of 'be', which cannot precede the bare infinitive 'run'. <i>The script isn't run cleanly. (ungrammatical; 'isn't' cannot precede bare 'run')</i><br>✘ <b>hasn't</b>: negative of 'have', which cannot precede the bare infinitive 'run'. <i>The script hasn't run cleanly if a variable is missing. (wrong auxiliary and tense)</i>"
+      "why": "✔ <b>won't</b>: contracted negative modal ('will not') + bare infinitive 'run' in a first-conditional main clause ('if... is missing').<br>✘ <b>doesn't</b>: present simple 'doesn't' states a general rule, whereas 'won't' expresses the specific future outcome when the script runs. <i>The script doesn't run without valid environment variables.</i><br>✘ <b>isn't</b>: negative of 'be' pairs with '-ing' participles or adjectives, not the bare infinitive 'run'. <i>The automated deployment script isn't running right now.</i><br>✘ <b>hasn't</b>: negative of 'have' requires a past participle like 'run' (present perfect), not a conditional future clause. <i>The deployment script hasn't run yet today.</i>"
     },
     {
       "id": "expressing-the-future_0018",
@@ -233,7 +233,7 @@
         "Do",
         "Have"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' is the natural phrasing for an offer of physical assistance.<br>✘ <b>Am</b>: auxiliary 'Am' cannot precede the bare infinitive 'carry'. <i>Am I carry that heavy toolbox? (ungrammatical; 'Am' cannot precede bare 'carry')</i><br>✘ <b>Do</b>: present simple 'Do I carry...?' asks about a habitual task rather than offering help now. <i>Do I carry the toolbox every Friday? (present simple asks about routines, not offers)</i><br>✘ <b>Have</b>: auxiliary 'Have' cannot precede the bare infinitive 'carry'. <i>Have I carry that heavy toolbox? (ungrammatical; 'Have' requires 'carried')</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' is the natural phrasing for an offer of physical assistance.<br>✘ <b>Am</b>: auxiliary 'Am' pairs with '-ing' participles, not the bare infinitive 'carry'. <i>Am I carrying the heavy toolbox down to the van?</i><br>✘ <b>Do</b>: present simple 'Do I carry...?' asks about a habitual duty rather than offering help now. <i>Do I carry the toolbox down to the van every Friday?</i><br>✘ <b>Have</b>: auxiliary 'Have' requires a past participle like 'carried', not bare 'carry'. <i>Have I carried all the tools down to the van?</i>"
     },
     {
       "id": "expressing-the-future_0019",
@@ -257,7 +257,7 @@
         "Are",
         "Do"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' makes an informal suggestion to a companion.<br>✘ <b>Will</b>: making a joint suggestion with 'we' takes 'Shall we...?' rather than 'Will we...?'. <i>Will we grab a coffee before lab? (unidiomatic for suggestions; use 'Shall we...?')</i><br>✘ <b>Are</b>: auxiliary 'Are' cannot precede the bare infinitive 'grab'. <i>Are we grab a quick coffee? (ungrammatical; 'Are' cannot precede bare 'grab')</i><br>✘ <b>Do</b>: present simple 'Do we grab...?' asks about a habit rather than proposing an activity. <i>Do we grab coffee every afternoon? (present simple asks about habits, not suggestions)</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' makes an informal suggestion to a companion.<br>✘ <b>Will</b>: 'Will we...?' asks for a future prediction rather than proposing a joint plan. <i>Will we finish the afternoon lab session on time?</i><br>✘ <b>Are</b>: auxiliary 'Are' pairs with '-ing' participles for arrangements, not the bare infinitive 'grab'. <i>Are we grabbing a quick filter coffee before the lab?</i><br>✘ <b>Do</b>: present simple 'Do we grab...?' asks about a habit rather than proposing an activity. <i>Do we usually grab coffee before the afternoon lab?</i>"
     },
     {
       "id": "expressing-the-future_0021",
@@ -281,7 +281,7 @@
         "has",
         "shall"
       ],
-      "why": "✔ <b>will</b>: inverted modal 'will' + subject + bare infinitive 'allow' for a future travel inquiry.<br>✘ <b>is</b>: auxiliary 'is' cannot precede the bare infinitive 'allow'. <i>How many bags is KLM allow? (ungrammatical; 'is' cannot precede bare 'allow')</i><br>✘ <b>has</b>: auxiliary 'has' cannot precede the bare infinitive 'allow'. <i>How many bags has KLM allow? (ungrammatical; 'has' requires 'allowed')</i><br>✘ <b>shall</b>: 'shall' is never used with third-person subjects like 'KLM' in modern questions. <i>How many bags shall KLM allow? (unidiomatic; 'shall' is only used with 'I/we')</i>"
+      "why": "✔ <b>will</b>: inverted modal 'will' + subject + bare infinitive 'allow' for a future travel inquiry.<br>✘ <b>is</b>: auxiliary 'is' pairs with '-ing' participles, not the bare infinitive 'allow'. <i>How many checked bags is KLM allowing on this route?</i><br>✘ <b>has</b>: auxiliary 'has' requires a past participle like 'allowed', not bare 'allow'. <i>How many checked bags has KLM allowed in the past?</i><br>✘ <b>shall</b>: 'shall' is only used with first-person 'I/we' for offers and suggestions, not third-person 'KLM'. <i>Shall we check our bags at the KLM counter?</i>"
     },
     {
       "id": "expressing-the-future_0023",
@@ -293,7 +293,7 @@
         "'d",
         "'ve"
       ],
-      "why": "✔ <b>'ll</b>: contracted modal 'will' ('duct'll' / 'it'll') + bare infinitive 'keep' expressing confident prediction.<br>✘ <b>'s</b>: contracted 'is/has', which cannot precede the bare infinitive 'keep'. <i>I'm sure it's keep the drivers cool. (ungrammatical; 'is/has' cannot precede bare 'keep')</i><br>✘ <b>'d</b>: contracted 'would', which expresses an unreal hypothetical rather than a real prediction ('I'm sure...'). <i>I'm sure it'd keep them cool if we built it. (conditional 'would' mismatches indicative 'I'm sure')</i><br>✘ <b>'ve</b>: contracted 'have', which disagrees with singular 'duct' and cannot precede bare 'keep'. <i>The duct've keep the drivers cool. (wrong number and invalid verb form)</i>"
+      "why": "✔ <b>'ll</b>: contracted modal 'will' ('duct'll' / 'it'll') + bare infinitive 'keep' expressing confident prediction.<br>✘ <b>'s</b>: contracted 'is/has' cannot precede the bare infinitive 'keep'; it takes '-ing' or a past participle. <i>The new cooling duct's keeping the stepper drivers below 55 degrees.</i><br>✘ <b>'d</b>: contracted 'would' expresses a hypothetical conditional rather than a real prediction after 'I'm sure'. <i>I think it'd keep the drivers cooler if we added another fan.</i><br>✘ <b>'ve</b>: contracted 'have' is used with plural subjects or 'I/you' + past participle, not singular 'duct' + bare 'keep'. <i>The engineers've kept the drivers below 55 degrees.</i>"
     },
     {
       "id": "expressing-the-future_0024",
@@ -305,7 +305,7 @@
         "Does",
         "Has"
       ],
-      "why": "✔ <b>Will</b>: inverted modal 'Will + subject + bare infinitive' forms a standard future question.<br>✘ <b>Is</b>: auxiliary 'Is' cannot precede the bare infinitive 'reimburse'. <i>Is the finance team reimburse the tickets? (ungrammatical; 'Is' cannot precede bare 'reimburse')</i><br>✘ <b>Does</b>: present simple auxiliary, which clashes with future 'before the end of the month'. <i>Does the team reimburse them before next month? (wrong tense for future timeframe)</i><br>✘ <b>Has</b>: auxiliary 'Has' cannot precede the bare infinitive 'reimburse'. <i>Has the finance team reimburse the tickets? (ungrammatical; 'Has' requires 'reimbursed')</i>"
+      "why": "✔ <b>Will</b>: inverted modal 'Will + subject + bare infinitive' forms a standard future question.<br>✘ <b>Is</b>: auxiliary 'Is' pairs with '-ing' participles or 'going to', not the bare infinitive 'reimburse'. <i>Is the finance team going to reimburse the train tickets?</i><br>✘ <b>Does</b>: present simple 'Does' asks about a general policy rather than a specific future reimbursement. <i>Does the finance team normally reimburse train tickets?</i><br>✘ <b>Has</b>: auxiliary 'Has' requires a past participle like 'reimbursed', not bare 'reimburse'. <i>Has the finance team reimbursed the train tickets yet?</i>"
     },
     {
       "id": "expressing-the-future_0025",
@@ -317,7 +317,7 @@
         "have",
         "shall to"
       ],
-      "why": "✔ <b>will</b>: modal 'will' + adverb 'gladly' + bare infinitive 'review' expresses willingness to help in the future.<br>✘ <b>am</b>: auxiliary 'am' cannot precede the bare infinitive 'review'. <i>I am gladly review your cover letter. (ungrammatical; 'am' cannot precede bare 'review')</i><br>✘ <b>have</b>: auxiliary 'have' cannot precede the bare infinitive 'review'. <i>I have gladly review your cover letter. (ungrammatical; 'have' requires 'reviewed')</i><br>✘ <b>shall to</b>: modals never take 'to' before the infinitive. <i>I shall to review your cover letter. (ungrammatical; remove 'to' after modals)</i>"
+      "why": "✔ <b>will</b>: modal 'will' + adverb 'gladly' + bare infinitive 'review' expresses willingness to help in the future.<br>✘ <b>am</b>: auxiliary 'am' pairs with '-ing' participles or 'going to', not the bare infinitive 'review'. <i>I am reviewing your English cover letter right now.</i><br>✘ <b>have</b>: auxiliary 'have' requires a past participle like 'reviewed', not bare 'review'. <i>I have already reviewed your English cover letter.</i><br>✘ <b>shall to</b>: modal verbs like 'shall' never take 'to' before the bare infinitive. <i>I shall review your English cover letter tonight.</i>"
     },
     {
       "id": "expressing-the-future_0026",
@@ -329,7 +329,7 @@
         "Do",
         "Will"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' proposes a shared action.<br>✘ <b>Are</b>: auxiliary 'Are' cannot precede the bare infinitive 'ask'. <i>Are we ask the building concierge? (ungrammatical; 'Are' cannot precede bare 'ask')</i><br>✘ <b>Do</b>: present simple 'Do we ask...?' asks about a habit rather than making a suggestion. <i>Do we ask the concierge every week? (present simple asks about routines, not suggestions)</i><br>✘ <b>Will</b>: suggestions with 'we' use 'Shall we...?' rather than 'Will we...?'. <i>Will we ask the concierge? (unidiomatic for suggestions; use 'Shall we...?')</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall we + base verb?' proposes a shared action.<br>✘ <b>Are</b>: auxiliary 'Are' pairs with '-ing' participles for arrangements, not the bare infinitive 'ask'. <i>Are we asking the building concierge about bicycle storage?</i><br>✘ <b>Do</b>: present simple 'Do we ask...?' asks about a routine rather than making a suggestion. <i>Do we ask the concierge whenever guests arrive?</i><br>✘ <b>Will</b>: 'Will we...?' asks for a future prediction rather than proposing a joint plan. <i>Will we find bicycle storage in the courtyard?</i>"
     },
     {
       "id": "expressing-the-future_0027",
@@ -365,7 +365,7 @@
         "Do",
         "Will"
       ],
-      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' offers to perform a helpful setup task.<br>✘ <b>Am</b>: auxiliary 'Am' cannot precede the bare infinitive 'set'. <i>Am I set the resolution to 16:9? (ungrammatical; 'Am' cannot precede bare 'set')</i><br>✘ <b>Do</b>: present simple 'Do I set...?' asks about a routine procedure rather than offering right now. <i>Do I set it to 16:9 every time? (present simple asks about routines, not offers)</i><br>✘ <b>Will</b>: polite first-person offers use 'Shall I...?' rather than 'Will I...?'. <i>Will I set the resolution for you? (unidiomatic for offers; use 'Shall I...?')</i>"
+      "why": "✔ <b>Shall</b>: interrogative 'Shall I + base verb?' offers to perform a helpful setup task.<br>✘ <b>Am</b>: auxiliary 'Am' pairs with '-ing' participles, not the bare infinitive 'set'. <i>Am I setting the projector resolution to 16:9?</i><br>✘ <b>Do</b>: present simple 'Do I set...?' asks about a routine procedure rather than offering right now. <i>Do I set the resolution to 16:9 for every recording?</i><br>✘ <b>Will</b>: 'Will I...?' asks for a future prediction rather than making a polite offer. <i>Will I need to adjust the projector resolution later?</i>"
     },
     {
       "id": "expressing-the-future_0030",
@@ -377,7 +377,7 @@
         "are reduce",
         "will reduced"
       ],
-      "why": "✔ <b>will</b>: invariant modal 'will' + bare infinitive 'reduce' expresses a future result.<br>✘ <b>will reduces</b>: verbs following 'will' must stay in the bare infinitive without '-s'. <i>The panels will reduces heat loss. (ungrammatical; never inflect the verb after 'will')</i><br>✘ <b>are reduce</b>: auxiliary 'are' cannot precede the bare infinitive 'reduce'. <i>The panels are reduce heat loss. (invalid verb combination)</i><br>✘ <b>will reduced</b>: past forms cannot follow the modal 'will'. <i>The panels will reduced heat loss. (ungrammatical; 'will' requires bare 'reduce')</i>"
+      "why": "✔ <b>will</b>: invariant modal 'will' + bare infinitive 'reduce' expresses a future result.<br>✘ <b>will reduces</b>: verbs following modal 'will' stay in the bare infinitive without '-s'; '-s' is for present simple singular. <i>Good insulation reduces heat loss in any workshop.</i><br>✘ <b>are reduce</b>: auxiliary 'are' pairs with '-ing' participles or passive past participles, not bare 'reduce'. <i>The new panels are reducing heat loss in the workshop.</i><br>✘ <b>will reduced</b>: past forms cannot follow modal 'will'; 'reduced' is used in past simple or perfect tenses. <i>The new panels reduced heat loss by thirty percent last winter.</i>"
     },
     {
       "id": "expressing-the-future_0031",
@@ -401,7 +401,7 @@
         "isn't be",
         "doesn't be"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be coming') expresses neutral inability or a prior schedule conflict ('parce qu'elle ne peut pas'), avoiding any tone of refusal.<br>✘ <b>won't</b>: bare 'won't coming' is ungrammatical without 'be', and 'won't come' would imply stubborn refusal rather than an exam conflict. <i>She won't coming to the reception. (missing 'be'; plus refusal uses 'won't come')</i><br>✘ <b>isn't be</b>: ungrammatical combination of 'isn't' and bare 'be'. <i>She isn't be coming to the reception. (invalid double 'be' construction)</i><br>✘ <b>doesn't be</b>: ungrammatical combination of 'doesn't' and bare 'be'. <i>She doesn't be coming to the reception. (invalid auxiliary with 'be')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be coming') expresses neutral inability or a prior schedule conflict, avoiding any tone of refusal.<br>✘ <b>won't</b>: bare 'won't' requires a bare infinitive like 'come' (not '-ing' 'coming'), and 'won't come' often sounds like stubborn refusal. <i>Alexia won't come if she is upset about the delay.</i><br>✘ <b>isn't be</b>: 'isn't' cannot combine with bare 'be'; present continuous uses 'isn't coming'. <i>Alexia isn't coming to the reception this afternoon.</i><br>✘ <b>doesn't be</b>: 'doesn't' is not used with 'be' in standard English. <i>Alexia doesn't have time for the reception this afternoon.</i>"
     },
     {
       "id": "expressing-the-future_0033",
@@ -413,7 +413,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' is famously used for machines or objects 'refusing' to work properly ('il ne veut pas se connecter').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'connect' ('won't be connect' is ungrammatical). <i>The router won't be connect to the gateway. (ungrammatical; 'won't be' requires '-ing', not bare 'connect')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'connect'. <i>The router isn't connect to the gateway. (ungrammatical; 'isn't' cannot precede bare 'connect')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'connect'. <i>The router hasn't connect to the gateway. (ungrammatical; 'hasn't' requires 'connected')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' is famously used for machines or objects 'refusing' to work properly.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'connect'. <i>The router won't be connecting until the technician arrives.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'connect'. <i>The router isn't connecting to the fiber gateway.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'connected' for present perfect, not bare 'connect'. <i>The router hasn't connected to the fiber gateway yet.</i>"
     },
     {
       "id": "expressing-the-future_0034",
@@ -425,7 +425,7 @@
         "isn't be",
         "doesn't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be attending') politely states that a prior travel schedule prevents attendance ('il ne pourra pas venir').<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'attending' without 'be' (and 'won't attend' would sound like a deliberate refusal). <i>He won't attending tomorrow's visit. (missing 'be'; plus schedule conflicts use 'won't be attending')</i><br>✘ <b>isn't be</b>: ungrammatical combination of 'isn't' and bare 'be'. <i>He isn't be attending tomorrow's visit. (invalid double 'be' construction)</i><br>✘ <b>doesn't</b>: cannot precede the '-ing' participle 'attending'. <i>He doesn't attending tomorrow's visit. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be attending') politely states that a prior travel schedule prevents attendance.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'attend', not '-ing' 'attending'. <i>Our lead architect won't attend unless the contract is signed.</i><br>✘ <b>isn't be</b>: 'isn't' cannot combine with bare 'be'; present continuous uses 'isn't attending'. <i>Our lead architect isn't attending tomorrow's site visit.</i><br>✘ <b>doesn't</b>: 'doesn't' requires a bare infinitive like 'attend', not '-ing' 'attending'. <i>His flight doesn't land until evening.</i>"
     },
     {
       "id": "expressing-the-future_0035",
@@ -437,7 +437,7 @@
         "is",
         "has"
       ],
-      "why": "✔ <b>will</b>: modal 'will + base verb' expresses willingness and voluntary agreement ('elle veut bien / elle viendra parce qu'elle le veut').<br>✘ <b>will be</b>: cannot precede the bare infinitive 'help' ('will be help' is ungrammatical). <i>She will be help you calibrate it. (ungrammatical; 'will be' requires '-ing', not bare 'help')</i><br>✘ <b>is</b>: cannot precede the bare infinitive 'help'. <i>She is help you calibrate it. (ungrammatical; 'is' cannot precede bare 'help')</i><br>✘ <b>has</b>: cannot precede the bare infinitive 'help'. <i>She has help you calibrate it. (ungrammatical; 'has' requires 'helped')</i>"
+      "why": "✔ <b>will</b>: modal 'will + base verb' expresses willingness and voluntary agreement.<br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not the bare infinitive 'help'. <i>She will be helping you calibrate the oscilloscope after lunch.</i><br>✘ <b>is</b>: 'is' pairs with '-ing' participles or 'going to', not the bare infinitive 'help'. <i>She is helping you calibrate the oscilloscope right now.</i><br>✘ <b>has</b>: 'has' requires a past participle like 'helped' for present perfect, not bare 'help'. <i>She has helped several engineers calibrate that oscilloscope.</i>"
     },
     {
       "id": "expressing-the-future_0036",
@@ -449,7 +449,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses explicit refusal ('ils refusent de signer').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'sign' ('won't be sign' is ungrammatical). <i>The supplier won't be sign the clause. (ungrammatical; 'won't be' requires '-ing', not bare 'sign')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'sign'. <i>The supplier isn't sign the clause. (ungrammatical; 'isn't' cannot precede bare 'sign')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'sign'. <i>The supplier hasn't sign the clause. (ungrammatical; 'hasn't' requires 'signed')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses explicit refusal.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'sign'. <i>The supplier won't be signing any new contracts this week.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles or 'going to', not the bare infinitive 'sign'. <i>The supplier isn't signing the revised penalty clause.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'signed' for present perfect, not bare 'sign'. <i>The supplier hasn't signed the revised penalty clause yet.</i>"
     },
     {
       "id": "expressing-the-future_0037",
@@ -461,7 +461,7 @@
         "am not be",
         "don't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be joining') conveys neutral inability due to a fixed exam schedule, without sounding rude or unwilling.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'joining' without 'be' (and 'won't join' sounds like a blunt refusal). <i>I won't joining the team lunch. (missing 'be'; plus neutral schedule conflicts use 'won't be joining')</i><br>✘ <b>am not be</b>: ungrammatical combination of 'am not' and bare 'be'. <i>I am not be joining the lunch. (invalid double 'be' construction)</i><br>✘ <b>don't</b>: cannot precede the '-ing' participle 'joining'. <i>I don't joining the team lunch. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be joining') conveys neutral inability due to a fixed exam schedule, without sounding rude or unwilling.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'join', not '-ing' 'joining', and 'won't join' sounds like a blunt refusal. <i>I won't join a meeting if I have no agenda.</i><br>✘ <b>am not be</b>: 'am not' cannot combine with bare 'be'; present continuous uses 'am not joining'. <i>I am not joining the team lunch on Thursday.</i><br>✘ <b>don't</b>: 'don't' requires a bare infinitive like 'join', not '-ing' 'joining'. <i>I don't usually join team lunches on lab days.</i>"
     },
     {
       "id": "expressing-the-future_0038",
@@ -473,7 +473,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses stubborn mechanical resistance ('elle ne veut pas bouger').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'budge'. <i>This screw won't be budge. (ungrammatical; 'won't be' requires '-ing', not bare 'budge')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'budge'. <i>This screw isn't budge. (ungrammatical; 'isn't' cannot precede bare 'budge')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'budge'. <i>This screw hasn't budge. (ungrammatical; 'hasn't' requires 'budged')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses stubborn mechanical resistance.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'budge'. <i>The rusted bolt won't be moving without penetrating oil.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'budge'. <i>This stripped Phillips screw isn't budging at all.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'budged' for present perfect, not bare 'budge'. <i>This stripped screw hasn't budged an inch.</i>"
     },
     {
       "id": "expressing-the-future_0039",
@@ -485,7 +485,7 @@
         "isn't be",
         "doesn't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be speaking') explains neutral unavailability caused by overlapping travel.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'speaking' without 'be' (and 'won't speak' would suggest he refuses to speak). <i>He won't speaking at the symposium. (missing 'be'; plus unavailability uses 'won't be speaking')</i><br>✘ <b>isn't be</b>: ungrammatical combination of 'isn't' and bare 'be'. <i>He isn't be speaking at the symposium. (invalid double 'be' construction)</i><br>✘ <b>doesn't</b>: cannot precede the '-ing' participle 'speaking'. <i>He doesn't speaking at the symposium. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be speaking') explains neutral unavailability caused by overlapping travel.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'speak', not '-ing' 'speaking', and 'won't speak' suggests refusal. <i>He won't speak to reporters without his lawyer present.</i><br>✘ <b>isn't be</b>: 'isn't' cannot combine with bare 'be'; present continuous uses 'isn't speaking'. <i>The regional director isn't speaking at next week's symposium.</i><br>✘ <b>doesn't</b>: 'doesn't' requires a bare infinitive like 'speak', not '-ing' 'speaking'. <i>He doesn't speak Japanese, so an interpreter will join him.</i>"
     },
     {
       "id": "expressing-the-future_0040",
@@ -497,7 +497,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' highlights deliberate refusal ('il refuse de rendre les clés').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'return'. <i>The tenant won't be return the keys. (ungrammatical; 'won't be' requires '-ing', not bare 'return')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'return'. <i>The tenant isn't return the keys. (ungrammatical; 'isn't' cannot precede bare 'return')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'return'. <i>The tenant hasn't return the keys. (ungrammatical; 'hasn't' requires 'returned')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' highlights deliberate refusal.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'return'. <i>The former tenant won't be returning to the building.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'return'. <i>The former tenant isn't returning our calls.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'returned' for present perfect, not bare 'return'. <i>The former tenant hasn't returned the spare keys yet.</i>"
     },
     {
       "id": "expressing-the-future_0041",
@@ -509,7 +509,7 @@
         "aren't be",
         "don't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be using') describes a neutral planned arrangement / inability to use the room.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'using' without 'be'. <i>We won't using the conference room. (missing 'be'; future continuous negative is 'won't be using')</i><br>✘ <b>aren't be</b>: ungrammatical combination of 'aren't' and bare 'be'. <i>We aren't be using the room. (invalid double 'be' construction)</i><br>✘ <b>don't</b>: cannot precede the '-ing' participle 'using'. <i>We don't using the conference room. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be using') describes a neutral planned arrangement or inability to use the room.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'use', not '-ing' 'using'. <i>We won't use the projector if the screen is broken.</i><br>✘ <b>aren't be</b>: 'aren't' cannot combine with bare 'be'; present continuous uses 'aren't using'. <i>We aren't using the main conference room tomorrow morning.</i><br>✘ <b>don't</b>: 'don't' requires a bare infinitive like 'use', not '-ing' 'using'. <i>We don't use that conference room on Fridays.</i>"
     },
     {
       "id": "expressing-the-future_0042",
@@ -521,7 +521,7 @@
         "is",
         "has"
       ],
-      "why": "✔ <b>will</b>: modal 'will + base verb' expresses personal willingness ('il voudra bien te le prêter').<br>✘ <b>will be</b>: cannot precede the bare infinitive 'lend'. <i>He will be lend you his laser level. (ungrammatical; 'will be' requires '-ing', not bare 'lend')</i><br>✘ <b>is</b>: cannot precede the bare infinitive 'lend'. <i>He is lend you his laser level. (ungrammatical; 'is' cannot precede bare 'lend')</i><br>✘ <b>has</b>: cannot precede the bare infinitive 'lend'. <i>He has lend you his laser level. (ungrammatical; 'has' requires 'lent')</i>"
+      "why": "✔ <b>will</b>: modal 'will + base verb' expresses personal willingness.<br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not the bare infinitive 'lend'. <i>Enzo will be lending his tools to the workshop next week.</i><br>✘ <b>is</b>: 'is' pairs with '-ing' participles or 'going to', not the bare infinitive 'lend'. <i>Enzo is lending me his laser level this weekend.</i><br>✘ <b>has</b>: 'has' requires a past participle like 'lent' for present perfect, not bare 'lend'. <i>Enzo has lent me his laser level several times.</i>"
     },
     {
       "id": "expressing-the-future_0043",
@@ -533,7 +533,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses a device's persistent failure / 'refusal' to accept a component.<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'recognize'. <i>The printer won't be recognize the cartridge. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'recognize'. <i>The printer isn't recognize the cartridge. (ungrammatical; 'isn't' cannot precede bare 'recognize')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'recognize'. <i>The printer hasn't recognize the cartridge. (ungrammatical; 'hasn't' requires 'recognized')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses a device's persistent failure or 'refusal' to accept a component.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'recognize'. <i>The new firmware won't be recognizing older cartridges.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'recognize'. <i>The old inkjet printer isn't recognizing the cartridge.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'recognized' for present perfect, not bare 'recognize'. <i>The printer hasn't recognized the new cartridge yet.</i>"
     },
     {
       "id": "expressing-the-future_0044",
@@ -545,7 +545,7 @@
         "isn't be",
         "doesn't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be teaching') neutrally communicates a schedule conflict ('elle ne pourra pas assurer le cours').<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'teaching' without 'be' (and 'won't teach' would imply refusal). <i>Dr. Weber won't teaching Friday's tutorial. (missing 'be'; plus schedule conflicts use 'won't be teaching')</i><br>✘ <b>isn't be</b>: ungrammatical combination of 'isn't' and bare 'be'. <i>Dr. Weber isn't be teaching on Friday. (invalid double 'be' construction)</i><br>✘ <b>doesn't</b>: cannot precede the '-ing' participle 'teaching'. <i>Dr. Weber doesn't teaching on Friday. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be teaching') neutrally communicates a schedule conflict.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'teach', not '-ing' 'teaching', and 'won't teach' implies refusal. <i>She won't teach extra hours without compensation.</i><br>✘ <b>isn't be</b>: 'isn't' cannot combine with bare 'be'; present continuous uses 'isn't teaching'. <i>Dr. Weber isn't teaching Friday's quantum physics tutorial.</i><br>✘ <b>doesn't</b>: 'doesn't' requires a bare infinitive like 'teach', not '-ing' 'teaching'. <i>Dr. Weber doesn't teach undergraduate labs on Fridays.</i>"
     },
     {
       "id": "expressing-the-future_0045",
@@ -557,7 +557,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: interrogative negative 'Why won't... approve?' questions an unreasonable refusal ('Pourquoi refuse-t-il d'approuver?').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'approve'. <i>Why won't be the landlord approve it? (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'approve'. <i>Why isn't the landlord approve it? (ungrammatical; 'isn't' cannot precede bare 'approve')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'approve'. <i>Why hasn't the landlord approve it? (ungrammatical; 'hasn't' requires 'approved')</i>"
+      "why": "✔ <b>won't</b>: interrogative negative 'Why won't... approve?' questions an unreasonable refusal.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'approve'. <i>Why won't the landlord be approving any requests this month?</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'approve'. <i>Why isn't the landlord approving our subletting request?</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'approved' for present perfect, not bare 'approve'. <i>Why hasn't the landlord approved our request yet?</i>"
     },
     {
       "id": "expressing-the-future_0046",
@@ -569,7 +569,7 @@
         "isn't be",
         "doesn't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be joining') expresses neutral inability caused by a delayed train.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'joining' without 'be'. <i>He won't joining the call tonight. (missing 'be'; future continuous negative is 'won't be joining')</i><br>✘ <b>isn't be</b>: ungrammatical combination of 'isn't' and bare 'be'. <i>He isn't be joining the call tonight. (invalid double 'be' construction)</i><br>✘ <b>doesn't</b>: cannot precede the '-ing' participle 'joining'. <i>He doesn't joining the call tonight. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be joining') expresses neutral inability caused by a delayed train.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'join', not '-ing' 'joining'. <i>Our partner won't join the call if his battery dies.</i><br>✘ <b>isn't be</b>: 'isn't' cannot combine with bare 'be'; present continuous uses 'isn't joining'. <i>Our project partner isn't joining the video call tonight.</i><br>✘ <b>doesn't</b>: 'doesn't' requires a bare infinitive like 'join', not '-ing' 'joining'. <i>He doesn't join evening calls when he travels.</i>"
     },
     {
       "id": "expressing-the-future_0047",
@@ -581,7 +581,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses a firm deliberate refusal ('il refuse de partager les données avant acceptation').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'share'. <i>My colleague won't be share the dataset. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'share'. <i>My colleague isn't share the dataset. (ungrammatical; 'isn't' cannot precede bare 'share')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'share'. <i>My colleague hasn't share the dataset. (ungrammatical; 'hasn't' requires 'shared')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses a firm deliberate refusal.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'share'. <i>My colleague won't be sharing any data before the conference.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'share'. <i>My colleague isn't sharing the raw benchmark dataset yet.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'shared' for present perfect, not bare 'share'. <i>My colleague hasn't shared the raw dataset with anyone.</i>"
     },
     {
       "id": "expressing-the-future_0048",
@@ -593,7 +593,7 @@
         "am not be",
         "don't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be working') politely states a schedule conflict without implying unwillingness.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'working' without 'be' (and 'won't work' sounds like a strike/refusal). <i>I won't working from the office Monday. (missing 'be'; plus schedule conflicts use 'won't be working')</i><br>✘ <b>am not be</b>: ungrammatical combination of 'am not' and bare 'be'. <i>I am not be working from the office. (invalid double 'be' construction)</i><br>✘ <b>don't</b>: cannot precede the '-ing' participle 'working'. <i>I don't working from the office. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be working') politely states a schedule conflict without implying unwillingness.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'work', not '-ing' 'working', and 'won't work' sounds like refusal. <i>I won't work in a lab without proper ventilation.</i><br>✘ <b>am not be</b>: 'am not' cannot combine with bare 'be'; present continuous uses 'am not working'. <i>I am not working from the Marseille office next Monday.</i><br>✘ <b>don't</b>: 'don't' requires a bare infinitive like 'work', not '-ing' 'working'. <i>I don't work from the Marseille office on Mondays.</i>"
     },
     {
       "id": "expressing-the-future_0049",
@@ -605,7 +605,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' describes an object failing / 'refusing' to latch under normal pressure.<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'latch'. <i>The door won't be latch properly. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'latch'. <i>The door isn't latch properly. (ungrammatical; 'isn't' cannot precede bare 'latch')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'latch'. <i>The door hasn't latch properly. (ungrammatical; 'hasn't' requires 'latched')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' describes an object failing or 'refusing' to latch under normal pressure.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'latch'. <i>The balcony door won't be latching properly until the carpenter fixes it.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'latch'. <i>The sliding balcony door isn't latching properly.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'latched' for present perfect, not bare 'latch'. <i>The sliding door hasn't latched properly all week.</i>"
     },
     {
       "id": "expressing-the-future_0050",
@@ -617,7 +617,7 @@
         "aren't be",
         "don't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be flying') neutrally reports a change in travel plans.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'flying' without 'be'. <i>They won't flying back with us. (missing 'be'; future continuous negative is 'won't be flying')</i><br>✘ <b>aren't be</b>: ungrammatical combination of 'aren't' and bare 'be'. <i>They aren't be flying back with us. (invalid double 'be' construction)</i><br>✘ <b>don't</b>: cannot precede the '-ing' participle 'flying'. <i>They don't flying back with us. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be flying') neutrally reports a change in travel plans.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'fly', not '-ing' 'flying'. <i>They won't fly back if the airline cancels the route.</i><br>✘ <b>aren't be</b>: 'aren't' cannot combine with bare 'be'; present continuous uses 'aren't flying'. <i>They aren't flying back with us on Sunday.</i><br>✘ <b>don't</b>: 'don't' requires a bare infinitive like 'fly', not '-ing' 'flying'. <i>They don't fly back until Wednesday.</i>"
     },
     {
       "id": "expressing-the-future_0051",
@@ -629,7 +629,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses official refusal to release the goods without documentation.<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'release'. <i>The officer won't be release the crate. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'release'. <i>The officer isn't release the crate. (ungrammatical; 'isn't' cannot precede bare 'release')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'release'. <i>The officer hasn't release the crate. (ungrammatical; 'hasn't' requires 'released')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses official refusal to release the goods without documentation.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'release'. <i>The customs office won't be releasing any shipments during the holiday.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'release'. <i>The customs officer isn't releasing the prototype crate yet.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'released' for present perfect, not bare 'release'. <i>The customs officer hasn't released the crate yet.</i>"
     },
     {
       "id": "expressing-the-future_0052",
@@ -641,7 +641,7 @@
         "isn't be",
         "doesn't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be running') conveys neutral inability caused by equipment maintenance.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'running' without 'be'. <i>The technician won't running any tests tomorrow. (missing 'be'; future continuous negative is 'won't be running')</i><br>✘ <b>isn't be</b>: ungrammatical combination of 'isn't' and bare 'be'. <i>The technician isn't be running tests. (invalid double 'be' construction)</i><br>✘ <b>doesn't</b>: cannot precede the '-ing' participle 'running'. <i>The technician doesn't running tests. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be running') conveys neutral inability caused by equipment maintenance.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'run', not '-ing' 'running'. <i>The lab technician won't run the test without safety goggles.</i><br>✘ <b>isn't be</b>: 'isn't' cannot combine with bare 'be'; present continuous uses 'isn't running'. <i>The lab technician isn't running any endurance tests tomorrow.</i><br>✘ <b>doesn't</b>: 'doesn't' requires a bare infinitive like 'run', not '-ing' 'running'. <i>The lab technician doesn't run endurance tests on weekends.</i>"
     },
     {
       "id": "expressing-the-future_0053",
@@ -653,7 +653,7 @@
         "is",
         "has"
       ],
-      "why": "✔ <b>will</b>: modal 'will + base verb' expresses friendly willingness ('il viendra volontiers vous chercher').<br>✘ <b>will be</b>: cannot precede the bare infinitive 'pick'. <i>He will be gladly pick you up. (ungrammatical; 'will be' requires '-ing', not bare 'pick')</i><br>✘ <b>is</b>: cannot precede the bare infinitive 'pick'. <i>He is gladly pick you up. (ungrammatical; 'is' cannot precede bare 'pick')</i><br>✘ <b>has</b>: cannot precede the bare infinitive 'pick'. <i>He has gladly pick you up. (ungrammatical; 'has' requires 'picked')</i>"
+      "why": "✔ <b>will</b>: modal 'will + base verb' expresses friendly willingness.<br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not the bare infinitive 'pick'. <i>The coordinator will be picking up several guests at the station.</i><br>✘ <b>is</b>: 'is' pairs with '-ing' participles or 'going to', not the bare infinitive 'pick'. <i>The coordinator is picking you up at the main entrance.</i><br>✘ <b>has</b>: 'has' requires a past participle like 'picked' for present perfect, not bare 'pick'. <i>The coordinator has already picked up the other guests.</i>"
     },
     {
       "id": "expressing-the-future_0054",
@@ -665,7 +665,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' describes physical resistance ('la tache ne veut pas partir').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'come'. <i>The stain won't be come off. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'come'. <i>The stain isn't come off. (ungrammatical; 'isn't' cannot precede bare 'come')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'come'. <i>The stain hasn't come off with soap tomorrow. (wrong auxiliary for future resistance)</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' describes physical resistance.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'come'. <i>That stain won't be coming off without industrial solvent.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'come'. <i>The stubborn stain isn't coming off with dish soap.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'come' (same form) in present perfect, which reports past-to-present status rather than general resistance. <i>The stain hasn't come off despite two washes.</i>"
     },
     {
       "id": "expressing-the-future_0055",
@@ -677,7 +677,7 @@
         "aren't be",
         "don't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be participating') neutrally communicates a strategic scheduling decision.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'participating' without 'be'. <i>We won't participating in the trade fair. (missing 'be'; future continuous negative is 'won't be participating')</i><br>✘ <b>aren't be</b>: ungrammatical combination of 'aren't' and bare 'be'. <i>We aren't be participating in the fair. (invalid double 'be' construction)</i><br>✘ <b>don't</b>: cannot precede the '-ing' participle 'participating'. <i>We don't participating in the trade fair. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be participating') neutrally communicates a strategic scheduling decision.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'participate', not '-ing' 'participating'. <i>We won't participate unless the registration fee is waived.</i><br>✘ <b>aren't be</b>: 'aren't' cannot combine with bare 'be'; present continuous uses 'aren't participating'. <i>We aren't participating in the trade fair this autumn.</i><br>✘ <b>don't</b>: 'don't' requires a bare infinitive like 'participate', not '-ing' 'participating'. <i>We don't participate in regional trade fairs anymore.</i>"
     },
     {
       "id": "expressing-the-future_0056",
@@ -689,7 +689,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses software 'refusal' to accept an input.<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'accept'. <i>The portal won't be accept special characters. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'accept'. <i>The portal isn't accept special characters. (ungrammatical; 'isn't' cannot precede bare 'accept')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'accept'. <i>The portal hasn't accept special characters. (ungrammatical; 'hasn't' requires 'accepted')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses software 'refusal' to accept an input.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'accept'. <i>The portal won't be accepting new registrations tonight.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'accept'. <i>The legacy web portal isn't accepting special characters.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'accepted' for present perfect, not bare 'accept'. <i>The portal hasn't accepted my password update.</i>"
     },
     {
       "id": "expressing-the-future_0057",
@@ -701,7 +701,7 @@
         "isn't be",
         "doesn't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be taking') states a neutral inability due to an exam jury ('elle ne pourra pas prendre ce vol').<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'taking' without 'be' (and 'won't take' would sound like refusal). <i>She won't taking the morning flight. (missing 'be'; plus schedule conflicts use 'won't be taking')</i><br>✘ <b>isn't be</b>: ungrammatical combination of 'isn't' and bare 'be'. <i>She isn't be taking the morning flight. (invalid double 'be' construction)</i><br>✘ <b>doesn't</b>: cannot precede the '-ing' participle 'taking'. <i>She doesn't taking the morning flight. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be taking') states a neutral inability due to an exam jury.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'take', not '-ing' 'taking', and 'won't take' sounds like refusal. <i>She won't take a red-eye flight if there is a daytime train.</i><br>✘ <b>isn't be</b>: 'isn't' cannot combine with bare 'be'; present continuous uses 'isn't taking'. <i>My partner isn't taking the morning flight with me.</i><br>✘ <b>doesn't</b>: 'doesn't' requires a bare infinitive like 'take', not '-ing' 'taking'. <i>She doesn't take morning flights when she has a jury.</i>"
     },
     {
       "id": "expressing-the-future_0058",
@@ -713,7 +713,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses a strict refusal ('il refuse de valider les heures supplémentaires').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'sign'. <i>The manager won't be sign off on overtime. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'sign'. <i>The manager isn't sign off on overtime. (ungrammatical; 'isn't' cannot precede bare 'sign')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'sign'. <i>The manager hasn't sign off on overtime. (ungrammatical; 'hasn't' requires 'signed')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses a strict refusal.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'sign'. <i>The manager won't be signing off on overtime this week.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'sign'. <i>The warehouse manager isn't signing off on unapproved hours.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'signed' for present perfect, not bare 'sign'. <i>The warehouse manager hasn't signed off on my timesheet yet.</i>"
     },
     {
       "id": "expressing-the-future_0059",
@@ -725,7 +725,7 @@
         "aren't be",
         "don't"
       ],
-      "why": "✔ <b>won't be</b>: future continuous negative ('won't be needing') neutrally tells someone that something will not be necessary/applicable during a future period.<br>✘ <b>won't</b>: cannot precede the '-ing' participle 'needing' without 'be'. <i>You won't needing your winter coat in July. (missing 'be'; future continuous negative is 'won't be needing')</i><br>✘ <b>aren't be</b>: ungrammatical combination of 'aren't' and bare 'be'. <i>You aren't be needing your coat. (invalid double 'be' construction)</i><br>✘ <b>don't</b>: cannot precede the '-ing' participle 'needing'. <i>You don't needing your winter coat. (wrong auxiliary before '-ing')</i>"
+      "why": "✔ <b>won't be</b>: future continuous negative ('won't be needing') neutrally tells someone that something will not be necessary during a future period.<br>✘ <b>won't</b>: 'won't' requires a bare infinitive like 'need', not '-ing' 'needing'. <i>You won't need a heavy coat in Vienna in July.</i><br>✘ <b>aren't be</b>: 'aren't' cannot combine with bare 'be'; present continuous uses 'aren't needing' (rare) or 'won't be needing'. <i>You aren't taking your heavy winter coat to Vienna.</i><br>✘ <b>don't</b>: 'don't' requires a bare infinitive like 'need', not '-ing' 'needing'. <i>You don't need a heavy coat in summer.</i>"
     },
     {
       "id": "expressing-the-future_0060",
@@ -737,7 +737,7 @@
         "isn't",
         "hasn't"
       ],
-      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses firm human refusal to compromise ('il refuse de céder').<br>✘ <b>won't be</b>: cannot precede the bare infinitive 'budge'. <i>The adjuster won't be budge on the estimate. (ungrammatical; 'won't be' requires '-ing')</i><br>✘ <b>isn't</b>: cannot precede the bare infinitive 'budge'. <i>The adjuster isn't budge on the estimate. (ungrammatical; 'isn't' cannot precede bare 'budge')</i><br>✘ <b>hasn't</b>: cannot precede the bare infinitive 'budge'. <i>The adjuster hasn't budge on the estimate. (ungrammatical; 'hasn't' requires 'budged')</i>"
+      "why": "✔ <b>won't</b>: modal 'won't + base verb' expresses firm human refusal to compromise.<br>✘ <b>won't be</b>: 'won't be' pairs with '-ing' participles for future continuous, not the bare infinitive 'budge'. <i>The adjuster won't be reviewing any new claims until Monday.</i><br>✘ <b>isn't</b>: 'isn't' pairs with '-ing' participles, not the bare infinitive 'budge'. <i>The insurance adjuster isn't budging on the estimate.</i><br>✘ <b>hasn't</b>: 'hasn't' requires a past participle like 'budged' for present perfect, not bare 'budge'. <i>The adjuster hasn't budged on the reimbursement estimate.</i>"
     },
     {
       "id": "expressing-the-future_0061",
@@ -749,7 +749,7 @@
         "rains",
         "is rain"
       ],
-      "why": "✔ <b>is going to</b>: visible present evidence calling for near-certainty uses 'be going to'.<br>✘ <b>will</b>: while 'will' expresses abstract predictions, immediate physical signs right in front of the speaker ('Look at those clouds') strongly call for 'is going to'. <i>Look at those black clouds! It will rain. (visible present evidence requires 'is going to rain')</i><br>✘ <b>rains</b>: present simple describes a general habit rather than an imminent weather event signaled by visible clouds. <i>It rains every November. (present simple fits habits, not visible clouds right now)</i><br>✘ <b>is rain</b>: ungrammatical mix of 'is' and bare 'rain'. <i>It is rain any minute now. (invalid verb combination)</i>"
+      "why": "✔ <b>is going to</b>: visible present evidence calling for near-certainty uses 'be going to'.<br>✘ <b>will</b>: 'will' expresses abstract predictions or promises, whereas immediate physical signs ('Look at those dark storm clouds') call for 'is going to'. <i>According to the almanac, it will rain often next April.</i><br>✘ <b>rains</b>: present simple describes a general habit rather than an imminent weather event signaled by visible clouds. <i>It rains almost every November in this coastal city.</i><br>✘ <b>is rain</b>: 'is' pairs with '-ing' participles or 'going to', not the bare verb 'rain'. <i>It is raining lightly over the harbor right now.</i>"
     },
     {
       "id": "expressing-the-future_0062",
@@ -773,7 +773,7 @@
         "spend",
         "going to"
       ],
-      "why": "✔ <b>are going to</b>: premeditated intention/decision already made prior to the moment of speaking ('have already booked') uses 'be going to'.<br>✘ <b>will</b>: spontaneous 'will' would make it sound like a brand-new impulse rather than an already-booked plan. <i>They have booked tickets -> they will spend spring there. (pre-decided plans use 'are going to')</i><br>✘ <b>spend</b>: present simple without a fixed timetable marker does not express a personal intention. <i>They spend next semester in Vienna. (lacks future intention aspect)</i><br>✘ <b>going to</b>: missing finite auxiliary 'are' ('are going to spend'). <i>They going to spend spring in Vienna. (incomplete sentence without 'are')</i>"
+      "why": "✔ <b>are going to</b>: premeditated intention or decision already made prior to speaking ('have already booked') uses 'be going to'.<br>✘ <b>will</b>: 'will' is used for spontaneous decisions made at the moment of speaking, not already-booked plans. <i>I'm tired—I think I will book a flight tomorrow.</i><br>✘ <b>spend</b>: present simple without a fixed timetable marker does not express a personal intention. <i>They spend every August in the mountains.</i><br>✘ <b>going to</b>: 'going to' requires a finite form of 'be' ('are going to') to form a complete predicate. <i>They are going to spend the spring semester in Vienna.</i>"
     },
     {
       "id": "expressing-the-future_0064",
@@ -809,7 +809,7 @@
         "gets",
         "going to"
       ],
-      "why": "✔ <b>is going to</b>: a prior personal decision requires 'be going to'.<br>✘ <b>will</b>: spontaneous 'will' would imply she just decided on the spot, contradicting 'bought a ring last week and told her family'. <i>She bought a ring last week -> she will get married. (prior decisions take 'is going to')</i><br>✘ <b>gets</b>: present simple does not convey a personal intention/decision. <i>She gets married in June. (lacks personal intention aspect of 'is going to')</i><br>✘ <b>going to</b>: missing finite auxiliary 'is' ('is going to get married'). <i>She going to get married in June. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is going to</b>: a prior personal decision requires 'be going to'.<br>✘ <b>will</b>: 'will' expresses a spontaneous decision made on the spot, contradicting 'bought an engagement ring last week'. <i>I'm sure she will call us when she lands.</i><br>✘ <b>gets</b>: present simple does not convey a personal intention or decision. <i>She gets up early every morning to jog.</i><br>✘ <b>going to</b>: 'going to' requires a finite form of 'be' ('is going to') to form a complete predicate. <i>She is going to get married in June.</i>"
     },
     {
       "id": "expressing-the-future_0067",
@@ -905,7 +905,7 @@
         "upgrades",
         "going to"
       ],
-      "why": "✔ <b>is going to</b>: a pre-decided organizational plan backed by an approved purchase order requires 'be going to'.<br>✘ <b>will</b>: spontaneous 'will' fails to convey that the decision and budget approval already exist. <i>The PO is approved -> we will upgrade them. (pre-decided plans use 'is going to')</i><br>✘ <b>upgrades</b>: present simple without a timetable marker does not express a planned project intention. <i>Our department upgrades workstations next month. (lacks planned intention aspect)</i><br>✘ <b>going to</b>: missing finite auxiliary 'is' ('is going to upgrade'). <i>Our department going to upgrade workstations. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is going to</b>: a pre-decided organizational plan backed by an approved purchase order requires 'be going to'.<br>✘ <b>will</b>: 'will' expresses a spontaneous decision or general prediction rather than an already-approved plan. <i>Our department will need more storage space eventually.</i><br>✘ <b>upgrades</b>: present simple without a fixed timetable marker does not express a planned project intention. <i>Our IT team upgrades software whenever a patch is released.</i><br>✘ <b>going to</b>: 'going to' requires a finite form of 'be' ('is going to') to form a complete predicate. <i>Our department is going to upgrade all lab workstations next month.</i>"
     },
     {
       "id": "expressing-the-future_0075",
@@ -965,7 +965,7 @@
         "audits",
         "going to"
       ],
-      "why": "✔ <b>is going to</b>: prior academic intention backed by completed course selection requires 'be going to'.<br>✘ <b>will</b>: spontaneous 'will' would make it sound like a sudden whim rather than an already-prepared plan. <i>She already selected courses -> she will audit them. (pre-decided plans use 'is going to')</i><br>✘ <b>audits</b>: present simple does not convey a future personal plan. <i>She audits urban design lectures next spring. (lacks planned intention aspect)</i><br>✘ <b>going to</b>: missing finite auxiliary 'is' ('is going to audit'). <i>She going to audit lectures this spring. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is going to</b>: prior academic intention backed by completed course selection requires 'be going to'.<br>✘ <b>will</b>: 'will' expresses a spontaneous decision rather than an already-prepared plan. <i>She will probably enjoy the urban design seminar.</i><br>✘ <b>audits</b>: present simple describes a regular habit rather than a future personal plan. <i>She audits one elective course every semester.</i><br>✘ <b>going to</b>: 'going to' requires a finite form of 'be' ('is going to') to form a complete predicate. <i>She is going to audit urban design lectures this spring.</i>"
     },
     {
       "id": "expressing-the-future_0080",
@@ -1013,7 +1013,7 @@
         "let",
         "letting"
       ],
-      "why": "✔ <b>'ll</b>: spontaneous action triggered by an external sound ('buzzing at the intercom') requires 'will' ('I'll let').<br>✘ <b>'m going to</b>: using 'I'm going to let' falsely suggests a pre-existing plan before the buzzer rang. <i>Is that the driver buzzing? I'm going to let him in. (spontaneous reactions take 'I'll', not 'I'm going to')</i><br>✘ <b>let</b>: present simple describes a habit rather than an immediate reaction. <i>I let drivers in every day. (present simple fits routines, not a sudden buzzer)</i><br>✘ <b>letting</b>: bare '-ing' participle without an auxiliary verb. <i>I letting him in right now. (incomplete sentence without 'am')</i>"
+      "why": "✔ <b>'ll</b>: spontaneous action triggered by an external sound ('buzzing at the intercom') requires 'will' ('I'll let').<br>✘ <b>'m going to</b>: 'I'm going to' expresses a pre-existing plan made before the moment of speaking, not an immediate reaction. <i>I'm going to assemble the enclosure after lunch.</i><br>✘ <b>let</b>: present simple describes a habit rather than an immediate reaction. <i>I let the couriers in whenever I work at the front desk.</i><br>✘ <b>letting</b>: an '-ing' participle requires a finite auxiliary like 'am' to form a complete verb. <i>I am letting the delivery driver into the building now.</i>"
     },
     {
       "id": "expressing-the-future_0084",
@@ -1109,7 +1109,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent action on the verge of happening ('sur le point de commencer').<br>✘ <b>has just</b>: 'has just' expresses the immediate PAST ('vient de'), which would take past participle 'begun' and mean she already started. <i>She has just begun her presentation. (immediate past, clashing with 'Hurry up and take your seats' before she starts)</i><br>✘ <b>is likely to</b>: 'is likely to' expresses general probability ('a de fortes chances de') rather than immediate physical imminence at the podium. <i>She is likely to win the prize. (probability, whereas 'at the podium' signals imminence 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to begin'). <i>The speaker about to begin her talk. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent action on the verge of happening.<br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires a past participle like 'begun', not bare 'begin'. <i>The keynote speaker has just begun her presentation.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses general probability rather than immediate physical imminence at the podium. <i>She is likely to win the best-paper award.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The keynote speaker is about to begin her presentation.</i>"
     },
     {
       "id": "expressing-the-future_0092",
@@ -1121,7 +1121,7 @@
         "has just",
         "likely to"
       ],
-      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses strong probability ('il y a de fortes chances que...').<br>✘ <b>is about to</b>: 'is about to' means physically happening in the next few seconds, whereas winning a showcase is a probable outcome ('is likely to'). <i>He is about to leave the room. (imminence, whereas strong chance of winning uses 'is likely to')</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires a past participle ('won'), not bare 'win'. <i>Our team has just won first prize. (immediate past; plus 'has just' cannot precede bare 'win')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'is' ('is likely to win'). <i>Our team likely to win first prize. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses strong probability.<br>✘ <b>is about to</b>: 'is about to' means physically happening in the next few seconds, whereas winning a showcase is a probable outcome. <i>The judges are about to announce the winners.</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires a past participle like 'won', not bare 'win'. <i>Our team has just won first prize at the showcase.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('is likely to') to form a complete predicate. <i>Our team is likely to win first prize at the showcase.</i>"
     },
     {
       "id": "expressing-the-future_0093",
@@ -1145,7 +1145,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' captures an imminent event happening within seconds ('sur le point de partir').<br>✘ <b>has just</b>: 'has just' requires past participle 'departed' and means the train ALREADY left, making 'Grab your jacket quickly' pointless. <i>The train has just departed. (immediate past; cannot precede bare 'depart')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than immediate departure signaled by chiming doors. <i>The train is likely to depart on time. (probability, whereas chiming doors signal imminence 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to depart'). <i>The train about to depart. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' captures an imminent event happening within seconds.<br>✘ <b>has just</b>: 'has just' requires past participle 'departed' and means the train already left, making 'Grab your jacket quickly' pointless. <i>The regional train has just departed from platform 4.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than immediate departure signaled by chiming doors. <i>The regional train is likely to depart on time.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The regional train is about to depart.</i>"
     },
     {
       "id": "expressing-the-future_0095",
@@ -1157,7 +1157,7 @@
         "have just",
         "likely to"
       ],
-      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses a well-founded future probability ('il y a de fortes chances qu'elles deviennent moins chères').<br>✘ <b>are about to</b>: 'are about to' implies happening within seconds, clashing with the gradual timeframe 'next year'. <i>They are about to become cheaper next year. (imminence clashes with 'next year'; use 'are likely to')</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'become' with a past meaning, clashing with 'next year'. <i>They have just become cheaper next year. (immediate past clashes with 'next year')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'are' ('are likely to become'). <i>Battery packs likely to become cheaper. (incomplete sentence without 'are')</i>"
+      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses a well-founded future probability.<br>✘ <b>are about to</b>: 'are about to' implies happening within seconds, clashing with the gradual timeframe 'next year'. <i>The new battery standards are about to take effect today.</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'become', clashing with 'next year'. <i>Lithium prices have just become much lower this quarter.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('are likely to') to form a complete predicate. <i>Electric-vehicle battery packs are likely to become cheaper next year.</i>"
     },
     {
       "id": "expressing-the-future_0096",
@@ -1181,7 +1181,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an action on the very brink of completion ('sur le point de finir').<br>✘ <b>has just</b>: 'has just' requires past participle 'finished' and means it already finished, contradicting 'is at 99%'. <i>It has just finished. (contradicts 'is at 99%'; plus cannot precede bare 'finish')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses uncertainty/probability, whereas 99% progress indicates immediate completion ('is about to'). <i>It is likely to finish eventually. (probability, whereas 99% signals imminence 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to finish'). <i>The uploader about to finish. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an action on the very brink of completion.<br>✘ <b>has just</b>: 'has just' requires past participle 'finished' and means it already finished, contradicting 'is at 99%'. <i>The firmware uploader has just finished writing to flash.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability, whereas 99% progress indicates immediate completion. <i>The upload is likely to take another minute on slow USB.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The firmware uploader is about to finish.</i>"
     },
     {
       "id": "expressing-the-future_0098",
@@ -1193,7 +1193,7 @@
         "has just",
         "likely to"
       ],
-      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a high probability or expected consequence ('il y a de fortes chances que...').<br>✘ <b>is about to</b>: 'is about to' denotes something happening right now within seconds, clashing with a conditional scenario. <i>The portal is about to reject it right now. (imminence right now, not a conditional probability)</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and cannot precede bare 'reject'. <i>The portal has just rejected it. (immediate past; cannot precede bare 'reject')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'is' ('is likely to reject'). <i>The portal likely to reject it. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a high probability or expected consequence.<br>✘ <b>is about to</b>: 'is about to' denotes something happening right now within seconds, clashing with a conditional scenario. <i>The portal is about to close for scheduled maintenance.</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'rejected', not bare 'reject'. <i>The university portal has just rejected my late submission.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('is likely to') to form a complete predicate. <i>The university portal is likely to reject late applications.</i>"
     },
     {
       "id": "expressing-the-future_0099",
@@ -1217,7 +1217,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' describes an action on the immediate point of happening ('sur le point d'entrer').<br>✘ <b>has just</b>: 'has just' requires past participle 'stepped' and means he is already inside, clashing with 'Hold the elevator'. <i>He has just stepped into the lobby. (immediate past; cannot precede bare 'step')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses abstract probability rather than immediate physical imminence. <i>He is likely to arrive today. (probability, whereas immediate physical motion takes 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to step'). <i>The courier about to step into the lobby. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' describes an action on the immediate point of happening.<br>✘ <b>has just</b>: 'has just' requires past participle 'stepped' and means he is already inside, clashing with 'Hold the elevator'. <i>The courier has just stepped into the lobby.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses abstract probability rather than immediate physical imminence. <i>The courier is likely to arrive before 3:00 p.m.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The courier is about to step into the lobby.</i>"
     },
     {
       "id": "expressing-the-future_0101",
@@ -1229,7 +1229,7 @@
         "has just",
         "likely to"
       ],
-      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a realistic probability ('il y a de fortes chances que notre vol subisse un retard').<br>✘ <b>is about to</b>: 'is about to' implies the delay is happening in the next few seconds, whereas this is a forecast based on traffic. <i>The plane is about to take off. (imminence, whereas a traffic-based forecast uses 'is likely to')</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and cannot precede bare 'experience'. <i>Our flight has just experienced a delay. (immediate past; cannot precede bare 'experience')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'is' ('is likely to experience'). <i>Our flight likely to experience a delay. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a realistic probability.<br>✘ <b>is about to</b>: 'is about to' implies the event is happening in the next few seconds, whereas this is a forecast based on traffic. <i>Our connecting flight is about to board at Gate C4.</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'experienced', not bare 'experience'. <i>Our flight has just experienced a twenty-minute delay.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('is likely to') to form a complete predicate. <i>Our connecting flight is likely to experience a short delay.</i>"
     },
     {
       "id": "expressing-the-future_0102",
@@ -1253,7 +1253,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' captures an imminent threshold event happening within moments ('sur le point d'atteindre').<br>✘ <b>has just</b>: 'has just' requires past participle 'reached' and means it already reached steady state. <i>It has just reached steady state. (immediate past; cannot precede bare 'reach')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses general probability rather than an imminent event happening seconds from now. <i>It is likely to converge eventually. (probability, whereas 'Turn on the recorder quickly' signals imminence)</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to reach'). <i>The plot about to reach steady state. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' captures an imminent threshold event happening within moments.<br>✘ <b>has just</b>: 'has just' requires past participle 'reached' and means it already reached steady state. <i>The simulation convergence plot has just reached steady state.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses general probability rather than an imminent event happening seconds from now. <i>The simulation is likely to converge within ten iterations.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The simulation convergence plot is about to reach steady state.</i>"
     },
     {
       "id": "expressing-the-future_0104",
@@ -1265,7 +1265,7 @@
         "have just",
         "likely to"
       ],
-      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses strong probability ('il y a de fortes chances qu'ils soient complets').<br>✘ <b>are about to</b>: 'are about to' implies happening within seconds rather than stating a probable market condition. <i>The doors are about to close. (imminence, whereas housing availability uses 'are likely to')</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'been', not bare 'be'. <i>Apartments have just been booked out. (immediate past; cannot precede bare 'be')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'are' ('are likely to be'). <i>Apartments near Gasometer likely to be booked. (incomplete sentence without 'are')</i>"
+      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses strong probability.<br>✘ <b>are about to</b>: 'are about to' implies happening within seconds rather than stating a probable market condition. <i>The doors to the auditorium are about to close.</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'been', not bare 'be'. <i>All apartments near Gasometer have just been booked out.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('are likely to') to form a complete predicate. <i>Student apartments near Gasometer are likely to be booked out.</i>"
     },
     {
       "id": "expressing-the-future_0105",
@@ -1289,7 +1289,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent action on the verge of occurring ('sur le point de distribuer').<br>✘ <b>has just</b>: 'has just' requires past participle 'handed' and means the papers are already distributed. <i>She has just handed out the papers. (immediate past; cannot precede bare 'hand')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than immediate action right after closing the doors. <i>She is likely to give a tough exam. (probability, whereas closing the doors signals imminence 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to hand'). <i>The professor about to hand out the papers. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent action on the verge of occurring.<br>✘ <b>has just</b>: 'has just' requires past participle 'handed' and means the papers are already distributed. <i>The professor has just handed out the exam papers.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than immediate action right after closing the doors. <i>The professor is likely to include a bonus question.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The professor is about to hand out the exam papers.</i>"
     },
     {
       "id": "expressing-the-future_0107",
@@ -1301,7 +1301,7 @@
         "has just",
         "likely to"
       ],
-      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a well-supported technical probability ('il y a de fortes chances que l'autonomie s'améliore').<br>✘ <b>is about to</b>: 'is about to' means happening in the next few seconds, whereas this states an expected performance probability. <i>The laptop is about to shut down. (imminence, whereas expected performance uses 'is likely to')</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'improved', not bare 'improve'. <i>Battery life has just improved. (immediate past; cannot precede bare 'improve')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'is' ('is likely to improve'). <i>Battery life likely to improve noticeably. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a well-supported technical probability.<br>✘ <b>is about to</b>: 'is about to' means happening in the next few seconds, whereas this states an expected performance probability. <i>The laptop is about to shut down from low battery.</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'improved', not bare 'improve'. <i>Battery life has just improved with the latest OS update.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('is likely to') to form a complete predicate. <i>Battery life during video editing is likely to improve noticeably.</i>"
     },
     {
       "id": "expressing-the-future_0108",
@@ -1325,7 +1325,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an immediate action about to happen within seconds ('sur le point de lancer le cycle').<br>✘ <b>has just</b>: 'has just' requires past participle 'started' and means the press is already running. <i>He has just started the cycle. (immediate past; cannot precede bare 'start')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than an immediate warning to step back. <i>He is likely to start soon. (probability, whereas 'Step back' signals imminence 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to start'). <i>The operator about to start the cycle. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an immediate action about to happen within seconds.<br>✘ <b>has just</b>: 'has just' requires past participle 'started' and means the press is already running. <i>The operator has just started the hydraulic cycle.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than an immediate warning to step back. <i>The operator is likely to finish the batch before noon.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The operator is about to start the cycle.</i>"
     },
     {
       "id": "expressing-the-future_0110",
@@ -1337,7 +1337,7 @@
         "has just",
         "likely to"
       ],
-      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a high probability ('il y a de fortes chances que la batterie se vide').<br>✘ <b>is about to</b>: 'is about to' implies draining within seconds right now, clashing with the conditional 'all day... before evening'. <i>The battery is about to die right now. (imminence right now, not a conditional probability)</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'drained', not bare 'drain'. <i>The battery has just drained. (immediate past; cannot precede bare 'drain')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'is' ('is likely to drain'). <i>The battery likely to drain before evening. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a high probability.<br>✘ <b>is about to</b>: 'is about to' implies draining within seconds right now, clashing with the conditional 'all day... before evening'. <i>The battery is about to die, so plug in the charger.</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'drained', not bare 'drain'. <i>The battery has just drained to zero percent.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('is likely to') to form a complete predicate. <i>The battery is likely to drain before evening.</i>"
     },
     {
       "id": "expressing-the-future_0111",
@@ -1361,7 +1361,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent event on the brink of occurring ('sur le point de fermer').<br>✘ <b>has just</b>: 'has just' requires past participle 'closed' and means boarding is already over. <i>Boarding has just closed. (immediate past; cannot precede bare 'close')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than the immediate urgency of 'Final Call'. <i>Boarding is likely to close on schedule. (probability, whereas 'Final Call' signals imminence 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to close'). <i>Boarding about to close. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent event on the brink of occurring.<br>✘ <b>has just</b>: 'has just' requires past participle 'closed' and means boarding is already over. <i>Boarding at Gate B12 has just closed.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than the immediate urgency of 'Final Call'. <i>Boarding is likely to start twenty minutes before departure.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>Boarding is about to close.</i>"
     },
     {
       "id": "expressing-the-future_0113",
@@ -1373,7 +1373,7 @@
         "has just",
         "likely to"
       ],
-      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a strong probability ('il y a de fortes chances que la décision soit serrée').<br>✘ <b>is about to</b>: 'is about to' implies happening within seconds, whereas this evaluates the probable nature of an upcoming decision. <i>The panel is about to announce the winner. (imminence, whereas evaluating an outcome uses 'is likely to')</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'been', not bare 'be'. <i>The decision has just been made. (immediate past; cannot precede bare 'be')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'is' ('is likely to be'). <i>The decision likely to be very close. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is likely to</b>: 'be likely to + base verb' expresses a strong probability.<br>✘ <b>is about to</b>: 'is about to' implies happening within seconds, whereas this evaluates the probable nature of an upcoming decision. <i>The hiring panel is about to announce the winner.</i><br>✘ <b>has just</b>: 'has just' expresses the immediate past and requires past participle 'been', not bare 'be'. <i>The final hiring decision has just been announced.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('is likely to') to form a complete predicate. <i>The final hiring decision is likely to be very close.</i>"
     },
     {
       "id": "expressing-the-future_0114",
@@ -1397,7 +1397,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent motion happening within a second ('sur le point de démarrer').<br>✘ <b>has just</b>: 'has just' requires past participle 'jerked' and means the motion already happened. <i>The carriage has just jerked forward. (immediate past; cannot precede bare 'jerk')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses abstract probability rather than an immediate physical warning. <i>The tram is likely to arrive soon. (probability, whereas an immediate physical warning uses 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to jerk'). <i>The carriage about to jerk forward. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent motion happening within a second.<br>✘ <b>has just</b>: 'has just' requires past participle 'jerked' and means the motion already happened. <i>The tram carriage has just jerked forward.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses abstract probability rather than an immediate physical warning. <i>The next tram is likely to arrive in four minutes.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>The carriage is about to jerk forward.</i>"
     },
     {
       "id": "expressing-the-future_0116",
@@ -1409,7 +1409,7 @@
         "have just",
         "likely to"
       ],
-      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses a well-grounded future probability ('il y a de fortes chances que les temps de trajet baissent').<br>✘ <b>are about to</b>: 'are about to' implies happening within seconds, clashing with 'under construction'. <i>Times are about to drop right now. (imminence clashes with 'under construction'; use 'are likely to')</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'dropped', not bare 'drop'. <i>Travel times have just dropped. (immediate past; cannot precede bare 'drop')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'are' ('are likely to drop'). <i>Travel times likely to drop by forty minutes. (incomplete sentence without 'are')</i>"
+      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses a well-grounded future probability.<br>✘ <b>are about to</b>: 'are about to' implies happening within seconds, clashing with 'under construction'. <i>The new station gates are about to open for passengers.</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'dropped', not bare 'drop'. <i>Travel times have just dropped since the tunnel opened.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('are likely to') to form a complete predicate. <i>Travel times between the two cities are likely to drop.</i>"
     },
     {
       "id": "expressing-the-future_0117",
@@ -1433,7 +1433,7 @@
         "is likely to",
         "about to"
       ],
-      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent event happening seconds from now ('sur le point de redémarrer').<br>✘ <b>has just</b>: 'has just' requires past participle 'rebooted' and means the reboot already occurred. <i>Windows has just rebooted. (immediate past; cannot precede bare 'reboot')</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than an active countdown already on screen. <i>Windows is likely to update tonight. (probability, whereas an active countdown signals imminence 'is about to')</i><br>✘ <b>about to</b>: missing finite auxiliary 'is' ('is about to reboot'). <i>Windows about to reboot. (incomplete sentence without 'is')</i>"
+      "why": "✔ <b>is about to</b>: 'be about to + base verb' expresses an imminent event happening seconds from now.<br>✘ <b>has just</b>: 'has just' requires past participle 'rebooted' and means the reboot already occurred. <i>Windows has just rebooted after installing the update.</i><br>✘ <b>is likely to</b>: 'is likely to' expresses probability rather than an active countdown already on screen. <i>Windows is likely to install updates overnight.</i><br>✘ <b>about to</b>: 'about to' requires a finite form of 'be' ('is about to') to form a complete predicate. <i>Windows is about to reboot.</i>"
     },
     {
       "id": "expressing-the-future_0119",
@@ -1445,7 +1445,7 @@
         "have just",
         "likely to"
       ],
-      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses a strong probability based on a forecast ('il y a de fortes chances que...').<br>✘ <b>are about to</b>: 'are about to' means happening right now within seconds, clashing with 'tomorrow'. <i>Passes are about to close right now. (imminence right now clashes with 'tomorrow'; use 'are likely to')</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'required', not bare 'require'. <i>Passes have just required chains. (immediate past; cannot precede bare 'require')</i><br>✘ <b>likely to</b>: missing finite auxiliary 'are' ('are likely to require'). <i>Mountain passes likely to require chains. (incomplete sentence without 'are')</i>"
+      "why": "✔ <b>are likely to</b>: 'be likely to + base verb' expresses a strong probability based on a forecast.<br>✘ <b>are about to</b>: 'are about to' means happening right now within seconds, clashing with 'tomorrow'. <i>The mountain passes are about to close due to sudden fog.</i><br>✘ <b>have just</b>: 'have just' expresses the immediate past and requires past participle 'required', not bare 'require'. <i>Mountain passes have just required winter chains after last night's storm.</i><br>✘ <b>likely to</b>: 'likely to' requires a finite form of 'be' ('are likely to') to form a complete predicate. <i>Mountain passes are likely to require winter chains tomorrow.</i>"
     },
     {
       "id": "expressing-the-future_0120",
@@ -1469,7 +1469,7 @@
         "will has",
         "have"
       ],
-      "why": "✔ <b>will have</b>: the future perfect ('will have + past participle') expresses completion prior to a future deadline.<br>✘ <b>will had</b>: modals like 'will' must be followed by the bare infinitive 'have', never past 'had'. <i>I will had finished before 5 o'clock. (ungrammatical; 'will' requires bare 'have', not 'had')</i><br>✘ <b>will has</b>: modals like 'will' never take 'has', even with third-person subjects. <i>She will has finished before 5 o'clock. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have</b>: present perfect ('I have finished') means the task is ALREADY finished now, clashing with future 'before 5 o'clock'. <i>I have finished before 5 o'clock tomorrow. (present perfect clashes with a future deadline)</i>"
+      "why": "✔ <b>will have</b>: the future perfect ('will have + past participle') expresses completion prior to a future deadline.<br>✘ <b>will had</b>: modals like 'will' must be followed by the bare infinitive 'have', never past 'had'. <i>I had finished reviewing the spreadsheets before the meeting started.</i><br>✘ <b>will has</b>: modals like 'will' never take 'has', even with third-person subjects; 'has' belongs in present perfect. <i>She has finished reviewing all the spreadsheets.</i><br>✘ <b>have</b>: present perfect ('I have finished') means the task is already finished now, clashing with future 'before 5 o'clock'. <i>I have finished reviewing all the spreadsheets already.</i>"
     },
     {
       "id": "expressing-the-future_0122",
@@ -1481,7 +1481,7 @@
         "have",
         "will be"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') measures cumulative completion up to a future arrival point ('By the time... touches down').<br>✘ <b>will had</b>: ungrammatical combination of modal 'will' and past 'had'. <i>We will had traveled for six hours. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have</b>: present perfect expresses duration up to NOW rather than up to a future landing ('By the time... touches down'). <i>We have traveled for six hours before we land tomorrow. (present perfect clashes with future anchor)</i><br>✘ <b>will be</b>: cannot precede the past participle 'traveled' in active voice ('will be traveled' is ungrammatical). <i>We will be traveled for six hours. (invalid passive with intransitive 'travel')</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') measures cumulative completion up to a future arrival point ('By the time... touches down').<br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'; 'had' belongs in past perfect. <i>We had traveled for six hours before we landed in Vienna.</i><br>✘ <b>have</b>: present perfect expresses duration up to now rather than up to a future landing. <i>We have traveled for three hours so far.</i><br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not active past participle 'traveled'. <i>We will be traveling for nearly six hours tomorrow.</i>"
     },
     {
       "id": "expressing-the-future_0123",
@@ -1493,7 +1493,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') expresses completion before a future time boundary ('By next Friday').<br>✘ <b>will has</b>: even with singular 'the CNC workshop', modal 'will' requires bare 'have', never 'has'. <i>The workshop will has produced fifty housings. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The workshop will had produced fifty housings. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect ('has produced') states that production is already finished now, clashing with 'By next Friday'. <i>The workshop has produced them by next Friday. (present perfect clashes with future 'By next Friday')</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') expresses completion before a future time boundary ('By next Friday').<br>✘ <b>will has</b>: even with singular 'the CNC workshop', modal 'will' requires bare 'have', never 'has'. <i>The CNC workshop has produced fifty housings so far.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'; 'had' belongs in past perfect. <i>The CNC workshop had produced fifty housings before the audit.</i><br>✘ <b>has</b>: present perfect ('has produced') states that production is already finished now, clashing with 'By next Friday'. <i>The CNC workshop has already produced all fifty prototype housings.</i>"
     },
     {
       "id": "expressing-the-future_0124",
@@ -1505,7 +1505,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>have</b>: inverted future perfect question ('Will + subject + have + past participle') asking about completion before a future deadline.<br>✘ <b>had</b>: past form 'had' cannot follow 'Will you'. <i>Will you had completed the script? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>has</b>: third-person 'has' cannot follow 'Will you'. <i>Will you has completed the script? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>having</b>: '-ing' participle cannot follow 'Will you' directly. <i>Will you having completed the script? (ungrammatical; 'Will' requires bare 'have')</i>"
+      "why": "✔ <b>have</b>: inverted future perfect question ('Will + subject + have + past participle') asking about completion before a future deadline.<br>✘ <b>had</b>: past form 'had' cannot follow 'Will you'; 'had' is used in past perfect. <i>Had you completed the Python script before Monday's seminar?</i><br>✘ <b>has</b>: third-person 'has' cannot follow 'Will you'; 'has' is used in present perfect with singular subjects. <i>Has she completed the Python data-parsing script yet?</i><br>✘ <b>having</b>: '-ing' participle 'having' cannot follow 'Will you' directly. <i>Having completed the script, he ran the benchmark.</i>"
     },
     {
       "id": "expressing-the-future_0125",
@@ -1517,7 +1517,7 @@
         "will had",
         "is"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') marks completion prior to a future point ('By the end of July').<br>✘ <b>will has</b>: modals never take 'has'; always use invariant 'will have' across all persons. <i>Enzo will has completed his semester. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>Enzo will had completed his semester. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>is</b>: auxiliary 'is' cannot precede active 'completed' ('Enzo is completed' is nonsensical). <i>Enzo is completed his semester. (nonsensical passive construction)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') marks completion prior to a future point ('By the end of July').<br>✘ <b>will has</b>: modals never take 'has'; always use invariant 'will have' across all persons. <i>Enzo has completed half of his coursework at TU Wien.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>Enzo had completed his registration before arriving in Vienna.</i><br>✘ <b>is</b>: auxiliary 'is' forms passive voice with 'completed' ('the semester is completed'), not active voice with a direct object. <i>The spring semester is completed in July.</i>"
     },
     {
       "id": "expressing-the-future_0126",
@@ -1529,7 +1529,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have closed') predicts that an action will already be finished before a future arrival ('by the time... reaches').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'the customs office'. <i>The office will has closed by then. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The office will had closed by then. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect ('has closed') implies it is already closed now, clashing with 'by the time... reaches'. <i>The office has closed by the time we reach it later. (present perfect clashes with future anchor)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have closed') predicts that an action will already be finished before a future arrival ('by the time... reaches').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'the customs office'. <i>The customs office has closed early on holidays in the past.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The customs office had already closed when the van arrived.</i><br>✘ <b>has</b>: present perfect ('has closed') implies it is already closed now, clashing with 'by the time... reaches'. <i>The customs office has just closed for the day.</i>"
     },
     {
       "id": "expressing-the-future_0127",
@@ -1541,7 +1541,7 @@
         "will ... had",
         "did ... have"
       ],
-      "why": "✔ <b>will... have</b>: split future perfect question ('How many episodes will you have published...?') asking about cumulative output by a future date.<br>✘ <b>have... had</b>: present perfect ('have you had published') does not express future completion 'by the end of the year'. <i>How many episodes have you had published by next December? (wrong tense for future boundary)</i><br>✘ <b>will... had</b>: ungrammatical mix of 'will' and past 'had'. <i>How many episodes will you had published? (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>did... have</b>: past simple ('did you have') clashes with future 'by the end of the year'. <i>How many episodes did you have published by next December? (past tense clashes with future deadline)</i>"
+      "why": "✔ <b>will... have</b>: split future perfect question ('How many episodes will you have published...?') asking about cumulative output by a future date.<br>✘ <b>have... had</b>: present perfect ('have you had') does not express future completion 'by the end of the year'. <i>How many episodes have you published so far this year?</i><br>✘ <b>will... had</b>: modal 'will' requires bare 'have', never past 'had'. <i>How many episodes had you published before December?</i><br>✘ <b>did... have</b>: past simple ('did you have') clashes with future 'by the end of the year'. <i>How many episodes did you publish last year?</i>"
     },
     {
       "id": "expressing-the-future_0128",
@@ -1553,7 +1553,7 @@
         "have",
         "will be"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') expresses completion prior to a future clock time ('By 6:00 p.m. tonight').<br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The technicians will had calibrated them. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have</b>: present perfect implies the calibration is already done now, clashing with 'By 6:00 p.m. tonight'. <i>They have calibrated them by 6:00 p.m. tonight. (present perfect clashes with future clock time)</i><br>✘ <b>will be</b>: cannot precede active past participle 'calibrated' when followed by direct object 'every optical sensor'. <i>They will be calibrated every sensor. (wrong auxiliary for active transitive verb)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have + past participle') expresses completion prior to a future clock time ('By 6:00 p.m. tonight').<br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The technicians had calibrated every sensor before lunch.</i><br>✘ <b>have</b>: present perfect implies the calibration is already done now, clashing with 'By 6:00 p.m. tonight'. <i>The technicians have calibrated every sensor on Bench 3.</i><br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not active past participle 'calibrated'. <i>The technicians will be calibrating Bench 3 all afternoon.</i>"
     },
     {
       "id": "expressing-the-future_0129",
@@ -1565,7 +1565,7 @@
         "is",
         "has"
       ],
-      "why": "✔ <b>will</b>: negative future perfect ('will not have + past participle') expresses incomplete status at a future cutoff ('before the printer closes at noon').<br>✘ <b>does</b>: present simple auxiliary 'does' cannot precede 'not have finished' for a future deadline. <i>She does not have finished the report before noon. (ungrammatical auxiliary and tense)</i><br>✘ <b>is</b>: auxiliary 'is' cannot precede 'not have finished'. <i>She is not have finished the report. (ungrammatical auxiliary combination)</i><br>✘ <b>has</b>: auxiliary 'has' cannot precede 'not have finished'. <i>She has not have finished the report. (ungrammatical double 'have')</i>"
+      "why": "✔ <b>will</b>: negative future perfect ('will not have + past participle') expresses incomplete status at a future cutoff ('before the printer closes at noon').<br>✘ <b>does</b>: present simple auxiliary 'does' cannot precede 'not have finished' for a future deadline. <i>She does not finish formatting reports until the afternoon.</i><br>✘ <b>is</b>: auxiliary 'is' pairs with '-ing' participles, not 'not have finished'. <i>She is not finishing the report before noon.</i><br>✘ <b>has</b>: auxiliary 'has' forms present perfect directly with 'finished', not 'not have finished'. <i>She has not finished formatting the report yet.</i>"
     },
     {
       "id": "expressing-the-future_0130",
@@ -1577,7 +1577,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have synced') expresses an action finished before a future event ('By the time you wake up').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' across all persons. <i>The script will has synced all 500 GB. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The script will had synced all 500 GB. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time you wake up tomorrow'. <i>The script has synced everything by the time you wake up tomorrow. (present perfect clashes with future clause)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have synced') expresses an action finished before a future event ('By the time you wake up').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' across all persons, never 'has'. <i>The automated backup script has synced 200 GB so far.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The backup script had synced all 500 GB before sunrise.</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time you wake up tomorrow'. <i>The automated backup script has already synced all 500 GB.</i>"
     },
     {
       "id": "expressing-the-future_0131",
@@ -1589,7 +1589,7 @@
         "had",
         "having"
       ],
-      "why": "✔ <b>have</b>: inverted future perfect question ('Will + subject + have + past participle') verifying sequence before a future action ('on Wednesday').<br>✘ <b>has</b>: third-person 'has' cannot follow 'Will the Austrian landlord'. <i>Will the landlord has signed the lease? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>had</b>: past 'had' cannot follow 'Will'. <i>Will the landlord had signed the lease? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>having</b>: '-ing' participle cannot follow 'Will' directly. <i>Will the landlord having signed the lease? (ungrammatical; 'Will' requires bare 'have')</i>"
+      "why": "✔ <b>have</b>: inverted future perfect question ('Will + subject + have + past participle') verifying sequence before a future action ('on Wednesday').<br>✘ <b>has</b>: third-person 'has' cannot follow 'Will the Austrian landlord'. <i>Has the Austrian landlord signed the lease yet?</i><br>✘ <b>had</b>: past 'had' cannot follow 'Will'; 'had' belongs in past perfect. <i>Had the landlord signed the lease before we arrived?</i><br>✘ <b>having</b>: '-ing' participle 'having' cannot follow 'Will' directly. <i>Having signed the lease, we wired the deposit.</i>"
     },
     {
       "id": "expressing-the-future_0132",
@@ -1601,7 +1601,7 @@
         "has",
         "will has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have worked... for a full year') measures duration reaching a milestone at a future date ('By next month').<br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>Our team will had worked together for a year. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect ('has worked') measures duration up to NOW, clashing with 'By next month'. <i>Our team has worked together for a year by next month. (present perfect clashes with future 'By next month')</i><br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'our engineering team'. <i>Our team will has worked together. (ungrammatical; 'will' requires bare 'have')</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have worked... for a full year') measures duration reaching a milestone at a future date ('By next month').<br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>Our team had worked together for a year before the launch.</i><br>✘ <b>has</b>: present perfect ('has worked') measures duration up to now, clashing with 'By next month'. <i>Our engineering team has worked together for eleven months so far.</i><br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'our engineering team'. <i>Our engineering team has worked on this project since last spring.</i>"
     },
     {
       "id": "expressing-the-future_0133",
@@ -1613,7 +1613,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have loaded... and locked up') predicts completed actions prior to a future clock time ('after 4:30 p.m.').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'the shipping crew'. <i>The crew will has loaded the pallet. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The crew will had loaded the pallet. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect implies they have already locked up now, clashing with 'after 4:30 p.m.'. <i>The crew has locked up after 4:30 p.m. later today. (present perfect clashes with future clock time)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have loaded... and locked up') predicts completed actions prior to a future clock time ('after 4:30 p.m.').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'the shipping crew'. <i>The shipping crew has loaded three pallets already.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The shipping crew had locked up before we called.</i><br>✘ <b>has</b>: present perfect implies they have already locked up now, clashing with 'after 4:30 p.m.'. <i>The shipping crew has already loaded the last pallet.</i>"
     },
     {
       "id": "expressing-the-future_0134",
@@ -1625,7 +1625,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have cleared') expresses completion prior to a future arrival ('By the time we reach').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'the snowplow'. <i>The snowplow will has cleared the highway. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The snowplow will had cleared the highway. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time we reach'. <i>The snowplow has cleared it by the time we reach the pass. (present perfect clashes with future clause)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have cleared') expresses completion prior to a future arrival ('By the time we reach').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'the snowplow'. <i>The snowplow has cleared the lower valley road.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The snowplow had cleared the highway before dawn.</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time we reach'. <i>The snowplow has already cleared the main highway.</i>"
     },
     {
       "id": "expressing-the-future_0135",
@@ -1637,7 +1637,7 @@
         "have ... had",
         "do ... have"
       ],
-      "why": "✔ <b>will... have</b>: split future perfect question ('How much luggage will you have packed...?') asking about readiness prior to a future event.<br>✘ <b>will... had</b>: ungrammatical mix of 'will' and past 'had'. <i>How much luggage will you had packed? (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have... had</b>: present perfect ('have you had packed') clashes with 'tomorrow morning'. <i>How much luggage have you had packed tomorrow morning? (wrong tense for future event)</i><br>✘ <b>do... have</b>: present simple ('do you have packed') lacks the future completion meaning required by 'tomorrow morning'. <i>How much luggage do you have packed tomorrow morning? (wrong tense for future event)</i>"
+      "why": "✔ <b>will... have</b>: split future perfect question ('How much luggage will you have packed...?') asking about readiness prior to a future event.<br>✘ <b>will... had</b>: modal 'will' requires bare 'have', never past 'had'. <i>How much luggage had you packed before the taxi arrived?</i><br>✘ <b>have... had</b>: present perfect ('have you had') clashes with 'tomorrow morning'. <i>How much luggage have you packed so far?</i><br>✘ <b>do... have</b>: present simple ('do you have') lacks the future completion meaning required by 'tomorrow morning'. <i>How much luggage do you usually pack for a week?</i>"
     },
     {
       "id": "expressing-the-future_0136",
@@ -1649,7 +1649,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have matured') expresses a state achieved prior to a future year ('By 2028').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'technology'. <i>The technology will has matured by 2028. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The technology will had matured by 2028. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect ('has matured') clashes with the future year 'By 2028'. <i>The technology has matured by 2028. (present perfect clashes with future year '2028')</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have matured') expresses a state achieved prior to a future year ('By 2028').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'technology'. <i>Solid-state battery technology has matured rapidly in labs.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The technology had matured before commercial trials began.</i><br>✘ <b>has</b>: present perfect ('has matured') clashes with the future year 'By 2028'. <i>Lithium-ion technology has matured over the past decade.</i>"
     },
     {
       "id": "expressing-the-future_0137",
@@ -1661,7 +1661,7 @@
         "have",
         "will be"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have spent') expresses cumulative expenditure completed prior to a future arrival ('before we even arrive').<br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>We will had spent half our budget. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have</b>: present perfect clashes with the future reference point 'before we even arrive in Vienna'. <i>We have spent half our budget before we arrive next spring. (present perfect clashes with future clause)</i><br>✘ <b>will be</b>: cannot precede active past participle 'spent' when followed by direct object 'nearly half our travel budget'. <i>We will be spent half our budget. (wrong auxiliary for active transitive verb)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have spent') expresses cumulative expenditure completed prior to a future arrival ('before we even arrive').<br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>We had spent half our budget before we left Paris.</i><br>✘ <b>have</b>: present perfect clashes with the future reference point 'before we even arrive in Vienna'. <i>We have already spent half our travel budget on flights.</i><br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not active past participle 'spent'. <i>We will be spending most of our budget on accommodation.</i>"
     },
     {
       "id": "expressing-the-future_0138",
@@ -1673,7 +1673,7 @@
         "had",
         "having"
       ],
-      "why": "✔ <b>have</b>: inverted future perfect question ('Will + subject + have + past participle') checking completion before a future deadline.<br>✘ <b>has</b>: third-person 'has' cannot follow 'Will the printing shop'. <i>Will the shop has bound all twenty copies? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>had</b>: past 'had' cannot follow 'Will'. <i>Will the shop had bound all twenty copies? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>having</b>: '-ing' participle cannot follow 'Will' directly. <i>Will the shop having bound all twenty copies? (ungrammatical; 'Will' requires bare 'have')</i>"
+      "why": "✔ <b>have</b>: inverted future perfect question ('Will + subject + have + past participle') checking completion before a future deadline.<br>✘ <b>has</b>: third-person 'has' cannot follow 'Will the printing shop'. <i>Has the printing shop bound all twenty copies yet?</i><br>✘ <b>had</b>: past 'had' cannot follow 'Will'; 'had' belongs in past perfect. <i>Had the printing shop bound the copies before Friday?</i><br>✘ <b>having</b>: '-ing' participle 'having' cannot follow 'Will' directly. <i>Having bound all twenty copies, the shop called us.</i>"
     },
     {
       "id": "expressing-the-future_0139",
@@ -1685,7 +1685,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have assembled') expresses cumulative output completed before a future shift change ('at 10:00 p.m.').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'the robotics cell'. <i>The cell will has assembled four hundred frames. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The cell will had assembled four hundred frames. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time the night shift clocks in'. <i>The cell has assembled them by the time the night shift clocks in. (present perfect clashes with future clause)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have assembled') expresses cumulative output completed before a future shift change ('at 10:00 p.m.').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'the robotics cell'. <i>The robotics cell has assembled two hundred frames today.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The robotics cell had assembled four hundred frames by midnight.</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time the night shift clocks in'. <i>The robotics cell has already assembled four hundred frames.</i>"
     },
     {
       "id": "expressing-the-future_0140",
@@ -1697,7 +1697,7 @@
         "have",
         "will be"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have finished') predicts completion prior to a future mealtime ('well before dinner').<br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>We will had finished installing them. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have</b>: present perfect ('we have finished') means the work is already done now, contradicting 'If we keep up this pace'. <i>If we keep up this pace, we have finished before dinner. (present perfect clashes with future projection)</i><br>✘ <b>will be</b>: cannot precede active past participle 'finished' when followed by 'installing...'. <i>We will be finished installing them. (wrong auxiliary; active future perfect uses 'will have finished')</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have finished') predicts completion prior to a future mealtime ('well before dinner').<br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>We had finished installing the cabinets before dinner.</i><br>✘ <b>have</b>: present perfect ('we have finished') means the work is already done now, contradicting 'If we keep up this pace'. <i>We have finished installing all the kitchen cabinets.</i><br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not active past participle 'finished'. <i>We will be finishing the cabinet installation before dinner.</i>"
     },
     {
       "id": "expressing-the-future_0141",
@@ -1709,7 +1709,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have submitted') expresses completion prior to a future boundary ('By the end of the week').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'Alexia'. <i>Alexia will has submitted her portfolio. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>Alexia will had submitted her portfolio. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect implies she has already submitted them now, clashing with 'By the end of the week'. <i>Alexia has submitted them by the end of the week. (present perfect clashes with future 'By the end of the week')</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have submitted') expresses completion prior to a future boundary ('By the end of the week').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'Alexia'. <i>Alexia has submitted two portfolio drafts so far.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>Alexia had submitted her portfolio before the deadline.</i><br>✘ <b>has</b>: present perfect implies she has already submitted them now, clashing with 'By the end of the week'. <i>Alexia has already submitted all her portfolio files.</i>"
     },
     {
       "id": "expressing-the-future_0142",
@@ -1721,7 +1721,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have hardened') expresses a completed physical process prior to 'by tomorrow morning'.<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'The curing epoxy'. <i>The epoxy will has hardened by morning. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The epoxy will had hardened by morning. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect implies it is already hard now, clashing with 'by tomorrow morning'. <i>The epoxy has hardened by tomorrow morning. (present perfect clashes with future 'by tomorrow morning')</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have hardened') expresses a completed physical process prior to 'by tomorrow morning'.<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'The curing epoxy'. <i>The curing epoxy has hardened enough to sand.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The epoxy had hardened completely before we unclamped the mold.</i><br>✘ <b>has</b>: present perfect implies it is already hard now, clashing with 'by tomorrow morning'. <i>The curing epoxy has already hardened completely.</i>"
     },
     {
       "id": "expressing-the-future_0143",
@@ -1733,7 +1733,7 @@
         "are",
         "have"
       ],
-      "why": "✔ <b>will</b>: modal 'will' in negative future perfect ('will not have received') expresses logical certainty/deduction about an action not yet completed.<br>✘ <b>do</b>: present simple auxiliary 'do' cannot precede 'not have received'. <i>They do not have received our letter yet. (ungrammatical auxiliary combination)</i><br>✘ <b>are</b>: auxiliary 'are' cannot precede 'not have received'. <i>They are not have received our letter yet. (ungrammatical auxiliary combination)</i><br>✘ <b>have</b>: auxiliary 'have' cannot precede 'not have received'. <i>They have not have received our letter yet. (ungrammatical double 'have')</i>"
+      "why": "✔ <b>will</b>: modal 'will' in negative future perfect ('will not have received') expresses logical certainty about an action not yet completed.<br>✘ <b>do</b>: present simple auxiliary 'do' cannot precede 'not have received'. <i>They do not receive registered mail on Sundays.</i><br>✘ <b>are</b>: auxiliary 'are' pairs with '-ing' participles, not 'not have received'. <i>They are not expecting a registered letter today.</i><br>✘ <b>have</b>: auxiliary 'have' forms present perfect directly with 'received', not 'not have received'. <i>They have not received our registered letter yet.</i>"
     },
     {
       "id": "expressing-the-future_0144",
@@ -1745,7 +1745,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have reconciled') expresses completion prior to a future arrival ('on Tuesday').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'our accounting team'. <i>Our team will has reconciled every invoice. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>Our team will had reconciled every invoice. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time the auditors arrive on Tuesday'. <i>Our team has reconciled them by the time they arrive Tuesday. (present perfect clashes with future clause)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have reconciled') expresses completion prior to a future arrival ('on Tuesday').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'our accounting team'. <i>Our accounting team has reconciled half the invoices so far.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>Our accounting team had reconciled every invoice before the last audit.</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time the external auditors arrive on Tuesday'. <i>Our accounting team has already reconciled every single invoice.</i>"
     },
     {
       "id": "expressing-the-future_0145",
@@ -1757,7 +1757,7 @@
         "has",
         "having"
       ],
-      "why": "✔ <b>have</b>: inverted future perfect question ('Will you have reviewed...?') asking about preparation prior to a future rehearsal.<br>✘ <b>had</b>: past 'had' cannot follow 'Will you'. <i>Will you had reviewed the notes? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>has</b>: third-person 'has' cannot follow 'Will you'. <i>Will you has reviewed the notes? (ungrammatical; 'Will' requires bare 'have')</i><br>✘ <b>having</b>: '-ing' participle cannot follow 'Will you' directly. <i>Will you having reviewed the notes? (ungrammatical; 'Will' requires bare 'have')</i>"
+      "why": "✔ <b>have</b>: inverted future perfect question ('Will you have reviewed...?') asking about preparation prior to a future rehearsal.<br>✘ <b>had</b>: past 'had' cannot follow 'Will you'; 'had' belongs in past perfect. <i>Had you reviewed the presentation notes before yesterday's rehearsal?</i><br>✘ <b>has</b>: third-person 'has' cannot follow 'Will you'. <i>Has she reviewed the Wilson-Cowan presentation notes yet?</i><br>✘ <b>having</b>: '-ing' participle 'having' cannot follow 'Will you' directly. <i>Having reviewed the notes, we started the rehearsal.</i>"
     },
     {
       "id": "expressing-the-future_0146",
@@ -1769,7 +1769,7 @@
         "have",
         "will be"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have sailed') measures cumulative distance completed before a future sunset ('By the time the sun sets').<br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>We will had sailed over sixty miles. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have</b>: present perfect measures distance up to NOW rather than up to a future sunset. <i>We have sailed sixty miles by the time the sun sets tonight. (present perfect clashes with future clause)</i><br>✘ <b>will be</b>: cannot precede active past participle 'sailed' when followed by distance 'over sixty nautical miles'. <i>We will be sailed sixty miles. (wrong auxiliary for active verb)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have sailed') measures cumulative distance completed before a future sunset ('By the time the sun sets').<br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>We had sailed sixty nautical miles before the wind dropped.</i><br>✘ <b>have</b>: present perfect measures distance up to now rather than up to a future sunset. <i>We have sailed thirty nautical miles since leaving Marseille.</i><br>✘ <b>will be</b>: 'will be' pairs with '-ing' participles for future continuous, not active past participle 'sailed'. <i>We will be sailing along the coast all afternoon.</i>"
     },
     {
       "id": "expressing-the-future_0147",
@@ -1781,7 +1781,7 @@
         "have",
         "am"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have lived... for three consecutive years') marks a duration milestone reached at a future point ('In just two more months').<br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>I will had lived here for three years. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have</b>: present perfect ('I have lived') states duration up to NOW, clashing with 'In just two more months'. <i>In two more months, I have lived here for three years. (present perfect clashes with future marker)</i><br>✘ <b>am</b>: auxiliary 'am' cannot precede active past participle 'lived'. <i>I am lived in this apartment for three years. (nonsensical passive construction)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have lived... for three consecutive years') marks a duration milestone reached at a future point ('In just two more months').<br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>I had lived in Lyon for two years before moving to Marseille.</i><br>✘ <b>have</b>: present perfect ('I have lived') states duration up to now, clashing with 'In just two more months'. <i>I have lived in this Marseille apartment for almost three years.</i><br>✘ <b>am</b>: auxiliary 'am' pairs with '-ing' participles, not active past participle 'lived'. <i>I am living in this Marseille apartment right now.</i>"
     },
     {
       "id": "expressing-the-future_0148",
@@ -1793,7 +1793,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have finished') expresses completion prior to a future departure ('before we leave at 8:00 p.m.').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'The 3D printer'. <i>The printer will has finished printing. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The printer will had finished printing. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect implies the print is already finished now, clashing with 'before we leave at 8:00 p.m.'. <i>The printer has finished before we leave at 8:00 p.m. (present perfect clashes with future clause)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have finished') expresses completion prior to a future departure ('before we leave at 8:00 p.m.').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'The 3D printer'. <i>The 3D printer has finished printing the first layer.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The 3D printer had finished the dome before we left for dinner.</i><br>✘ <b>has</b>: present perfect implies the print is already finished now, clashing with 'before we leave at 8:00 p.m.'. <i>The 3D printer has already finished printing the dome.</i>"
     },
     {
       "id": "expressing-the-future_0149",
@@ -1805,7 +1805,7 @@
         "have ... had",
         "do ... have"
       ],
-      "why": "✔ <b>will... have</b>: split future perfect question ('How many questions will you have completed...?') asking about total progress by a future boundary.<br>✘ <b>will... had</b>: ungrammatical mix of 'will' and past 'had'. <i>How many questions will you had completed? (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>have... had</b>: present perfect ('have you had completed') clashes with 'by the end of this revision block'. <i>How many questions have you had completed by the end of the block? (wrong tense for future boundary)</i><br>✘ <b>do... have</b>: present simple ('do you have completed') lacks the future completion meaning required by 'by the end of this block'. <i>How many questions do you have completed by the end of the block? (wrong tense)</i>"
+      "why": "✔ <b>will... have</b>: split future perfect question ('How many questions will you have completed...?') asking about total progress by a future boundary.<br>✘ <b>will... had</b>: modal 'will' requires bare 'have', never past 'had'. <i>How many questions had you completed before the timer ran out?</i><br>✘ <b>have... had</b>: present perfect ('have you had') clashes with 'by the end of this revision block'. <i>How many TOEIC practice questions have you completed so far?</i><br>✘ <b>do... have</b>: present simple ('do you have') lacks the future completion meaning required by 'by the end of this revision block'. <i>How many practice questions do you usually complete per session?</i>"
     },
     {
       "id": "expressing-the-future_0150",
@@ -1817,7 +1817,7 @@
         "will had",
         "has"
       ],
-      "why": "✔ <b>will have</b>: future perfect ('will have prepared') expresses readiness completed prior to a future delivery ('By the time... arrive').<br>✘ <b>will has</b>: ungrammatical; modal 'will' requires bare 'have' even with singular 'the maintenance crew'. <i>The crew will has prepared the line. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>will had</b>: ungrammatical mix of 'will' and past 'had'. <i>The crew will had prepared the line. (ungrammatical; 'will' requires bare 'have')</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time our replacement parts arrive'. <i>The crew has prepared the line by the time parts arrive. (present perfect clashes with future clause)</i>"
+      "why": "✔ <b>will have</b>: future perfect ('will have prepared') expresses readiness completed prior to a future delivery ('By the time... arrive').<br>✘ <b>will has</b>: modal 'will' requires bare 'have' even with singular 'the maintenance crew'. <i>The maintenance crew has prepared the first two stations.</i><br>✘ <b>will had</b>: modal 'will' requires bare 'have', never past 'had'. <i>The maintenance crew had prepared the assembly line before the truck arrived.</i><br>✘ <b>has</b>: present perfect clashes with the future time clause 'By the time our replacement parts arrive'. <i>The maintenance crew has already prepared the entire assembly line.</i>"
     }
   ]
 }
