@@ -13,4 +13,7 @@
   "data/rules/tenses-after-when.json",
   "data/rules/there-is-and-it-is.json",
   "data/rules/time-markers-and-duration.json"
-]}
+],
+"parts": {
+  "part6": []
+}}

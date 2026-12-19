@@ -4,11 +4,22 @@
 <title>TOEIC Trainer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  try {
+    var savedTheme = localStorage.getItem("toeicTheme");
+    if (savedTheme === "light" || savedTheme === "dark") {
+      document.documentElement.dataset.theme = savedTheme;
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div id="app"></div>
+<div id="modalRoot"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="i18n.js"></script>
 <script src="app.js"></script>

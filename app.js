@@ -4,9 +4,408 @@
    (e.g., data/batches/time-markers-001.json, -002.json).
    =========================================================== */
 let RULES = {};
+let PART6_PACKS = [];
 let rulesStatus = "loading"; // "loading" | "ready" | "error"
 let rulesErrorMsg = "";
 const RULES_CACHE_KEY = "toeicRulesCache_v2";
+
+// ---- TOEIC Sections Registry (Parts 1–7) ----
+const TOEIC_PARTS = [
+  { id: "part1", section: "listening", shortKey: "part1Short", nameKey: "part1Name", status: "soon", exerciseType: "listening" },
+  { id: "part2", section: "listening", shortKey: "part2Short", nameKey: "part2Name", status: "soon", exerciseType: "listening" },
+  { id: "part3", section: "listening", shortKey: "part3Short", nameKey: "part3Name", status: "soon", exerciseType: "listening" },
+  { id: "part4", section: "listening", shortKey: "part4Short", nameKey: "part4Name", status: "soon", exerciseType: "listening" },
+  { id: "part5", section: "reading",   shortKey: "part5Short", nameKey: "part5Name", status: "active", exerciseType: "single_blank" },
+  { id: "part6", section: "reading",   shortKey: "part6Short", nameKey: "part6Name", status: "ready", exerciseType: "text_completion" },
+  { id: "part7", section: "reading",   shortKey: "part7Short", nameKey: "part7Name", status: "soon", exerciseType: "reading_comp" }
+];
+
+let activePart = "part5";
+let part6Session = null; // { packIdx, passageIdx, answers: { [blankId]: { pick, ok } } }
+
+// ---- Theme (auto / light / dark) ----
+function getTheme() {
+  try {
+    const val = localStorage.getItem("toeicTheme");
+    return (val === "light" || val === "dark") ? val : "auto";
+  } catch (e) {
+    return "auto";
+  }
+}
+
+function applyTheme(theme) {
+  const clean = (theme === "light" || theme === "dark") ? theme : "auto";
+  if (clean === "auto") {
+    delete document.documentElement.dataset.theme;
+  } else {
+    document.documentElement.dataset.theme = clean;
+  }
+}
+
+function setTheme(theme) {
+  const clean = (theme === "light" || theme === "dark") ? theme : "auto";
+  try {
+    localStorage.setItem("toeicTheme", clean);
+  } catch (e) {}
+  applyTheme(clean);
+  rerenderInPlace();
+}
+
+// ---- Micro-interaction state ----
+let lastRenderedView = null;
+let lastAnsweredView = null;
+let lastSessionPct = 0;
+let lastToggledFav = null;
+let lastSessionQuestionIdx = null;
+let animateHomeCards = true;
+let ruleModalOpen = false;
+let ruleModalCloseTimer = null;
+
+function prefersReducedMotion() {
+  try {
+    return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) {
+    return false;
+  }
+}
+
+function viewStageHtml(content, viewKey, isSession = false) {
+  const shouldAnimate = !prefersReducedMotion() && lastRenderedView !== viewKey;
+  lastRenderedView = viewKey;
+  const cls = ["view-stage"];
+  if (shouldAnimate) cls.push("view-enter");
+  if (isSession) cls.push("is-session");
+  return `<main class="${cls.join(" ")}">${content}</main>`;
+}
+
+// ---- Rule Modal Popup (blur backdrop, Escape closes modal without quitting session) ----
+function openRuleModal(ruleName) {
+  const root = document.getElementById("modalRoot");
+  if (!root || !RULES[ruleName]) return;
+  if (ruleModalCloseTimer) {
+    clearTimeout(ruleModalCloseTimer);
+    ruleModalCloseTimer = null;
+  }
+  const bodyHtml = t("translateRuleNote", RULES[ruleName].full || RULES[ruleName].tip);
+  root.innerHTML = `<div class="modal-backdrop" id="ruleModalBackdrop" onclick="if(event.target===this) closeRuleModal()">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="ruleModalTitle">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="part-eyebrow">${t("rulesPageHeading")}</span>
+          <h3 id="ruleModalTitle" class="modal-title">${ruleName}</h3>
+        </div>
+        <button class="modal-close-btn" onclick="closeRuleModal()" aria-label="${t("closeModalAria")}">×</button>
+      </div>
+      <div class="modal-body">${bodyHtml}</div>
+    </div>
+  </div>`;
+  ruleModalOpen = true;
+  document.body.classList.add("modal-open");
+  if (prefersReducedMotion()) {
+    const bd = document.getElementById("ruleModalBackdrop");
+    if (bd) bd.classList.add("is-open");
+  } else {
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        const bd = document.getElementById("ruleModalBackdrop");
+        if (bd) bd.classList.add("is-open");
+      });
+    });
+  }
+}
+
+function closeRuleModal() {
+  if (!ruleModalOpen) return;
+  ruleModalOpen = false;
+  document.body.classList.remove("modal-open");
+  const root = document.getElementById("modalRoot");
+  const bd = document.getElementById("ruleModalBackdrop");
+  if (!root) return;
+  if (!bd || prefersReducedMotion()) {
+    root.innerHTML = "";
+    return;
+  }
+  bd.classList.remove("is-open");
+  ruleModalCloseTimer = setTimeout(() => {
+    if (!ruleModalOpen && root) root.innerHTML = "";
+    ruleModalCloseTimer = null;
+  }, 190);
+}
+
+// ---- Celebration Confetti Canvas (subtle, auto-cleans) ----
+function launchCelebrationConfetti() {
+  if (prefersReducedMotion()) return;
+  const existing = document.querySelector(".celebration-canvas");
+  if (existing) existing.remove();
+  const canvas = document.createElement("canvas");
+  canvas.className = "celebration-canvas";
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = window.innerWidth;
+  const h = window.innerHeight;
+  canvas.width = w * dpr;
+  canvas.height = h * dpr;
+  canvas.style.width = `${w}px`;
+  canvas.style.height = `${h}px`;
+  document.body.appendChild(canvas);
+
+  const ctx = canvas.getContext("2d");
+  ctx.scale(dpr, dpr);
+
+  const colors = ["#2563eb", "#3b82f6", "#eab308", "#22c55e", "#60a5fa", "#f59e0b"];
+  const count = 48;
+  const particles = Array.from({ length: count }, (_, idx) => {
+    const spread = (Math.random() - 0.5) * 0.9;
+    const angle = -Math.PI / 2 + spread;
+    const speed = 6 + Math.random() * 8;
+    return {
+      x: w * (0.28 + Math.random() * 0.44),
+      y: h * 0.24,
+      vx: Math.cos(angle) * speed * (idx % 2 === 0 ? 1 : 0.85),
+      vy: Math.sin(angle) * speed - Math.random() * 2,
+      size: 4 + Math.random() * 5,
+      color: colors[idx % colors.length],
+      rot: Math.random() * Math.PI * 2,
+      vrot: (Math.random() - 0.5) * 0.22,
+      gravity: 0.22 + Math.random() * 0.08,
+      alpha: 1,
+      shape: idx % 3 === 0 ? "circle" : "rect"
+    };
+  });
+
+  const duration = 2000;
+  const t0 = performance.now();
+  function frame(now) {
+    const elapsed = now - t0;
+    const progress = elapsed / duration;
+    ctx.clearRect(0, 0, w, h);
+    for (const p of particles) {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += p.gravity;
+      p.vx *= 0.99;
+      p.rot += p.vrot;
+      p.alpha = Math.max(0, 1 - Math.max(0, (progress - 0.55) / 0.45));
+      ctx.save();
+      ctx.globalAlpha = p.alpha;
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      if (p.shape === "circle") {
+        ctx.beginPath();
+        ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.65);
+      }
+      ctx.restore();
+    }
+    if (progress < 1) {
+      requestAnimationFrame(frame);
+    } else {
+      canvas.remove();
+    }
+  }
+  requestAnimationFrame(frame);
+}
+
+function selectToeicPart(partId) {
+  const def = TOEIC_PARTS.find(p => p.id === partId);
+  if (!def || def.status === "soon") return;
+  closeRuleModal();
+  activePart = def.id;
+  list = null;
+  part6Session = null;
+  accountMenuOpen = false;
+  scrollPositions.home = 0;
+  animateHomeCards = true;
+  home(false);
+}
+
+function toeicNavHtml() {
+  const renderGroup = (sectionKey, labelKey) => {
+    const items = TOEIC_PARTS.filter(p => p.section === sectionKey);
+    const pills = items.map(p => {
+      const isSoon = p.status === "soon";
+      const isActive = activePart === p.id;
+      const cls = ["toeic-part-btn"];
+      if (isActive) cls.push("is-active");
+      if (p.status === "ready") cls.push("is-ready");
+      if (isSoon) cls.push("is-soon");
+      const badge = isSoon
+        ? `<span class="part-badge part-badge-soon">${t("badgeSoon")}</span>`
+        : (p.id === "part6" && PART6_PACKS.length === 0
+            ? `<span class="part-badge part-badge-ready">${t("badgeReady")}</span>`
+            : "");
+      const title = `${t(p.shortKey)} — ${t(p.nameKey)}${isSoon ? ` (${t("badgeSoon")})` : ""}`;
+      if (isSoon) {
+        return `<button class="${cls.join(" ")}" disabled title="${title}" aria-disabled="true">
+          <span class="part-code">${t(p.shortKey)}</span>
+          <span class="part-name">${t(p.nameKey)}</span>
+          ${badge}
+        </button>`;
+      }
+      return `<button class="${cls.join(" ")}" onclick="selectToeicPart('${p.id}')" title="${title}" aria-current="${isActive ? "page" : "false"}">
+        <span class="part-code">${t(p.shortKey)}</span>
+        <span class="part-name">${t(p.nameKey)}</span>
+        ${badge}
+      </button>`;
+    }).join("");
+    return `<div class="toeic-nav-group">
+      <span class="toeic-nav-label">${t(labelKey)}</span>
+      <div class="toeic-nav-pills">${pills}</div>
+    </div>`;
+  };
+  return `<nav class="toeic-nav" aria-label="TOEIC Sections">
+    ${renderGroup("listening", "sectionListening")}
+    ${renderGroup("reading", "sectionReading")}
+  </nav>`;
+}
+
+// ---- Part 6 (Text Completion) Normalization & Engine Skeleton ----
+function normalizePart6Pack(data, slug) {
+  const packId = (data && typeof data.id === "string" && data.id.trim()) ? data.id.trim() : slug;
+  const title = (data && typeof data.title === "string" && data.title.trim()) ? data.title.trim() : slug;
+  const passages = Array.isArray(data?.passages) ? data.passages.map((p, pIdx) => ({
+    id: (p && typeof p.id === "string" && p.id.trim()) ? p.id.trim() : `${packId}_p${pIdx + 1}`,
+    type: (p && typeof p.type === "string") ? p.type : "email",
+    title: (p && typeof p.title === "string") ? p.title : `Passage ${pIdx + 1}`,
+    text: (p && typeof p.text === "string") ? p.text : "",
+    blanks: Array.isArray(p?.blanks) ? p.blanks.map((b, bIdx) => ({
+      id: (b && typeof b.id === "string" && b.id.trim()) ? b.id.trim() : `${packId}_p${pIdx + 1}_b${bIdx + 1}`,
+      num: Number.isFinite(Number(b?.num)) ? Number(b.num) : bIdx + 1,
+      a: String(b?.a ?? ""),
+      w: Array.isArray(b?.w) ? b.w.slice(0, 3).map(x => String(x ?? "")) : [],
+      why: String(b?.why ?? "")
+    })) : []
+  })) : [];
+  return { id: packId, title, passages };
+}
+
+function renderPart6HomeHtml() {
+  if (!PART6_PACKS.length) {
+    return `<section class="part6-card">
+      <div class="part6-card-head">
+        <div>
+          <div class="part-eyebrow">${t("sectionReading")} · ${t("part6Short")}</div>
+          <h2 class="part-heading">${t("part6Title")}</h2>
+        </div>
+        <span class="part-badge part-badge-ready part-badge-lg">${t("badgeReady")}</span>
+      </div>
+      <p class="part-subtitle">${t("part6Subtitle")}</p>
+      <div class="part6-empty-box">
+        <h3>${t("part6EmptyHeading")}</h3>
+        <p>${t("part6EmptyDesc")}</p>
+        <ul class="part6-features">
+          <li>${t("part6Feature1")}</li>
+          <li>${t("part6Feature2")}</li>
+          <li>${t("part6Feature3")}</li>
+        </ul>
+      </div>
+      <div class="part6-preview">
+        <div class="part6-preview-label">${t("part6PreviewLabel")}</div>
+        <div class="part6-preview-subject">${t("part6PreviewSubject")}</div>
+        <p class="part6-preview-body">${t("part6PreviewBody").replace(/\[([1-4])\]/g, '<span class="blank-chip">[$1]</span>')}</p>
+      </div>
+      <div class="part6-actions">
+        <button class="home-pill-btn" onclick="selectToeicPart('part5')">${t("backToPart5Btn")}</button>
+      </div>
+    </section>`;
+  }
+
+  return `<section class="part6-card">
+    <div class="part6-card-head">
+      <div>
+        <div class="part-eyebrow">${t("sectionReading")} · ${t("part6Short")}</div>
+        <h2 class="part-heading">${t("part6Title")}</h2>
+      </div>
+    </div>
+    <p class="part-subtitle">${t("part6Subtitle")}</p>
+    <div class="part6-pack-list">
+      ${PART6_PACKS.map((pack, idx) => `<div class="card">
+        <div class="card-main">
+          <div class="card-info">
+            <b class="card-title">${pack.title}</b>
+            <small>${t("part6PassageMeta", pack.passages.length)}</small>
+          </div>
+          <button class="main rec-go-btn" onclick="startPart6(${idx})">${t("part6StartPackBtn")}</button>
+        </div>
+      </div>`).join("")}
+    </div>
+    <div class="part6-actions">
+      <button class="home-pill-btn" onclick="selectToeicPart('part5')">${t("backToPart5Btn")}</button>
+    </div>
+  </section>`;
+}
+
+function startPart6(packIdx) {
+  const pack = PART6_PACKS[packIdx];
+  if (!pack || !pack.passages.length) return;
+  activePart = "part6";
+  list = null;
+  part6Session = { packIdx, passageIdx: 0, answers: {} };
+  showPart6(0);
+}
+
+function answerPart6Blank(passageIdx, blankIdx, choiceVal) {
+  if (!part6Session) return;
+  const pack = PART6_PACKS[part6Session.packIdx];
+  const passage = pack && pack.passages[passageIdx];
+  const blank = passage && passage.blanks[blankIdx];
+  if (!blank || part6Session.answers[blank.id]) return;
+  const ok = choiceVal === blank.a;
+  part6Session.answers[blank.id] = { pick: choiceVal, ok };
+  syncQuestionStatRow(blank.id, [1, ok ? 1 : 0, ok ? 1 : 0, [ok ? 1 : 0]]);
+  showPart6(passageIdx);
+}
+
+function showPart6(passageIdx) {
+  if (!part6Session) return home(false);
+  const pack = PART6_PACKS[part6Session.packIdx];
+  if (!pack || !pack.passages[passageIdx]) {
+    part6Session = null;
+    return home(false);
+  }
+  part6Session.passageIdx = passageIdx;
+  currentViewName = "session";
+  const passage = pack.passages[passageIdx];
+  const renderedPassage = passage.text.replace(/\[([1-4])\]/g, '<span class="blank-chip">[$1]</span>');
+  const blanksHtml = passage.blanks.map((b, bIdx) => {
+    const ans = part6Session.answers[b.id];
+    const choices = [b.a, ...b.w];
+    return `<div class="part6-blank-block">
+      <div class="part6-blank-title">[${b.num}]</div>
+      <div class="part6-blank-opts">
+        ${choices.map((c, cIdx) => {
+          const safe = encodeURIComponent(c);
+          let cls = "opt";
+          if (ans) cls += c === b.a ? " ok" : (c === ans.pick ? " ko" : "");
+          return `<button class="${cls}"${ans ? " disabled" : ""} onclick="answerPart6Blank(${passageIdx}, ${bIdx}, decodeURIComponent('${safe}'))"><span class="opt-key">${cIdx + 1}</span><span class="opt-text">${c}</span></button>`;
+        }).join("")}
+      </div>
+      ${ans && b.why ? `<div class="why reveal-up">${b.why}</div>` : ""}
+    </div>`;
+  }).join("");
+
+  const hasNext = passageIdx + 1 < pack.passages.length;
+  const navHtml = `<div class="part6-actions">
+    <button class="home-pill-btn" onclick="selectToeicPart('part6')">${t("homeBtn")}</button>
+    ${hasNext ? `<button class="main rec-go-btn" onclick="showPart6(${passageIdx + 1})">${t("nextStepBtn")}</button>` : ""}
+  </div>`;
+
+  $.innerHTML = topHeaderHtml() + accountPanelsHtml() + viewStageHtml(`
+    <div class="session-hud">
+      <div class="session-meta-top">
+        <span class="session-rule-block">${pack.title} · ${passage.title}</span>
+        <span class="session-bar-count">${passageIdx + 1}/${pack.passages.length}</span>
+      </div>
+    </div>
+    <article class="part6-passage-card">
+      <p class="part6-preview-body">${renderedPassage}</p>
+    </article>
+    ${blanksHtml}
+    ${navHtml}
+  `, `part6:${pack.id}:${passageIdx}`, true);
+}
 
 function extractRuleSlugFromPath(filePath) {
   const filename = (filePath || "").split("/").pop().replace(/\.json$/i, "");
@@ -427,6 +826,29 @@ async function loadRules() {
       }
       localStorage.setItem(RULES_INDEX_KEY, JSON.stringify({ files, rules: lightweightIndex }));
     } catch (e) {}
+
+    // Optional Part 6 packs (silently skipped when empty so Part 5 never fails)
+    const part6Files = Array.isArray(manifest?.parts?.part6) ? manifest.parts.part6 : [];
+    if (part6Files.length > 0) {
+      try {
+        const p6Loaded = await Promise.all(
+          part6Files.map(async (filePath) => {
+            const cleanPath = String(filePath).replace(/^\.?\//, "");
+            const res = await fetch(`./${cleanPath}`, { cache: "no-cache" });
+            if (!res.ok) throw new Error(`${cleanPath} (HTTP ${res.status})`);
+            const data = await res.json();
+            return normalizePart6Pack(data, extractRuleSlugFromPath(cleanPath));
+          })
+        );
+        PART6_PACKS = p6Loaded;
+      } catch (p6Err) {
+        console.warn("Part 6 packs could not be loaded:", p6Err);
+        PART6_PACKS = [];
+      }
+    } else {
+      PART6_PACKS = [];
+    }
+
     rulesStatus = "ready";
     rulesErrorMsg = "";
   } catch (err) {
@@ -581,6 +1003,7 @@ function toggleFavorite(ruleName) {
   const idx = favs.indexOf(ruleName);
   if (idx >= 0) favs.splice(idx, 1);
   else favs.push(ruleName);
+  lastToggledFav = ruleName;
   saveFavorites(favs);
   rerenderInPlace();
 }
@@ -815,11 +1238,20 @@ function accountPopoverHtml() {
   if (!currentUser || !accountMenuOpen) return "";
   const curPseudo = getUsername();
   const curLang = getLang();
+  const curTheme = getTheme();
   return `<div id="accountPopover" class="account-popover" onclick="event.stopPropagation()">
     <div class="meta"><b>${currentUser.email}</b>${curPseudo ? `<br>${t("usernameLabel")} <b>${curPseudo}</b>` : ""}</div>
     <div class="pseudo-row">
       <input id="accountPseudoInput" type="text" maxlength="32" placeholder="${t("usernamePlaceholder")}" value="${curPseudo.replace(/"/g, "&quot;")}">
       <button class="main" onclick="saveUsername(document.getElementById('accountPseudoInput').value)">OK</button>
+    </div>
+    <div class="theme-control">
+      <span class="theme-control-label">${t("themeLabel")}</span>
+      <div class="theme-seg" role="group" aria-label="${t("themeLabel")}">
+        <button class="theme-btn ${curTheme === "auto" ? "is-active" : ""}" onclick="setTheme('auto')">${t("themeAuto")}</button>
+        <button class="theme-btn ${curTheme === "light" ? "is-active" : ""}" onclick="setTheme('light')">${t("themeLight")}</button>
+        <button class="theme-btn ${curTheme === "dark" ? "is-active" : ""}" onclick="setTheme('dark')">${t("themeDark")}</button>
+      </div>
     </div>
     <button class="lang-toggle-btn" onclick="toggleLanguage()">
       <span>${t("langButtonLabel", curLang)}</span>
@@ -878,11 +1310,14 @@ function accountPanelsHtml() {
 }
 
 function goHome() {
+  closeRuleModal();
   const wasOtherView = currentViewName !== "home";
   saveScrollFor(currentViewName);
   scrollPositions.end = 0;
   list = null;
+  part6Session = null;
   accountMenuOpen = false;
+  animateHomeCards = wasOtherView;
   home(wasOtherView);
 }
 
@@ -896,7 +1331,9 @@ function isInActiveScreen() {
 
 function rerenderInPlace() {
   const keepY = window.scrollY || window.pageYOffset || 0;
-  if (isInActiveScreen()) {
+  if (part6Session) {
+    showPart6(part6Session.passageIdx);
+  } else if (isInActiveScreen()) {
     show(typeof view === "number" ? view : i);
   } else if (currentViewName === "progress") {
     progress(false);
@@ -1153,8 +1590,7 @@ function progress(restoreScroll = false) {
   currentViewName = "progress";
   list = null;
   const hist = getHistory();
-  $.innerHTML = topHeaderHtml() + accountPanelsHtml() +
-    `<div class="page-title-row"><h2>${t("detailedProgressPageHeading")}</h2><button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button></div>` +
+  const body = `<div class="page-title-row"><h2>${t("detailedProgressPageHeading")}</h2><button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button></div>` +
     bar(t("overallLabel"), total()) +
     Object.keys(RULES).map(r => {
       const rh = hist[r] || { whole: [], parts: {} };
@@ -1166,6 +1602,7 @@ function progress(restoreScroll = false) {
     }).join("") +
     `<p><small>${t("progressFootnote")}</small></p>
     <button class="danger-reset-btn" onclick="resetProgress()">${t("resetProgressBtn")}</button>`;
+  $.innerHTML = topHeaderHtml() + accountPanelsHtml() + viewStageHtml(body, "progress");
   if (restoreScroll) restoreScrollFor("progress");
 }
 
@@ -1180,8 +1617,10 @@ function onPresetChange(presetVal) {
   const updated = saveSettings({ ...cur, countPreset: nextPreset });
   rerenderInPlace();
   if (nextPreset === "custom") {
-    const inp = document.getElementById("customCountInput");
-    if (inp) { inp.focus(); inp.select(); }
+    requestAnimationFrame(() => {
+      const inp = document.getElementById("customCountInput");
+      if (inp) { inp.focus(); inp.select(); }
+    });
   }
   return updated;
 }
@@ -1196,6 +1635,8 @@ function onCustomCountInput(val) {
       countPreset: "custom",
       customCount: clamped
     }));
+    const cta = document.getElementById("generalModeBtn");
+    if (cta) cta.textContent = t("generalModeBtn", clamped);
     setPendingSync(true);
     syncPush();
   } catch (e) {}
@@ -1341,14 +1782,22 @@ function home(restoreScroll = false) {
   if (currentViewName && currentViewName !== "home") saveScrollFor(currentViewName);
   currentViewName = "home";
   list = null;
+  part6Session = null;
   const header = topHeaderHtml() + accountPanelsHtml();
+  const nav = toeicNavHtml();
+
+  if (activePart === "part6") {
+    $.innerHTML = header + viewStageHtml(nav + renderPart6HomeHtml(), "home:part6");
+    if (restoreScroll) restoreScrollFor("home");
+    return;
+  }
 
   if (rulesStatus === "loading") {
-    $.innerHTML = `${header}<p>${t("loadingRules")}</p>`;
+    $.innerHTML = header + viewStageHtml(`${nav}<p class="status-msg">${t("loadingRules")}</p>`, "home:part5:loading");
     return;
   }
   if (rulesStatus === "error") {
-    $.innerHTML = `${header}<p style="color:#a42828">${t("loadRulesError", rulesErrorMsg)}</p>`;
+    $.innerHTML = header + viewStageHtml(`${nav}<p class="status-msg status-error">${t("loadRulesError", rulesErrorMsg)}</p>`, "home:part5:error");
     return;
   }
 
@@ -1358,16 +1807,25 @@ function home(restoreScroll = false) {
   const isCustom = settings.countPreset === "custom";
   const effectiveCount = getEffectiveQuestionCount(settings);
   const recsHtml = renderRecommendationsHtml();
+  const allStats = total();
 
-  const customInputHtml = isCustom
-    ? `<div class="custom-count-row">
-        <label for="customCountInput"><small>${t("customQuestionsLabel")}</small></label>
-        <input id="customCountInput" type="number" min="1" max="100" value="${settings.customCount}"
-          oninput="onCustomCountInput(this.value)" onblur="onCustomCountBlur(this.value)">
-      </div>`
-    : "";
+  const toggledFavNow = lastToggledFav;
+  lastToggledFav = null;
+  const doCardStagger = animateHomeCards && !prefersReducedMotion();
+  animateHomeCards = false;
 
-  $.innerHTML = `${header}
+  const customSegHtml = isCustom
+    ? `<label class="seg-custom is-editing"><input type="radio" name="qcount" value="custom" checked onchange="onPresetChange(this.value)"><input id="customCountInput" class="seg-custom-input" type="number" min="1" max="100" value="${settings.customCount}" aria-label="${t("customCountAria")}" onclick="event.stopPropagation()" oninput="onCustomCountInput(this.value)" onblur="onCustomCountBlur(this.value)" onkeydown="if(event.key==='Enter'){this.blur();}"></label>`
+    : `<label class="seg-custom"><input type="radio" name="qcount" value="custom" onchange="onPresetChange(this.value)">${t("otherCount")}</label>`;
+
+  const part5Body = `${nav}
+    <div class="part-header">
+      <div>
+        <div class="part-eyebrow">${t("sectionReading")} · ${t("part5Short")}</div>
+        <h2 class="part-heading">${t("part5Short")} — ${t("part5Name")}</h2>
+      </div>
+      <span class="part-count-pill">${t("part5Summary", orderedRules.length, allStats.n)}</span>
+    </div>
     ${recsHtml}
     <h3>${t("settingsHeading")}</h3>
     <div class="seg">
@@ -1378,28 +1836,42 @@ function home(restoreScroll = false) {
       <label><input type="radio" name="qcount" value="20" ${settings.countPreset === 20 ? "checked" : ""} onchange="onPresetChange(this.value)">20</label>
       <label><input type="radio" name="qcount" value="30" ${settings.countPreset === 30 ? "checked" : ""} onchange="onPresetChange(this.value)">30</label>
       <label><input type="radio" name="qcount" value="40" ${settings.countPreset === 40 ? "checked" : ""} onchange="onPresetChange(this.value)">40</label>
-      <label><input type="radio" name="qcount" value="custom" ${isCustom ? "checked" : ""} onchange="onPresetChange(this.value)">${t("otherCount")}</label>
+      ${customSegHtml}
     </div>
-    ${customInputHtml}
     <h3>${t("practiceHeading")}</h3>
-    <button class="main" onclick="start(Object.keys(RULES))">${t("generalModeBtn", effectiveCount)}</button>
-    <p><small>${t("practiceHint")}</small></p>` +
-    orderedRules.map(r => {
+    <button id="generalModeBtn" class="main cta-btn" onclick="start(Object.keys(RULES))">${t("generalModeBtn", effectiveCount)}</button>
+    <p class="section-hint"><small>${t("practiceHint")}</small></p>
+    <div class="cards-list">` +
+    orderedRules.map((r, idx) => {
       const isFav = favSet.has(r);
+      const justPopped = toggledFavNow === r;
       const safeRule = encodeURIComponent(r);
-      return `<div class="card ${isFav ? "fav-card" : ""}">
-        <input type="checkbox" class="chk" data-rule="${safeRule}">
-        <button class="fav-btn ${isFav ? "is-fav" : ""}" title="${isFav ? t("removeFav") : t("addFav")}" data-fav-rule="${safeRule}">${isFav ? "★" : "☆"}</button>
-        ${buildBlockDropdown(r)}
-        <div><b>${r}</b> (${t("questionsCountLabel", RULES[r].q.length)})<small>${progressText(r)}</small></div>
-        <button class="start-rule-btn" data-start-rule="${safeRule}">→</button>
+      const staggerCls = doCardStagger ? " card-stagger" : "";
+      const staggerStyle = doCardStagger ? ` style="--stagger-i:${Math.min(idx, 10)}"` : "";
+      return `<div class="card ${isFav ? "fav-card" : ""}${staggerCls}"${staggerStyle}>
+        <div class="card-main">
+          <input type="checkbox" class="chk" data-rule="${safeRule}">
+          <button class="fav-btn ${isFav ? "is-fav" : ""} ${justPopped ? "fav-pop" : ""}" title="${isFav ? t("removeFav") : t("addFav")}" data-fav-rule="${safeRule}">${isFav ? "★" : "☆"}</button>
+          <div class="card-info">
+            <b class="card-title">${r}</b>
+            <span class="card-qcount">(${t("questionsCountLabel", RULES[r].q.length)})</span>
+            <small>${progressText(r)}</small>
+          </div>
+          <button class="start-rule-btn" data-start-rule="${safeRule}" aria-label="${r}">→</button>
+        </div>
+        <div class="card-sub">
+          ${buildBlockDropdown(r)}
+        </div>
       </div>`;
     }).join("") +
-    `<div class="bar"><button onclick="document.querySelectorAll('.chk').forEach(c=>c.checked=true)">${t("selectAll")}</button>
+    `</div>
+    <div class="bar"><button onclick="document.querySelectorAll('.chk').forEach(c=>c.checked=true)">${t("selectAll")}</button>
       <button class="main" onclick="startChecked()">${t("startSelected")}</button></div>
-    <h3>${t("progressHeading")}</h3>` + bar(t("allRulesLabel"), total()) + `
+    <h3>${t("progressHeading")}</h3>` + bar(t("allRulesLabel"), allStats) + `
     <div class="bar"><button onclick="progress()">${t("detailedProgressBtn")}</button><button onclick="rules()">${t("rulesBtn")}</button></div>`;
-     bindCardEvents();
+
+  $.innerHTML = header + viewStageHtml(part5Body, "home:part5");
+  bindCardEvents();
   if (restoreScroll) restoreScrollFor("home");
 }
 
@@ -1410,14 +1882,14 @@ function rules(restoreScroll = false) {
   }
   currentViewName = "rules";
   list = null;
-  $.innerHTML = topHeaderHtml() + accountPanelsHtml() +
-    `<div class="page-title-row"><h2>${t("rulesPageHeading")}</h2><button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button></div>` +
+  const body = `<div class="page-title-row"><h2>${t("rulesPageHeading")}</h2><button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button></div>` +
     getOrderedRuleNames().map(r => {
       const isFav = getFavorites().includes(r);
       const bodyText = t("translateRuleNote", RULES[r].full || RULES[r].tip);
-      return `<details><summary><b>${isFav ? "★ " : ""}${r}</b></summary>${bodyText}</details>`;
+      return `<details><summary><b>${isFav ? "★ " : ""}${r}</b></summary><div class="details-body">${bodyText}</div></details>`;
     }).join("");
-   bindCardEvents();
+  $.innerHTML = topHeaderHtml() + accountPanelsHtml() + viewStageHtml(body, "rules");
+  bindCardEvents();
   if (restoreScroll) restoreScrollFor("rules");
 }
 
@@ -1563,7 +2035,10 @@ async function start(names, specificBlock = null) {
 
   i = 0;
   score = 0;
+  lastSessionPct = 0;
+  lastAnsweredView = null;
   accountMenuOpen = false;
+  lastSessionQuestionIdx = null;
   show();
 }
 
@@ -1581,8 +2056,15 @@ function show(v) {
   const qNum = view + 1;
   const qTotal = list.length;
   const qPct = qTotal ? Math.round(100 * qNum / qTotal) : 0;
+  const prevPct = lastSessionPct;
+  const justAnsweredThis = answered && lastAnsweredView === view;
+  const questionChanged = lastSessionQuestionIdx !== view;
+  lastSessionQuestionIdx = view;
+  const animateBar = !prefersReducedMotion() && prevPct !== qPct;
+  const safeRule = encodeURIComponent(it.r);
+  const qStageCls = questionChanged && !prefersReducedMotion() ? "question-stage q-enter" : "question-stage";
 
-  let html = topHeaderHtml() + accountPanelsHtml() + `
+  let html = `
     <div class="session-hud">
       <div class="session-meta-top">
         <span class="session-rule-block">${t("hudRuleBlock", it.r, blockNum)}</span>
@@ -1592,42 +2074,74 @@ function show(v) {
         </div>
       </div>
       <div class="session-bar-row">
-        <div class="track"><i style="width:${qPct}%"></i></div>
+        <div class="track"><i id="sessionProgressFill" style="width:${animateBar ? prevPct : qPct}%"></i></div>
         <span class="session-bar-count">${qNum}/${qTotal}</span>
       </div>
     </div>
-    <h3>${sentence}</h3>`;
+    <div class="${qStageCls}">
+      <h3 class="question-stem">${sentence}</h3>
+      <div class="opts-grid">` +
+    opts.map((o, n) => {
+      let cls = "opt";
+      if (answered) {
+        if (o == good) {
+          cls += " ok";
+          if (justAnsweredThis && o == it.pick) cls += " just-ok";
+        } else if (o == it.pick) {
+          cls += " ko";
+          if (justAnsweredThis) cls += " just-ko";
+        }
+      }
+      return `<button class="${cls}"${answered ? " disabled" : ""}><span class="opt-key">${n + 1}</span><span class="opt-text">${o}</span></button>`;
+    }).join("") +
+    `</div>`;
 
-  html += opts.map((o, n) => {
-    let cls = "opt";
-    if (answered) cls += o == good ? " ok" : (o == it.pick ? " ko" : "");
-    return `<button class="${cls}"${answered ? " disabled" : ""}>${n + 1}. ${o}</button>`;
-  }).join("");
   const prevBtn = view > 0 ? `<button class="nav" onclick="show(${view - 1})">${t("prevBtn")}</button>` : "";
   const nextStepBtn = view < i ? `<button class="nav" onclick="show(${view + 1})">${t("nextStepBtn")}</button>` : "";
   const returnCurBtn = view < i ? `<button class="nav" onclick="show(${i})">${t("returnCurrentBtn")}</button>` : "";
+  const ruleModalBtn = `<button class="rule-modal-btn" onclick="openRuleModal(decodeURIComponent('${safeRule}'))">📖 ${t("viewRuleBtn")}</button>`;
+
   if (!answered) {
-    html += prevBtn + nextStepBtn + returnCurBtn;
+    html += `<div class="session-actions-bar"><div class="nav-row">${prevBtn}${nextStepBtn}${returnCurBtn}</div></div>`;
   } else {
-    if (view == i) html += `<button class="next main" onclick="advance()">${t("nextBtn")}</button>`;
-    html += prevBtn + nextStepBtn + returnCurBtn;
-    html += `<div class="why">${it.expl}${formatQuestionTrailHtml(it.r, it.k)}</div>`;
-    html += `<details class="rulebox"><summary>${t("rulePrefix", it.r)}</summary>${t("translateRuleNote", RULES[it.r].full || RULES[it.r].tip)}</details>`;
+    const nextAction = view == i ? `<button class="next main session-next-btn" onclick="advance()">${t("nextBtn")}</button>` : "";
+    html += `<div class="session-actions-bar">
+        ${nextAction}
+        <div class="nav-row">${prevBtn}${nextStepBtn}${returnCurBtn}${ruleModalBtn}</div>
+      </div>`;
+    const revealCls = justAnsweredThis ? " reveal-up" : "";
+    html += `<div class="why${revealCls}">${it.expl}${formatQuestionTrailHtml(it.r, it.k)}</div>`;
   }
-  $.innerHTML = html;
+  html += `</div>`;
+  $.innerHTML = topHeaderHtml() + accountPanelsHtml() + viewStageHtml(html, "session", true);
+  lastSessionPct = qPct;
+  lastAnsweredView = null;
+
+  if (animateBar) {
+    const fill = document.getElementById("sessionProgressFill");
+    if (fill) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          fill.style.width = `${qPct}%`;
+        });
+      });
+    }
+  }
+
   if (!answered) {
     const btns = $.querySelectorAll(".opt");
     btns.forEach((b, n) => b.onclick = () => {
       it.ok = opts[n] == good; it.pick = opts[n];
       it.expl = why || (RULES[it.r].why || [])[it.k] || "";
       if (it.ok) score++;
+      lastAnsweredView = view;
       record(it.r, it.k, it.ok);
       show(view);
     });
   }
 }
 
-function advance() { i++; show(i); }
+function advance() { closeRuleModal(); i++; show(i); }
 
 // Bilingual phrase banks (EN & FR) with optional username personalization
 const PHRASE_BANKS = {
@@ -2209,6 +2723,7 @@ function bindEndStripEvents() {
 }
 
 function end(reuseContext = false, restoreScroll = false) {
+  closeRuleModal();
   if (currentViewName && currentViewName !== "end" && !reuseContext) {
     saveScrollFor(currentViewName);
   }
@@ -2297,28 +2812,103 @@ function end(reuseContext = false, restoreScroll = false) {
     rulesAccordionsHtml += `<details style="margin:8px 0"><summary><b>${r}</b> · ${progressText(r)}</summary>${ruleBody}</details>`;
   });
 
-  $.innerHTML = topHeaderHtml() + accountPanelsHtml() +
-    `<div class="end-score-row">
-      <div>
-        <h2>${endScore} / ${done.length}${allTag}</h2>
-        <p style="margin:4px 0 0"><small>${pctScore}% ${t("sessionAccuracyLabel")}</small></p>
+  const achievementBadge = done.length && pctScore >= 80
+    ? `<span class="end-badge ${pctScore >= 90 ? "end-badge-top" : ""}">${pctScore >= 90 ? t("endBadgeExcellent") : t("endBadgeStrong")}</span>`
+    : "";
+  const shouldAnimateEnd = !reuseContext && done.length > 0 && !prefersReducedMotion();
+  const ringR = 34;
+  const ringCirc = 2 * Math.PI * ringR;
+  const targetOffset = ringCirc * (1 - pctScore / 100);
+  const ringStateCls = pctScore >= 80 ? "ring-high" : (pctScore >= 50 ? "ring-mid" : "ring-low");
+  const stCls = (idx) => shouldAnimateEnd ? ` class="stagger-item" style="--stagger-i:${idx}"` : "";
+
+  const scoreRingHtml = done.length
+    ? `<div class="score-ring-wrap ${ringStateCls}">
+        <svg class="score-ring" viewBox="0 0 80 80" aria-hidden="true">
+          <circle class="score-ring-bg" cx="40" cy="40" r="${ringR}"></circle>
+          <circle id="scoreRingFill" class="score-ring-fill" cx="40" cy="40" r="${ringR}"
+            stroke-dasharray="${ringCirc.toFixed(2)}"
+            stroke-dashoffset="${(shouldAnimateEnd ? ringCirc : targetOffset).toFixed(2)}"></circle>
+        </svg>
+        <span class="score-ring-label"><span id="endPctNum">${shouldAnimateEnd ? 0 : pctScore}</span>%</span>
+      </div>`
+    : "";
+
+  const endRefHtml = refCardHtml
+    ? `<div${stCls(1)}>${refCardHtml}</div>`
+    : "";
+  const endFeedbackHtml = feedbackHtml
+    ? `<div${stCls(2)}>${feedbackHtml}</div>`
+    : "";
+  const endStripHtml = `<div${stCls(3)}>${stripHtml}</div>`;
+  const endRulesHtml = `<div${stCls(4)}><h3>${t("rulesPageHeading")}</h3>${rulesAccordionsHtml}</div>`;
+
+  const endBody = `<div class="end-score-row">
+      <div class="end-score-hero">
+        ${scoreRingHtml}
+        <div>
+          <div class="end-score-headline">
+            <h2><span id="endScoreNum">${shouldAnimateEnd ? 0 : endScore}</span> / ${done.length}${allTag}</h2>
+            ${achievementBadge}
+          </div>
+          <p class="end-score-sub"><small>${pctScore}% ${t("sessionAccuracyLabel")}</small></p>
+        </div>
       </div>
-         <div style="display:flex;gap:8px">
+      <div class="end-top-actions">
         <button class="home-pill-btn" onclick="restartLast()">${t("restartBtn")}</button>
         <button class="home-pill-btn" onclick="goHome()">${t("homeBtn")}</button>
       </div>
     </div>
-    ${refCardHtml}
-    ${feedbackHtml}
-    ${stripHtml}
-    <h3>${t("rulesPageHeading")}</h3>
-    ${rulesAccordionsHtml}`;
+    ${endRefHtml}
+    ${endFeedbackHtml}
+    ${endStripHtml}
+    ${endRulesHtml}`;
+
+  $.innerHTML = topHeaderHtml() + accountPanelsHtml() + viewStageHtml(endBody, "end");
+
+  if (shouldAnimateEnd) {
+    const scoreEl = document.getElementById("endScoreNum");
+    const pctEl = document.getElementById("endPctNum");
+    const ringEl = document.getElementById("scoreRingFill");
+    if (ringEl) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          ringEl.style.strokeDashoffset = targetOffset.toFixed(2);
+        });
+      });
+    }
+    const duration = 560;
+    const t0 = performance.now();
+    const tick = (now) => {
+      const p = Math.min(1, (now - t0) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      if (scoreEl) scoreEl.textContent = String(Math.round(endScore * eased));
+      if (pctEl) pctEl.textContent = String(Math.round(pctScore * eased));
+      if (p < 1) requestAnimationFrame(tick);
+      else {
+        if (scoreEl) scoreEl.textContent = String(endScore);
+        if (pctEl) pctEl.textContent = String(pctScore);
+      }
+    };
+    requestAnimationFrame(tick);
+    if (pctScore >= 80) {
+      setTimeout(() => launchCelebrationConfetti(), 120);
+    }
+  }
 
   bindEndStripEvents();
   if (restoreScroll) restoreScrollFor("end");
 }
 
 document.addEventListener("keydown", e => {
+  if (ruleModalOpen) {
+    if (e.code === "Escape") {
+      closeRuleModal();
+      e.preventDefault();
+    }
+    return;
+  }
+
   const tag = e.target && e.target.tagName;
   if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
 
@@ -2415,6 +3005,7 @@ document.addEventListener("visibilitychange", () => {
   }
 });
 
+applyTheme(getTheme());
 setLangLocal(getLang());
 loadRules();
 
